@@ -173,6 +173,42 @@
   },
   "stories": [
     {
+      "url": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "title": "Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis before Tesla's 3 Dec meeting",
+      "summary": "Norges Bank Investment Management, which owns about 1% of Tesla, will vote against the advisory vote on 2025 executive pay at Tesla's 3 Dec annual meeting, where Musk's reported pay is $158.4 billion, and will back Musk, chair Robyn Denholm and JB Straubel — the opposite of ISS and Glass Lewis on Denholm.",
+      "tag": "Shareholders",
+      "date": "2026-11-28T17:28:00Z",
+      "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
+    },
+    {
+      "url": "/dispatch/neuralink-fda-link-pivotal.html",
+      "image": "/assets/dispatch/pioneer-building-san-francisco-2019.jpg",
+      "title": "Neuralink says the FDA has approved the launch of LINK, the first pivotal U.S. trial of an implantable brain-computer interface",
+      "summary": "Neuralink said on 25 Nov that the FDA has approved the launch of the LINK Pivotal Study, which it calls the first pivotal U.S. trial of an implantable brain-computer interface, for people with severe paralysis from ALS. Enrollment is open. This is approval to run the study, not to market the implant, which remains investigational.",
+      "tag": "Neuralink",
+      "date": "2026-11-28T17:20:00Z",
+      "thumb": "/assets/dispatch/pioneer-building-san-francisco-2019-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-emag-antitrust.html",
+      "image": "/assets/dispatch/optimus-stockholm-ulkl.jpg",
+      "title": "Tesla has notified Germany's cartel office of an asset acquisition involving the EMAG Group. The official list does not mention robots or a price",
+      "summary": "Germany's federal cartel office on 27 Nov listed a Tesla notification involving the EMAG Group as an asset acquisition, notified on 23 Nov as case B5-132/26. The official notice does not mention humanoid robots or a price, and no decision has been issued. Handelsblatt says EMAG makes machines used to produce drive systems for humanoid robots.",
+      "tag": "Optimus",
+      "date": "2026-11-28T17:18:00Z",
+      "thumb": "/assets/dispatch/optimus-stockholm-ulkl-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-cybercab-1107-texas-register.html",
+      "image": "/assets/dispatch/tesla-cybercab-vivatech-potrowl.jpg",
+      "title": "Tesla's Texas register added 285 vehicles on Thanksgiving. Cybercab counts now stand at 1,107, above 1,000 for the first time",
+      "summary": "On Thanksgiving afternoon, Tesla's Texas automated-vehicle register jumped by 285 vehicles, as compiled by EVwire. VIN reads now count 1,107 Cybercabs, the first time that figure has been above 1,000, and 734 Model Ys, for a total of 1,841. Registered is not the same as on the road.",
+      "tag": "Robotaxi",
+      "date": "2026-11-28T17:16:00Z",
+      "thumb": "/assets/dispatch/tesla-cybercab-vivatech-potrowl-480w.webp"
+    },
+    {
       "url": "/dispatch/tesla-robotaxi-dallas-150-square-miles.html",
       "image": "/assets/dispatch/dallas-skyline-2025.jpg",
       "title": "Tesla's Dallas Robotaxi zone grows to about 150 square miles, three times Waymo's. Its eight-city map is up 65% this month",
@@ -189,43 +225,7 @@
       "tag": "Cybertruck",
       "date": "2026-11-27T17:24:00Z",
       "thumb": "/assets/dispatch/cybertruck-moab-cc0-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-spacex-merger-52-percent.html",
-      "image": "/assets/dispatch/nasdaq-marketsite-times-square.jpg",
-      "title": "\"52% dilution\" in a SpaceX-Tesla deal doesn't mean 52% more shares. I ran the math from both companies' filings",
-      "summary": "Tesla and SpaceX shares fell again on Wednesday as investors weighed a possible all-stock merger. Gary Black's widely quoted \"52% dilution\" figure checks out, but several outlets described it as SpaceX issuing 52% more shares. Using the share counts in both 10-Qs, the issuance would be more than double that.",
-      "tag": "Business",
-      "date": "2026-11-25T17:14:00Z",
-      "thumb": "/assets/dispatch/nasdaq-marketsite-times-square-480w.webp"
-    },
-    {
-      "url": "/dispatch/eu-tad-postponed-december-15.html",
-      "image": "/assets/dispatch/tesla-nav-screen-hero.jpg",
-      "title": "The EU has postponed its Tesla Assisted Driving meeting to December 15. A rejection would invalidate national approvals already granted",
-      "summary": "A European Commission spokesperson told Reuters on 25 Nov 2026 that the EU meeting expected to consider bloc-wide approval of Tesla Assisted Driving has been postponed until December 15. A rejection at EU level would invalidate the national approvals already granted. No reason was given.",
-      "tag": "FSD in Europe",
-      "date": "2026-11-25T17:06:00Z",
-      "thumb": "/assets/dispatch/tesla-nav-screen-hero-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-robotaxi-6-million-miles.html",
-      "image": "/assets/dispatch/tesla-cybercab-zurich-blume-2026.jpg",
-      "title": "Tesla's official Robotaxi page now shows more than 6 million autonomous miles. The last dated safety results still stop at 3.1 million on 18 Oct",
-      "summary": "On 24 Nov, Tesla's live Robotaxi counter stood at more than 6.01 million autonomous miles. The official safety results still cover 22 Jan to 18 Oct, when the fleet had driven 3.1 million miles.",
-      "tag": "Robotaxi",
-      "date": "2026-11-24T17:16:00Z",
-      "thumb": "/assets/dispatch/tesla-cybercab-zurich-blume-2026-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-fsd-v15-first-wave.html",
-      "image": "/assets/dispatch/tesla-nav-screen-hero.jpg",
-      "title": "FSD v15 is in owners' cars. The release notes, who has it, and what \"25x\" actually measures",
-      "summary": "Tesla started rolling out FSD (Supervised) v15.0.1 on Saturday, hours after Musk said wide release was next month. So far it's reaching HW4 Model Ys in the US. I went through the release notes and Tesla's three different ways of describing its 25x claim.",
-      "tag": "FSD",
-      "date": "2026-11-24T17:14:00Z",
-      "thumb": "/assets/dispatch/tesla-nav-screen-hero-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-11-27T17:30:00Z"
+  "articlesUpdated": "2026-11-28T17:28:00Z"
 }

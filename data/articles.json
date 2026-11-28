@@ -1,6 +1,181 @@
 {
-  "updated": "2026-11-27T17:30:00Z",
+  "updated": "2026-11-28T17:28:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
+      "title": "Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis before Tesla's 3 Dec meeting",
+      "date": "2026-11-28T17:28:00Z",
+      "topic": "tesla",
+      "tag": "Shareholders",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "summary": "Norges Bank Investment Management, which owns about 1% of Tesla, will vote against the advisory vote on 2025 executive pay at Tesla's 3 Dec annual meeting, where Musk's reported pay is $158.4 billion, and will back Musk, chair Robyn Denholm and JB Straubel — the opposite of ISS and Glass Lewis on Denholm.",
+      "pinned": false,
+      "imageAlt": "The long grey concrete wall and glass band of Tesla's Gigafactory Texas Building 1, seen across a road and tall grass under a clear sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-building-1-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis before Tesla's 3 Dec meeting",
+      "minutes": 7
+    },
+    {
+      "url": "/dispatch/mexico-spacex-airspace-talks.html",
+      "title": "Mexico wants a say in how often Starship flies. It asked as the FAA weighs up to 456 launches a year from Starbase",
+      "date": "2026-11-28T17:26:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starbase-launch-facility-2021.jpg",
+      "summary": "President Claudia Sheinbaum said on 26 Nov that Mexico has asked, through the US Embassy, for talks between the two countries' airspace authorities on SpaceX launches from Starbase, including how often they can use Mexican airspace and, if needed, moving the launch zone. The FAA is reviewing a plan for up to 100 and then 456 Starship launches a year. Comments close 7 Dec.",
+      "pinned": false,
+      "imageAlt": "SpaceX's Starbase launch site in South Texas seen across flat water and grass: a Starship, a row of white tanks, cranes and the tall launch tower",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starbase-launch-facility-2021",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Mexico wants a say in how often Starship flies. It asked as the FAA weighs up to 456 launches a year from Starbase",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/spacex-compute-prices-google-more.html",
+      "title": "Musk says SpaceX's GPU rental prices are rising and Google wants more. What Google and Anthropic already pay",
+      "date": "2026-11-28T17:24:00Z",
+      "topic": "spacex",
+      "tag": "AI compute",
+      "image": "/assets/dispatch/nvidia-gb200-rack.jpg",
+      "summary": "Overnight into 28 Nov, Elon Musk said SpaceX's prices for large, training-grade GPU blocks are rising, sometimes sharply, while rentals under about 5,000 GPUs are getting cheaper, and that Google has expressed interest in renting more compute. Those are his statements; no new contract has been filed. What Google and Anthropic already pay.",
+      "pinned": false,
+      "imageAlt": "Gold-coloured server trays stacked in an Nvidia GB200 liquid-cooled rack",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvidia-gb200-rack",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1348,
+          758
+        ]
+      },
+      "seoTitle": "Musk says SpaceX's GPU rental prices are rising and Google wants more. What Google and Anthropic already pay",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/grok-bot-higher-tiers-negative-margin.html",
+      "title": "Musk says Grok Bot can't run at a negative gross margin and agrees to a tier above $200. What a $2,000 to $5,000 plan would have to buy",
+      "date": "2026-11-28T17:22:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/twenty-air-street-spacexsi-2026.jpg",
+      "summary": "On 27 Nov Elon Musk said Grok Bot can't scale as a negative gross margin business. When a user asked for a $2,000 to $5,000 a month tier, he replied, \"Noted, will implement.\" That's a pledge with no price, date or allowance. Today's plans still top out at Ultra, $200 a month.",
+      "pinned": false,
+      "imageAlt": "The exterior of Twenty Air Street in Soho, London, at night. SpaceXSI is listed among the building's tenants as of October 2026. This is not a screenshot of Grok Bot.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/twenty-air-street-spacexsi-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          2048,
+          1152
+        ]
+      },
+      "seoTitle": "Musk says Grok Bot can't run at a negative gross margin and agrees to a tier above $200. What a $2,000 to $5,000 plan would have to buy",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/neuralink-fda-link-pivotal.html",
+      "title": "Neuralink says the FDA has approved the launch of LINK, the first pivotal U.S. trial of an implantable brain-computer interface",
+      "date": "2026-11-28T17:20:00Z",
+      "topic": "tesla",
+      "tag": "Neuralink",
+      "image": "/assets/dispatch/pioneer-building-san-francisco-2019.jpg",
+      "summary": "Neuralink said on 25 Nov that the FDA has approved the launch of the LINK Pivotal Study, which it calls the first pivotal U.S. trial of an implantable brain-computer interface, for people with severe paralysis from ALS. Enrollment is open. This is approval to run the study, not to market the implant, which remains investigational.",
+      "pinned": false,
+      "imageAlt": "The Pioneer Building, a grey three-storey corner building in San Francisco's Mission District, photographed in 2019, when it housed Neuralink and OpenAI offices.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/pioneer-building-san-francisco-2019",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1080
+        ]
+      },
+      "seoTitle": "Neuralink says the FDA has approved the launch of LINK, the first pivotal U.S. trial of an implantable brain-computer interface",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-emag-antitrust.html",
+      "title": "Tesla has notified Germany's cartel office of an asset acquisition involving the EMAG Group. The official list does not mention robots or a price",
+      "date": "2026-11-28T17:18:00Z",
+      "topic": "tesla",
+      "tag": "Optimus",
+      "image": "/assets/dispatch/optimus-stockholm-ulkl.jpg",
+      "summary": "Germany's federal cartel office on 27 Nov listed a Tesla notification involving the EMAG Group as an asset acquisition, notified on 23 Nov as case B5-132/26. The official notice does not mention humanoid robots or a price, and no decision has been issued. Handelsblatt says EMAG makes machines used to produce drive systems for humanoid robots.",
+      "pinned": false,
+      "imageAlt": "Two earlier-generation Tesla Optimus robots on display in Stockholm in May 2024. This is not a photograph of EMAG or of Tesla in Germany.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/optimus-stockholm-ulkl",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          2400,
+          1600
+        ]
+      },
+      "seoTitle": "Tesla has notified Germany's cartel office of an asset acquisition involving the EMAG Group. The official list does not mention robots or a price",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-cybercab-1107-texas-register.html",
+      "title": "Tesla's Texas register added 285 vehicles on Thanksgiving. Cybercab counts now stand at 1,107, above 1,000 for the first time",
+      "date": "2026-11-28T17:16:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-cybercab-vivatech-potrowl.jpg",
+      "summary": "On Thanksgiving afternoon, Tesla's Texas automated-vehicle register jumped by 285 vehicles, as compiled by EVwire. VIN reads now count 1,107 Cybercabs, the first time that figure has been above 1,000, and 734 Model Ys, for a total of 1,841. Registered is not the same as on the road.",
+      "pinned": false,
+      "imageAlt": "A gold Tesla Cybercab on a show stand with both falcon-wing doors open, bench seating visible, and visitors standing behind a barrier at VivaTech in Paris. Faces of the visitors have been blurred.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-cybercab-vivatech-potrowl",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1080
+        ]
+      },
+      "seoTitle": "Tesla's Texas register added 285 vehicles on Thanksgiving. Cybercab counts now stand at 1,107, above 1,000 for the first time",
+      "minutes": 5
+    },
     {
       "url": "/dispatch/tesla-robotaxi-dallas-150-square-miles.html",
       "title": "Tesla's Dallas Robotaxi zone grows to about 150 square miles, three times Waymo's. Its eight-city map is up 65% this month",
@@ -1174,7 +1349,8 @@
       "imageAlt": "Aerial view of a tall lattice communications tower at the edge of green farm fields in rural Georgia. This is a generic broadband tower, not SpaceX or Grain equipment.",
       "summary": "The FCC has accepted SpaceX’s applications to take control of Grain Management’s 546 paired 800 MHz licenses for filing. That starts the review; it is not approval. Comments are due 1 Dec 2026, and the build-out rules Grain agreed to would pass to SpaceX if the transfer is approved.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/spacex-singulus-100gw-solar.html",
@@ -1187,7 +1363,8 @@
       "imageAlt": "Close-up of the International Space Station’s golden photovoltaic solar array wings against black space, photographed during shuttle mission STS-134. These are ISS arrays, not Starmind or Starlink hardware.",
       "summary": "SINGULUS says it has signed a contract with SpaceX for a turnkey heterojunction solar-cell line as SpaceX expands satellite manufacturing in Bastrop, Texas, with the first line worth more than €60 million and due in the first half of 2027. SpaceX and SINGULUS say production will scale to support more than 100 GW of equipment. Musk says 100 GW a year is already ordered.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-matrix-headlights-nhtsa.html",
@@ -1200,7 +1377,8 @@
       "imageAlt": "A dark blue Tesla Model 3 Highland with its slim LED headlights lit, on indoor display at a Tesla pop-up store in Osaka Prefecture, Japan. The front plate reads only MODEL 3.",
       "summary": "Tesla’s 9 Nov 2026 comment on NHTSA’s notice of intent to form a committee to modernize FMVSS 108 asks that the overhaul cover camera-guided matrix LED headlights and over-the-air changes, and that more automaker seats be added. This is a public comment, not a petition for rulemaking. No rule has changed.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-4-8-rl-c-stack.html",
@@ -1213,7 +1391,8 @@
       "imageAlt": "An Nvidia GB200 NVL72 rack in an ASUS display at COMPUTEX 2024, shown to illustrate the kind of AI training hardware used for models like Grok. This is not a photograph of xAI’s Colossus facility or of Grok 4.8 training.",
       "summary": "Elon Musk says SpaceXSI dropped JAX and SGLang for its own C/C++ code, Grok 4.8 pre-training is done and the model is now in RL (as of 10 Nov 2026). He pledged a soft rollout to Grok Bot users later this week, with no date, benchmarks or pricing yet.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/spacex-starbase-24b-gas-compute.html",
@@ -1226,7 +1405,8 @@
       "imageAlt": "Aerial view of the SpaceX Starbase launch site at Boca Chica, Texas, in January 2026",
       "summary": "A City of Starbase notice says SpaceX plans a gas-fired power plant and super-compute facility on about 444 acres by the Port of Brownsville, with about $24 billion for the first phases (as of 6 Nov 2026). Two of the city's three commissioners work for SpaceX. Nothing is approved yet; a hearing is set for 9 Dec 2026.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/cybertruck-cyberbeast-only.html",
@@ -1239,7 +1419,8 @@
       "imageAlt": "Silver Tesla Cybertruck with its tailgate lowered, photographed from behind at Skøyen, Oslo",
       "summary": "Tesla stopped Premium AWD Cybertruck orders on Monday night and raised the Cyberbeast US starting price to $109,990, before destination and order fees. The cheapest orderable Cybertruck has gone up $40,000 since early August (as of 10 Nov 2026).",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/terafab-japan-rush-orders.html",
@@ -1252,7 +1433,8 @@
       "imageAlt": "Technicians in cleanroom suits at semiconductor manufacturing equipment inside a fab clean room",
       "summary": "Nikkei reports Terafab’s procurement team visited Japanese equipment makers, placed orders due within months, and shared a 2032 target of 1 million wafers a month — about 40 times Rapidus’s planned ~25,000 wafers a month. Reported plan, not a company announcement.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/spacex-qualcomm-own-base-stations.html",
@@ -1265,7 +1447,8 @@
       "imageAlt": "Cellular 5G antennas and radio equipment mounted on a cell tower",
       "summary": "Qualcomm CEO Cristiano Amon says SpaceX will build the base stations for one of the largest US 5G deployments, with Qualcomm supplying the radio silicon. Musk confirmed the partnership on X. Rollout planned from 2027; no tower deals announced.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-robotaxi-austin-bigger-service-area.html",
@@ -1278,7 +1461,8 @@
       "imageAlt": "Downtown Austin, Texas skyline across the Colorado River on a clear day",
       "summary": "Tesla’s official @robotaxi account posted “Bigger Austin service area now live” with an old/new geofence map at 11:00 UTC on 9 Nov 2026. Tesla gave no square-mileage. Robotaxi Tracker measures about 442 sq mi, up from 272; RoboTracker lists 435.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-robotaxi-san-antonio.html",
@@ -1291,7 +1475,8 @@
       "summary": "Tesla's @robotaxi account says San Antonio rides start at 5am CT. Merritt measures the launch zone at about 275 sq mi. A 9 Nov Texas DMV pull puts Tesla at 1,282 registered driverless vehicles against Waymo's 1,285.",
       "pinned": false,
       "imageAlt": "Downtown San Antonio at night, with the Tower of the Americas on the skyline",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-api-watermark.html",
@@ -1303,7 +1488,8 @@
       "summary": "Official docs set 7 Nov 2026 as the default invisible watermark start date for seven Grok API models. Team admins can opt out; consumer app scope is not established by the API docs.",
       "pinned": false,
       "imageAlt": "The hemicycle of the European Parliament in Strasbourg",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starlink-v4-lasers.html",
@@ -1315,7 +1501,8 @@
       "summary": "Musk sketched Starlink V4 with about 10 times V3 capability and 10 Tb/s laser links. His interview said ten lasers; his posts discussed roughly 100 as an engineering ambition, not a settled design.",
       "pinned": false,
       "imageAlt": "A train of Starlink satellites crossing the night sky near Carson National Forest, New Mexico",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-optimus-rental.html",
@@ -1327,7 +1514,8 @@
       "summary": "At the Baron Investment Conference on 6 Nov 2026, Elon Musk said Tesla will probably rent Optimus humanoid robots. Talk of about $30,000 falling toward $20,000 is build cost, not a rental price. Outside deliveries still point to around end of 2027.",
       "pinned": false,
       "imageAlt": "Two Tesla Optimus humanoid robots standing on pedestals in a showroom display",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-argentina.html",
@@ -1339,7 +1527,8 @@
       "summary": "Tesla confirmed an Argentina arrival date of 20 November 2026 via @Tesla_LatAm, with @Tesla and Elon Musk quoting the post. Argentine press reports an Unicenter exhibition first, with sales and test drives planned for 2027. Official posts name no models or prices.",
       "pinned": false,
       "imageAlt": "Front view of a white Tesla Model Y Standard parked outdoors",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-spacex-government-contracts.html",
@@ -1351,7 +1540,8 @@
       "summary": "Elon Musk said Tesla has no government contracts and that government revenue will be under 10% of SpaceX revenue this quarter and under 5% a year from now, quoting a Warren Redlich draft letter. Those figures are his claims on X, not filings.",
       "pinned": false,
       "imageAlt": "A SpaceX Falcon 9 rocket carrying a Dragon spacecraft lifts off on NASA's Crew-10 mission",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/baron-orbital-data-centers.html",
@@ -1363,7 +1553,8 @@
       "summary": "Investor Ron Baron told CNBC Squawk Box that Elon Musk is targeting 2027 and 2028 launches of solar-powered data centers into orbit. Elon replied: \"Ron Baron understands.\" Investor commentary, not a SpaceX announcement.",
       "pinned": false,
       "imageAlt": "A stack of flat Starlink satellites in orbit with Earth's clouds and ocean behind them",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/model-y-australia-passenger-car.html",
@@ -1375,7 +1566,8 @@
       "summary": "CarsGuide reports the Tesla Model Y sold 39,035 units in Australia from January to October 2026, ahead of the Toyota RAV4's 35,927. Elon called it the best-selling car of any kind on Earth; the figures cover Australian passenger cars only.",
       "pinned": false,
       "imageAlt": "A dark grey current-generation Tesla Model Y with a full-width front light bar driving across a road",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-si-roadmap.html",
@@ -1387,7 +1579,8 @@
       "summary": "Tom's Hardware published a photographed Tesla slide renaming HW4 to SI4, listing SI5 at 40x and SI6 at 80x, with Dojo 3 aimed at space. Tesla and Musk have not posted the slide (as of 6 Nov 2026).",
       "pinned": false,
       "imageAlt": "Tesla Dojo supercomputer tile with a grid of D1 chips under a clear cover",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/cybertruck-texas-wind-down.html",
@@ -1399,7 +1592,8 @@
       "summary": "Musk said Cybertruck production at Giga Texas winds down around mid-2027 for more Cybercab. Tesla still calls Austin the truck's home; Wes Morrill says parts and service continue (as of 6 Nov 2026).",
       "pinned": false,
       "imageAlt": "Tesla Cybertruck with its rear bed open, parked outdoors at Skøyen, Norway",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/evgo-first-tesla-supercharger-chicago.html",
@@ -1411,7 +1605,8 @@
       "summary": "EVgo opened 12 Supercharger stalls in Chicago. EVgo owns and brands them; Tesla operates and maintains them under Supercharger for Business (as of 5 Nov 2026).",
       "pinned": false,
       "imageAlt": "Four Tesla Supercharger stalls against a white wall, with no cars at the posts",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/musk-midterms-tesla-spacex-selloff.html",
@@ -1423,7 +1618,8 @@
       "summary": "SpaceX closed -3.8% and Tesla -3.3% on 4 Nov after Democrats won Congress. No merger terms yet; the new Congress seats on 3 Jan 2027 (as of 5 Nov 2026).",
       "pinned": false,
       "imageAlt": "The long grey concrete and glass front of Tesla Gigafactory Texas Building 1 behind a road and tall grass",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/rdw-tesla-assisted-driving-10-percent.html",
@@ -1435,7 +1631,8 @@
       "summary": "RDW approved Tesla's requested changes to FSD Supervised: a new name, Tesla Assisted Driving, and a driver-set speed margin capped at +10% (down from +50%). No OTA date yet; EU-wide approval still pending (as of 5 Nov 2026).",
       "pinned": false,
       "imageAlt": "Tesla app screen listing Tesla Assisted Driving Basic at €99 a month",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/texas-spacex-data-centers-risk.html",
@@ -1448,7 +1645,8 @@
       "summary": "AP called Texas for Gina Hinojosa, who backs a data center moratorium. SpaceX aims for 3 GW by year-end and 13 GW next year, some of it in Texas (as of 4 Nov 2026).",
       "pinned": false,
       "imageAlt": "Gold-coloured server trays stacked in an Nvidia GB200 liquid-cooled rack",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starlink-airlines-scorecard.html",
@@ -1460,7 +1658,8 @@
       "summary": "JAL says Starlink and pricing helped lift ZIPAIR's passenger revenue 12.3%. What United, Alaska, Qatar, Virgin and airBaltic report about in-flight Starlink (as of 3 Nov 2026).",
       "pinned": false,
       "imageAlt": "An orange and white easyJet Airbus A320neo, registration G-UZHM, taxiing past a hangar",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/musk-pay-spacex-tesla-merger-control.html",
@@ -1473,7 +1672,8 @@
       "summary": "No deal exists yet, but a Reuters analysis and Tesla's filings show a SpaceX takeover could give Musk Tesla voting control while skipping his pay plan's robotaxi and robot goals.",
       "pinned": false,
       "imageAlt": "Elon Musk smiling in a dark suit and white open-collar shirt against a grey background",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-robotaxi-fort-worth.html",
@@ -1486,7 +1686,8 @@
       "summary": "Tesla Robotaxi opened in Fort Worth from 6am CT on 2 Nov in a zone estimated at 143 sq mi. Texas DMV lists 1,244 Teslas, 15 short of Waymo's 1,259 (as of 2 Nov 2026).",
       "pinned": false,
       "imageAlt": "The Fort Worth, Texas skyline on a clear day, with glass towers and a brick office building in the foreground",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/spacex-boost-mobile-talks.html",
@@ -1498,7 +1699,8 @@
       "summary": "SpaceX is in talks with EchoStar to buy Boost Mobile or use its network, the Washington Post reports. Boost had 7.38M wireless subscribers but leases its network from AT&T and T-Mobile.",
       "pinned": false,
       "imageAlt": "A tall steel lattice cell tower with antennas at the top stands over a harvested field and a line of trees under a cloudy sky",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/colossus-2-epoch-largest-ai-data-center.html",
@@ -1511,7 +1713,8 @@
       "summary": "Epoch AI puts SpaceXAI's Colossus 2 in Memphis at about 1.11 million H100-equivalents, ahead of OpenAI's Stargate Abilene at 1.02 million (as of 1 Nov 2026).",
       "pinned": false,
       "imageAlt": "Gold-coloured server trays stacked in an Nvidia GB200 liquid-cooled rack",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-bot-weekly-limits-cost.html",
@@ -1524,7 +1727,8 @@
       "summary": "Grok Bot subscribers ran out of their weekly allowance days early. Musk says the cost of serving Grok Bot was “unsustainably high relative to revenue.”",
       "pinned": false,
       "imageAlt": "An iPhone showing Grok Bot in a live call on the Dynamic Island, with Calendar, Messages and other app icons below",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/shotwell-2m-spacex-shares-trump-accounts.html",
@@ -1537,7 +1741,8 @@
       "summary": "SpaceX President Gwynne Shotwell says over 2 million SpaceX shares are going to Trump Accounts of 11 to 17-year-olds, starting in lower-income ZIP codes, in December.",
       "pinned": false,
       "imageAlt": "SpaceX President and COO Gwynne Shotwell smiling on stage in front of an American flag",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/robotaxi-2am-20-hours.html",
@@ -1550,7 +1755,8 @@
       "summary": "Tesla’s official Robotaxi account says rides now run 6am to 2am, nine days after Tesla said 2am was coming “pretty soon.” The post also adds Calm Mode and Grok in Model Y.",
       "pinned": false,
       "imageAlt": "A silver current-generation Tesla Model Y parked under trees, with its number plate blurred",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starlink-dynamic-pricing-map.html",
@@ -1563,7 +1769,8 @@
       "summary": "Starlink is moving some US Residential customers to local prices reviewed roughly quarterly. Every price checked so far is 10% or 20% above or below list.",
       "pinned": false,
       "imageAlt": "Two Starlink flat-panel dishes on a white mount against a clear blue sky",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-bot-600k-dau-no-free-tier.html",
@@ -1576,7 +1783,8 @@
       "summary": "Similarweb estimates Grok Bot's daily users grew 16 days straight to about 600,000 on iPhone and Android as of 26 Oct. Musk notes there's no free tier.",
       "pinned": false,
       "imageAlt": "An iPhone showing Grok Bot in a live call on the Dynamic Island, with Calendar, Messages and other app icons below",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/spacex-dragon-falcon-nasa-retreat.html",
@@ -1589,7 +1797,8 @@
       "summary": "Ars Technica reports SpaceX told NASA's Moon lander companies it won't launch them, on top of ending Crew Dragon by 2030 and Falcon 9 sales after 2028.",
       "pinned": false,
       "imageAlt": "Crew Dragon Endeavour approaching the International Space Station above Earth",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-the-plan-complete-story.html",
@@ -1601,7 +1810,8 @@
       "summary": "The whole Tesla story, from the 2006 'secret' master plan to robotaxis, Optimus and the new Roadster, with our 12-minute film.",
       "pinned": false,
       "imageAlt": "Title card from the film: The Secret Tesla Motors Master Plan, Elon Musk, Tesla blog, 2 Aug 2006",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/roadster-hawthorne-falcon-9.html",
@@ -1614,7 +1824,8 @@
       "summary": "Tesla brought the next-gen Roadster to SpaceX's Hawthorne headquarters on 28 Oct, parking it under the first Falcon 9 stage to land after an orbital launch.",
       "pinned": false,
       "imageAlt": "The SpaceX headquarters building in Hawthorne, California, with the SpaceX logo on its white facade",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/fcc-d2d-482mhz-vote.html",
@@ -1627,7 +1838,8 @@
       "summary": "The FCC voted 3-0 on 29 Oct 2026 to propose 482 MHz more spectrum for direct-to-device services like Starlink Mobile, raising eligible bands from 5 to 13. Public comment comes next.",
       "pinned": false,
       "imageAlt": "A tall steel lattice cell tower over a harvested field",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/ship-42-first-tower-catch.html",
@@ -1640,7 +1852,8 @@
       "summary": "SpaceX says Ship 42 finished its static fires for Flight 15, and Musk says it will be the first Starship caught by the tower. No launch date or FAA licence yet.",
       "pinned": false,
       "imageAlt": "A Super Heavy booster descends toward the Starbase launch tower with its catch arms open",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-bot-shop-pay-vs-amazon.html",
@@ -1653,7 +1866,8 @@
       "summary": "Grok Bot 0.78.1 adds product cards and Shop Pay in the Vault. Shopify now names it one of three AI agents with Shop Pay for brands off Shopify, two weeks after Amazon users saw a block notice.",
       "pinned": false,
       "imageAlt": "An iPhone showing Grok Bot in a live call on the Dynamic Island, with Calendar, Messages and other app icons below",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/anthropic-spacex-compute-3-1b.html",
@@ -1784,7 +1998,8 @@
       "summary": "Latvia’s CSDD accepted the Dutch approval on 26 Oct, with tighter speed and driver-monitoring rules. Tesla says rollout begins soon; no date or Latvian price yet.",
       "pinned": false,
       "imageAlt": "Frame from Tesla Europe's FSD (Supervised) winter-driving video, with snowy mountains and an FSD overlay",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-bot-phone-calls.html",
@@ -1796,7 +2011,8 @@
       "summary": "Musk says the Bot can call a person or business and send you a summary. Prerelease builds show a Calls panel; the official changelog doesn’t mention calling yet.",
       "pinned": false,
       "imageAlt": "An iPhone showing Grok Bot in a live call on the Dynamic Island, with a microphone button and hang-up control",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/booster-22-static-fire.html",
@@ -1808,7 +2024,8 @@
       "summary": "SpaceX confirmed a full-duration 33-engine static fire for Flight 15’s booster on 25 Oct. Ship 42, the FAA licence and a launch date are still open.",
       "pinned": false,
       "imageAlt": "An earlier Starship static fire at Starbase (Ship 20, 2021; photo: Mars Embassy US, CC BY-SA 4.0)",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starlink-passes-att-fiber.html",
@@ -1820,7 +2037,8 @@
       "summary": "SpaceX’s 10-Q shows 13.6M Starlink consumer subscribers; AT&T reported 13.31M fiber connections. Starlink added 6.4M in a year to AT&T’s 2.5M, with caveats.",
       "pinned": false,
       "imageAlt": "A Starlink flat panel dish on an overlanding truck (photo: Tony Webster, CC BY 2.0)",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/robotaxi-938-f1-cota.html",
@@ -1833,7 +2051,8 @@
       "summary": "135 cars added to the Texas registry in eight days, most of them Cybercabs, and Austin’s map now reaches the F1 track, with rides until 1am.",
       "pinned": false,
       "author": "Alex R",
-      "imageAlt": "Aerial view of Circuit of the Americas near Austin, Texas, with the F1 track laid out in red, white and blue"
+      "imageAlt": "Aerial view of Circuit of the Americas near Austin, Texas, with the F1 track laid out in red, white and blue",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-imagine-odyssey-episode-1.html",
@@ -1845,7 +2064,8 @@
       "summary": "A 7-minute, 4K first episode is out. Musk’s full-length Odyssey movie is still a pledge with a 31 Dec deadline. The timeline and the math.",
       "pinned": false,
       "author": "Alex R",
-      "imageAlt": "John William Waterhouse’s 1891 painting Ulysses and the Sirens, with Odysseus bound to the mast as winged sirens surround the ship"
+      "imageAlt": "John William Waterhouse’s 1891 painting Ulysses and the Sirens, with Odysseus bound to the mast as winged sirens surround the ship",
+      "minutes": null
     },
     {
       "url": "/dispatch/starship-pushes-orion-to-moon.html",
@@ -1856,7 +2076,8 @@
       "image": "/assets/dispatch/artemis-iv-starship-conops.jpg",
       "summary": "NASA dropped the halo-orbit meetup. Starship will dock with Orion near Earth and fly both to low lunar orbit. Plus Cabin 1, the tanker count and SpaceX’s milestone chart.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/spacex-10q-customer-b.html",
@@ -1867,7 +2088,8 @@
       "image": "/assets/dispatch/spacex-hq-hawthorne.jpg",
       "summary": "SpaceX’s 10-Q shows one unnamed customer was 34.5% of Q3 revenue, and about $1 billion of the profit came from one-off items.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starshield-cap-still-on.html",
@@ -1879,7 +2101,8 @@
       "image": "/assets/dispatch/starlink-antenna-ukraine.jpg",
       "summary": "Trump said Musk had restored Ukraine’s service. Ukraine’s drone pilots and Zelenskyy say the cap is still in place. What was claimed, what was tested and what’s unanswered.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starlink-mobile-80000-towers.html",
@@ -1890,7 +2113,8 @@
       "image": "/assets/dispatch/cell-tower-jefferson-wi.jpg",
       "summary": "Bloomberg says SpaceX is in talks for at least 80,000 US cell sites, including with Crown Castle. What’s signed, what’s only talks, and the numbers behind it.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/starship-moon-refuel-22-vs-8.html",
@@ -1904,7 +2128,8 @@
       "pinned": false,
       "author": "Alex R",
       "homeTitle": "Starship’s Moon landing: 22 launches versus 6–8",
-      "homeSummary": "NASA’s adviser and Musk give different estimates. Here’s what each assumes about refuelling and launch cadence."
+      "homeSummary": "NASA’s adviser and Musk give different estimates. Here’s what each assumes about refuelling and launch cadence.",
+      "minutes": null
     },
     {
       "url": "/dispatch/grok-bot-phone-apps.html",
@@ -1917,7 +2142,8 @@
       "summary": "Rolling out on iOS and Android: the six phone permissions in @bot’s screen, from Calendar to door locks, and what hasn’t been said yet.",
       "pinned": false,
       "imageAlt": "An iPhone home screen with Calendar, Notes, Mail and Safari icons under a Grok Bot live-call pill",
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/space-force-no-bids.html",
@@ -1929,7 +2155,8 @@
       "image": "/assets/dispatch/falcon9-ussf36-hero.jpg",
       "summary": "Politico says SpaceX declined to bid and no rival offered a rocket. Vulcan was grounded this year, New Glenn lost its pad, and the newer rockets haven’t flown yet.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-10q-spacex-committee.html",
@@ -1942,7 +2169,8 @@
       "pinned": false,
       "author": "Alex R",
       "homeTitle": "Tesla puts a possible SpaceX deal in an SEC filing",
-      "homeSummary": "A board committee is exploring a deeper relationship. The filing also details Tesla’s SpaceX stake and Megapack sales."
+      "homeSummary": "A board committee is exploring a deeper relationship. The filing also details Tesla’s SpaceX stake and Megapack sales.",
+      "minutes": null
     },
     {
       "url": "/dispatch/starlink-south-africa-schools.html",
@@ -1954,7 +2182,8 @@
       "image": "/assets/dispatch/starlink-dish-hero.jpg",
       "summary": "The 30% rule covers a local licensee, not “the company.” And Starlink has never applied for a licence.",
       "pinned": false,
-      "author": "Alex R"
+      "author": "Alex R",
+      "minutes": null
     },
     {
       "url": "/dispatch/tesla-ai-maps-v15.html",
