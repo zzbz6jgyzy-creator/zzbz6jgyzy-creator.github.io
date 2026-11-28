@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-11-28T07:40:39Z",
+ "checked": "2026-11-28T16:50:01Z",
  "editorialUpdated": "2026-11-17T08:45:00+00:00",
  "presets": [
   {
@@ -818,7 +818,7 @@
    "title": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-11-29T15:47:00Z",
+   "start": "2026-11-29T15:47:23Z",
    "end": "",
    "date": "2026-11-29",
    "precision": "datetime",
@@ -829,8 +829,8 @@
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "windowStart": "2026-11-29T15:47:00Z",
-   "windowEnd": "2026-11-29T15:47:00Z",
+   "windowStart": "2026-11-29T15:47:23Z",
+   "windowEnd": "2026-11-29T15:47:23Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch",
    "pad": {
