@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-11-29T02:41:55Z",
+    "updated": "2026-11-29T11:04:26Z",
     "id": "2026.44.3.1",
     "firstSeen": "2026-11-27T06:53:42Z",
     "source": "https://teslascope.com/software",
-    "count": 4
+    "count": 10
   },
   "europe": {
     "updated": "2026-11-25",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-manual-battery-preconditioning.html",
+      "image": "/assets/dispatch/supercharger-inyokern-2026.jpg",
+      "title": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said",
+      "summary": "Tesla software update 2026.44.3.1, released 26 Nov, adds manual battery preconditioning for DC fast charging on every Model S, 3, X, Y and Cybertruck. Start about an hour before charging; the battery then holds its temperature for 30 minutes. How it compares with the automatic version, what else is in the update, and the open questions.",
+      "tag": "Software",
+      "date": "2026-11-29T17:12:00Z",
+      "thumb": "/assets/dispatch/supercharger-inyokern-2026-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-canada-china-quota-model-3-pause.html",
+      "image": "/assets/dispatch/giga-shanghai-aerial-2023.jpg",
+      "title": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows",
+      "summary": "Canada's quota for China-built EVs is 49,000 vehicles at a 6.1% tariff, and Global Affairs Canada's 27 Nov report shows 16,306 used and 32,694 left. Tesla still paused orders for its Shanghai-built Model 3 Premium in October, saying its import quota was exhausted. The month-by-month numbers, the 90% claim and what nobody has published.",
+      "tag": "Sales & markets",
+      "date": "2026-11-29T17:10:00Z",
+      "thumb": "/assets/dispatch/giga-shanghai-aerial-2023-480w.webp"
+    },
     {
       "url": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
       "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
@@ -207,25 +225,7 @@
       "tag": "Robotaxi",
       "date": "2026-11-28T17:16:00Z",
       "thumb": "/assets/dispatch/tesla-cybercab-vivatech-potrowl-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-robotaxi-dallas-150-square-miles.html",
-      "image": "/assets/dispatch/dallas-skyline-2025.jpg",
-      "title": "Tesla's Dallas Robotaxi zone grows to about 150 square miles, three times Waymo's. Its eight-city map is up 65% this month",
-      "summary": "Tesla's @robotaxi account posted a bigger Dallas map on 25 Nov that crosses I-635 into Farmers Branch and up to Addison and Richardson. Trackers put it at about 150 square miles. Tesla's eight Robotaxi cities now cover about 1,374 square miles, up from 831 on 2 Nov.",
-      "tag": "Robotaxi",
-      "date": "2026-11-27T17:30:00Z",
-      "thumb": "/assets/dispatch/dallas-skyline-2025-480w.webp"
-    },
-    {
-      "url": "/dispatch/cybertruck-fastest-selling-used-truck.html",
-      "image": "/assets/dispatch/cybertruck-moab-cc0.jpg",
-      "title": "Tesla is ending the Cybertruck, and used ones now sell faster than any other pickup in America",
-      "summary": "A used Cybertruck sold in 39.1 days on average in October, the fastest of any pickup in iSeeCars' study of 1.1 million sales and 33 days quicker than a used F-150. The data predates Tesla's wind-down news. How it compares, and why the only new Cybertruck left costs $109,990.",
-      "tag": "Cybertruck",
-      "date": "2026-11-27T17:24:00Z",
-      "thumb": "/assets/dispatch/cybertruck-moab-cc0-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-11-28T17:28:00Z"
+  "articlesUpdated": "2026-11-29T17:16:00Z"
 }

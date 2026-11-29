@@ -1,6 +1,38 @@
 {
  "cards": [
   {
+   "href": "/dispatch/spacex-iran-starlink-washington-post-denial.html",
+   "img": "/assets/dispatch/starlink-satellite-trails-2019.jpg",
+   "tag": "Starlink",
+   "h": "The Washington Post says Iran used Starlink in the war. The Pentagon says it has no record of the report. What's confirmed",
+   "p": "The Washington Post reported on 28 Nov that Iran used Starlink to command forces and oversee drone attacks, and that SpaceX tightened reseller rules afterwards. The Pentagon says it has no record of the classified report the Post describes. Neither SpaceX nor Iran has commented. What is sourced, what is disputed, and what the Starlink rules say.",
+   "homeTitle": "The Washington Post says Iran used Starlink in the war. What's confirmed"
+  },
+  {
+   "href": "/dispatch/spacex-ng-25-cygnus-xl-lovell.html",
+   "img": "/assets/dispatch/ng25-liftoff.jpg",
+   "tag": "Launches",
+   "h": "Falcon 9 launches Cygnus XL \"Jim Lovell\" to the space station with 11,000 pounds. Capture is early Tuesday",
+   "p": "SpaceX launched Northrop Grumman's Cygnus XL on the NG-25 mission at 10:47am ET (7:47am PT) on 29 Nov from Cape Canaveral. The spacecraft, named for Apollo astronaut Jim Lovell, carries about 11,000 pounds to the ISS and is due to be captured at about 2:35am ET on 1 Dec. The booster landed at LZ-40 on its ninth flight.",
+   "homeTitle": "Falcon 9 launches Cygnus XL \"Jim Lovell\" to the space station"
+  },
+  {
+   "href": "/dispatch/tesla-manual-battery-preconditioning.html",
+   "img": "/assets/dispatch/supercharger-inyokern-2026.jpg",
+   "tag": "Software",
+   "h": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said",
+   "p": "Tesla software update 2026.44.3.1, released 26 Nov, adds manual battery preconditioning for DC fast charging on every Model S, 3, X, Y and Cybertruck. Start about an hour before charging; the battery then holds its temperature for 30 minutes. How it compares with the automatic version, what else is in the update, and the open questions.",
+   "homeTitle": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand"
+  },
+  {
+   "href": "/dispatch/tesla-canada-china-quota-model-3-pause.html",
+   "img": "/assets/dispatch/giga-shanghai-aerial-2023.jpg",
+   "tag": "Sales & markets",
+   "h": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows",
+   "p": "Canada's quota for China-built EVs is 49,000 vehicles at a 6.1% tariff, and Global Affairs Canada's 27 Nov report shows 16,306 used and 32,694 left. Tesla still paused orders for its Shanghai-built Model 3 Premium in October, saying its import quota was exhausted. The month-by-month numbers, the 90% claim and what nobody has published.",
+   "homeTitle": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused"
+  },
+  {
    "href": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
    "img": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
    "tag": "Shareholders",
@@ -27,34 +59,6 @@
    "tag": "Grok",
    "h": "Musk says Grok Bot can't run at a negative gross margin and agrees to a tier above $200. What a $2,000 to $5,000 plan would have to buy",
    "p": "On 27 Nov Elon Musk said Grok Bot can't scale as a negative gross margin business. When a user asked for a $2,000 to $5,000 a month tier, he replied, \"Noted, will implement.\" That's a pledge with no price, date or allowance. Today's plans still top out at Ultra, $200 a month."
-  },
-  {
-   "href": "/dispatch/neuralink-fda-link-pivotal.html",
-   "img": "/assets/dispatch/pioneer-building-san-francisco-2019.jpg",
-   "tag": "Neuralink",
-   "h": "Neuralink says the FDA has approved the launch of LINK, the first pivotal U.S. trial of an implantable brain-computer interface",
-   "p": "Neuralink said on 25 Nov that the FDA has approved the launch of the LINK Pivotal Study, which it calls the first pivotal U.S. trial of an implantable brain-computer interface, for people with severe paralysis from ALS. Enrollment is open. This is approval to run the study, not to market the implant, which remains investigational."
-  },
-  {
-   "href": "/dispatch/tesla-emag-antitrust.html",
-   "img": "/assets/dispatch/optimus-stockholm-ulkl.jpg",
-   "tag": "Optimus",
-   "h": "Tesla has notified Germany's cartel office of an asset acquisition involving the EMAG Group. The official list does not mention robots or a price",
-   "p": "Germany's federal cartel office on 27 Nov listed a Tesla notification involving the EMAG Group as an asset acquisition, notified on 23 Nov as case B5-132/26. The official notice does not mention humanoid robots or a price, and no decision has been issued. Handelsblatt says EMAG makes machines used to produce drive systems for humanoid robots."
-  },
-  {
-   "href": "/dispatch/tesla-cybercab-1107-texas-register.html",
-   "img": "/assets/dispatch/tesla-cybercab-vivatech-potrowl.jpg",
-   "tag": "Robotaxi",
-   "h": "Tesla's Texas register added 285 vehicles on Thanksgiving. Cybercab counts now stand at 1,107, above 1,000 for the first time",
-   "p": "On Thanksgiving afternoon, Tesla's Texas automated-vehicle register jumped by 285 vehicles, as compiled by EVwire. VIN reads now count 1,107 Cybercabs, the first time that figure has been above 1,000, and 734 Model Ys, for a total of 1,841. Registered is not the same as on the road."
-  },
-  {
-   "href": "/dispatch/tesla-robotaxi-dallas-150-square-miles.html",
-   "img": "/assets/dispatch/dallas-skyline-2025.jpg",
-   "tag": "Robotaxi",
-   "h": "Tesla's Dallas Robotaxi zone grows to about 150 square miles, three times Waymo's. Its eight-city map is up 65% this month",
-   "p": "Tesla's @robotaxi account posted a bigger Dallas map on 25 Nov that crosses I-635 into Farmers Branch and up to Addison and Richardson. Trackers put it at about 150 square miles. Tesla's eight Robotaxi cities now cover about 1,374 square miles, up from 831 on 2 Nov."
   }
  ],
  "pins": [
@@ -68,6 +72,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/spacex-iran-starlink-washington-post-denial.html",
+   "title": "The Washington Post says Iran used Starlink in the war. The Pentagon says it has no record of the report. What's confirmed",
+   "tag": "Starlink",
+   "date": "2026-11-29T17:16:00Z"
+  },
+  {
+   "url": "/dispatch/spacex-ng-25-cygnus-xl-lovell.html",
+   "title": "Falcon 9 launches Cygnus XL \"Jim Lovell\" to the space station with 11,000 pounds. Capture is early Tuesday",
+   "tag": "Launches",
+   "date": "2026-11-29T17:14:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-manual-battery-preconditioning.html",
+   "title": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said",
+   "tag": "Software",
+   "date": "2026-11-29T17:12:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-canada-china-quota-model-3-pause.html",
+   "title": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows",
+   "tag": "Sales & markets",
+   "date": "2026-11-29T17:10:00Z"
+  },
   {
    "url": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
    "title": "Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis",

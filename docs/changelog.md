@@ -1,3 +1,12 @@
+## 29 Nov 2026
+
+- Dispatch: The Washington Post reported on 28 Nov that Iran used Starlink in the early days of the US-Israeli war with Iran. Every Iran-use claim is attributed to the Post and its anonymous sources. Pentagon spokesman Sean Parnell said the department has “no record” of a CENTCOM report reaching the secretary’s office — a narrow denial, not a finding that Iran never used Starlink. Hero: Victoria Girgis / Lowell Observatory, 2019 Starlink trails, CC BY 4.0 (illustration only).
+- Dispatch: Falcon 9 launched Northrop Grumman’s Cygnus XL “Jim Lovell” (NG-25) at 10:47am ET on 29 Nov with about 11,000 pounds for the ISS. Capture is scheduled ~2:35am ET Tuesday 1 Dec; USSF-380 remains scheduled for a four-hour window opening 6:26pm PT Sunday. Hero: NASA broadcast frame of the NG-25 liftoff (US government work; NASA logo watermark kept).
+- Dispatch: Tesla software 2026.44.3.1 adds a manual battery-preconditioning button for DC fast charging, from the car or the app. Tesla has not published time saved or range cost. The 107-car / 0.9% tracker figure is a volunteer Not a Tesla App sample. Hero: Daniel Lu’s March 2026 Inyokern Supercharger photograph, CC BY-SA 4.0.
+- Dispatch: Canada’s China-EV quota is 16,306 used of 49,000 on Global Affairs Canada’s 27 Nov report, yet Tesla paused Shanghai-built Model 3 Premium orders in October. “Tesla’s import quota” is labelled as an inference; the 90% claim is unverified. Hero: China News Service’s 2023 Gigafactory Shanghai aerial, CC BY 3.0.
+- Also records Rep. Himes asking Musk to answer for the reported Iranian Starlink use on the Ukraine/Starshield speed-cap piece.
+- Homepage next-livestream card is tighter on phones so a shortened `homeTitle` still leaves the top story on the first screen.
+
 ## 28 Nov 2026
 
 - Dispatch: Norway’s sovereign wealth fund will vote against Tesla’s advisory 2025 pay item, where Elon Musk’s reported grant value is $158.4 billion, and will back Musk, chair Robyn Denholm and JB Straubel at the 3 Dec meeting — splitting from ISS and Glass Lewis on Denholm. The ~70% non-Musk threshold in the piece is labelled as our estimate from 2025 turnout. Hero: Larry D. Moore’s June 2022 Gigafactory Texas Building 1 photograph, CC BY 4.0.
