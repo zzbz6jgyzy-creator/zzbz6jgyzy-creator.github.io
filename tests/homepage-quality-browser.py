@@ -44,7 +44,8 @@ async def main():
      if scripts:await page.wait_for_function('(title)=>document.querySelector("[data-hv-h]").textContent===title',arg=LEAD.get('homeTitle',LEAD['title']))
      assert ' '.join((await title.inner_text()).split())==' '.join(LEAD.get('homeTitle',LEAD['title']).split())
     else:
-     await page.wait_for_function('(title)=>document.querySelector("[data-hv-h]").textContent===title',arg=LEAD['title'])
+     # articles.json is blocked; the pre-render and data/home-latest.json still carry homeTitle.
+     await page.wait_for_function('(title)=>document.querySelector("[data-hv-h]").textContent===title',arg=LEAD.get('homeTitle',LEAD['title']))
     if scripts and mode=='live':
      await page.locator('[data-live-only] .lw-live').wait_for()
      assert not await page.locator('.lv-home-next').count()

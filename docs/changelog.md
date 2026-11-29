@@ -5,6 +5,7 @@
 - Dispatch: Tesla software 2026.44.3.1 adds a manual battery-preconditioning button for DC fast charging, from the car or the app. Tesla has not published time saved or range cost. The 107-car / 0.9% tracker figure is a volunteer Not a Tesla App sample. Hero: Daniel Lu’s March 2026 Inyokern Supercharger photograph, CC BY-SA 4.0.
 - Dispatch: Canada’s China-EV quota is 16,306 used of 49,000 on Global Affairs Canada’s 27 Nov report, yet Tesla paused Shanghai-built Model 3 Premium orders in October. “Tesla’s import quota” is labelled as an inference; the 90% claim is unverified. Hero: China News Service’s 2023 Gigafactory Shanghai aerial, CC BY 3.0.
 - Also records Rep. Himes asking Musk to answer for the reported Iranian Starlink use on the Ukraine/Starshield speed-cap piece.
+- Homepage next-livestream card is tighter on phones so a shortened `homeTitle` still leaves the top story on the first screen.
 
 ## 28 Nov 2026
 
