@@ -110,7 +110,7 @@ async def main():
             await settled(page)
             assert await page.locator('h1').count() == 1
             assert await page.locator('[data-newsletter-form]').count() == 1, 'One main signup: the hero form'
-            assert (await page.locator('h1').inner_text()).strip() == 'Tesla, SpaceX and xAI news'
+            assert (await page.locator('h1').inner_text()).strip() == 'Tesla, SpaceX and SpaceXSI news'
             assert await page.evaluate('''() => {
                 const blocks=['.ds-home-mast','[data-hv-lead]','.ds-home-latest','#newsletter'].map(s=>document.querySelector(s));
                 return blocks.every(Boolean) && blocks.every((node,i)=>!i || blocks[i-1].compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING);

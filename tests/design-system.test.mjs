@@ -130,7 +130,7 @@ const main = home.match(/<main\b[\s\S]*?<\/main>/)[0];
 
 test("the homepage leads with the top story and a latest list, with plain labels", () => {
   assert.equal((home.match(/<h1[ >]/g) || []).length, 1);
-  assert.match(main, /<h1>Tesla, SpaceX and xAI news<\/h1>/);
+  assert.match(main, /<h1>Tesla, SpaceX and SpaceXSI news<\/h1>/);
   for (const slogan of ["Go beyond the headline", "The story. And the bigger picture.", "Less scrolling", "More discovering", "Your interests", "Launches. Livestreams. Lift-off.", "Your window to the constellation"]) {
     assert.ok(!main.includes(slogan), `slogan still on the page: ${slogan}`);
   }
@@ -239,7 +239,7 @@ test("newestDate reads datetime attributes and written dates, and refuses to gue
 const HUBS = [
   { slug: "tesla", title: "Tesla news, trackers and guides", numbers: 'id="to-brief-grid"', band: true, data: /<script[^>]*id="to-data"/ },
   { slug: "spacex", title: "SpaceX launches, Starship and Starlink", numbers: 'id="sx-next"', band: true, data: /<script[^>]*id="sx-data"/ },
-  { slug: "grok", title: "Grok and xAI: models, plans and news", numbers: 'class="ds-stats"', band: false, data: null },
+  { slug: "grok", title: "Grok and SpaceXSI: models, plans and news", numbers: 'class="ds-stats"', band: false, data: null },
 ];
 for (const hub of HUBS) {
   test(`${hub.slug} hub: plain title, its own key numbers, then its latest stories`, () => {

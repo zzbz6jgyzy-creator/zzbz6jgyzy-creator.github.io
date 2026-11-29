@@ -2,6 +2,12 @@
 
 Why each major choice was made. Newest first. Add an entry whenever a real choice is made.
 
+## 2026-11-29 · xAI is now SpaceXSI: headings first, not a site-wide replace
+
+- **Decision:** rename xAI to SpaceXSI only in the homepage and Grok hub headings, titles and share text (owner: "just change the main heading etc"). Use "SpaceXSI", not "XSi": SpaceX renamed xAI to SpaceXAI in July 2026 and Musk said in October it would become SpaceXSI (the account handle is @SpaceXSI), and the site's stories already use SpaceXSI. The Grok hub keeps "(formerly xAI)" in its description so searches for xAI still find it.
+- **Why not everything:** about 3,000 visible mentions on 281 pages include dated stories that report what the company was called at the time (rule: names as sources use them), about 560 links to `?topic=xai` (a live URL: ask before changing), and 200 links to x.ai and docs.x.ai, which are real outside addresses.
+- **Left for a decision:** the footer line and its "not affiliated" wording, the newsletter box, the Grok menu entries, the RSS description, the About and editorial pages, and `build-seo.py`'s site description.
+
 ## 2026-11-24 · CSS cleanup: delete dead rules, don't split styles.css
 
 - **Decision:** remove the rules in `styles.css` and `theme.css` that no page can use, instead of moving single-page rules out of `styles.css` as the plan proposed. A rule counts as dead only if no page that loads the file can match it: its HTML, every script it loads, data files, templates and markup builders, and class names scripts build from a prefix; every removed selector was then confirmed unmatched in Chromium on all pages in both themes.

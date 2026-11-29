@@ -173,7 +173,7 @@ test('the builder is deterministic, updates SEO and keeps unrelated search recor
     const other=x=>x.pages.filter(p=>!p.url.startsWith('/grok.html'));
     assert.deepEqual(other(JSON.parse(pages1)),other(before));
     assert.equal(first.slice(first.indexOf('</main>')+7),original.slice(original.indexOf('</main>')+7));
-    assert.match(first,/<title>Grok &amp; xAI/);
+    assert.match(first,/<title>Grok &amp; SpaceXSI/);
     assert.match(first,/name="twitter:description"/);
     const schema=JSON.parse(first.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     assert.equal(schema.hasPart.length,12);assert.equal(schema.dateModified,d.checked);
