@@ -1,3 +1,8 @@
+## 29 Nov 2026 — xAI is now SpaceXSI in the main headings
+
+- Homepage heading, page title and share text, and the Grok hub's heading, title, share text and kicker now say SpaceXSI instead of xAI ("Tesla, SpaceX and SpaceXSI news"; "Grok and SpaceXSI: models, plans and news"). The Grok hub's description and the search index say "SpaceXSI (formerly xAI)" so readers who still search for xAI find it, and its FAQ explains the change.
+- Not changed: stories (they report what the company was called at the time), links such as `/dispatch.html?topic=xai`, outside addresses (x.ai, docs.x.ai), the footer line, the newsletter box, the menus, the RSS description and the About page. These still say xAI in places.
+
 ## 29 Nov 2026
 
 - Dispatch: The Washington Post reported on 28 Nov that Iran used Starlink in the early days of the US-Israeli war with Iran. Every Iran-use claim is attributed to the Post and its anonymous sources. Pentagon spokesman Sean Parnell said the department has “no record” of a CENTCOM report reaching the secretary’s office — a narrow denial, not a finding that Iran never used Starlink. Hero: Victoria Girgis / Lowell Observatory, 2019 Starlink trails, CC BY 4.0 (illustration only).

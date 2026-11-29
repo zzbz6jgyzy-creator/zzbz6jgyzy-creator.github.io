@@ -38,7 +38,7 @@ class Home(unittest.TestCase):
   marks=['class="ds-masthead','data-hv-lead','<!--hv:latest-->','class="ds-home-numbers"','id="newsletter"','id="hv-trk-h"','class="hs-calendar"']
   at=[main.find(m) for m in marks]
   self.assertTrue(all(i>=0 for i in at),dict(zip(marks,at)));self.assertEqual(at,sorted(at),dict(zip(marks,at)))
-  self.assertEqual(re.findall(r'<h1[^>]*>(.*?)</h1>',self.source,re.S),['Tesla, SpaceX and xAI news'])
+  self.assertEqual(re.findall(r'<h1[^>]*>(.*?)</h1>',self.source,re.S),['Tesla, SpaceX and SpaceXSI news'])
   self.assertNotIn('Go beyond',main,'The tagline lives once, in the footer')
  def test_first_screen_routes_are_native_links(self):
   main=self.source.split('<main id="main"',1)[1].split('</main>',1)[0];links=[a.get('href')for t,a in Document(main).tags if t=='a']

@@ -203,8 +203,8 @@ export function grokHub(live) {
     .slice(0, 3);
   if (releases.length < 2) throw new Error("grok.html: fewer than two dated releases in #latest");
   const mast = DS.masthead({
-    kicker: "Grok and xAI",
-    title: "Grok and xAI: models, plans and news",
+    kicker: "Grok and SpaceXSI",
+    title: "Grok and SpaceXSI: models, plans and news",
     dek: description.split(/(?<=\.)\s/)[0],
     metaHtml: `Source reference checked ${DS.esc(checked.trim())} · <a href="#sources">Sources</a>`,
     statsHtml: DS.stats(releases.map((r) => ({ label: GROK_LABEL[r.product.toLowerCase()] || r.product, value: r.version, asOf: r.date, asOfLabel: "Released", source: { href: r.href, label: "Release notes" } })), { label: "Newest official releases" }),

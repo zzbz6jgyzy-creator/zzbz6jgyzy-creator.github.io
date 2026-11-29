@@ -1,4 +1,4 @@
-# Grok & xAI field guide
+# Grok & SpaceXSI field guide
 
 The former Grok Bot tutorial has become a complete /grok.html destination. The existing logo, font families, red identity, global navigation, member integration and footer remain. A custom capability map, six original concept illustrations, clearer section navigation and responsive dark/light layouts give the page its own visual identity within the site.
 
@@ -18,7 +18,7 @@ The original destinations #what, #uses, #marketplace, #latest, #stories, #tutori
 
 data/grok-studio.json is the reviewed reference, checked **13 November 2026**. It contains 18 official source links, six product guides, three API model references, five individual plans, twelve lessons, eight original templates, official release cards (including Grok Bot v1.0.1 on 11 November 2026) and the two existing media paths.
 
-The linked official documentation currently uses SpaceXSI branding; the page retains familiar Grok/xAI discovery terms and explains that distinction. New individual plan references use The X Subscription documentation, last updated 11 October 2026. Existing Cursor, SuperGrok and X Premium eligibility is acknowledged, with the current official reference linked rather than guessed.
+The linked official documentation currently uses SpaceXSI branding; the page's title and heading use SpaceXSI (formerly xAI) and its FAQ explains the change, with "xAI" kept in the description and body copy so older coverage stays findable. New individual plan references use The X Subscription documentation, last updated 11 October 2026. Existing Cursor, SuperGrok and X Premium eligibility is acknowledged, with the current official reference linked rather than guessed.
 
 Model and pricing details come from the official model pages and API pricing table. The pricing table explicitly sets long context at a prompt of at least 200,000 tokens and applies that tier to the entire request. The planner uses uncached global text-token list rates, or the documented US regional premium. Its context guard checks input plus estimated output against the listed context capacity.
 

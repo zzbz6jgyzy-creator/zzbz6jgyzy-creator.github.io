@@ -243,7 +243,7 @@ const lastUpdated = (() => {
 
 // Small masthead: the site's plain title and the "last updated" line. The tagline lives once, in the footer.
 const DS = require("../ds-components.js");
-const masthead = DS.masthead({ small: true, title: "Tesla, SpaceX and xAI news", className: "ds-home-mast", extraHtml: lastUpdated });
+const masthead = DS.masthead({ small: true, title: "Tesla, SpaceX and SpaceXSI news", className: "ds-home-mast", extraHtml: lastUpdated });
 // "Latest": the 7 newest stories after the lead, with picture sets only where the 480w files exist on disk.
 const latestStories = (() => {
   try {

@@ -14,8 +14,8 @@ export function buildGrokStudio(root = ROOT) {
   const read = p => fs.readFileSync(path.join(root, p), 'utf8');
   const d = M.validate(JSON.parse(read('data/grok-studio.json')));
   const articles = JSON.parse(read('data/articles.json'));
-  const title = 'Grok & xAI field guide | Supercharged Daily';
-  const description = 'Grok models, voice, Imagine and xAI notes, with sources. Independent coverage.';
+  const title = 'Grok & SpaceXSI field guide | Supercharged Daily';
+  const description = 'Grok models, voice, Imagine and SpaceXSI (formerly xAI) notes, with sources. Independent coverage.';
   const previous = read('grok.html');
   let html = previous.replace(/<main\b[\s\S]*?<\/main>/, () => preserveResponsiveImages(previous, V.build(d, articles)));
   html = html.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + M.esc(title) + '</title>');
@@ -43,7 +43,7 @@ export function buildGrokStudio(root = ROOT) {
   const slot = pages.pages.findIndex(p => p.url === '/grok.html');
   pages.pages = pages.pages.filter(p => !own(p));
   const entries = [
-    { url:'/grok.html', title:'Grok & xAI — Practical field guide', tag:'Grok', summary:description },
+    { url:'/grok.html', title:'Grok & SpaceXSI — Practical field guide', tag:'Grok', summary:description },
     ...[
       ['capabilities','Explore Grok capabilities','Understand chat and research, voice, Imagine, Build, Bot and the API with guided starting points.'],
       ['tutorial','Learn Grok — Twelve practical lessons','Follow four levels from your first useful request to code reviews, API workflows and reliable Bot routines.'],
