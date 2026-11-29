@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:41:55Z",
+  "updated": "2026-11-29T11:04:26Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
   "fleet": 3328,
@@ -8,9 +8,9 @@
     {
       "id": "2026.44.3.1",
       "date": "2026-11-27",
-      "count": 4,
+      "count": 10,
       "fleet": 3328,
-      "percent": 0.1,
+      "percent": 0.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -32,6 +32,10 @@
           "text": "Charger pins on the map now cluster at normal zoom levels, showing network coverage as you zoom out. Additional third-party fast charger locations have also been added."
         },
         {
+          "title": "Dynamic Headlight Leveling",
+          "text": "Low beams will automatically adjust their aim based on driving conditions and nearby traffic to maximize your visibility while reducing glare for other road users."
+        },
+        {
           "title": "Emergency Drive Away",
           "text": "Emergency Drive Away lets you shift into Drive while a Supercharger cable is still connected. Use it only in an emergency: driving away with the cable attached will damage your vehicle and the Supercharger, and you may\u2026"
         },
@@ -42,27 +46,27 @@
         {
           "title": "Full Self-Driving (Supervised)",
           "text": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other v\u2026"
-        },
-        {
-          "title": "Halloween Mode",
-          "text": "Spread holiday fear year round with Halloween Mode. Put a Ghost Costume on your car visualization. Turn on Trick or Treat Mode to play spooky sounds and flicker the lights when visitors approach. Schedule a haunting lig\u2026"
         }
       ],
       "countries": [
-        "FR",
+        "DE",
         "TW",
         "US",
-        "DE"
+        "FR",
+        "PT",
+        "CH"
       ],
       "countryCounts": {
+        "DE": 3,
+        "TW": 2,
+        "US": 2,
         "FR": 1,
-        "TW": 1,
-        "US": 1,
-        "DE": 1
+        "PT": 1,
+        "CH": 1
       },
-      "pending": 2,
+      "pending": 6,
       "firstSeen": "2026-11-27T06:53:42Z",
-      "lastSeen": "2026-11-28T13:09:29Z"
+      "lastSeen": "2026-11-29T10:29:29Z"
     },
     {
       "id": "2026.38.100",
@@ -136,9 +140,9 @@
     {
       "id": "2026.44.1",
       "date": "2026-11-17",
-      "count": 520,
+      "count": 522,
       "fleet": 3328,
-      "percent": 15.6,
+      "percent": 15.7,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -183,64 +187,64 @@
         "DE",
         "FR",
         "CH",
-        "DK",
         "NL",
+        "DK",
         "AT",
         "ES",
         "TW",
-        "BE",
         "NO",
+        "BE",
         "IT",
         "PL",
         "HU",
         "CZ",
-        "SE",
-        "IS",
         "UA",
+        "IS",
         "BG",
-        "HK",
-        "LT",
-        "MY",
-        "TR",
-        "IL",
+        "SE",
+        "IE",
         "MX",
+        "IL",
+        "TR",
+        "MY",
         "SK",
-        "IE"
+        "LT",
+        "HK"
       ],
       "countryCounts": {
-        "US": 341,
+        "US": 342,
         "GB": 33,
         "CA": 27,
         "DE": 17,
         "FR": 17,
         "CH": 11,
+        "NL": 9,
         "DK": 9,
-        "NL": 8,
         "AT": 8,
         "ES": 6,
         "TW": 5,
-        "BE": 5,
         "NO": 5,
+        "BE": 5,
         "IT": 3,
         "PL": 3,
         "HU": 3,
         "CZ": 3,
-        "SE": 2,
-        "IS": 2,
         "UA": 2,
+        "IS": 2,
         "BG": 2,
-        "HK": 1,
-        "LT": 1,
-        "MY": 1,
-        "TR": 1,
-        "IL": 1,
+        "SE": 2,
+        "IE": 1,
         "MX": 1,
+        "IL": 1,
+        "TR": 1,
+        "MY": 1,
         "SK": 1,
-        "IE": 1
+        "LT": 1,
+        "HK": 1
       },
-      "pending": 42,
+      "pending": 40,
       "firstSeen": "2026-11-17T04:38:20Z",
-      "lastSeen": "2026-11-29T01:06:44Z"
+      "lastSeen": "2026-11-29T09:20:07Z"
     },
     {
       "id": "2026.38.5.13",
@@ -730,7 +734,7 @@
     {
       "id": "2026.38.5.11",
       "date": "2026-10-24",
-      "count": 1031,
+      "count": 1032,
       "fleet": 3328,
       "percent": 31.0,
       "fsd": null,
@@ -779,20 +783,20 @@
       ],
       "countryCounts": {
         "US": 962,
-        "CA": 61,
+        "CA": 62,
         "MX": 4,
         "PR": 2,
         "UA": 2
       },
-      "pending": 8,
+      "pending": 6,
       "firstSeen": "2026-10-24T19:43:09Z",
-      "lastSeen": "2026-11-25T04:43:18Z"
+      "lastSeen": "2026-11-29T04:20:19Z"
     },
     {
       "id": "2026.38.5.5",
       "date": "2026-10-21",
       "count": 136,
-      "fleet": 3330,
+      "fleet": 3328,
       "percent": 4.1,
       "fsd": null,
       "fsdHw3": null,
@@ -847,7 +851,7 @@
       "id": "2026.38.5.10",
       "date": "2026-10-20",
       "count": 93,
-      "fleet": 3330,
+      "fleet": 3328,
       "percent": 2.8,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -965,7 +969,7 @@
       "id": "2026.38.5",
       "date": "2026-10-10",
       "count": 135,
-      "fleet": 3330,
+      "fleet": 3328,
       "percent": 4.1,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
