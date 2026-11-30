@@ -25,7 +25,8 @@ jobs:
       - name: McDowell counts -> starlink-live.js
         run: python3 scripts/build-starlink-stats.py
       - name: CelesTrak orbits + GCAT buses -> starlink-gp.js and data/starlink.json
-        # CelesTrak sometimes refuses GitHub's runners; counts still refresh if it does.
+        # One CelesTrak download of the Starlink group (JSON) per run, as its usage policy requires; counts still
+        # refresh if CelesTrak refuses. Do not add a second request for the same group (it is answered with 403).
         # The browser never calls CelesTrak — only this job does.
         continue-on-error: true
         run: python3 scripts/build-starlink-gp.py

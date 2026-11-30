@@ -1,3 +1,9 @@
+## 30 Nov 2026 — Starlink orbit refresh fixed
+
+- The Starlink orbit catalogue had been stuck at 17 Nov because every scheduled refresh failed. The refresh script downloaded the Starlink group from CelesTrak twice, once as TLE and once as JSON, and CelesTrak answers a second download of the same group with HTTP 403, so the script stopped before writing anything (24 of the last 24 runs). It now downloads the group once, as JSON, and builds the orbit lines from it. It also stops at the first refusal instead of carrying on.
+- Checked on the real data: rebuilt from the 17 Nov catalogue's 11,185 satellites, all orbital elements come out identical (second line of every record); the first line differs only in a "+0"/"-0" on a zero value and a leading zero. The launch designator the satellite-identify tool shows is kept.
+- Not verified here: CelesTrak itself drops connections from this server, so the live download can only be confirmed by a scheduled or manual run on GitHub.
+
 ## 30 Nov 2026 — Starlink tracker: latest launch is Starship Flight 15
 
 - The tracker's "Latest launch" card still showed Falcon 9 Group 15-18 (31 Oct). It now shows Starship Flight 15 (13 Nov), which deployed 26 Starlink V3 satellites, checked against SpaceX's Flight 15 page and Launch Library 2. It says "Deployed" (SpaceX's word), not "successful": the ship was caught but the booster was not.

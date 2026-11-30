@@ -89,7 +89,7 @@ def main() -> None:
         "gens": GEN_LABELS,
         "sources": gp.get("sources")
         or {
-            "orbits": "CelesTrak GP, Starlink group (TLE + JSON)",
+            "orbits": "CelesTrak GP, Starlink group (JSON)",
             "buses": "Jonathan McDowell, GCAT, CC BY 4.0, https://planet4589.org/space/gcat",
         },
         "satellites": rows,
