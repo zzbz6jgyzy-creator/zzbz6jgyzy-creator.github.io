@@ -1,6 +1,23 @@
 {
-  "updated": "2026-11-30T10:33:54.369Z",
+  "updated": "2026-11-30T10:40:43.259Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:most-common",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "most-common",
+      "previous": "2026.38.5.11@31",
+      "next": "2026.38.5.11@34.8",
+      "at": "2026-11-30T10:40:39.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Most common sample build changed from 2026.38.5.11@31 to 2026.38.5.11@34.8.",
+      "title": "Most common sample build",
+      "id": "changed|tesla-software:most-common|2026-11-30T10:40:39.000Z|2026.38.5.11@34.8"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/spacex-iran-starlink-washington-post-denial.html",
