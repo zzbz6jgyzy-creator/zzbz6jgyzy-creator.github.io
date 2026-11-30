@@ -21881,35 +21881,28 @@
   }
  ],
  "latestLaunch": {
-  "id": "starlink-15-18",
-  "name": "Starlink Group 15-18",
-  "liftoff": "2026-10-31T04:04:34Z",
-  "pad": "SLC-4E · Vandenberg Space Force Base",
-  "vehicle": "Falcon 9",
-  "booster": "B1093",
-  "boosterFlight": 18,
-  "satellites": 27,
-  "hardware": "V2 Mini",
-  "hardwareNote": "SpaceX’s mission page does not name the bus. Next Spaceflight lists v2-mini.",
-  "landing": "Of Course I Still Love You",
-  "ocean": "Pacific",
-  "outcome": "successful",
-  "checked": "2026-10-31T08:20:00Z",
+  "id": "starship-flight-15",
+  "name": "Starship Flight 15 (Starlink Group 31-2)",
+  "liftoff": "2026-11-13T22:47:36Z",
+  "pad": "Pad 2 · Starbase, Texas",
+  "vehicle": "Starship",
+  "booster": "Super Heavy B22",
+  "satellites": 26,
+  "hardware": "V3",
+  "hardwareNote": "SpaceX’s Flight 15 page names the payload as Starlink V3 and says contact was made with every satellite, which are raising their orbits. Starship was caught at Starbase on 14 Nov; the booster diverted offshore and splashed down in the Gulf, and was not caught.",
+  "landing": "Ship caught at Starbase (14 Nov)",
+  "outcome": "deployed",
+  "checked": "2026-11-30T08:03:01Z",
   "sources": [
    {
-    "href": "https://www.spacex.com/launches/sl-15-18",
-    "label": "SpaceX mission page",
-    "role": "primary"
+    "href": "https://www.spacex.com/launches/starship-flight-15",
+    "label": "SpaceX Flight 15 page",
+    "role": "primary: deployment, V3, ship catch, booster not caught"
    },
    {
-    "href": "https://ll.thespacedevs.com/2.3.0/launches/57ce0a39-d035-4f16-a418-bd6108f78199/",
+    "href": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/",
     "label": "Launch Library 2",
-    "role": "liftoff, booster, landing"
-   },
-   {
-    "href": "https://www.nextspaceflight.com/launches/details/8440/",
-    "label": "Next Spaceflight",
-    "role": "booster, hardware"
+    "role": "liftoff time, pad, booster serial (Booster 22), group name"
    }
   ]
  }

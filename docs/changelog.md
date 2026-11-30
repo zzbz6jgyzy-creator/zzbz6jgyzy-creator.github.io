@@ -1,3 +1,9 @@
+## 30 Nov 2026 — Starlink tracker: latest launch is Starship Flight 15
+
+- The tracker's "Latest launch" card still showed Falcon 9 Group 15-18 (31 Oct). It now shows Starship Flight 15 (13 Nov), which deployed 26 Starlink V3 satellites, checked against SpaceX's Flight 15 page and Launch Library 2. It says "Deployed" (SpaceX's word), not "successful": the ship was caught but the booster was not.
+- McDowell's table (29 Nov) already counts them: its launched total went from 13,096 (13 Nov, before liftoff) to 13,122 (15 Nov), exactly 26 more. His page has not updated since, so the counts are unchanged.
+- Not refreshed: the orbit catalogue is still from 17 Nov. CelesTrak drops connections from this server and from GitHub's runners; I did not try to get around that. The page labels the orbit date.
+
 ## 29 Nov 2026 — xAI is now SpaceXSI in the main headings
 
 - Homepage heading, page title and share text, and the Grok hub's heading, title, share text and kicker now say SpaceXSI instead of xAI ("Tesla, SpaceX and SpaceXSI news"; "Grok and SpaceXSI: models, plans and news"). The Grok hub's description and the search index say "SpaceXSI (formerly xAI)" so readers who still search for xAI find it, and its FAQ explains the change.
