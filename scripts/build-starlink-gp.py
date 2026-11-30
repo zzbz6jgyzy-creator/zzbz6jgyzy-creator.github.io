@@ -6,7 +6,9 @@ Sources (not committed):
                       Orbit lines for the globe are built from it (omm_to_tle); the TLE format
                       is not downloaded as well. CelesTrak's usage policy allows each dataset
                       once per update and answers a second download of the same group with
-                      HTTP 403, which is what failed every scheduled run from 18 Nov 2026.
+                      HTTP 403. The scheduled job asked twice and so never refreshed orbits
+                      (about 90% of its runs got that 403); people refreshed them by hand
+                      until 17 Nov 2026.
   GCAT satcat       — Jonathan McDowell bus / generation, CC BY 4.0
 """
 from __future__ import annotations
@@ -153,26 +155,6 @@ def classify(bus: str, name: str, pln: str) -> str | None:
     return None
 
 
-def parse_tle(path: Path) -> dict[int, tuple[str, str, str]]:
-    lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
-    out: dict[int, tuple[str, str, str]] = {}
-    i = 0
-    while i < len(lines) - 1:
-        a, b = lines[i], lines[i + 1]
-        if a.startswith("1 ") and b.startswith("2 "):
-            name = lines[i - 1].strip() if i else ""
-            try:
-                cat = int(a[2:7])
-            except ValueError:
-                i += 1
-                continue
-            out[cat] = (name, a.strip(), b.strip())
-            i += 2
-            continue
-        i += 1
-    return out
-
-
 def parse_omm(path: Path) -> dict[int, dict]:
     data = json.loads(path.read_text(encoding="utf-8"))
     out = {}
@@ -189,14 +171,20 @@ def omm_group_to_tle(omm: dict) -> dict[int, tuple[str, str, str]]:
     """5-digit catalog objects from the OMM JSON as (name, line1, line2), for the same use as a TLE download.
     6-digit catalog numbers are handled by the second pass in main(), as before."""
     out: dict[int, tuple[str, str, str]] = {}
+    five = 0
     for cat, row in omm.items():
         if cat >= 100000:
             continue
+        five += 1
         try:
             l1, l2 = omm_to_tle(row)
         except Exception:
             continue
         out[cat] = (str(row.get("OBJECT_NAME") or ""), l1, l2)
+    skipped = five - len(out)
+    print(f"orbit lines built from the JSON: {len(out)} of {five} five-digit rows ({skipped} skipped)")
+    if skipped > max(5, five // 100):
+        raise SystemExit(f"{skipped} of {five} rows could not be converted; not overwriting")
     return out
 
 
@@ -217,6 +205,8 @@ def _tle_exp(val: float) -> str:
     av = abs(val)
     exp = int(math.floor(math.log10(av)))
     n = exp + 1
+    if n < -9:  # smaller than a TLE field can hold (one exponent digit): negligible, and "30000-10" would shift every column
+        return " 00000-0"
     mant = int(round(av / (10**n) * 1e5))
     if mant >= 100000:
         mant = 10000
@@ -227,7 +217,8 @@ def _tle_exp(val: float) -> str:
 def omm_to_tle(row: dict) -> tuple[str, str]:
     cat = int(row["NORAD_CAT_ID"]) % 100000
     epoch = str(row.get("EPOCH") or "")
-    dt = datetime.fromisoformat(epoch.replace("Z", "+00:00")).astimezone(timezone.utc)
+    dt = datetime.fromisoformat(epoch.replace("Z", "+00:00"))
+    dt = (dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)  # CelesTrak's EPOCH has no zone: it is UTC
     yy = dt.year % 100
     doy = (dt - datetime(dt.year, 1, 1, tzinfo=timezone.utc)).total_seconds() / 86400 + 1
     ndot = float(row.get("MEAN_MOTION_DOT") or 0)
@@ -306,18 +297,28 @@ def main() -> None:
         try:
             celestrak_requests += 1
             fetch(f"https://celestrak.org/NORAD/elements/gp.php?INTDES={tag}&FORMAT=json", tmp / "x.json", 2)
-            extra_rows += json.loads((tmp / "x.json").read_text())
         except (Exception, SystemExit) as exc:
             # CelesTrak's policy: stop on the first refusal, never retry or keep asking.
             print(f"stopping extra launch lookups at {tag}: {exc}")
             break
+        try:
+            extra_rows += json.loads((tmp / "x.json").read_text())
+        except ValueError as exc:
+            print(f"skip {tag}: reply was not JSON ({exc})")  # e.g. "No GP data found": not a refusal, try the next launch
     for row in extra_rows:
         try:
             c = int(row["NORAD_CAT_ID"])
         except (KeyError, TypeError, ValueError):
             continue
         if c in gcat and c not in tle:
-            omm[c] = row
+            if c < 100000:  # five-digit catalog numbers become orbit lines like the main group's; six-digit ones are handled below
+                try:
+                    l1, l2 = omm_to_tle(row)
+                    tle[c] = (str(row.get("OBJECT_NAME") or ""), l1, l2)
+                except Exception:
+                    pass
+            else:
+                omm[c] = row
     print(f"extra launches fetched: {missing[:12]} -> {len(extra_rows)} rows; CelesTrak requests this run: {celestrak_requests}")
     if len(tle) < 5000 or len(gcat) < 5000:
         raise SystemExit(f"too few records (tle={len(tle)} gcat={len(gcat)}); not overwriting")
@@ -364,6 +365,12 @@ def main() -> None:
         gens[gen] += 1
         seen.add(cat)
 
+    try:
+        previous = int(json.loads(CATALOG.read_text(encoding="utf-8")).get("count") or 0)
+    except (OSError, ValueError, AttributeError):
+        previous = 0
+    if previous and len(tle_sats) < previous * 0.95:
+        raise SystemExit(f"catalogue would shrink from {previous} to {len(tle_sats)} satellites; not overwriting")
     payload = {
         "asOf": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "tleAsOf": tle_as_of,

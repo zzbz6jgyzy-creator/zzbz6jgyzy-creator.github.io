@@ -1,8 +1,9 @@
 ## 30 Nov 2026 — Starlink orbit refresh fixed
 
-- The Starlink orbit catalogue had been stuck at 17 Nov because every scheduled refresh failed. The refresh script downloaded the Starlink group from CelesTrak twice, once as TLE and once as JSON, and CelesTrak answers a second download of the same group with HTTP 403, so the script stopped before writing anything (24 of the last 24 runs). It now downloads the group once, as JSON, and builds the orbit lines from it. It also stops at the first refusal instead of carrying on.
-- Checked on the real data: rebuilt from the 17 Nov catalogue's 11,185 satellites, all orbital elements come out identical (second line of every record); the first line differs only in a "+0"/"-0" on a zero value and a leading zero. The launch designator the satellite-identify tool shows is kept.
-- Not verified here: CelesTrak itself drops connections from this server, so the live download can only be confirmed by a scheduled or manual run on GitHub.
+- The scheduled Starlink job has never refreshed the orbit catalogue: all 121 of its runs since it began on 14 Oct failed at the CelesTrak step. People refreshed orbits by hand until 17 Nov, which is why they have sat at 17 Nov since. The cause: the script downloaded the Starlink group from CelesTrak twice, once as TLE and once as JSON, and CelesTrak answers a second download of the same group with HTTP 403 (about 90% of runs; the rest timed out or were refused on the first request). It now downloads the group once, as JSON, and builds the orbit lines from it.
+- Safeguards: it stops at the first refusal (CelesTrak's policy), treats CelesTrak's zone-less timestamps as UTC (they would otherwise shift with the machine's clock), refuses to publish if more than about 1% of rows can't be converted or the catalogue would shrink by more than 5%, and keeps the launch designator the satellite-identify tool shows.
+- Checked on the real data: rebuilt from the 17 Nov catalogue's 11,185 satellites, the orbital elements (second line of every record) come out identical, also under a non-UTC time zone; the first line differs only in a "+0"/"-0" on a zero value and a leading zero.
+- Not verified here: CelesTrak drops connections from this server, so the live download can only be confirmed by a run on GitHub.
 
 ## 30 Nov 2026 — Starlink tracker: latest launch is Starship Flight 15
 
