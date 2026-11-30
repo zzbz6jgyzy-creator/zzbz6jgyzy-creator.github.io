@@ -2,9 +2,14 @@
 """Bake Starlink GP + GCAT hardware versions into starlink-gp.js.
 
 Sources (not committed):
-  CelesTrak TLE  — real 5-digit catalog orbits
-  Satvisor JSON  — CelesTrak mirror, 6-digit catalog numbers
-  GCAT satcat    — Jonathan McDowell bus / generation, CC BY 4.0
+  CelesTrak GP JSON — one download of the Starlink group, all catalog numbers (5 and 6 digit).
+                      Orbit lines for the globe are built from it (omm_to_tle); the TLE format
+                      is not downloaded as well. CelesTrak's usage policy allows each dataset
+                      once per update and answers a second download of the same group with
+                      HTTP 403. The scheduled job asked twice and so never refreshed orbits
+                      (about 90% of its runs got that 403); people refreshed them by hand
+                      until 17 Nov 2026.
+  GCAT satcat       — Jonathan McDowell bus / generation, CC BY 4.0
 """
 from __future__ import annotations
 
@@ -150,26 +155,6 @@ def classify(bus: str, name: str, pln: str) -> str | None:
     return None
 
 
-def parse_tle(path: Path) -> dict[int, tuple[str, str, str]]:
-    lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
-    out: dict[int, tuple[str, str, str]] = {}
-    i = 0
-    while i < len(lines) - 1:
-        a, b = lines[i], lines[i + 1]
-        if a.startswith("1 ") and b.startswith("2 "):
-            name = lines[i - 1].strip() if i else ""
-            try:
-                cat = int(a[2:7])
-            except ValueError:
-                i += 1
-                continue
-            out[cat] = (name, a.strip(), b.strip())
-            i += 2
-            continue
-        i += 1
-    return out
-
-
 def parse_omm(path: Path) -> dict[int, dict]:
     data = json.loads(path.read_text(encoding="utf-8"))
     out = {}
@@ -179,6 +164,27 @@ def parse_omm(path: Path) -> dict[int, dict]:
         except (KeyError, TypeError, ValueError):
             continue
         out[cat] = row
+    return out
+
+
+def omm_group_to_tle(omm: dict) -> dict[int, tuple[str, str, str]]:
+    """5-digit catalog objects from the OMM JSON as (name, line1, line2), for the same use as a TLE download.
+    6-digit catalog numbers are handled by the second pass in main(), as before."""
+    out: dict[int, tuple[str, str, str]] = {}
+    five = 0
+    for cat, row in omm.items():
+        if cat >= 100000:
+            continue
+        five += 1
+        try:
+            l1, l2 = omm_to_tle(row)
+        except Exception:
+            continue
+        out[cat] = (str(row.get("OBJECT_NAME") or ""), l1, l2)
+    skipped = five - len(out)
+    print(f"orbit lines built from the JSON: {len(out)} of {five} five-digit rows ({skipped} skipped)")
+    if skipped > max(5, five // 100):
+        raise SystemExit(f"{skipped} of {five} rows could not be converted; not overwriting")
     return out
 
 
@@ -199,6 +205,8 @@ def _tle_exp(val: float) -> str:
     av = abs(val)
     exp = int(math.floor(math.log10(av)))
     n = exp + 1
+    if n < -9:  # smaller than a TLE field can hold (one exponent digit): negligible, and "30000-10" would shift every column
+        return " 00000-0"
     mant = int(round(av / (10**n) * 1e5))
     if mant >= 100000:
         mant = 10000
@@ -209,7 +217,8 @@ def _tle_exp(val: float) -> str:
 def omm_to_tle(row: dict) -> tuple[str, str]:
     cat = int(row["NORAD_CAT_ID"]) % 100000
     epoch = str(row.get("EPOCH") or "")
-    dt = datetime.fromisoformat(epoch.replace("Z", "+00:00")).astimezone(timezone.utc)
+    dt = datetime.fromisoformat(epoch.replace("Z", "+00:00"))
+    dt = (dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)  # CelesTrak's EPOCH has no zone: it is UTC
     yy = dt.year % 100
     doy = (dt - datetime(dt.year, 1, 1, tzinfo=timezone.utc)).total_seconds() / 86400 + 1
     ndot = float(row.get("MEAN_MOTION_DOT") or 0)
@@ -222,13 +231,19 @@ def omm_to_tle(row: dict) -> tuple[str, str]:
     ma = float(row["MEAN_ANOMALY"])
     n = float(row["MEAN_MOTION"])
     rev = int(float(row.get("REV_AT_EPOCH") or 0)) % 100000
-    ndot_s = f"{ndot:10.8f}"
-    if ndot_s.startswith(" 0"):
-        ndot_s = " " + ndot_s[2:]
-    elif ndot_s.startswith("-0"):
-        ndot_s = "-" + ndot_s[2:]
-    ndot_s = ndot_s[:10].ljust(10)
-    l1 = f"1 {cat:05d}U 00000A   {yy:02d}{doy:012.8f} {ndot_s} {_tle_exp(nddot)} {_tle_exp(bstar)} 0  999"
+    mag = f"{abs(ndot):.8f}"
+    ndot_s = (("-" if ndot < 0 else " ") + (mag[1:] if mag.startswith("0.") else mag))[:10].ljust(10)  # " .00183364", as in a TLE
+    # International designator ("2019-074B" -> "19074B  ") and element-set number come from the JSON, so the
+    # identify tool still shows the real launch designator; placeholders only when CelesTrak omits them.
+    intl = "00000A  "
+    m = re.match(r"(\d{4})-(\d{3})([A-Z]{0,3})", str(row.get("OBJECT_ID") or ""))
+    if m:
+        intl = f"{int(m.group(1)) % 100:02d}{m.group(2)}{m.group(3):<3}"
+    try:
+        eset = int(float(row.get("ELEMENT_SET_NO") or 999)) % 10000
+    except (TypeError, ValueError):
+        eset = 999
+    l1 = f"1 {cat:05d}U {intl} {yy:02d}{doy:012.8f} {ndot_s} {_tle_exp(nddot)} {_tle_exp(bstar)} 0 {eset:4d}"
     l1 = f"{l1[:68]:<68}"[:68] + _tle_checksum(l1[:68].ljust(68))
     ecc_s = f"{ecc:.7f}".split(".")[1]
     l2 = f"2 {cat:05d} {inc:8.4f} {raan:8.4f} {ecc_s} {aop:8.4f} {ma:8.4f} {n:11.8f}{rev:5d}"
@@ -239,7 +254,6 @@ def omm_to_tle(row: dict) -> tuple[str, str]:
 SRC = {
     "gcat": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
     "gcat100k": "https://planet4589.org/space/gcat/tsv/cat/satcat100k.tsv",
-    "tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle",
     "omm": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=json",
 }
 
@@ -263,8 +277,12 @@ def main() -> None:
     tmp = Path(tempfile.mkdtemp(prefix="starlink-gp-"))
     gcat = parse_gcat(fetch(SRC["gcat"], tmp / "satcat.tsv"))
     gcat.update(parse_gcat(fetch(SRC["gcat100k"], tmp / "satcat100k.tsv")))
-    tle = parse_tle(fetch(SRC["tle"], tmp / "starlink.tle"))
+    # One CelesTrak download of the Starlink group. Its JSON carries every element a TLE does (and the
+    # 6-digit catalog numbers a TLE cannot), so the 5-digit orbit lines are built from it rather than
+    # asking for the same group again in TLE format.
     omm = parse_omm(fetch(SRC["omm"], tmp / "starlink.json"))
+    celestrak_requests = 1
+    tle = omm_group_to_tle(omm)
     # Starlinks GCAT lists as in orbit but missing from CelesTrak's Starlink group
     # (e.g. Starship-launched V3s): fetch them by launch designator.
     tags = {}
@@ -277,18 +295,31 @@ def main() -> None:
     extra_rows = []
     for tag in missing[:12]:
         try:
+            celestrak_requests += 1
             fetch(f"https://celestrak.org/NORAD/elements/gp.php?INTDES={tag}&FORMAT=json", tmp / "x.json", 2)
-            extra_rows += json.loads((tmp / "x.json").read_text())
         except (Exception, SystemExit) as exc:
-            print(f"skip {tag}: {exc}")
+            # CelesTrak's policy: stop on the first refusal, never retry or keep asking.
+            print(f"stopping extra launch lookups at {tag}: {exc}")
+            break
+        try:
+            extra_rows += json.loads((tmp / "x.json").read_text())
+        except ValueError as exc:
+            print(f"skip {tag}: reply was not JSON ({exc})")  # e.g. "No GP data found": not a refusal, try the next launch
     for row in extra_rows:
         try:
             c = int(row["NORAD_CAT_ID"])
         except (KeyError, TypeError, ValueError):
             continue
         if c in gcat and c not in tle:
-            omm[c] = row
-    print(f"extra launches fetched: {missing[:12]} -> {len(extra_rows)} rows")
+            if c < 100000:  # five-digit catalog numbers become orbit lines like the main group's; six-digit ones are handled below
+                try:
+                    l1, l2 = omm_to_tle(row)
+                    tle[c] = (str(row.get("OBJECT_NAME") or ""), l1, l2)
+                except Exception:
+                    pass
+            else:
+                omm[c] = row
+    print(f"extra launches fetched: {missing[:12]} -> {len(extra_rows)} rows; CelesTrak requests this run: {celestrak_requests}")
     if len(tle) < 5000 or len(gcat) < 5000:
         raise SystemExit(f"too few records (tle={len(tle)} gcat={len(gcat)}); not overwriting")
     extra_path = Path("/tmp/extra-omm.json")
@@ -334,6 +365,12 @@ def main() -> None:
         gens[gen] += 1
         seen.add(cat)
 
+    try:
+        previous = int(json.loads(CATALOG.read_text(encoding="utf-8")).get("count") or 0)
+    except (OSError, ValueError, AttributeError):
+        previous = 0
+    if previous and len(tle_sats) < previous * 0.95:
+        raise SystemExit(f"catalogue would shrink from {previous} to {len(tle_sats)} satellites; not overwriting")
     payload = {
         "asOf": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "tleAsOf": tle_as_of,
@@ -341,7 +378,7 @@ def main() -> None:
         "counts": {g: gens[g] for g in GENS},
         "total": len(tle_sats),
         "sources": {
-            "orbits": "CelesTrak GP, Starlink group (TLE + JSON)",
+            "orbits": "CelesTrak GP, Starlink group (JSON)",
             "buses": "Jonathan McDowell, GCAT, CC BY 4.0, https://planet4589.org/space/gcat",
         },
         "tle": tle_sats,
