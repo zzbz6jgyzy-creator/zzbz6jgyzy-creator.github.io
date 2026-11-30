@@ -21889,7 +21889,7 @@
   "booster": "Super Heavy B22",
   "satellites": 26,
   "hardware": "V3",
-  "hardwareNote": "SpaceX’s Flight 15 page names the payload as Starlink V3 and says contact was made with every satellite, which are raising their orbits. Starship was caught at Starbase on 14 Nov; the booster diverted to an offshore landing and was not caught.",
+  "hardwareNote": "SpaceX’s Flight 15 page names the payload as Starlink V3 and says contact was made with every satellite, which are raising their orbits. Starship was caught at Starbase on 14 Nov; the booster diverted offshore and splashed down in the Gulf, and was not caught.",
   "landing": "Ship caught at Starbase (14 Nov)",
   "outcome": "deployed",
   "checked": "2026-11-30T08:03:01Z",
@@ -21897,12 +21897,12 @@
    {
     "href": "https://www.spacex.com/launches/starship-flight-15",
     "label": "SpaceX Flight 15 page",
-    "role": "primary: deployment, V3, ship catch, booster"
+    "role": "primary: deployment, V3, ship catch, booster not caught"
    },
    {
     "href": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/",
     "label": "Launch Library 2",
-    "role": "liftoff time, status"
+    "role": "liftoff time, pad, booster serial (Booster 22), group name"
    }
   ]
  }

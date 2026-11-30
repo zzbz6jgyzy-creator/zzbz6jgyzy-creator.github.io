@@ -19,7 +19,7 @@ test('latest launch is sourced, optional, and never added to McDowell totals',()
   assert.equal(data.latestLaunch.name,'Starship Flight 15 (Starlink Group 31-2)');
   assert.equal(data.latestLaunch.satellites,26);
   assert.equal(data.latestLaunch.booster,'Super Heavy B22');
-  assert.equal(data.latestLaunch.boosterFlight,undefined);// SpaceX gives no flight count for this booster, so none is shown
+  assert.equal(data.latestLaunch.boosterFlight,undefined);// the booster's flight count is left out on purpose (Launch Library 2 lists it, SpaceX's page doesn't), not missing data
   assert.ok(data.latestLaunch.sources.some(s=>s.href.includes('spacex.com/launches/starship-flight-15')));
   // Pin the pre-catalogue state so the pending-card checks stay valid after McDowell's table catches up.
   const pend=copy();if(!M.launchPending(pend))pend.countsAt='2026-11-10T00:00:00Z';
