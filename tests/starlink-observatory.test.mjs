@@ -14,24 +14,24 @@ test('freshness follows source epoch rather than a page build clock',()=>{const 
 test('earth projection has correct front/back visibility and unit radius',()=>{assert.ok(M.project(0,0,0,0).z>.999);assert.ok(M.project(180,0,0,0).z<-.999);const p=M.project(75,34);assert.ok(Math.abs(p.x*p.x+p.y*p.y+p.z*p.z-1)<1e-10);});
 test('rendered data is escaped, CSV formulas and source dates are preserved',()=>{const d=copy();d.generations[0].description='<img onerror="alert(1)">';const html=ctx.SDStarlinkView.render(d);assert.ok(html.includes('&lt;img onerror='));assert.ok(!html.includes('<img onerror='));assert.ok(M.safeCSV([['=HYPERLINK("x")','a,b','a"b']]).startsWith('"\t='));assert.ok(html.includes(data.countsAt)&&html.includes(data.orbits.latest));});
 test('snapshots keep sparse observation history, no interpolated points',()=>{assert.equal(data.history.length,JSON.parse(fs.readFileSync('data/starlink-history.json')).snapshots.length);assert.ok(data.history[0].updated<data.history[1].updated);let d=copy();d.history.reverse();assert.throws(()=>M.validate(d));});
-test('saved page retains semantic facts and functional source links without JS',()=>{const html=fs.readFileSync('starlink.html','utf8');assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.match(html,/<h1>Starlink tracker<\/h1>/);assert.match(html,/<h2 id="so-title" class="so-hero-title">How many Starlink satellites are in orbit\?[\s\S]*?<\/h2><p class="so-lede">/);assert.equal((html.match(/class="so-gen"/g)||[]).length,6);assert.ok(html.includes(M.fmt(data.totals.inOrbit)));assert.ok(html.includes('Starlink tracker:'));assert.ok(html.includes('Starlink Group 15-18'));assert.ok(html.includes('latest-launch'));for(const id of ['overview','constellation','fleet','identify','evidence','latest-launch'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length,'duplicate SVG or DOM IDs');});
+test('saved page retains semantic facts and functional source links without JS',()=>{const html=fs.readFileSync('starlink.html','utf8');assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.match(html,/<h1>Starlink tracker<\/h1>/);assert.match(html,/<h2 id="so-title" class="so-hero-title">How many Starlink satellites are in orbit\?[\s\S]*?<\/h2><p class="so-lede">/);assert.equal((html.match(/class="so-gen"/g)||[]).length,6);assert.ok(html.includes(M.fmt(data.totals.inOrbit)));assert.ok(html.includes('Starlink tracker:'));assert.ok(html.includes('Starship Flight 15 (Starlink Group 31-2)'));assert.ok(html.includes('latest-launch'));for(const id of ['overview','constellation','fleet','identify','evidence','latest-launch'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length,'duplicate SVG or DOM IDs');});
 test('latest launch is sourced, optional, and never added to McDowell totals',()=>{
-  assert.equal(data.latestLaunch.name,'Starlink Group 15-18');
-  assert.equal(data.latestLaunch.satellites,27);
-  assert.equal(data.latestLaunch.booster,'B1093');
-  assert.equal(data.latestLaunch.boosterFlight,18);
-  assert.ok(data.latestLaunch.sources.some(s=>s.href.includes('spacex.com/launches/sl-15-18')));
+  assert.equal(data.latestLaunch.name,'Starship Flight 15 (Starlink Group 31-2)');
+  assert.equal(data.latestLaunch.satellites,26);
+  assert.equal(data.latestLaunch.booster,'Super Heavy B22');
+  assert.equal(data.latestLaunch.boosterFlight,undefined);// SpaceX gives no flight count for this booster, so none is shown
+  assert.ok(data.latestLaunch.sources.some(s=>s.href.includes('spacex.com/launches/starship-flight-15')));
   // Pin the pre-catalogue state so the pending-card checks stay valid after McDowell's table catches up.
-  const pend=copy();if(!M.launchPending(pend))pend.countsAt='2026-10-29T01:44:51Z';
+  const pend=copy();if(!M.launchPending(pend))pend.countsAt='2026-11-10T00:00:00Z';
   assert.equal(M.launchPending(pend),true);
   if(!M.launchPending(data))assert.ok(!ctx.SDStarlinkView.render(data).slice(0,ctx.SDStarlinkView.render(data).indexOf('id="constellation"')).includes('not yet in that table'));
   const html=ctx.SDStarlinkView.render(pend);
   const card=html.slice(html.indexOf('id="latest-launch"'),html.indexOf('id="constellation"'));
-  assert.ok(card.includes('Starlink Group 15-18'));
-  assert.ok(card.includes('SpaceX says Falcon 9 launched 27'));
-  assert.ok(card.includes('Launch Library 2 records the launch as successful'));
+  assert.ok(card.includes('Starship Flight 15 (Starlink Group 31-2)'));
+  assert.ok(card.includes('SpaceX says Starship launched 26'));
+  assert.ok(card.includes('Deployed')&&!card.includes('Launch Library 2 records the launch as successful'));// outcome is SpaceX's 'deployed', not an inferred success
   assert.ok(card.includes('not yet in that table'));
-  assert.ok(card.includes('B1093'));
+  assert.ok(card.includes('Super Heavy B22'));
   assert.ok(!/optimi[sz]ed/i.test(card));
   assert.ok(!card.includes('SpaceX reports a successful deployment'));
   const inflated=structuredClone(pend);inflated.totals.launched+=inflated.latestLaunch.satellites;assert.throws(()=>M.validate(inflated));

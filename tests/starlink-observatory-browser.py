@@ -32,9 +32,9 @@ async def main():
    assert await page.locator('.so-gen').count()==6
    assert TOTAL in await page.locator('.so-hero-total').inner_text()
    assert await page.locator('#identify').count()==1
-   assert 'Starlink Group 15-18' in await page.locator('#latest-launch').inner_text()
-   assert 'SpaceX says Falcon 9 launched 27' in await page.locator('#latest-launch').inner_text()
-   assert 'B1093' in await page.locator('#latest-launch').inner_text()
+   assert 'Starship Flight 15' in await page.locator('#latest-launch').inner_text()
+   assert 'SpaceX says Starship launched 26' in await page.locator('#latest-launch').inner_text()
+   assert 'Super Heavy B22' in await page.locator('#latest-launch').inner_text()
    # A leaked display-heading style must not crush small text, even on cached pages.
    if mode=='headline-tracking':await page.locator('.so-hero-copy').evaluate("e=>e.style.letterSpacing='-3px'")
    hero=await page.evaluate("""() => {
