@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-11-29T21:43:09Z",
+ "checked": "2026-11-30T03:23:53Z",
  "editorialUpdated": "2026-11-17T08:45:00+00:00",
  "presets": [
   {
@@ -379,11 +379,11 @@
   },
   {
    "id": "ussf-481",
-   "title": "Falcon 9 Block 5 | USSF-481",
+   "title": "Falcon 9 · USSF-481",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-10-16T00:01:05Z",
-   "end": "",
+   "start": "2026-10-16T00:02:07Z",
+   "end": "2026-10-16T00:12:39Z",
    "date": "2026-10-16",
    "precision": "datetime",
    "status": "done",
@@ -404,12 +404,7 @@
      "label": "spacex.com"
     }
    ],
-   "origin": "Launch Library 2",
-   "providerId": "df88cfbf-f504-4e11-8370-e33dd6280b5b",
-   "windowStart": "2026-10-15T23:44:00Z",
-   "windowEnd": "2026-10-16T03:44:00Z",
-   "vehicle": "",
-   "providerStatus": "Launch Successful",
+   "origin": "Editorial calendar",
    "coverage": {
     "url": "https://x.com/i/broadcasts/1aJbdEzYpPaKX",
     "article": "",
@@ -781,6 +776,28 @@
     "article": "",
     "status": "ended"
    },
+   "pad": null
+  },
+  {
+   "id": "ll2-d74afbc7-0de5-491c-be05-4e9c31f736ac",
+   "title": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-11-29T15:47:23Z",
+   "end": "",
+   "date": "2026-11-29",
+   "precision": "datetime",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+   "windowStart": "2026-11-29T15:47:23Z",
+   "windowEnd": "2026-11-29T15:47:23Z",
+   "vehicle": "",
+   "providerStatus": "Launch Successful",
    "pad": null
   },
   {
