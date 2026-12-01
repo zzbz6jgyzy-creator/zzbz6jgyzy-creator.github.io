@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-11-30T23:45:35Z",
+    "updated": "2026-12-01T12:21:01Z",
     "id": "2026.44.3.1",
     "firstSeen": "2026-11-27T06:53:42Z",
     "source": "https://teslascope.com/software",
-    "count": 44
+    "count": 48
   },
   "europe": {
     "updated": "2026-11-25",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
+      "image": "/assets/dispatch/kimbal-musk-davos-2018.jpg",
+      "title": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+      "summary": "Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and \"I think\" about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.",
+      "tag": "Robotaxi",
+      "date": "2026-12-01T17:14:00Z",
+      "thumb": "/assets/dispatch/kimbal-musk-davos-2018-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-europe-november-france-surge.html",
+      "image": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+      "title": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+      "summary": "Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.",
+      "tag": "Sales & markets",
+      "date": "2026-12-01T17:12:00Z",
+      "thumb": "/assets/dispatch/tesla-model-y-nancy-2026-480w.webp"
+    },
     {
       "url": "/dispatch/spacex-tesla-merger-wsj-vote-math.html",
       "image": "/assets/dispatch/spacex-hq-hawthorne-2012.jpg",
@@ -207,25 +225,7 @@
       "tag": "Sales & markets",
       "date": "2026-11-29T17:10:00Z",
       "thumb": "/assets/dispatch/giga-shanghai-aerial-2023-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
-      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
-      "title": "Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis",
-      "summary": "Norges Bank Investment Management, which owns about 1% of Tesla, will vote against the advisory vote on 2025 executive pay at Tesla's 3 Dec annual meeting, where Musk's reported pay is $158.4 billion, and will back Musk, chair Robyn Denholm and JB Straubel — the opposite of ISS and Glass Lewis on Denholm.",
-      "tag": "Shareholders",
-      "date": "2026-11-28T17:28:00Z",
-      "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
-    },
-    {
-      "url": "/dispatch/neuralink-fda-link-pivotal.html",
-      "image": "/assets/dispatch/pioneer-building-san-francisco-2019.jpg",
-      "title": "Neuralink says the FDA has approved the launch of LINK, the first pivotal U.S. trial of an implantable brain-computer interface",
-      "summary": "Neuralink said on 25 Nov that the FDA has approved the launch of the LINK Pivotal Study, which it calls the first pivotal U.S. trial of an implantable brain-computer interface, for people with severe paralysis from ALS. Enrollment is open. This is approval to run the study, not to market the implant, which remains investigational.",
-      "tag": "Neuralink",
-      "date": "2026-11-28T17:20:00Z",
-      "thumb": "/assets/dispatch/pioneer-building-san-francisco-2019-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-11-30T17:20:00Z"
+  "articlesUpdated": "2026-12-01T17:16:00Z"
 }

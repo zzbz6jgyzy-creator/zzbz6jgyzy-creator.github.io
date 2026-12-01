@@ -1,3 +1,11 @@
+## 1 Dec 2026
+
+- Dispatch: Nvidia announced Kyber Galaxy, a 72-GPU / 36-CPU Vera Rubin NVL72 rebuilt for SpaceX Starmind satellites; a 2027 first flight is Nvidia's plan, not a booked mission. Hero: 极客湾Geekerwan, GB200 NVL72 rack at Computex 2024, CC BY 3.0, recropped so the hall crowd is out of frame.
+- Dispatch: SpaceX renamed Cursor to Grok Build on 30 Nov. Performance claims stay labelled as SpaceX's; no acquisition price. Embed-led; Dispatch card reuses the existing BalticServers data-center photo (generic server room, not SpaceX equipment).
+- Dispatch: Tesla's France registrations jumped almost sixfold in November (PFA provisional); the other five early European markets were flat. Norway's VAT threshold cut is a proposal. Hero: Alexandre Prevot, Model Y in Nancy, 18 Jan 2026, CC BY-SA 4.0, plate blurred.
+- Dispatch: Kimbal Musk put Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas (~92% of the Texas register, our math) and made an AI case for a SpaceX merger while recused. Hero: WEF / Ciaran McCrickard, Davos 2018, CC BY 2.0, bystanders blurred.
+- Also records NASA's Cygnus XL capture (2:54am ET) and install (5:37am ET) on the NG-25 piece.
+
 ## 30 Nov 2026
 
 - Dispatch: SpaceX called the Washington Post's Iran-Starlink report "patently false" and asked for a retraction. President Trump said Iranian use was "possible"; Iran's foreign ministry called seized terminals "lawful spoils of war." Every Iran-use claim stays attributed to the Post. Hero: Ka23 13, Starlink dishes on a ship, 11 Jan 2025, CC BY 4.0 (illustration only).

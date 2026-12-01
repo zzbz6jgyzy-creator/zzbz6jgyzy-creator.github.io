@@ -1,6 +1,110 @@
 {
-  "updated": "2026-11-30T17:20:00Z",
+  "updated": "2026-12-01T17:16:00Z",
   "articles": [
+    {
+      "url": "/dispatch/spacex-nvidia-kyber-galaxy.html",
+      "title": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
+      "date": "2026-12-01T17:16:00Z",
+      "topic": "spacex",
+      "tag": "Starmind / AI compute",
+      "image": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+      "summary": "Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year.",
+      "pinned": false,
+      "imageAlt": "A tall black server rack lit from inside, labelled ASUS ESC AI POD NVIDIA GB200 NVL72, on a trade show floor",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvl72-rack-computex-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
+      "homeTitle": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU Starmind server",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
+      "title": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+      "date": "2026-12-01T17:14:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/kimbal-musk-davos-2018.jpg",
+      "summary": "Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and \"I think\" about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.",
+      "pinned": false,
+      "imageAlt": "Kimbal Musk in a white cowboy hat and dark patterned jacket, seated and listening at a conference",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/kimbal-musk-davos-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+      "homeTitle": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-europe-november-france-surge.html",
+      "title": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+      "date": "2026-12-01T17:12:00Z",
+      "topic": "tesla",
+      "tag": "Sales & markets",
+      "image": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+      "summary": "Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.",
+      "pinned": false,
+      "imageAlt": "A white new-generation Tesla Model Y parked on a city street lined with stone buildings and shopfronts",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-nancy-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+      "homeTitle": "Tesla's France registrations jumped almost sixfold in November",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/cursor-is-now-grok-build.html",
+      "title": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
+      "date": "2026-12-01T17:10:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks with blue lights in a data center corridor. Generic server room, not SpaceX equipment.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
+      "homeTitle": "Cursor is now Grok Build. What changes for developers",
+      "minutes": 6
+    },
     {
       "url": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
       "title": "SpaceX calls the Iran-Starlink story \"patently false.\" Trump says it's possible, and Iran calls seized terminals \"spoils of war\"",

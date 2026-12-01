@@ -6,7 +6,43 @@
     <atom:link href="https://superchargeddaily.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Original Tesla, SpaceX and xAI reporting, plus tracker changes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:16:00 +0000</lastBuildDate>
+    <item>
+      <title>Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-nvidia-kyber-galaxy.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-nvidia-kyber-galaxy.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:16:00 +0000</pubDate>
+      <category>Starmind / AI compute</category>
+      <description>Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/nvl72-rack-computex-2024.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger</title>
+      <link>https://superchargeddaily.com/dispatch/kimbal-musk-robotaxi-fleet-merger.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/kimbal-musk-robotaxi-fleet-merger.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:14:00 +0000</pubDate>
+      <category>Robotaxi</category>
+      <description>Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and &quot;I think&quot; about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/kimbal-musk-davos-2018.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-europe-november-france-surge.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-europe-november-france-surge.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:12:00 +0000</pubDate>
+      <category>Sales &amp; markets</category>
+      <description>Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-model-y-nancy-2026.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec</title>
+      <link>https://superchargeddaily.com/dispatch/cursor-is-now-grok-build.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/cursor-is-now-grok-build.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:10:00 +0000</pubDate>
+      <category>Grok</category>
+      <description>SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>SpaceX calls the Iran-Starlink story &quot;patently false.&quot; Trump says it's possible, and Iran calls seized terminals &quot;spoils of war&quot;</title>
       <link>https://superchargeddaily.com/dispatch/spacex-denies-iran-starlink-trump-possible.html</link>
@@ -692,40 +728,12 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/nvidia-gb200-nvl72-computex-2024.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>SpaceX wants a tax break for a $24 billion gas plant and super-compute facility at Starbase (as of 6 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-starbase-24b-gas-compute.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-starbase-24b-gas-compute.html</guid>
-      <pubDate>Tue, 10 Nov 2026 08:45:00 +0000</pubDate>
-      <category>Starbase</category>
-      <description>A City of Starbase notice says SpaceX plans a gas-fired power plant and super-compute facility on about 444 acres by the Port of Brownsville, with about $24 billion for the first phases (as of 6 Nov 2026). Two of the city's three commissioners work for SpaceX. Nothing is approved yet; a hearing is set for 9 Dec 2026.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/starbase-launch-site-early-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla pulls the Premium AWD Cybertruck. The Cyberbeast is the only trim left, at $109,990 (as of 10 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/cybertruck-cyberbeast-only.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/cybertruck-cyberbeast-only.html</guid>
-      <pubDate>Tue, 10 Nov 2026 02:42:00 +0000</pubDate>
-      <category>Cybertruck</category>
-      <description>Tesla stopped Premium AWD Cybertruck orders on Monday night and raised the Cyberbeast US starting price to $109,990, before destination and order fees. The cheapest orderable Cybertruck has gone up $40,000 since early August (as of 10 Nov 2026).</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/cybertruck-skoyen-2024.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Terafab is rush-ordering chip tools in Japan, with a plan 40 times Rapidus’s wafer capacity</title>
-      <link>https://superchargeddaily.com/dispatch/terafab-japan-rush-orders.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/terafab-japan-rush-orders.html</guid>
-      <pubDate>Mon, 09 Nov 2026 20:40:00 +0000</pubDate>
-      <category>Terafab</category>
-      <description>Nikkei reports Terafab’s procurement team visited Japanese equipment makers, placed orders due within months, and shared a 2032 target of 1 million wafers a month — about 40 times Rapidus’s planned ~25,000 wafers a month. Reported plan, not a company announcement.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/semiconductor-cleanroom-nasa.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX is designing its own 5G base stations for Starlink Mobile, with Qualcomm chips inside</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-qualcomm-own-base-stations.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-qualcomm-own-base-stations.html</guid>
-      <pubDate>Mon, 09 Nov 2026 14:40:00 +0000</pubDate>
-      <category>Starlink</category>
-      <description>Qualcomm CEO Cristiano Amon says SpaceX will build the base stations for one of the largest US 5G deployments, with Qualcomm supplying the radio silicon. Musk confirmed the partnership on X. Rollout planned from 2027; no tower deals announced.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/cellular-5g-tower-antennas.jpg" type="image/jpeg" />
+      <title>Tracker: Most common sample build</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:most-common-2026-12-01T12:21:01.000Z-2026.38.5.11-34.9</guid>
+      <pubDate>Tue, 01 Dec 2026 12:21:01 +0000</pubDate>
+      <category>software</category>
+      <description>Most common sample build changed from 2026.38.5.11@34.7 to 2026.38.5.11@34.9.</description>
     </item>
     <item>
       <title>Tracker: Starlink McDowell snapshot</title>
@@ -814,14 +822,6 @@
       <pubDate>Fri, 30 Oct 2026 23:18:01 +0000</pubDate>
       <category>software</category>
       <description>2026.39.6 first appeared in the Teslascope sample with 4 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
-    </item>
-    <item>
-      <title>Tracker: LV · statement</title>
-      <link>https://superchargeddaily.com/fsd-europe.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/fsd-europe.html#logged-fsd:country:LV-2026-10-26T00:00:00.000Z-Tesla-Europe:-Now-approved-in-Lat</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <category>fsd</category>
-      <description>Tesla Europe: &quot;Now approved in Latvia. Rollout begins soon.&quot; No date given.</description>
     </item>
   </channel>
 </rss>

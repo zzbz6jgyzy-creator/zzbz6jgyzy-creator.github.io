@@ -1,6 +1,38 @@
 {
  "cards": [
   {
+   "href": "/dispatch/spacex-nvidia-kyber-galaxy.html",
+   "img": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+   "tag": "Starmind",
+   "h": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
+   "p": "Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year.",
+   "homeTitle": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU Starmind server"
+  },
+  {
+   "href": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
+   "img": "/assets/dispatch/kimbal-musk-davos-2018.jpg",
+   "tag": "Robotaxi",
+   "h": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+   "p": "Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and \"I think\" about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.",
+   "homeTitle": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars"
+  },
+  {
+   "href": "/dispatch/tesla-europe-november-france-surge.html",
+   "img": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+   "tag": "Sales & markets",
+   "h": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+   "p": "Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.",
+   "homeTitle": "Tesla's France registrations jumped almost sixfold in November"
+  },
+  {
+   "href": "/dispatch/cursor-is-now-grok-build.html",
+   "img": "/assets/dispatch/balticservers-data-center.jpg",
+   "tag": "Grok",
+   "h": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
+   "p": "SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end.",
+   "homeTitle": "Cursor is now Grok Build. What changes for developers"
+  },
+  {
    "href": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
    "img": "/assets/dispatch/starlink-dishes-ship-2025.jpg",
    "tag": "Starlink",
@@ -31,38 +63,6 @@
    "h": "Skip Tesla's Supercharger waitlist and you now get a warning: repeat it and you may lose access to busy sites. How the queue works",
    "p": "Drivers who plug in at a busy Supercharger without joining Tesla's virtual Waitlist now get a \"Waitlist Required\" notice saying repeated violations may restrict their access to busy sites. Tesla hasn't said what that means. How the Waitlist works at its 300 US sites, what the warning does and doesn't do, and how to stay on the right side of it.",
    "homeTitle": "Skip Tesla's Supercharger waitlist and you now get a warning"
-  },
-  {
-   "href": "/dispatch/spacex-iran-starlink-washington-post-denial.html",
-   "img": "/assets/dispatch/starlink-satellite-trails-2019.jpg",
-   "tag": "Starlink",
-   "h": "The Washington Post says Iran used Starlink in the war. The Pentagon says it has no record of the report. What's confirmed",
-   "p": "The Washington Post reported on 28 Nov that Iran used Starlink to command forces and oversee drone attacks, and that SpaceX tightened reseller rules afterwards. The Pentagon says it has no record of the classified report the Post describes. Neither SpaceX nor Iran has commented. What is sourced, what is disputed, and what the Starlink rules say.",
-   "homeTitle": "The Washington Post says Iran used Starlink in the war. What's confirmed"
-  },
-  {
-   "href": "/dispatch/spacex-ng-25-cygnus-xl-lovell.html",
-   "img": "/assets/dispatch/ng25-liftoff.jpg",
-   "tag": "Launches",
-   "h": "Falcon 9 launches Cygnus XL \"Jim Lovell\" to the space station with 11,000 pounds. Capture is early Tuesday",
-   "p": "SpaceX launched Northrop Grumman's Cygnus XL on the NG-25 mission at 10:47am ET (7:47am PT) on 29 Nov from Cape Canaveral. The spacecraft, named for Apollo astronaut Jim Lovell, carries about 11,000 pounds to the ISS and is due to be captured at about 2:35am ET on 1 Dec. The booster landed at LZ-40 on its ninth flight.",
-   "homeTitle": "Falcon 9 launches Cygnus XL \"Jim Lovell\" to the space station"
-  },
-  {
-   "href": "/dispatch/tesla-manual-battery-preconditioning.html",
-   "img": "/assets/dispatch/supercharger-inyokern-2026.jpg",
-   "tag": "Software",
-   "h": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said",
-   "p": "Tesla software update 2026.44.3.1, released 26 Nov, adds manual battery preconditioning for DC fast charging on every Model S, 3, X, Y and Cybertruck. Start about an hour before charging; the battery then holds its temperature for 30 minutes. How it compares with the automatic version, what else is in the update, and the open questions.",
-   "homeTitle": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand"
-  },
-  {
-   "href": "/dispatch/tesla-canada-china-quota-model-3-pause.html",
-   "img": "/assets/dispatch/giga-shanghai-aerial-2023.jpg",
-   "tag": "Sales & markets",
-   "h": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows",
-   "p": "Canada's quota for China-built EVs is 49,000 vehicles at a 6.1% tariff, and Global Affairs Canada's 27 Nov report shows 16,306 used and 32,694 left. Tesla still paused orders for its Shanghai-built Model 3 Premium in October, saying its import quota was exhausted. The month-by-month numbers, the 90% claim and what nobody has published.",
-   "homeTitle": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused"
   }
  ],
  "pins": [
@@ -76,6 +76,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/spacex-nvidia-kyber-galaxy.html",
+   "title": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
+   "tag": "Starmind / AI compute",
+   "date": "2026-12-01T17:16:00Z"
+  },
+  {
+   "url": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
+   "title": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+   "tag": "Robotaxi",
+   "date": "2026-12-01T17:14:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-europe-november-france-surge.html",
+   "title": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+   "tag": "Sales & markets",
+   "date": "2026-12-01T17:12:00Z"
+  },
+  {
+   "url": "/dispatch/cursor-is-now-grok-build.html",
+   "title": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
+   "tag": "Grok",
+   "date": "2026-12-01T17:10:00Z"
+  },
   {
    "url": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
    "title": "SpaceX calls the Iran-Starlink story \"patently false.\" Trump says it's possible, and Iran calls seized terminals \"spoils of war\"",
