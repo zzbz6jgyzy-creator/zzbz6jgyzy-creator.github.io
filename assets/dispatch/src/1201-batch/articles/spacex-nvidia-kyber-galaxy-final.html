@@ -1,0 +1,65 @@
+<!-- slug: spacex-nvidia-kyber-galaxy | section: SpaceX > Starmind (topic spacex; also a Starlink page card) | date: 1 Dec 2026 | byline: Alex R -->
+<!-- Path: /dispatch/spacex-nvidia-kyber-galaxy.html -->
+<!-- <title>: Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027 | Supercharged Daily -->
+<!-- meta description: Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year. -->
+<!-- Media: hero/card = /workspace/autopub/spacex-nvidia-kyber-galaxy/nvl72-rack-computex-2024.jpg (1600x900) -> /assets/dispatch/nvl72-rack-computex-2024.jpg. Wikimedia Commons "Eindrücke von der COMPUTEX 2024 ( 极客湾Geekerwan) 20.png", 极客湾Geekerwan (YouTube), CC BY 3.0, 2024: ASUS ESC AI POD / NVIDIA GB200 NVL72 rack at Computex 2024. Recropped tighter (x1200-3380, y150-1376 of 3840x2160) so the hall crowd and channel watermark are out of frame, brightened, resized 1600x900; a leftover out-of-focus head at the bottom right was cropped/blurred out. Earlier-generation ground rack, used for scale only; caption says so. Embed: SpaceX 4 Aug 2026 Starmind AI1 post, https://x.com/SpaceX/status/2084723854534951218 (checked via publish.x.com oEmbed 1 Dec); no verifiable status ID found for a 1 Dec Nvidia or SpaceX Kyber post. -->
+<!-- Related (both ways): /dispatch/fcc-starmind-1-million.html, /dispatch/spacex-nvidia-after-huang.html, /dispatch/starmind-volume-production.html, /dispatch/cursor-is-now-grok-build.html -->
+<!-- TIME-SENSITIVE: launch "in 2027" is Nvidia's stated plan (Reuters, CNBC), not a booked mission. Update if SpaceX posts its own announcement, names a launch date or vehicle, or if Nvidia's GTC Washington sessions (1-3 Dec) add specs (power, mass, orbit). CNBC printed 32 Vera CPUs; Nvidia's release says 36 (article uses 36). Times ET with PT in brackets. -->
+<article class="article">
+  <p class="eyebrow">SpaceX · Starmind · 1 Dec 2026</p>
+  <h1>Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027</h1>
+  <p class="standfirst"><strong>Nvidia on Tuesday announced Kyber Galaxy, a version of its Vera Rubin NVL72 system rebuilt for orbit and co-designed with SpaceX. It packs 72 Rubin GPUs and 36 Vera CPUs into a box about a third the size and weight of the rack it's based on, roughly half a tonne. It's meant to ride on SpaceX's Starmind satellites, and Nvidia says the first one launches next year.</strong></p>
+  <p class="meta"><span>From <a href="/author.html">Alex R</a></span><span>SpaceX · News &amp; analysis</span></p>
+  <p class="sd-disclosure">The editor holds SpaceX shares. Supercharged Daily is independent and not affiliated with SpaceX or Nvidia. Nothing here is financial advice.</p>
+
+  <figure class="sd-hero">
+    <img src="/assets/dispatch/nvl72-rack-computex-2024.jpg" alt="A tall black server rack lit from inside, labelled ASUS ESC AI POD NVIDIA GB200 NVL72, on a trade show floor" width="1600" height="900" style="width:100%;height:auto;" fetchpriority="high" decoding="async">
+    <figcaption><small>The ground version, one generation back: a GB200 NVL72 rack at Computex 2024. Kyber Galaxy squeezes the newer Vera Rubin NVL72 into about a third of the space. Photo: <a href="https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_20.png">极客湾Geekerwan</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons, cropped and brightened.</small></figcaption>
+  </figure>
+
+  <h2>What Nvidia announced</h2>
+  <p>The <a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">Nvidia release</a>, dated 1 Dec and timed for its GTC Washington, D.C. conference, launches what it calls Nvidia Space Computing, with Kyber Galaxy as the hardware. The main specs:</p>
+  <ul>
+    <li>72 Rubin GPUs and 36 Vera CPUs linked by NVLink into one system, the same building block as the Vera Rubin NVL72 racks Nvidia sells for data centers on the ground.</li>
+    <li>The same compute density as the ground rack "in one-third the size," with radiation tolerance, recovery from single-event upsets (bit flips caused by particle strikes), low-outgassing materials and no cables inside.</li>
+    <li>Power from solar arrays on SpaceX satellites. Heat goes out through liquid-cooling loops and deployable radiators.</li>
+    <li>The same CUDA software as on the ground, plus geospatial and radio libraries for processing satellite data in orbit.</li>
+  </ul>
+  <p>Ian Buck, Nvidia's head of hyperscale and high-performance computing, gave reporters two more numbers on a Monday briefing, per <a href="https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842">Reuters</a>. The space version is about three times smaller in size and in weight than the rack, and it weighs about 0.5 metric tons, which he described as a typical commercial satellite payload. Nvidia told <a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html">CNBC</a> it will launch into orbit next year with SpaceX. (CNBC's write-up says 32 Vera CPUs. Nvidia's own release says 36, and that's the figure I've used.)</p>
+  <p>Musk is quoted in the release: "The most economically compelling place to put compute will be space." He says reusable Starship launches will make it possible to put "Starmind satellites with super-compute" into orbit at scale.</p>
+
+  <h2>Announced versus planned</h2>
+  <div class="sd-table-wrap" tabindex="0"><table class="sd-table">
+    <thead><tr><th>Item</th><th>Status on 1 Dec</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Kyber Galaxy design and specs</td><td>Announced</td><td>Nvidia release</td></tr>
+      <tr><td>Co-design with SpaceX</td><td>Announced</td><td>Nvidia release, Musk quote</td></tr>
+      <tr><td>First Kyber Galaxy in orbit in 2027</td><td>Plan, no date or mission named</td><td>Nvidia via CNBC and Reuters</td></tr>
+      <tr><td>First Starmind satellite in 2027</td><td>Plan</td><td>SpaceX's Grok Build post, 30 Nov</td></tr>
+      <tr><td>Up to 1 million Starmind satellites</td><td>FCC authorization, 25 Nov</td><td>FCC</td></tr>
+      <tr><td>Power draw, orbit, how many per satellite, price</td><td>Not disclosed</td><td>None</td></tr>
+    </tbody>
+  </table></div>
+  <p>The 2027 date lines up with what SpaceX said a day earlier. In the <a href="https://grok.com/news/cursor-is-now-grok-build">post renaming Cursor to Grok Build</a> on 30 Nov, SpaceX wrote that "looking ahead to 2027, we plan to bring online an additional 10 GW of compute capacity and launch our first Starmind satellite." Neither company has named a launch date, an orbit or the rocket.</p>
+
+  <h2>How this fits SpaceX's Starmind plan</h2>
+  <p>The FCC <a href="/dispatch/fcc-starmind-1-million.html">authorized up to 1 million Starmind satellites</a> on 25 Nov, the first approval of a data-center constellation in orbit. SpaceX had already <a href="https://x.com/SpaceX/status/2084723854534951218">said in August</a> that each Starmind satellite would carry Nvidia Rubin GPUs and Vera CPUs. Musk said in October that the Starmind computer SpaceX is co-engineering with Nvidia would <a href="/dispatch/starmind-volume-production.html">reach volume production next year</a>. Kyber Galaxy appears to be that computer with a product name and a spec sheet. Nvidia also pitches it as a reference design other space companies can build around, so SpaceX may not be the only customer.</p>
+  <figure class="figure-embed">
+    <blockquote class="twitter-tweet" data-dnt="true" data-theme="dark"><p lang="en" dir="ltr">SpaceX is partnering with @Nvidia to design the Starmind AI1 satellite compute payload. Each of the Starmind satellites will include NVIDIA Rubin GPUs and Vera CPUs for datacenter class space compute</p>&mdash; SpaceX (@SpaceX) <a href="https://x.com/SpaceX/status/2084723854534951218">August 4, 2026</a></blockquote>
+    <figcaption><small>SpaceX (<a href="https://x.com/SpaceX">@SpaceX</a>), 4 Aug 2026, on the Starmind AI1 payload. Embedded from X.</small></figcaption>
+  </figure>
+
+  <p>The relationship is already deep. SpaceX runs its ground data centers on Nvidia hardware, Nvidia is a SpaceX shareholder, and Musk publicly backed Jensen Huang after he resigned as Nvidia's CEO last month (<a href="/dispatch/spacex-nvidia-after-huang.html">my earlier piece</a>). CNBC reports that Huang has since been reinstated and was due to answer lawmakers' questions on Tuesday and Thursday. <a href="https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842">Reuters</a> says he wasn't expected at public GTC events this week, so Buck fronted the launch.</p>
+
+  <h2>The jump in scale</h2>
+  <p>Nvidia GPUs have been to orbit before. CNBC notes that a startup Nvidia backed launched a single H100 on a satellite last year, and The Verge points out that Google's Project Suncatcher has already put one AI server satellite up. Kyber Galaxy is a 72-GPU system, so one unit would be a 72-fold jump in GPU count over that H100 flight, using a newer chip generation.</p>
+  <p>Weight is the other number worth thinking about. Half a tonne per unit is light enough for a normal satellite bus, which is why Buck framed it as a standard payload. But Kyber Galaxy is only the computer. Each one still needs solar arrays big enough to power a full NVL72-class system and radiators big enough to dump its heat, and Nvidia hasn't said how much power that is. Those parts, more than the server itself, will decide how many units fit on a Starship and what a Starmind satellite ends up weighing.</p>
+
+  <h2>The doubts</h2>
+  <p>Reuters quotes experts who say space data centers are years away because of radiation, debris, heat management, latency and unclear economics. The Financial Times reported last month that lenders behind Musk's GPU financing wanted protections against their collateral being sent into space, per CNBC. The Verge notes the American Astronomical Society's concern that bright Starmind satellites could interfere with astronomy. Buck said the redesign didn't require reworking the system's mechanical or thermal processes and brushed aside supply-chain worries.</p>
+
+  <h2>My read</h2>
+  <p>This is the first time the Starmind computer has had a name, a GPU count and a weight attached, and it came from Nvidia's press office rather than a Musk post, which makes the 2027 target feel firmer to me. It's still a target. The part I want to see is the power and radiator budget, because that's what turns a half-tonne server into a satellite that actually works. GTC runs through Thursday, so more detail could come this week. Would you trust inference that runs in orbit? <a href="#discussion">Tell me below</a>.</p>
+  <p class="signoff">— <a href="/author.html">Alex R</a></p>
+  <p class="credits"><small>Sources: <a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">Nvidia newsroom, 1 Dec 2026</a>; <a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html">CNBC</a>; <a href="https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842">Reuters via Investing.com</a>; <a href="https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space">The Verge</a>; <a href="https://grok.com/news/cursor-is-now-grok-build">SpaceX (Grok), 30 Nov 2026</a>; Supercharged Daily's earlier reporting linked above. Photo: 极客湾Geekerwan, CC BY 3.0.</small></p>
+</article>
