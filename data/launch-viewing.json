@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-01T06:48:07Z",
+ "checked": "2026-12-02T04:22:46Z",
  "editorialUpdated": "2026-11-17T08:45:00+00:00",
  "presets": [
   {
@@ -823,36 +823,6 @@
    "pad": null
   },
   {
-   "id": "ll2-5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "title": "Falcon 9 Block 5 | NROL-132",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2026-12-03T20:16:00Z",
-   "end": "",
-   "date": "2026-12-03",
-   "precision": "datetime",
-   "status": "Go",
-   "note": "Government/Top Secret · Low Earth Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "windowStart": "2026-12-03T20:16:00Z",
-   "windowEnd": "2026-12-03T23:16:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch",
-   "pad": {
-    "id": "slc4e",
-    "name": "Vandenberg · SLC-4E",
-    "short": "Vandenberg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "az": 186,
-    "coast": "west"
-   }
-  },
-  {
    "id": "ll2-8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "title": "Falcon 9 Block 5 | CHORUS",
    "group": "spacex",
@@ -880,6 +850,36 @@
     "lon": -80.5774,
     "az": 48,
     "coast": "east"
+   }
+  },
+  {
+   "id": "ll2-5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+   "title": "Falcon 9 Block 5 | NROL-132",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-12-04T20:02:00Z",
+   "end": "",
+   "date": "2026-12-04",
+   "precision": "datetime",
+   "status": "Go",
+   "note": "Government/Top Secret · Low Earth Orbit",
+   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+   "windowStart": "2026-12-04T20:02:00Z",
+   "windowEnd": "2026-12-04T23:02:00Z",
+   "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "Go for Launch",
+   "pad": {
+    "id": "slc4e",
+    "name": "Vandenberg · SLC-4E",
+    "short": "Vandenberg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "az": 186,
+    "coast": "west"
    }
   },
   {
