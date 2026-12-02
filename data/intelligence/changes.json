@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T10:47:25.135Z",
+  "updated": "2026-12-02T11:22:17.942Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:most-common",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "most-common",
+      "previous": "2026.38.5.11@34.9",
+      "next": "2026.38.5.11@34.7",
+      "at": "2026-12-02T11:22:13.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Most common sample build changed from 2026.38.5.11@34.9 to 2026.38.5.11@34.7.",
+      "title": "Most common sample build",
+      "id": "changed|tesla-software:most-common|2026-12-02T11:22:13.000Z|2026.38.5.11@34.7"
+    },
     {
       "type": "changed",
       "factId": "starlink:in-orbit",
@@ -13,9 +30,9 @@
       "evidence": "independently_corroborated",
       "source": "Jonathan McDowell Starlink statistics",
       "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
-      "href": "/starlink.html",
-      "summary": "Starlink in orbit changed from 11185 to 11181.",
-      "title": "Starlink in orbit",
+      "href": "/starlink.html#counts-changed",
+      "summary": "McDowell snapshot: inOrbit 11,185 → 11,181; working 11,171 → 11,166; operational 9,319 → 9,277. This is a published table snapshot, not a live operator feed.",
+      "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-12-01T16:20:06.000Z|11181"
     },
     {

@@ -1,16 +1,32 @@
 {
-  "updated": "2026-12-01T12:21:01Z",
+  "updated": "2026-12-02T11:22:13Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 2957,
-  "latest": "2026.44.3.1",
+  "fleet": 2959,
+  "latest": "2026.38.6.6",
   "versions": [
+    {
+      "id": "2026.38.6.6",
+      "date": "2026-12-01",
+      "count": 0,
+      "fleet": 2959,
+      "percent": 0.0,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": null,
+      "features": [],
+      "countries": [],
+      "countryCounts": {},
+      "pending": 0,
+      "firstSeen": "2026-12-01T23:50:08Z",
+      "lastSeen": "2026-12-01T23:50:08Z"
+    },
     {
       "id": "2026.44.3.1",
       "date": "2026-11-27",
-      "count": 48,
-      "fleet": 2957,
-      "percent": 1.6,
+      "count": 85,
+      "fleet": 2959,
+      "percent": 2.9,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -50,57 +66,57 @@
       ],
       "countries": [
         "US",
-        "DE",
         "GB",
-        "FR",
+        "DE",
         "CH",
-        "TW",
+        "FR",
         "ES",
-        "TH",
-        "SK",
-        "CA",
-        "NO",
-        "AT",
-        "SE",
-        "IT",
-        "PL",
         "NL",
+        "TW",
+        "CA",
+        "AT",
         "DK",
         "IE",
+        "PL",
+        "IT",
+        "SE",
         "UA",
-        "PT"
+        "NO",
+        "PT",
+        "SK",
+        "TH"
       ],
       "countryCounts": {
-        "US": 8,
-        "DE": 7,
-        "GB": 6,
+        "US": 32,
+        "GB": 9,
+        "DE": 8,
+        "CH": 8,
         "FR": 5,
-        "CH": 5,
+        "ES": 3,
+        "NL": 3,
         "TW": 2,
-        "ES": 2,
-        "TH": 1,
-        "SK": 1,
-        "CA": 1,
-        "NO": 1,
-        "AT": 1,
-        "SE": 1,
-        "IT": 1,
-        "PL": 1,
-        "NL": 1,
-        "DK": 1,
+        "CA": 2,
+        "AT": 2,
+        "DK": 2,
         "IE": 1,
+        "PL": 1,
+        "IT": 1,
+        "SE": 1,
         "UA": 1,
-        "PT": 1
+        "NO": 1,
+        "PT": 1,
+        "SK": 1,
+        "TH": 1
       },
-      "pending": 10,
+      "pending": 45,
       "firstSeen": "2026-11-27T06:53:42Z",
-      "lastSeen": "2026-12-01T06:57:30Z"
+      "lastSeen": "2026-12-02T11:00:08Z"
     },
     {
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 2957,
+      "fleet": 2959,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -116,7 +132,7 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 2957,
+      "fleet": 2959,
       "percent": 1.0,
       "fsd": null,
       "fsdHw3": null,
@@ -168,9 +184,9 @@
     {
       "id": "2026.44.1",
       "date": "2026-11-17",
-      "count": 530,
-      "fleet": 2957,
-      "percent": 17.9,
+      "count": 532,
+      "fleet": 2959,
+      "percent": 18.0,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -229,19 +245,19 @@
         "UA",
         "SE",
         "BG",
+        "TR",
         "IS",
         "MX",
         "SK",
         "IE",
         "IL",
-        "TR",
         "MY",
         "LT",
         "HK",
         "PT"
       ],
       "countryCounts": {
-        "US": 347,
+        "US": 348,
         "GB": 32,
         "CA": 27,
         "FR": 17,
@@ -261,26 +277,26 @@
         "UA": 3,
         "SE": 2,
         "BG": 2,
+        "TR": 2,
         "IS": 2,
         "MX": 1,
         "SK": 1,
         "IE": 1,
         "IL": 1,
-        "TR": 1,
         "MY": 1,
         "LT": 1,
         "HK": 1,
         "PT": 1
       },
-      "pending": 34,
+      "pending": 25,
       "firstSeen": "2026-11-17T04:38:20Z",
-      "lastSeen": "2026-11-30T21:41:21Z"
+      "lastSeen": "2026-12-02T02:04:44Z"
     },
     {
       "id": "2026.38.5.13",
       "date": "2026-11-13",
       "count": 654,
-      "fleet": 2957,
+      "fleet": 2959,
       "percent": 22.1,
       "fsd": null,
       "fsdHw3": null,
@@ -331,15 +347,15 @@
         "PR": 2,
         "MX": 2
       },
-      "pending": 21,
+      "pending": 20,
       "firstSeen": "2026-11-13T23:33:09Z",
-      "lastSeen": "2026-11-29T18:38:25Z"
+      "lastSeen": "2026-12-02T07:21:43Z"
     },
     {
       "id": "2026.39.100",
       "date": "2026-11-11",
-      "count": 46,
-      "fleet": 2957,
+      "count": 47,
+      "fleet": 2959,
       "percent": 1.6,
       "fsd": null,
       "fsdHw3": null,
@@ -382,8 +398,8 @@
         "NL",
         "CZ",
         "DK",
-        "IT",
         "BE",
+        "IT",
         "SK",
         "FI",
         "LT",
@@ -394,23 +410,23 @@
         "NL": 17,
         "CZ": 7,
         "DK": 6,
+        "BE": 6,
         "IT": 6,
-        "BE": 5,
         "SK": 1,
         "FI": 1,
         "LT": 1,
         "EE": 1,
         "SI": 1
       },
-      "pending": 7,
+      "pending": 6,
       "firstSeen": "2026-11-11T16:28:06Z",
-      "lastSeen": "2026-11-30T06:23:10Z"
+      "lastSeen": "2026-12-01T20:45:10Z"
     },
     {
       "id": "2026.38.5.12",
       "date": "2026-11-04",
-      "count": 607,
-      "fleet": 2957,
+      "count": 606,
+      "fleet": 2959,
       "percent": 20.5,
       "fsd": null,
       "fsdHw3": null,
@@ -456,7 +472,7 @@
         "PR"
       ],
       "countryCounts": {
-        "US": 573,
+        "US": 572,
         "CA": 30,
         "MX": 2,
         "PR": 2
@@ -469,7 +485,7 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 2957,
+      "fleet": 2959,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -524,7 +540,7 @@
       "id": "2026.38.6.1",
       "date": "2026-10-29",
       "count": 137,
-      "fleet": 2957,
+      "fleet": 2959,
       "percent": 4.6,
       "fsd": null,
       "fsdHw3": null,
@@ -578,8 +594,8 @@
     {
       "id": "2026.38.6",
       "date": "2026-10-29",
-      "count": 352,
-      "fleet": 2957,
+      "count": 353,
+      "fleet": 2959,
       "percent": 11.9,
       "fsd": null,
       "fsdHw3": null,
@@ -661,7 +677,7 @@
         "MA"
       ],
       "countryCounts": {
-        "US": 112,
+        "US": 113,
         "GB": 44,
         "DE": 25,
         "FR": 20,
@@ -702,15 +718,15 @@
         "PH": 1,
         "MA": 1
       },
-      "pending": 17,
+      "pending": 16,
       "firstSeen": "2026-10-29T19:08:27Z",
-      "lastSeen": "2026-12-01T08:03:52Z"
+      "lastSeen": "2026-12-01T16:58:41Z"
     },
     {
       "id": "2026.38.5.6",
       "date": "2026-10-24",
       "count": 152,
-      "fleet": 2957,
+      "fleet": 2959,
       "percent": 5.1,
       "fsd": null,
       "fsdHw3": null,
@@ -764,9 +780,9 @@
     {
       "id": "2026.38.5.11",
       "date": "2026-10-24",
-      "count": 1031,
-      "fleet": 2957,
-      "percent": 34.9,
+      "count": 1028,
+      "fleet": 2959,
+      "percent": 34.7,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -812,7 +828,7 @@
         "UA"
       ],
       "countryCounts": {
-        "US": 961,
+        "US": 958,
         "CA": 62,
         "MX": 4,
         "PR": 2,
@@ -820,13 +836,13 @@
       },
       "pending": 6,
       "firstSeen": "2026-10-24T19:43:09Z",
-      "lastSeen": "2026-11-29T04:20:19Z"
+      "lastSeen": "2026-12-01T20:48:09Z"
     },
     {
       "id": "2026.38.5.5",
       "date": "2026-10-21",
       "count": 136,
-      "fleet": 2960,
+      "fleet": 2958,
       "percent": 4.6,
       "fsd": null,
       "fsdHw3": null,
@@ -881,7 +897,7 @@
       "id": "2026.38.5.10",
       "date": "2026-10-20",
       "count": 93,
-      "fleet": 2960,
+      "fleet": 2958,
       "percent": 3.1,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -937,9 +953,9 @@
     {
       "id": "2026.38.5.1",
       "date": "2026-10-13",
-      "count": 1029,
-      "fleet": 2957,
-      "percent": 34.8,
+      "count": 1026,
+      "fleet": 2959,
+      "percent": 34.7,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.12",
@@ -985,7 +1001,7 @@
         "PR"
       ],
       "countryCounts": {
-        "US": 963,
+        "US": 960,
         "CA": 59,
         "MX": 4,
         "UA": 2,
@@ -994,65 +1010,6 @@
       "pending": 6,
       "firstSeen": "2026-10-13T21:28:13Z",
       "lastSeen": "2026-11-14T09:09:18Z"
-    },
-    {
-      "id": "2026.38.5",
-      "date": "2026-10-10",
-      "count": 135,
-      "fleet": 2960,
-      "percent": 4.6,
-      "fsd": null,
-      "fsdHw3": "14.3 Lite",
-      "fsdHw4": "14.3.12",
-      "features": [
-        {
-          "title": "Arrival Options",
-          "text": "- You can now select an arrival option such as Parking Lot, Street, Driveway, and Pull Over for Robotaxi-style drop offs. - Your preferences for arrival options and preferred parking positions are persisted for each des\u2026"
-        },
-        {
-          "title": "Automatic Collision Evasion",
-          "text": "Automatic Collision Evasion activates Full Self-Driving (Supervised) to try to keep your vehicle safe and then continue driving. It can engage in the following situations while you are driving manually: - Scenario 1: A\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3 Lite",
-          "text": "FSD (Supervised) v14.3 Lite includes: - Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that ha\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3.12",
-          "text": "Full Self-Driving (Supervised) v14.3.12 includes: - Upgraded the Reinforcement Learning (RL) stage of training the FSD neural network, resulting in improvements in a wide variety of driving scenarios. - Upgraded the neu\u2026"
-        },
-        {
-          "title": "Full Self-Driving (Supervised)",
-          "text": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other v\u2026"
-        },
-        {
-          "title": "Speed Profiles",
-          "text": "FSD (Supervised) will now determine the appropriate speed based on a mix of driver profile, speed limit, and surrounding traffic. - Introduced new Speed Profile SLOTH, which comes with lower speeds & more conservative l\u2026"
-        },
-        {
-          "title": "Start Self-Driving from Park",
-          "text": "A button will appear on the screen when driver requirements are met. Driver requirements include (but are not limited to): - Driver is seated in driver's seat - Driver is buckled - Cabin Camera is unobstructed Brake Con\u2026"
-        },
-        {
-          "title": "UI Improvements",
-          "text": "Adjust settings like the Speed Profile and Arrival Options directly from the Self-Driving visualization on the center display."
-        }
-      ],
-      "countries": [
-        "US",
-        "CA",
-        "MX",
-        "PR"
-      ],
-      "countryCounts": {
-        "US": 123,
-        "CA": 9,
-        "MX": 2,
-        "PR": 1
-      },
-      "pending": 0,
-      "firstSeen": "2026-10-10T22:26:31Z",
-      "lastSeen": "2026-10-16T07:09:24Z"
     }
   ]
 }
