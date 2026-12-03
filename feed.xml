@@ -728,20 +728,12 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/cellular-5g-tower-antennas.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Tracker: Starlink in orbit</title>
+      <title>Tracker: Starlink McDowell snapshot</title>
       <link>https://superchargeddaily.com/starlink.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-01T16:20:06.000Z-11181</guid>
       <pubDate>Tue, 01 Dec 2026 16:20:06 +0000</pubDate>
       <category>starlink</category>
-      <description>Starlink in orbit changed from 11185 to 11181.</description>
-    </item>
-    <item>
-      <title>Tracker: Starlink McDowell snapshot</title>
-      <link>https://superchargeddaily.com/starlink.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-11-29T02:06:51.000Z-11185</guid>
-      <pubDate>Sun, 29 Nov 2026 02:06:51 +0000</pubDate>
-      <category>starlink</category>
-      <description>McDowell snapshot: inOrbit 11,188 → 11,185; working 11,174 → 11,171; operational 9,643 → 9,319. This is a published table snapshot, not a live operator feed.</description>
+      <description>McDowell snapshot: inOrbit 11,185 → 11,181; working 11,171 → 11,166; operational 9,319 → 9,277. This is a published table snapshot, not a live operator feed.</description>
     </item>
     <item>
       <title>Tracker: 2026.44.3.1</title>
@@ -822,6 +814,14 @@
       <pubDate>Fri, 30 Oct 2026 23:18:01 +0000</pubDate>
       <category>software</category>
       <description>2026.39.6 first appeared in the Teslascope sample with 4 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
+    </item>
+    <item>
+      <title>Tracker: LV · statement</title>
+      <link>https://superchargeddaily.com/fsd-europe.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/fsd-europe.html#logged-fsd:country:LV-2026-10-26T00:00:00.000Z-Tesla-Europe:-Now-approved-in-Lat</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <category>fsd</category>
+      <description>Tesla Europe: &quot;Now approved in Latvia. Rollout begins soon.&quot; No date given.</description>
     </item>
   </channel>
 </rss>
