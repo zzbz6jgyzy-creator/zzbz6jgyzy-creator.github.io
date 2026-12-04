@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewed": "2026-10-26",
+  "reviewed": "2026-12-04",
   "targets": {
     "fsd-90-percent-2013": {
       "label": "2016 · three-year target",
@@ -389,6 +389,42 @@
       "precision": "year",
       "approximate": true,
       "basis": "The quote explicitly says approximately 2030. The audit stores year-end 2030 as its scoring cutoff, not a promise to reach the production rate on a particular day."
+    },
+    "cybercab-sales-december-2026": {
+      "label": "December 2026",
+      "precision": "month",
+      "approximate": true,
+      "basis": "\"This month\" was said on 3 December 2026."
+    },
+    "fsd-eu-china-approval-december-2026": {
+      "label": "December 2026 · hedged",
+      "precision": "month",
+      "approximate": true,
+      "basis": "The remarks were hedged and refer to the month of the meeting."
+    },
+    "unsupervised-fsd-everywhere-2027": {
+      "label": "2027",
+      "precision": "year",
+      "approximate": true,
+      "basis": "\"Next year\" was said in December 2026."
+    },
+    "optimus-useful-at-scale-q4-2027": {
+      "label": "Roughly Q4 2027",
+      "precision": "quarter",
+      "approximate": true,
+      "basis": "The quote says roughly Q4 of next year."
+    },
+    "ai5-volume-q2-2027": {
+      "label": "Q2 2027 · hoped for",
+      "precision": "quarter",
+      "approximate": true,
+      "basis": "The quote says hopefully, Q2 next year."
+    },
+    "roadster-deliveries-2028": {
+      "label": "2028",
+      "precision": "year",
+      "approximate": true,
+      "basis": "The statement names 2028 without a month."
     }
   }
 }

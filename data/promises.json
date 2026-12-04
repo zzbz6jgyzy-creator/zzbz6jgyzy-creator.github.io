@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-11-14",
+ "updated": "2026-12-04",
  "promises": [
   {
    "id": "fsd-90-percent-2013",
@@ -2178,11 +2178,22 @@
     "date": "2026-10-20"
    },
    "deadline": "2026-11-30",
-   "status": "In progress",
-   "evidence": [],
+   "status": "Delivered",
+   "evidence": [
+    {
+     "text": "Grok Bot 1.0 launched on 11 Nov 2026, ending the beta, with Team Bots offered on Team and Enterprise plans.",
+     "source": {
+      "outlet": "DataNorth",
+      "url": "https://datanorth.ai/news/grok-bot-1-0-slack-teams",
+      "date": "2026-11-11"
+     },
+     "date": "2026-11-11"
+    }
+   ],
    "revisions": [],
-   "last_verified": "2026-10-21",
-   "note": "Vague deadline: \"a few weeks\" from 20 Oct 2026 is read as the end of November 2026."
+   "last_verified": "2026-12-04",
+   "note": "\"A few weeks\" from 20 Oct 2026 is read as the end of November. Scored on general availability to enterprise customers; this says nothing about how many companies use it.",
+   "outcome_date": "2026-11-11"
   },
   {
    "id": "starship-flight15-next-month",
@@ -2201,7 +2212,7 @@
     "date": "2026-10-20"
    },
    "deadline": "2026-11-30",
-   "status": "In progress",
+   "status": "Missed",
    "evidence": [
     {
      "text": "SpaceX posted that the Flight 15 booster completed a full-duration 33-engine static fire on 25 Oct 2026 (Booster 22).",
@@ -2274,11 +2285,20 @@
       "date": "2026-11-14"
      },
      "date": "2026-11-14"
+    },
+    {
+     "text": "SpaceX posted the catch of Ship 42 by the Pad 2 tower on 14 Nov 2026.",
+     "source": {
+      "outlet": "SpaceX on X",
+      "url": "https://x.com/SpaceX/status/2121715216597827756",
+      "date": "2026-11-14"
+     },
+     "date": "2026-11-14"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-11-14",
-   "note": "Flight 15 lifted off on 13 Nov 2026. Super Heavy diverted to the Gulf, so a catch of both stages did not happen. Ship 42 is in orbit and a Ship catch is still a go/no-go as of 14 Nov 05:44 UTC. The November timing part of the quote has been met; the dual-catch part has not."
+   "last_verified": "2026-12-04",
+   "note": "Flight 15 flew in the stated month (13 Nov 2026) and the ship was caught on 14 Nov. Super Heavy aborted its return and diverted to the Gulf, so the catch of both stages did not happen. Scored Missed on the dual catch; the timing part was met."
   },
   {
    "id": "starship-weekly-h1-2027",
@@ -2382,6 +2402,144 @@
    "revisions": [],
    "last_verified": "2026-10-22",
    "note": "Said in Musk's opening remarks on the Q3 2026 call (21 Oct 2026); Lars Moravy repeated the \"5 million goal by 2030\" later in the call. For scale, Tesla built 464,391 vehicles in Q3 2026."
+  },
+  {
+   "id": "cybercab-sales-december-2026",
+   "title": "\"Just a few\" Cybercabs sold in December 2026",
+   "company": "Tesla",
+   "topic": "Robotaxi / Cybercab",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-12-03",
+   "quote": "Musk said Tesla will sell just a few Cybercabs this month.",
+   "quote_type": "paraphrase",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+    "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+    "date": "2026-12-03"
+   },
+   "deadline": "2026-12-31",
+   "status": "In progress",
+   "evidence": [],
+   "revisions": [],
+   "last_verified": "2026-12-04",
+   "note": "Sales are expected to scale in 2027. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+  },
+  {
+   "id": "fsd-eu-china-approval-december-2026",
+   "title": "FSD approval in Europe and China \"probably\" this month",
+   "company": "Tesla",
+   "topic": "FSD / autonomy",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-12-03",
+   "quote": "Musk said he thinks Tesla will probably get approval in Europe, and hopes for China, this month.",
+   "quote_type": "paraphrase",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+    "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+    "date": "2026-12-03"
+   },
+   "deadline": "2026-12-31",
+   "status": "In progress",
+   "evidence": [],
+   "revisions": [],
+   "last_verified": "2026-12-04",
+   "note": "Regulators decide the timing, not Tesla. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+  },
+  {
+   "id": "unsupervised-fsd-everywhere-2027",
+   "title": "Unsupervised FSD working everywhere on Earth in 2027",
+   "company": "Tesla",
+   "topic": "FSD / autonomy",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-12-03",
+   "quote": "I would be shocked if unsupervised FSD doesn’t work everywhere on Earth next year.",
+   "quote_type": "exact",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+    "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+    "date": "2026-12-03"
+   },
+   "deadline": "2027-12-31",
+   "status": "In progress",
+   "evidence": [],
+   "revisions": [],
+   "last_verified": "2026-12-04",
+   "note": "Musk made availability subject to government approvals. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+  },
+  {
+   "id": "optimus-useful-at-scale-q4-2027",
+   "title": "A very useful Optimus, made at scale, around Q4 2027",
+   "company": "Tesla",
+   "topic": "Optimus",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-12-03",
+   "quote": "I expect us to have a very useful robot, and one that is made at scale in roughly Q4 of next year.",
+   "quote_type": "exact",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+    "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+    "date": "2026-12-03"
+   },
+   "deadline": "2027-12-31",
+   "status": "In progress",
+   "evidence": [],
+   "revisions": [],
+   "last_verified": "2026-12-04",
+   "note": "\"At scale\" was not given a number. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+  },
+  {
+   "id": "ai5-volume-q2-2027",
+   "title": "AI5 chip in volume production in Q2 2027",
+   "company": "Tesla",
+   "topic": "AI compute",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-12-03",
+   "quote": "hopefully reaches volume production in Q2 next year.",
+   "quote_type": "exact",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+    "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+    "date": "2026-12-03"
+   },
+   "deadline": "2027-06-30",
+   "status": "In progress",
+   "evidence": [],
+   "revisions": [],
+   "last_verified": "2026-12-04",
+   "note": "Stated as a hope. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+  },
+  {
+   "id": "roadster-deliveries-2028",
+   "title": "Roadster deliveries in 2028",
+   "company": "Tesla",
+   "topic": "Roadster",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-12-03",
+   "quote": "Musk said he is confident of delivering Roadsters in 2028.",
+   "quote_type": "paraphrase",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+    "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+    "date": "2026-12-03"
+   },
+   "deadline": "2028-12-31",
+   "status": "In progress",
+   "evidence": [],
+   "revisions": [],
+   "last_verified": "2026-12-04",
+   "note": "No price was confirmed. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
   }
  ]
 }

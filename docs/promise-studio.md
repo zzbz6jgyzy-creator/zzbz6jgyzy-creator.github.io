@@ -6,7 +6,7 @@ The page includes cards and an interactive timeline, company/project/status filt
 
 ## What the numbers mean
 
-`data/promises.json` remains the editorial source of truth and is unchanged by this redesign. Its current snapshot contains 64 claim records across Tesla, SpaceX and xAI. Those records are not 64 distinct products or milestones: several statements concern the same launch, first delivery or approval. Counts describe this selected collection; they are not a representative company delivery rate.
+`data/promises.json` remains the editorial source of truth and was unchanged by this redesign. Its current snapshot contains 70 claim records across Tesla, SpaceX and xAI. Those records are not 64 distinct products or milestones: several statements concern the same launch, first delivery or approval. Counts describe this selected collection; they are not a representative company delivery rate.
 
 The five editorial status labels remain unchanged: Delivered, Delivered late, In progress, Missed and Revised. Passing a target window produces a review warning for an open claim, without automatically changing its status. Delivered records retain their recorded scope; a regional approval or first delivery does not establish worldwide availability.
 
