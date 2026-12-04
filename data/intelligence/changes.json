@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:46:49.248Z",
+  "updated": "2026-12-04T10:56:24.916Z",
   "changes": [
     {
       "type": "logged",
@@ -31,7 +31,7 @@
       "source": "data/promises.json",
       "sourceUrl": "",
       "href": "/promise-tracker.html",
-      "summary": "Promise status mix changed from Delivered:6,Delivered late:11,In progress:15,Missed:27,Revised:5 to Delivered:7,Delivered late:11,In progress:19,Missed:28,Revised:5.",
+      "summary": "Promise status mix changed from Delivered 6, Delivered late 11, In progress 15, Missed 27, Revised 5 to Delivered 7, Delivered late 11, In progress 19, Missed 28, Revised 5.",
       "title": "Promise status mix",
       "id": "changed|promises:status-counts|2026-12-04T00:00:00.000Z|Delivered:7,Delivered late:11,In progress:19,Missed:28,Revised:5"
     },
