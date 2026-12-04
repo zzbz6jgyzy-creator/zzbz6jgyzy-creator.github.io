@@ -2,32 +2,9 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-04T05:53:54Z",
- "checked": "2026-12-04T05:53:54Z",
+ "updated": "2026-12-04T14:44:06Z",
+ "checked": "2026-12-04T14:44:06Z",
  "results": [
-  {
-   "id": "3b430f81-0ff1-4d85-8a1a-cef0de326198",
-   "name": "Falcon 9 Block 5 | Bandwagon 5 (Dedicated Mid-Inclination Rideshare)",
-   "net": "2026-10-20T11:04:00Z",
-   "window_start": "2026-10-20T10:30:00Z",
-   "window_end": "2026-10-20T11:30:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/3b430f81-0ff1-4d85-8a1a-cef0de326198/",
-   "status": {
-    "name": "Launch Successful",
-    "abbrev": "Success"
-   },
-   "net_precision": {
-    "name": "Second",
-    "abbrev": "SEC"
-   },
-   "pad": {
-    "name": null,
-    "location": {
-     "name": null
-    }
-   },
-   "last_updated": "2026-10-24T02:22:27Z"
-  },
   {
    "id": "f6af629d-39b5-4f86-bc0c-f8776444a858",
    "name": "Falcon 9 Block 5 | Starlink Group 15-15",
@@ -289,34 +266,25 @@
    "window_end": "2026-12-04T13:24:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
    "status": {
-    "name": "Go for Launch",
-    "abbrev": "Go"
+    "name": "Launch in Flight",
+    "abbrev": "In Flight"
    },
    "net_precision": {
     "name": "Minute",
     "abbrev": "MIN"
    },
    "pad": {
-    "name": "Space Launch Complex 40",
+    "name": null,
     "location": {
-     "name": "Cape Canaveral SFS, FL, USA"
+     "name": null
     }
    },
-   "last_updated": "2026-12-02T20:29:33Z",
-   "mission": {
-    "name": "CHORUS",
-    "type": "Earth Science",
-    "orbit": {
-     "name": "Low Earth Orbit",
-     "abbrev": "LEO"
-    }
-   },
-   "vehicle": "Falcon 9 Block 5"
+   "last_updated": "2026-12-04T13:36:13Z"
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-04T20:02:00Z",
+   "net": "2026-12-04T20:17:56Z",
    "window_start": "2026-12-04T20:02:00Z",
    "window_end": "2026-12-04T23:02:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
@@ -325,8 +293,8 @@
     "abbrev": "Go"
    },
    "net_precision": {
-    "name": "Minute",
-    "abbrev": "MIN"
+    "name": "Second",
+    "abbrev": "SEC"
    },
    "pad": {
     "name": "Space Launch Complex 4E",
@@ -334,7 +302,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-02T02:57:26Z",
+   "last_updated": "2026-12-04T12:32:39Z",
    "mission": {
     "name": "NROL-132",
     "type": "Government/Top Secret",
