@@ -1,0 +1,74 @@
+<!-- slug: cursor-is-now-grok-build | section: Grok (topic xai) | date: 1 Dec 2026 | byline: Alex R -->
+<!-- Path: /dispatch/cursor-is-now-grok-build.html -->
+<!-- <title>: Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec | Supercharged Daily -->
+<!-- meta description: SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end. -->
+<!-- Media: no hero (embed-led). Lead embed: @build post, https://x.com/build/status/2127470312220676455 (30 Nov 2026, 1:30pm ET / 10:30am PT; checked via publish.x.com oEmbed). Card image: reuse live /assets/dispatch/balticservers-data-center.jpg (BalticServers.com, CC BY-SA 3.0, generic server room; alt must say generic, not SpaceX equipment). Do not re-host the announcement's product video or screenshots. -->
+<!-- Related (both ways): /dispatch/grok-build-open-apps.html, /dispatch/grok-bot-team-11000-prs.html, /dispatch/spacex-nvidia-kyber-galaxy.html, /dispatch/openai-models-stay-in-grok-build.html -->
+<!-- TIME-SENSITIVE: the new Agents Window is "open beta" and will roll out "more broadly in the coming weeks"; @Build tag switch starts 7 Dec; workshop 3 Dec. Update if pricing/plans change, if the Cursor brand or cursor.com domain is retired, or if the Grok Bot model picker Musk promised ships. Times ET with PT in brackets. -->
+<article class="article">
+  <p class="eyebrow">Grok · Grok Build · 1 Dec 2026</p>
+  <h1>Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec</h1>
+  <p class="standfirst"><strong>SpaceX retired the Cursor name on Monday. The coding app is now the Grok Build desktop app, and Grok Build's terminal tool takes over Cursor's agent harness. Your IDE, agent sessions and third-party models carry over as they were. The rename comes with a rewritten Agents Window that SpaceX says is three times more responsive, and a five-product Grok lineup that now covers everything SpaceX sells in AI.</strong></p>
+  <p class="meta"><span>From <a href="/author.html">Alex R</a></span><span>Grok · News &amp; explainer</span></p>
+  <p class="sd-disclosure">The editor holds SpaceX shares. Supercharged Daily is independent and not affiliated with SpaceX. Nothing here is financial advice.</p>
+
+  <figure class="figure-embed">
+    <blockquote class="twitter-tweet" data-dnt="true" data-theme="dark"><p lang="en" dir="ltr">Thank you to everyone who used Cursor and supported us along the way. We'll continue the same pace of updates under Grok Build.</p>&mdash; Grok Build (@build) <a href="https://x.com/build/status/2127470312220676455">November 30, 2026</a></blockquote>
+    <figcaption><small>Grok Build (<a href="https://x.com/build">@build</a>), 30 Nov 2026. Embedded from X.</small></figcaption>
+  </figure>
+
+  <h2>What happened</h2>
+  <p>The announcement went up on <a href="https://grok.com/news/cursor-is-now-grok-build">grok.com</a> on Monday, 30 Nov, and the Grok Build account posted its thank-you to Cursor users at 1:30pm ET (10:30am PT). Cursor's own blog and changelog now carry a "Cursor is now Grok Build" banner. SpaceX <a href="https://cursor.com/blog/joining-spacex">completed its acquisition of Cursor</a> on 14 Aug, a deal that grew out of a partnership with the AI unit announced in April. Monday's post says the product and machine-learning teams have since merged, and "as one team, we're unifying our brand under Grok."</p>
+
+  <h2>The new Grok lineup</h2>
+  <div class="sd-table-wrap" tabindex="0"><table class="sd-table">
+    <thead><tr><th>Name</th><th>What SpaceX says it is</th><th>Before the rename</th></tr></thead>
+    <tbody>
+      <tr><td>Grok</td><td>General chat assistant</td><td>Grok</td></tr>
+      <tr><td>Grok Build</td><td>Coding app for developers and enterprise teams</td><td>Cursor desktop app plus the Grok Build terminal tool and web/mobile app builder</td></tr>
+      <tr><td>Grok Bot</td><td>AI teammates for general knowledge work</td><td>Grok Bot</td></tr>
+      <tr><td>Grok API</td><td>Voice, image and other developer products</td><td>xAI / SpaceXSI API</td></tr>
+      <tr><td>Grok Origin</td><td>Agent-first code repository</td><td>New name in the lineup</td></tr>
+    </tbody>
+  </table></div>
+  <p><small>Product names and descriptions from SpaceX's 30 Nov post. "Before the rename" is my summary of where each one came from.</small></p>
+  <p>Grok Build already existed before Monday. SpaceX had used the name for its terminal coding tool and for the <a href="/dispatch/grok-build-open-apps.html">app builder on grok.com</a>, the one a security firm criticized last month for publishing apps that opened without a sign-in. The rename puts Cursor's users under that same label.</p>
+
+  <h2>What changes in the desktop app</h2>
+  <p>SpaceX says the core of the app is "unchanged: the IDE, your agent sessions, and third-party models all work as they did before." The main new piece is the Agents Window, the screen for running coding agents, which was rewritten from scratch:</p>
+  <ul>
+    <li>It loads faster, uses less memory and is "3x more responsive," per SpaceX. Switching between long agent chats "used to take up to a few seconds" and is now instant.</li>
+    <li>It no longer sits on top of the VS Code internals the IDE is built on. Heavy work moved into separate worker threads, and the window is designed for "dozens or hundreds of agents in parallel."</li>
+    <li>Grok Build on the web uses the same foundation, so cloud agents and Projects should behave the same in a browser.</li>
+    <li>It's an open beta for now and will reach more users "in the coming weeks."</li>
+  </ul>
+  <p>SpaceX says a small team rebuilt the window using Grok Build's own shared Projects and finished "in weeks instead of the months initially planned." That's the company describing its own product, so I'd treat it as a claim rather than a benchmark. The post also lists features added in recent weeks: multiplayer Projects, hosted Apps shared by URL, an Agents SDK, computer use on your own machine or on cloud VMs, and agents over SSH that keep working with the laptop closed.</p>
+
+  <h2>What changes in the terminal</h2>
+  <p>The Grok Build TUI (the text interface that runs in a terminal) keeps its look but now runs "a new, improved version of Cursor's agent harness underneath." People moving over from the Cursor CLI get:</p>
+  <ul>
+    <li>Models from Anthropic, Google and open-model providers inside the terminal.</li>
+    <li>Code mode and workflows that split a big task across "hundreds of agents in parallel," check the work and return one report.</li>
+    <li>Memory that carries what agents learned in one session into the next.</li>
+    <li>Subagents that message each other directly, with you able to step in and steer any of them.</li>
+    <li>Remote control from the Grok Build mobile app while commands still run on your own machine.</li>
+  </ul>
+  <p>It also reaches out to rival tools. The command <code>/import-claude</code> pulls in Claude Code settings, including permissions, environment variables, MCP servers and hooks, and <code>/resume-claude</code> or <code>/resume-codex</code> picks up sessions started in Claude Code or OpenAI's Codex.</p>
+
+  <h2>Dates to note</h2>
+  <ul>
+    <li>From 7 Dec, teams that tag @Cursor in Slack, GitHub, Linear, Jira or other apps should switch to @Build. Command-line and API automations that call <code>agent</code> keep working as written, per the <a href="https://forum.cursor.com/t/cursor-is-now-grok-build/179623">announcement on the Cursor forum</a>.</li>
+    <li>On 3 Dec, SpaceX ran a workshop on the new Grok Build.</li>
+    <li>The post says nothing about prices or plans changing.</li>
+  </ul>
+
+  <h2>The line at the end</h2>
+  <p>The post closes with a sentence that has little to do with code editors: "Looking ahead to 2027, we plan to bring online an additional 10 GW of compute capacity and launch our first Starmind satellite." That's a plan, not a delivered result. It matches what Nvidia said a day later when it <a href="/dispatch/spacex-nvidia-kyber-galaxy.html">unveiled Kyber Galaxy</a>, the server it co-designed with SpaceX for Starmind satellites, and said the first one flies next year.</p>
+  <p>One related thread: in a separate reply on X on Monday, Musk answered "Yes" when a user asked whether Grok Bot would let people pick which AI model handles a task, <a href="https://teslanorth.com/2026/12/01/grok-bot-ai-model-picker/">TeslaNorth reports</a>. Grok Build already lets you choose third-party models. Grok Bot picks one for you today, and there's no date for a picker.</p>
+
+  <h2>My read</h2>
+  <p>For anyone who already uses Cursor, the practical changes this week are small: a new name, a faster agents screen if you're in the beta, and a tag to update before 7 Dec. The bigger shift is that the IDE now shares a brand with the chatbot, the agents and the API, and the terminal tool now openly courts Claude Code and Codex users. I think keeping third-party models was the right call. A lot of developers picked Cursor because they could switch models, and forcing them onto Grok alone would have pushed some of them out. Has the rename changed how you think about the app? <a href="#discussion">Tell me below</a>.</p>
+  <p><!--update:2026-12-04-openai-->Update, 4 Dec 2026: On 2 Dec OpenAI and SpaceX reached a new agreement that keeps OpenAI's models, including GPT-6.2 Astra, in Grok Build. See <a href="/dispatch/openai-models-stay-in-grok-build.html">OpenAI backs down</a>.</p>
+  <p class="signoff">— <a href="/author.html">Alex R</a></p>
+  <p class="credits"><small>Sources: <a href="https://grok.com/news/cursor-is-now-grok-build">SpaceX (Grok), "Cursor is now Grok Build," 30 Nov 2026</a>; <a href="https://forum.cursor.com/t/cursor-is-now-grok-build/179623">Cursor forum announcement</a>; <a href="https://x.com/build/status/2127470312220676455">@build on X</a>; <a href="https://cursor.com/blog/joining-spacex">Cursor blog, 14 Aug 2026</a>; <a href="https://teslanorth.com/2026/12/01/grok-bot-ai-model-picker/">TeslaNorth</a>.</small></p>
+</article>
