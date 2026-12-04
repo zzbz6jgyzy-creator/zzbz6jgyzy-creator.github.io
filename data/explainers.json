@@ -1451,5 +1451,62 @@
         }
       ]
     }
+  ],
+  "films": [
+    {
+      "id": "tesla-the-plan",
+      "category": "Tesla",
+      "title": "Tesla: The Plan",
+      "length": "12:18",
+      "video": "/assets/video/tesla-the-plan-540.mp4",
+      "poster": "/assets/dispatch/tesla-the-plan-poster.jpg",
+      "text": "Twenty years of one roadmap, from a garage-sized startup and a crushed GM electric car to the four-step plan Elon Musk published and then carried out. Start here for why Tesla builds what it builds.",
+      "credit": "A Supercharged Daily film. Narration is an AI voice. Footage and photo credits are at the end of the article.",
+      "article": "/dispatch/tesla-the-plan-complete-story.html"
+    },
+    {
+      "id": "raptor",
+      "category": "SpaceX · Engines",
+      "title": "Raptor, from first firings to Raptor 3",
+      "length": "3:08",
+      "video": "/assets/dispatch/raptor-film-720p.mp4",
+      "poster": "/assets/dispatch/raptor-film-poster.webp",
+      "text": "How SpaceX's methane engine changed from 2019 test firings to Raptor 3, and what Musk says Raptor 4 should add. Raptor 4 appears only as his quote, because no footage of it exists.",
+      "credit": "Video: SpaceX (@SpaceX) and Elon Musk (@elonmusk), used editorially. Edited by Supercharged Daily.",
+      "article": "/dispatch/raptor-engines-explained.html"
+    },
+    {
+      "id": "every-flight",
+      "category": "SpaceX · Starship",
+      "title": "Every Starship flight, 1 to 15",
+      "length": "1:52",
+      "video": "/assets/video/starship-every-flight-720p.mp4",
+      "poster": "/assets/video/starship-every-flight-poster.jpg",
+      "text": "The whole test campaign in order, from the April 2023 flight that ended in flight termination to the first ship catch on Flight 15, losses included.",
+      "credit": "Video: SpaceX. Music: <a href=\"https://www.scottbuckley.com.au/library/aphelion/\">\"Aphelion\" by Scott Buckley (CC BY 4.0)</a>.",
+      "article": "/dispatch/starship-every-flight-1-to-15.html"
+    },
+    {
+      "id": "flight15",
+      "category": "SpaceX · Starship",
+      "title": "Flight 15: the first ship catch",
+      "length": "1:09",
+      "video": "/assets/video/flight15-recap-720p.mp4",
+      "poster": "/assets/video/flight15-recap-poster.jpg",
+      "text": "Liftoff, 26 Starlink V3 satellites deployed, and Mechazilla catching the ship at Starbase. The booster was not caught: it diverted to the Gulf.",
+      "credit": "Video: SpaceX. Music: <a href=\"https://www.scottbuckley.com.au/library/ascension/\">\"Ascension\" by Scott Buckley (CC BY 4.0)</a>.",
+      "article": "/dispatch/starship-flight-15-full-recap.html"
+    },
+    {
+      "id": "dream",
+      "category": "Tesla · SpaceX",
+      "title": "The dream scenario",
+      "length": "0:38",
+      "video": "/assets/dispatch/tesla-dream-scenario.mp4",
+      "poster": "/assets/dispatch/tesla-dream-scenario-poster.jpg",
+      "text": "A short look at how far the Tesla and SpaceX roadmaps could run if everything lands. It is a scenario, not a schedule; the article separates what exists today from what does not.",
+      "credit": "Supercharged Daily edit of official @Tesla, @SpaceX and @elonmusk footage. Music: \"Uprising\" by <a href=\"https://www.scottbuckley.com.au\">Scott Buckley</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.",
+      "article": "/dispatch/tesla-dream-scenario.html"
+    }
   ]
 }

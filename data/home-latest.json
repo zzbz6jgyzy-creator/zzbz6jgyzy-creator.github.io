@@ -1,6 +1,13 @@
 {
  "cards": [
   {
+   "href": "/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html",
+   "img": "/assets/dispatch/giga-texas-building1.jpg",
+   "tag": "Tesla",
+   "h": "Tesla's 2026 shareholder meeting: everything Musk said",
+   "p": "Optimus, Cybercab, FSD, Roadster, AI5 and the merger question nobody asked Musk: our full account of the 3 December meeting."
+  },
+  {
    "href": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
    "img": "/assets/dispatch/starlink-dishes-ship-2025.jpg",
    "tag": "Starlink",
@@ -55,14 +62,6 @@
    "h": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said",
    "p": "Tesla software update 2026.44.3.1, released 26 Nov, adds manual battery preconditioning for DC fast charging on every Model S, 3, X, Y and Cybertruck. Start about an hour before charging; the battery then holds its temperature for 30 minutes. How it compares with the automatic version, what else is in the update, and the open questions.",
    "homeTitle": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand"
-  },
-  {
-   "href": "/dispatch/tesla-canada-china-quota-model-3-pause.html",
-   "img": "/assets/dispatch/giga-shanghai-aerial-2023.jpg",
-   "tag": "Sales & markets",
-   "h": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows",
-   "p": "Canada's quota for China-built EVs is 49,000 vehicles at a 6.1% tariff, and Global Affairs Canada's 27 Nov report shows 16,306 used and 32,694 left. Tesla still paused orders for its Shanghai-built Model 3 Premium in October, saying its import quota was exhausted. The month-by-month numbers, the 90% claim and what nobody has published.",
-   "homeTitle": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused"
   }
  ],
  "pins": [
@@ -76,6 +75,12 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html",
+   "title": "Tesla's 2026 shareholder meeting: everything Musk said",
+   "tag": "Tesla",
+   "date": "2026-12-04T09:38:19Z"
+  },
   {
    "url": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
    "title": "SpaceX calls the Iran-Starlink story \"patently false.\" Trump says it's possible, and Iran calls seized terminals \"spoils of war\"",

@@ -31,7 +31,7 @@ async def main():
     assert await page.locator('.os-hand-svg .os-dof').count()==22
     assert await page.locator('.os-system-panel:visible').count()==6
     assert await page.locator('.os-demo').count()==12
-    assert await page.locator('.os-event:visible').count()==19
+    assert await page.locator('.os-event:visible').count()==20
     assert await page.locator('#os-film-direct').is_visible()
    if mode in ['normal','blocked-player']:
     assert await page.locator('.os').evaluate('(e)=>e.classList.contains("os-enhanced")')
@@ -43,7 +43,7 @@ async def main():
     await page.locator('#os-search').fill('no match qqq');assert await page.locator('.os-no-results').is_visible()
     await page.locator('#os-clear').click();await page.locator('#os-category').select_option('learning');assert await page.locator('.os-demo:not([hidden])').count()==3
     await page.locator('.os-timeline-filters [data-type="target"]').click();assert await page.locator('.os-event:visible').count()==2;assert await page.locator('.os-timeline-year:visible').count()==1
-    await page.locator('.os-timeline-filters [data-type="all"]').click();assert await page.locator('.os-event:visible').count()==19
+    await page.locator('.os-timeline-filters [data-type="all"]').click();assert await page.locator('.os-event:visible').count()==20
     if width<=700:
      assert await page.locator('.os-specs td[data-gen="gen3"]:visible').count()==11 and await page.locator('.os-specs td[data-gen="gen2"]:visible').count()==0
      await page.locator('.os-gen-switch [data-gen="gen2"]').click();assert await page.locator('.os-specs td[data-gen="gen2"]:visible').count()==11

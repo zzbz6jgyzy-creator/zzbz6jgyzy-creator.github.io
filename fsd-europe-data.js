@@ -1,8 +1,8 @@
 // Generated from data/fsd-europe.json by scripts/build-fsd-europe.mjs. Edit the JSON source.
 window.FSD_EUROPE = {
   "schemaVersion": 1,
-  "updated": "2026-11-25",
-  "revision": "2026-11-25.1",
+  "updated": "2026-12-04",
+  "revision": "2026-12-04.1",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -2795,6 +2795,22 @@ window.FSD_EUROPE = {
       "type": "media",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "s-nbc-changes-202612",
+      "url": "https://www.notebookcheck.net/Tesla-Assisted-Driving-EU-seeks-changes-before-vote.1465699.0.html",
+      "label": "Notebookcheck: Commission says technical changes to Tesla Assisted Driving are still required; draft decision for the 15 Dec TCMV, listed with a possible vote.",
+      "type": "media",
+      "checkedAt": "2026-12-04",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-nfsd-agm-20261203",
+      "url": "https://notanfsdtracker.com/musk-tesla-assisted-driving-eu-china-fsd-approval-this-month",
+      "label": "Not an FSD Tracker †: Musk at Tesla's 3 Dec shareholder meeting said Tesla thinks it will probably get EU-wide approval this month (third-party transcript).",
+      "type": "media",
+      "checkedAt": "2026-12-04",
+      "publishedAt": "2026-12-03"
     }
   ],
   "events": [
@@ -3209,6 +3225,22 @@ window.FSD_EUROPE = {
   ],
   "changelog": [
     {
+      "date": "2026-12-03",
+      "code": "",
+      "type": "statement",
+      "text": "Musk told Tesla's shareholder meeting the company thinks it will probably get EU-wide approval this month. No regulator has decided; the next possible vote is 15 December.",
+      "source": "https://notanfsdtracker.com/musk-tesla-assisted-driving-eu-china-fsd-approval-this-month",
+      "evidence": "media"
+    },
+    {
+      "date": "2026-12-03",
+      "code": "",
+      "type": "tcmv",
+      "text": "Reported: the Commission says technical changes to Tesla Assisted Driving are still required, and the 15 December TCMV draft agenda lists it with a possible vote.",
+      "source": "https://www.notebookcheck.net/Tesla-Assisted-Driving-EU-seeks-changes-before-vote.1465699.0.html",
+      "evidence": "media"
+    },
+    {
       "date": "2026-11-20",
       "code": "IT",
       "type": "recognition",
@@ -3482,8 +3514,10 @@ window.FSD_EUROPE = {
         "s-eae2f83674a8"
       ]
     },
-    "summary": "A European Commission spokesperson told Reuters on 25 Nov 2026 that the TCMV meeting has been postponed to 15 December 2026. That is a reported meeting date, not a confirmed vote. National recognitions are not committee votes.",
+    "summary": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision.",
     "evidence": [
+      "s-nbc-changes-202612",
+      "s-nfsd-agm-20261203",
       "s-cna-tad-postpone-20261125",
       "s-a15bc6e10960",
       "s-3ff445463a7c",
@@ -3492,9 +3526,10 @@ window.FSD_EUROPE = {
     "reportedMeeting": {
       "date": "2026-12-15",
       "confirmed": false,
-      "note": "A European Commission spokesperson told Reuters on 25 Nov 2026 that the TCMV meeting has been postponed to 15 December 2026. A decision or vote is not guaranteed.",
+      "note": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision.",
       "evidence": [
-        "s-cna-tad-postpone-20261125"
+        "s-cna-tad-postpone-20261125",
+        "s-nbc-changes-202612"
       ]
     }
   },

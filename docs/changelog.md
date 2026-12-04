@@ -979,3 +979,10 @@ Known leftovers:
 
 ## 22 Nov 2026 — FSD v15
 - FSD v15 recorded on the FSD tracker (change log) and the FSD global atlas (event), as reported by Electrek: rollout started 21 Nov, first vehicles not stated, 25x claim without a published baseline.
+
+## 4 Dec 2026 — Tracker refresh, shareholder meeting, films
+- FSD Europe, FSD by the numbers, Starship, Cybercab and Optimus updated with 3 to 4 Dec developments, each sourced and labelled. Starship 16 Dec is a reported planning date, not official.
+- New Dispatch: Tesla's 2026 shareholder meeting.
+- Films section on /explainers.html (five existing films).
+- FSD Europe test: it now forbids a raw "2026-12" window label rather than any December 2026 date.
+- Checked, unchanged: Starlink counts (McDowell, 1 Dec), launch calendar. Not re-verified: production, markets, promise tracker, autonomy, software pages.

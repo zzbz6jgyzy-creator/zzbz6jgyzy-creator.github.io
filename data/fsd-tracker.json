@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-25",
+  "reviewed": "2026-12-04",
   "sources": [
     {
       "id": "q1-update",
@@ -127,6 +127,15 @@
       "url": "https://x.com/Teslascope/status/2125347191036551619",
       "date": "2026-11-24",
       "checked": "2026-11-25"
+    },
+    {
+      "id": "agm-2026-teslanorth",
+      "outlet": "TeslaNorth",
+      "kind": "reporting",
+      "title": "Tesla 2026 shareholder meeting: what Elon Musk said",
+      "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+      "date": "2026-12-03",
+      "checked": "2026-12-04"
     }
   ],
   "kpis": [
@@ -256,6 +265,11 @@
     "caveat": "The ratio is our own calculation: active subscriptions divided by cumulative deliveries, which Tesla defines as all new vehicles delivered to customers plus any unsupervised Robotaxis placed into commercial operation. Older cars leave the fleet and some owners use FSD on a car they bought secondhand, so it is a proxy for take rate, not a figure Tesla reports."
   },
   "changes": [
+    {
+      "date": "2026-12-04",
+      "kind": "update",
+      "text": "Tesla's 3 Dec shareholder meeting, as reported by TeslaNorth: Musk cited 1.7 million paid FSD customers, said supervised FSD is about seven times safer than manual driving (a company claim), and predicted unsupervised FSD would work worldwide in 2027, subject to approvals. These are statements from the meeting and are not added to the quarterly series above."
+    },
     {
       "date": "2026-11-25",
       "kind": "update",

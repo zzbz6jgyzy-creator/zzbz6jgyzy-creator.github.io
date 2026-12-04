@@ -1,21 +1,22 @@
 window.STARSHIP = {
-  updated: "2026-11-17",
+  updated: "2026-12-04",
   note:
-    "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Flight 16 has not been announced. Not affiliated with SpaceX.",
+    "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). SpaceX has not announced a Flight 16 date. Not affiliated with SpaceX.",
   next: {
     flight: 16,
     start: null,
     precision: "none",
     inFlight: false,
     pad: "",
-    booster: "",
-    ship: "",
+    booster: "B23",
+    ship: "S43",
     block: "",
-    headline: "Date not announced",
+    headline: "No official date · 16 Dec reported",
     tested:
-      "SpaceX has not announced a date, window or vehicles for Flight 16 (checked 17 Nov 2026). Unofficial FAA CADENA air-traffic planning slides in October listed a no-earlier-than date of 10 Dec 2026 from Kennedy LC-39A; NASASpaceflight has also discussed a later window. Those figures are planning or reporting, not a SpaceX announcement.",
+      "SpaceX has not announced a date for Flight 16. Starlust reports that an FAA CADENA planning list now shows no earlier than 16 December 2026, with Booster 23 and Ship 43, neither yet static fired (checked 4 Dec 2026). A planning slide is not a launch date.",
     objectives: [],
     coverage: [
+      { label: "Starlust: 16 Dec planning date", url: "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/" },
       { label: "Flight 15 recap", url: "/dispatch/starship-flight-15-full-recap.html" },
       { label: "Flight 15 hub", url: "/starship-flight-15.html" },
       { label: "Ship 42 hub", url: "/ship-42.html" },

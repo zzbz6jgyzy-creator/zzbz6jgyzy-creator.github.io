@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-17",
+ "updated": "2026-12-04",
  "reviewed": "2026-11-17",
  "phaseOrder": [
   "liftoff",
@@ -1805,14 +1805,18 @@
   "officialSource": null,
   "confirmed": false,
   "inFlight": false,
-  "title": "Date not announced",
-  "booster": "",
-  "ship": "",
+  "title": "No official date · 16 Dec reported",
+  "booster": "B23",
+  "ship": "S43",
   "pad": "",
   "generation": "",
-  "summary": "SpaceX has not announced a date, window or vehicles for Flight 16 (checked 17 Nov 2026). Unofficial FAA CADENA air-traffic planning slides in October listed a no-earlier-than date of 10 Dec 2026 from Kennedy LC-39A; NASASpaceflight has also discussed a later window. Those figures are planning or reporting, not a SpaceX announcement.",
+  "summary": "SpaceX has not announced a date for Flight 16. Starlust reports that an FAA CADENA planning list now shows no earlier than 16 December 2026, with Booster 23 and Ship 43, neither yet static fired (checked 4 Dec 2026). A planning slide is not a launch date.",
   "objectives": [],
   "coverage": [
+   {
+    "label": "Starlust: 16 Dec planning date",
+    "url": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/"
+   },
    {
     "label": "Flight 15 recap",
     "url": "/dispatch/starship-flight-15-full-recap.html"
