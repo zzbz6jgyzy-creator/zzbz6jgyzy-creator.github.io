@@ -6,6 +6,11 @@
 - Dispatch: Falcon 9 flew seven times in November, none with Starlink; six were Pentagon missions. USSF-380 launched 8:22pm PT on 29 Nov. Counts are ours from Launch Library 2, cross-checked with SpaceX and Space.com. Hero: U.S. Space Force / Airman Chrissy Shannon, USSF-432 from Vandenberg, 6 Nov 2026, public domain.
 - Also records the Iran follow-up on the original Post piece and USSF-380 on the NG-25 Cygnus XL piece.
 
+## 4 December 2026: nine new films, catch-pin graphic, Optimus hand video
+
+- Explainers: nine films with write-ups added (self-hosted, re-encoded), dated notes on the two made before Flight 15, and the catch-pins graphic.
+- Optimus: the interactive hand drawing is replaced by a silent 3D hand animation.
+
 ## 30 Nov 2026 — Starlink orbit refresh fixed
 
 - The scheduled Starlink job has never refreshed the orbit catalogue: all 121 of its runs since it began on 14 Oct failed at the CelesTrak step. People refreshed orbits by hand until 17 Nov, which is why they have sat at 17 Nov since. The cause: the script downloaded the Starlink group from CelesTrak twice, once as TLE and once as JSON, and CelesTrak answers a second download of the same group with HTTP 403 (about 90% of runs; the rest timed out or were refused on the first request). It now downloads the group once, as JSON, and builds the orbit lines from it.

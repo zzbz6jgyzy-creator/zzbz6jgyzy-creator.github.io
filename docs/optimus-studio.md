@@ -8,7 +8,7 @@ The former page was a four-record, JavaScript-rendered demonstration archive wit
 
 - A full-body Tesla portrait and strong introduction, sticky chapter navigation and current-status cards.
 - Six interactive systems: perception, hands, actuation, balance, learning and power. Every chapter separates general robotics explanation from Tesla-specific disclosure.
-- An original conceptual hand diagram, three official Tesla films loaded only on request, and a five-stage development timeline.
+- A self-hosted silent 3D schematic of the hand (based on pending patent filings), three official Tesla films loaded only on request, and a five-stage development timeline.
 - An explicitly hypothetical reliability calculator. `p^n` assumes independent, identical steps; it is never a measured Optimus score.
 - Four attributed images with responsive AVIF/WebP derivatives, accessible descriptions and keyboard-operated enlargement.
 - Nine dated demonstration records with search, category filters, original-source links and separate “shown” / “does not establish” fields. Legacy demonstration anchors remain; updated search entries link directly into the guide.

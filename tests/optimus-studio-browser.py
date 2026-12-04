@@ -28,7 +28,7 @@ async def main():
    await page.screenshot(path=str(OUT/f'{width}-{theme}-{mode}-hero.png'))
    if mode in ['nojs','blocked-js']:
     assert await page.locator('.os-ramp-chart .os-curve').count()==2 and await page.locator('.os-ramp-table tbody tr').count()==9
-    assert await page.locator('.os-hand-svg .os-dof').count()==22
+    assert await page.locator('video.os-hand-film source').count()==1
     assert await page.locator('.os-system-panel:visible').count()==6
     assert await page.locator('.os-demo').count()==12
     assert await page.locator('.os-event:visible').count()==20
@@ -49,8 +49,6 @@ async def main():
      await page.locator('.os-gen-switch [data-gen="gen2"]').click();assert await page.locator('.os-specs td[data-gen="gen2"]:visible').count()==11
     else:assert await page.locator('.os-specs td:visible').count()==55
     await page.locator('.os-system-tabs [data-system="power"]').click();assert await page.locator('.os-anatomy').get_attribute('data-active')=='power'
-    await page.locator('[data-hand="gen2"]').click();assert await page.locator('[data-dof-count]').inner_text()=='11';assert await page.locator('.os-hand-lab').get_attribute('data-gen')=='gen2'
-    await page.locator('[data-hand="gen3"]').click();assert await page.locator('[data-dof-count]').inner_text()=='22'
     await page.locator('#os-grip').fill('90');assert await page.locator('.os-grip-stage').get_attribute('data-state')=='crack'
     await page.locator('#os-grip-auto').click();await page.wait_for_timeout(50);assert await page.locator('.os-grip-stage').get_attribute('data-state')=='held'
     await page.locator('#os-ramp-month').fill('0');assert await page.locator('#os-ramp-week').inner_text()=='≈150';assert await page.locator('#os-ramp-total').inner_text()=='≈0'
