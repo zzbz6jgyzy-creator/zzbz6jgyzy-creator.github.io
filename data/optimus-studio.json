@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-10-27",
+  "reviewed": "2026-12-04",
   "title": "Optimus — A Closer Look",
   "status": {
     "stage": "Early ramp",
@@ -331,6 +331,14 @@
       "kind": "Industry analysis · 8 Mar 2024",
       "note": "Gives the per-joint split behind Tesla’s 28 actuators: rotary at the shoulders (6), wrists (2), hips (4) and trunk (2); linear at the elbows (2), wrists (4), hips (2), knees (2) and ankles (4). Secondary; Tesla has not published a Gen 3 layout.",
       "checked": "2026-10-27"
+    },
+    {
+      "id": "hd-agm2026",
+      "title": "Humanoids Daily: Musk on Optimus at the 2026 shareholder meeting",
+      "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+      "kind": "Reporting",
+      "note": "Account of Musk's 3 December remarks. Forecasts are his, not results.",
+      "checked": "2026-12-04"
     }
   ],
   "systems": [
@@ -1274,6 +1282,16 @@
       ]
     },
     {
+      "id": "t-2026-agm",
+      "date": "2026-12-03",
+      "type": "event",
+      "title": "Shareholder meeting",
+      "body": "Musk says the Fremont line is being brought online, expects a useful robot made at scale around Q4 2027, and guesses Optimus could one day be about 80% of Tesla’s revenue.",
+      "sources": [
+        "hd-agm2026"
+      ]
+    },
+    {
       "id": "t-2027-ai5",
       "date": "2027-04-30",
       "type": "target",
@@ -1638,6 +1656,11 @@
     ]
   },
   "changes": [
+    {
+      "date": "2026-12-04",
+      "kind": "update",
+      "text": "Added Musk’s 3 December shareholder meeting remarks to the timeline. Other figures keep their earlier check dates."
+    },
     {
       "date": "2026-10-27",
       "kind": "update",

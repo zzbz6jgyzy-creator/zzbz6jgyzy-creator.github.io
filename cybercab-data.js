@@ -1,12 +1,12 @@
 // Cybercab Tracker data. Edit this file to update the page.
 // Every item needs a real source link. Change `updated` when you edit.
 window.CYBERCAB = {
-  updated: "2026-11-11",
-  updatedLabel: "11 Nov 2026",
+  updated: "2026-12-04",
+  updatedLabel: "4 Dec 2026",
   stats: [
     { value: "300+", label: "Cybercabs serving Austin (Tesla Robotaxi, 10 Oct 2026)", src: "https://eletric-vehicles.com/tesla/teslas-cybercab-is-coming-to-dallas-soon-exec-says/" },
-    { live: "cybercab", value: "573", label: "Cybercabs registered (unchanged; checked 11 Nov 2026). Texas DMV list via FSD Database, the only state that publishes a count", src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
-    { live: "share", value: "44%", label: "Cybercab share of Tesla’s 1,302 registered Texas robotaxis (573 Cybercab, 729 Model Y; Texas DMV via FSD Database, checked 11 Nov 2026)", src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
+    { live: "cybercab", value: "1,224", label: "Cybercabs registered (checked 3 Dec 2026). Texas DMV list via FSD Database; registered is not in service", src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
+    { live: "share", value: "63%", label: "Cybercab share of Tesla’s 1,958 registered Texas robotaxis (1,224 Cybercab, 734 Model Y; Texas DMV via FSD Database, checked 3 Dec 2026)", src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
     { value: "125k+", label: "Listed yearly production capacity at Giga Texas", src: "https://eletric-vehicles.com/tesla/tesla-adds-150-cybercabs-in-texas-nearly-doubling-its-registered-count/" }
   ],
   fleet: [
@@ -20,20 +20,26 @@ window.CYBERCAB = {
     { date: "2026-10-24", label: "24 Oct", value: 431, src: "https://x.com/RtaxiTracker/status/2114109646168326418" },
     { date: "2026-10-25", label: "25 Oct", value: 463, src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
     { date: "2026-10-27", label: "27 Oct", value: 544, src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
-    { date: "2026-10-28", label: "28 Oct", value: 573, src: "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles" }
+    { date: "2026-10-28", label: "28 Oct", value: 573, src: "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles" },
+    { date: "2026-11-26", label: "26 Nov", value: 1107, src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" },
+    { date: "2026-12-03", label: "3 Dec", value: 1224, src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc" }
   ],
   share: {
-    cybercab: 573,
-    total: 1302,
+    cybercab: 1224,
+    total: 1958,
     approx: false,
     src: "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
   },
   cities: [
-    { name: "Austin, TX", status: "live", note: "Public paid rides in the Tesla Robotaxi app since 3 Sep 2026. The only city with public Cybercab rides.", src: "https://www.cybercab.news/article/dallas-cybercab-next-oct10" },
-    { name: "Dallas, TX", status: "next", note: "On Tesla’s Q3 call (21 Oct 2026), AI chief Ashok Elluswamy said “next month we’ll be launching in Dallas.” That is November; no exact day yet. Model Y Robotaxi rides already run there.", src: "https://teslanorth.com/2026/10/21/tesla-q3-2026-call-takeaways/" },
+    { name: "Austin, TX", status: "live", note: "Public paid rides in the Tesla Robotaxi app since 3 Sep 2026.", src: "https://www.cybercab.news/article/dallas-cybercab-next-oct10" },
+    { name: "Dallas, TX", status: "live", note: "Public Cybercab rides opened 19 Nov 2026 (reported).", src: "https://teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas" },
+    { name: "Miami, FL", status: "next", note: "Tesla’s Robotaxi account posted “12/10”, reported as the 10 December launch date. Model Y Robotaxi rides already run there.", src: "https://driveteslacanada.ca/news/tesla-cybercab-miami-december-10/" },
     { name: "Houston, TX", status: "staging", note: "Large Cybercab staging lot spotted. No public Cybercab service announced.", src: "https://www.cybercab.news/article/production-decaled-cybercabs-leave-giga-texas-oct7" }
   ],
   milestones: [
+    { date: "2026-12-03", label: "3 Dec 2026", text: "Shareholder meeting: Musk says “just a few” Cybercabs will be sold this month, with sales scaling in 2027, and that software to recover stuck cars is a week or two away.", src: "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/" },
+    { date: "2026-12-02", label: "2 Dec 2026", text: "Tesla’s Robotaxi account teases Cybercab in Miami for 10 December.", src: "https://driveteslacanada.ca/news/tesla-cybercab-miami-december-10/" },
+    { date: "2026-11-19", label: "19 Nov 2026", text: "Public Cybercab rides open in Dallas (reported).", src: "https://teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas" },
     { date: "2024-10-10", label: "10 Oct 2024", text: "Cybercab unveiled at Tesla’s We, Robot event.", src: "https://www.cybercab.news/article/dallas-cybercab-next-oct10" },
     { date: "2026-05-14", label: "14 May 2026", text: "Tesla gets its Texas automated-vehicle authorisation under SB 2807.", src: "https://eletric-vehicles.com/tesla/tesla-adds-150-cybercabs-in-texas-nearly-doubling-its-registered-count/" },
     { date: "2026-08-31", label: "31 Aug 2026", text: "First Cybercabs appear on the Texas DMV registry.", src: "https://www.cybercab.news/article/dyk-cybercab-fleet-share-43-oct9" },

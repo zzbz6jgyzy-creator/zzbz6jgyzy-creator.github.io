@@ -13,7 +13,7 @@ DETAIL=runpy.run_path(str(ROOT/'scripts/lesson-graphics.py'))['detail_svg']
 BUNDLES=runpy.run_path(str(ROOT/'scripts/inject-js-bundles.py'))
 E=lambda value:html.escape(str(value),quote=True)
 J=lambda value:json.dumps(value,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-VERSION='2026102702'
+VERSION='2026120401'
 
 def _sd_day(v):
   try:return datetime.date.fromisoformat(str(v)[:10]).strftime('%d %b %Y').lstrip('0')
@@ -64,13 +64,18 @@ def card(lesson,prefix=''):
       <div class="lx-cover"><img src="/assets/explainers/{E(lesson['slug'])}.svg" alt="" width="720" height="480" loading="lazy" decoding="async" /></div>
       <div class="lx-card-copy"><p class="lx-eyebrow">{E(lesson['category'])}</p><h3>{E(lesson['title'])}</h3><p>{E(lesson['summary'])}</p><div class="lx-card-foot"><span>About {lesson['minutes']} min · Visual guide</span><span>Explore lesson <span aria-hidden="true">→</span></span></div></div></a>'''
 
+def films_section(data):
+    items=''.join(f'''<article class="lx-film" id="film-{E(f['id'])}"><video controls playsinline preload="none" poster="{E(f['poster'])}" width="1280" height="720" aria-label="{E(f['title'])}"><source src="{E(f['video'])}" type="video/mp4"></video><div class="lx-film-copy"><p class="lx-eyebrow">{E(f['category'])} · {E(f['length'])}</p><h3>{E(f['title'])}</h3><p>{E(f['text'])}</p><p class="lx-film-credit">{f['credit']}</p><a class="lx-film-more" href="{E(f['article'])}">Read the full story <span aria-hidden="true">→</span></a></div></article>''' for f in data.get('films',[]))
+    return f'<section class="lx-topic" id="films" aria-labelledby="heading-films"><header class="lx-section-head"><div><p class="lx-eyebrow">{len(data.get("films",[])):02d} films</p><h2 id="heading-films">Watch</h2></div><p>Supercharged Daily films and edits, each with the story behind it.</p></header><div class="lx-films">{items}</div></section>' if items else ''
+
 def hub(data):
     groups=''
     for topic,label,description in [('spacex','SpaceX','The hardware and sequences behind reusable spaceflight.'),('tesla','Tesla','Driver-assistance technology, explained with its limits in view.')]:
         lessons=[l for l in data['lessons'] if l['topic']==topic]
         groups+=f'<section class="lx-topic" id="{topic}" aria-labelledby="heading-{topic}"><header class="lx-section-head"><div><p class="lx-eyebrow">{len(lessons):02d} visual guides</p><h2 id="heading-{topic}">{label}</h2></div><p>{description}</p></header><div class="lx-catalog">'+''.join(card(l) for l in lessons)+'</div></section>'
     return f'''<main id="main" class="lx lx-hub" data-explainers-hub>
-      <header class="lx-hub-hero"><div><p class="lx-eyebrow">Supercharged Daily · Explainers</p><h1>Explainers</h1><p class="lx-deck">Understand the technology behind Tesla and SpaceX. Clear illustrations, one step at a time.</p><nav class="lx-topic-nav" aria-label="Explainer topics"><a href="#spacex">Explore SpaceX <span aria-hidden="true">↓</span></a><a href="#tesla">Explore Tesla <span aria-hidden="true">↓</span></a></nav><p class="lx-fine">Four visual guides · Free to explore · Original illustrations</p></div><div class="lx-hub-art" aria-hidden="true">{ART('hot-staging','hub-hero',True)}<span>Start with the mechanism. Follow the sequence.</span></div></header>
+      <header class="lx-hub-hero"><div><p class="lx-eyebrow">Supercharged Daily · Explainers</p><h1>Explainers</h1><p class="lx-deck">Understand the technology behind Tesla and SpaceX. Clear illustrations, one step at a time.</p><nav class="lx-topic-nav" aria-label="Explainer topics"><a href="#films">Films</a><a href="#spacex">Explore SpaceX <span aria-hidden="true">↓</span></a><a href="#tesla">Explore Tesla <span aria-hidden="true">↓</span></a></nav><p class="lx-fine">Four visual guides · Free to explore · Original illustrations</p></div><div class="lx-hub-art" aria-hidden="true">{ART('hot-staging','hub-hero',True)}<span>Start with the mechanism. Follow the sequence.</span></div></header>
+      {films_section(data)}
       {groups}
       <aside class="lx-method"><p class="lx-eyebrow">How to read these guides</p><h2>See the mechanism. Check the evidence.</h2><p>Illustrations explain relationships and sequences. They are labelled when schematic, and do not substitute for flight telemetry or a vehicle’s instructions. Each lesson includes its sources, key terms and links to the relevant tracker.</p><a href="/about.html">About Supercharged Daily <span aria-hidden="true">→</span></a></aside>
     </main>'''
