@@ -134,48 +134,6 @@ ${shell()}
 </svg>`;
 }
 
-// Hand lab: degrees of freedom drawn on a schematic hand. Which joints are driven is our illustration.
-const FINGERS = [
-  { x: 150, scale: .86 }, { x: 190, scale: 1 }, { x: 230, scale: .95 }, { x: 270, scale: .78 },
-];
-export function handDofs() {
-  const dofs = [];
-  FINGERS.forEach(f => {
-    const [mcp, pip, dip] = [230, 230 - 62 * f.scale, 230 - 104 * f.scale];
-    dofs.push({ x: f.x, y: mcp, kind: 'flex', g2: true }, { x: f.x, y: mcp, kind: 'spread', g2: false },
-      { x: f.x, y: pip, kind: 'flex', g2: true }, { x: f.x, y: dip, kind: 'flex', g2: false, coupled: true });
-  });
-  dofs.push({ x: 138, y: 352, kind: 'flex', g2: true }, { x: 138, y: 352, kind: 'spread', g2: true },
-    { x: 104, y: 304, kind: 'flex', g2: true }, { x: 104, y: 304, kind: 'spread', g2: false },
-    { x: 84, y: 266, kind: 'flex', g2: false, coupled: true }, { x: 210, y: 300, kind: 'arch', g2: false });
-  return dofs;
-}
-export function hand() {
-  const fingers = FINGERS.map(f => {
-    const ys = [230, 230 - 62 * f.scale, 230 - 104 * f.scale, 230 - 136 * f.scale];
-    return `<path class="os-finger" d="M${f.x} ${ys[0]} V${ys[3]}"/><path class="os-tendon" d="M${f.x + 5} ${ys[3] + 6} V430 L${200 + (f.x - 210) / 6} 470"/>`;
-  }).join('');
-  const thumb = `<path class="os-finger" d="M138 352 L104 304 L84 266 L74 238"/><path class="os-tendon" d="M80 246 L112 312 L186 470"/>`;
-  const marks = handDofs().map((m, i) => {
-    const cls = `os-dof os-dof-${m.kind}${m.g2 ? ' os-dof-g2' : ''}${m.coupled ? ' os-dof-coupled' : ''}`;
-    if (m.kind === 'flex') return `<circle class="${cls}" cx="${m.x}" cy="${m.y}" r="7"/>`;
-    if (m.kind === 'arch') return `<path class="${cls}" d="M150 300 Q210 324 270 300"/>`;
-    return `<path class="${cls}" d="M${m.x - 12} ${m.y - 13} A16 16 0 0 1 ${m.x + 12} ${m.y - 13}"/>`;
-  }).join('');
-  return `<svg class="os-hand-svg" viewBox="0 0 420 540" role="img" aria-labelledby="hand-title hand-desc">
-<title id="hand-title">Schematic hand showing degrees of freedom</title>
-<desc id="hand-desc">Fingers, thumb and palm with markers for each independently driven motion, and tendons running to actuators in the forearm. Illustration by Supercharged Daily; Tesla has not published which joints are driven.</desc>
-<rect class="os-palm" x="130" y="226" width="160" height="176" rx="30"/>
-${fingers}${thumb}
-<rect class="os-forearm" x="160" y="440" width="100" height="92" rx="12"/>
-<g class="os-actuators">${[0, 1, 2, 3, 4].map(i => `<rect x="${170 + i * 17}" y="462" width="12" height="52" rx="3"/>`).join('')}</g>
-<text class="os-svg-label" x="270" y="456">ACTUATORS</text><text class="os-svg-label" x="300" y="300">TENDONS</text>
-<path class="os-svg-lead" d="M296 296 H262"/>
-${marks}
-</svg>`;
-}
-
-// Egg used in the grip demonstration.
 export function egg() {
   return `<svg class="os-egg" viewBox="0 0 140 170" aria-hidden="true"><path class="os-egg-shell" d="M70 12 C108 12 126 74 126 104 C126 140 100 160 70 160 C40 160 14 140 14 104 C14 74 32 12 70 12 Z"/><path class="os-egg-crack" d="M30 92 L48 84 L56 98 L72 86 L82 100 L98 88 L112 96"/></svg>`;
 }

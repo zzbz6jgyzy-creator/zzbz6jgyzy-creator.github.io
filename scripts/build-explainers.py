@@ -13,7 +13,7 @@ DETAIL=runpy.run_path(str(ROOT/'scripts/lesson-graphics.py'))['detail_svg']
 BUNDLES=runpy.run_path(str(ROOT/'scripts/inject-js-bundles.py'))
 E=lambda value:html.escape(str(value),quote=True)
 J=lambda value:json.dumps(value,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-VERSION='2026120401'
+VERSION='2026120402'
 
 def _sd_day(v):
   try:return datetime.date.fromisoformat(str(v)[:10]).strftime('%d %b %Y').lstrip('0')
@@ -64,9 +64,20 @@ def card(lesson,prefix=''):
       <div class="lx-cover"><img src="/assets/explainers/{E(lesson['slug'])}.svg" alt="" width="720" height="480" loading="lazy" decoding="async" /></div>
       <div class="lx-card-copy"><p class="lx-eyebrow">{E(lesson['category'])}</p><h3>{E(lesson['title'])}</h3><p>{E(lesson['summary'])}</p><div class="lx-card-foot"><span>About {lesson['minutes']} min · Visual guide</span><span>Explore lesson <span aria-hidden="true">→</span></span></div></div></a>'''
 
+def film(f):
+    tall=bool(f.get('portrait'))
+    w,h=(720,900) if tall else (1280,720)
+    note=f'<p class="lx-film-note">{E(f["note"])}</p>' if f.get('note') else ''
+    more=f'<a class="lx-film-more" href="{E(f["article"])}">Read the full story <span aria-hidden="true">→</span></a>' if f.get('article') else ''
+    return f'''<article class="lx-film{' lx-film-tall' if tall else ''}" id="film-{E(f['id'])}"><video controls playsinline preload="none" poster="{E(f['poster'])}" width="{w}" height="{h}" aria-label="{E(f['title'])}"><source src="{E(f['video'])}" type="video/mp4"></video><div class="lx-film-copy"><p class="lx-eyebrow">{E(f['category'])} · {E(f['length'])}</p><h3>{E(f['title'])}</h3><p>{E(f['text'])}</p>{note}<p class="lx-film-credit">{f['credit']}</p>{more}</div></article>'''
+
+def graphic(g):
+    return f'''<figure class="lx-graphic" id="graphic-{E(g['id'])}"><a href="{E(g['image'])}"><img src="{E(g['image'])}" alt="{E(g['alt'])}" width="{g['width']}" height="{g['height']}" loading="lazy" decoding="async"></a><figcaption><strong>{E(g['title'])}.</strong> {E(g['caption'])} <a href="{E(g['link'])}">Read the booster catch lesson →</a></figcaption></figure>'''
+
 def films_section(data):
-    items=''.join(f'''<article class="lx-film" id="film-{E(f['id'])}"><video controls playsinline preload="none" poster="{E(f['poster'])}" width="1280" height="720" aria-label="{E(f['title'])}"><source src="{E(f['video'])}" type="video/mp4"></video><div class="lx-film-copy"><p class="lx-eyebrow">{E(f['category'])} · {E(f['length'])}</p><h3>{E(f['title'])}</h3><p>{E(f['text'])}</p><p class="lx-film-credit">{f['credit']}</p><a class="lx-film-more" href="{E(f['article'])}">Read the full story <span aria-hidden="true">→</span></a></div></article>''' for f in data.get('films',[]))
-    return f'<section class="lx-topic" id="films" aria-labelledby="heading-films"><header class="lx-section-head"><div><p class="lx-eyebrow">{len(data.get("films",[])):02d} films</p><h2 id="heading-films">Watch</h2></div><p>Supercharged Daily films and edits, each with the story behind it.</p></header><div class="lx-films">{items}</div></section>' if items else ''
+    films=data.get('films',[])
+    if not films:return ''
+    return f'<section class="lx-topic" id="films" aria-labelledby="heading-films"><header class="lx-section-head"><div><p class="lx-eyebrow">{len(films):02d} films</p><h2 id="heading-films">Watch</h2></div><p>Supercharged Daily films and explainers, each with a short write-up.</p></header><div class="lx-films">{"".join(map(film,films))}</div>{"".join(map(graphic,data.get("graphics",[])))}</section>'
 
 def hub(data):
     groups=''

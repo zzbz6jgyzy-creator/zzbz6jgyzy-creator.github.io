@@ -4,7 +4,7 @@ let data;try{data=M.validate(JSON.parse(document.getElementById('os-data').textC
 root.classList.add('os-enhanced');
 const all=s=>[...root.querySelectorAll(s)],one=s=>root.querySelector(s);
 // Reveal controls only after validation; no network fetch can erase saved content.
-all('.os-hotspots,.os-system-tabs,.os-filters,.os-calculator-controls,.os-timeline-filters,.os-gen-switch,.os-hand-controls,.os-grip,.os-ramp-controls,[data-film],#os-play').forEach(x=>x.hidden=false);
+all('.os-hotspots,.os-system-tabs,.os-filters,.os-calculator-controls,.os-timeline-filters,.os-gen-switch,.os-grip,.os-ramp-controls,[data-film],#os-play').forEach(x=>x.hidden=false);
 // Timeline: filter by kind of moment; a year with nothing to show folds away.
 const timelineButtons=all('.os-timeline-filters [data-type]');
 function filterTimeline(type){timelineButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.type===type)));all('.os-event').forEach(x=>x.hidden=type!=='all'&&x.dataset.type!==type);all('.os-timeline-year').forEach(y=>y.hidden=!y.querySelector('.os-event:not([hidden])'));}
@@ -28,9 +28,7 @@ if(box3d){one('[data-os3d-start]').hidden=false;one('[data-os3d-link]').hidden=t
   if(msg?.type==='sd-optimus-failed')leave3d('This browser could not load 3D. The X-ray above shows the same parts.',document.activeElement===frame3d);
   if(msg?.type==='sd-optimus-exit')leave3d(null,true);});
 }
-// Hand lab: compare which motions each hand drives, then feel why touch matters.
-const lab=one('.os-hand-lab'),handButtons=all('[data-hand]');
-handButtons.forEach(b=>b.addEventListener('click',()=>{const gen=b.dataset.hand;lab.dataset.gen=gen;handButtons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));one('[data-dof-count]').textContent=gen==='gen2'?'11':'22';one('[data-dof-note]').textContent=gen==='gen2'?'(Gen 2, published by Tesla)':'(Gen 3, reported)';}));
+// Grip demo: why touch matters.
 const grip=one('#os-grip'),eggStage=one('.os-grip-stage'),gripState=one('#os-grip-state');
 const GRIP={slip:'Slipping. Too little force to hold its weight.',held:'Held. Enough force to lift, not enough to crack.',crack:'Cracked. Too much force for a shell.'};
 function setGrip(){const v=Number(grip.value),state=v<30?'slip':v>70?'crack':'held';eggStage.dataset.state=state;gripState.textContent=GRIP[state];grip.setAttribute('aria-valuetext',v+'% force: '+state);}

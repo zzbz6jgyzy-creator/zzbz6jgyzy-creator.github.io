@@ -1454,6 +1454,106 @@
   ],
   "films": [
     {
+      "id": "catching-the-booster",
+      "category": "SpaceX",
+      "title": "How the tower catches a booster",
+      "length": "1:59",
+      "video": "/assets/explainer-films/catching-the-booster.mp4",
+      "poster": "/assets/explainer-films/catching-the-booster.jpg",
+      "text": "Super Heavy has no landing legs. This walks through the tower, the winch that drives the arms, and the two small steel pins under the grid fins that take the weight. It is less a grab than a precision cradle.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice.",
+      "portrait": true
+    },
+    {
+      "id": "how-starship-is-built",
+      "category": "SpaceX",
+      "title": "How Starship is built",
+      "length": "2:00",
+      "video": "/assets/explainer-films/how-starship-is-built.mp4",
+      "poster": "/assets/explainer-films/how-starship-is-built.jpg",
+      "text": "From flat stainless steel to a stacked 124 m rocket: rings, barrels, domes, about 18,000 heat-shield tiles, the freezing pressure tests and the static fires before anything flies.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice.",
+      "portrait": true
+    },
+    {
+      "id": "raptor-3-full-flow",
+      "category": "SpaceX",
+      "title": "Raptor 3 and full-flow staged combustion",
+      "length": "0:56",
+      "video": "/assets/explainer-films/raptor-3-full-flow.mp4",
+      "poster": "/assets/explainer-films/raptor-3-full-flow.jpg",
+      "text": "Why Raptor 3 looks half finished, with its plumbing moved inside, and how full-flow staged combustion sends all of the propellant through the turbines before it reaches the chamber.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice.",
+      "portrait": true
+    },
+    {
+      "id": "pad-2-tower-roof",
+      "category": "SpaceX",
+      "title": "Why Pad 2’s tower got a roof",
+      "length": "1:16",
+      "video": "/assets/explainer-films/pad-2-tower-roof.mp4",
+      "poster": "/assets/explainer-films/pad-2-tower-roof.jpg",
+      "text": "A returning ship lights its engines close to the cables that drive the chopsticks. Here is the roof added to protect them, and the other changes made to the arms.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice.",
+      "portrait": true,
+      "note": "Made before Flight 15. The ship was caught on 14 November 2026."
+    },
+    {
+      "id": "starlink-v3",
+      "category": "SpaceX",
+      "title": "Starlink V3: a terabit per satellite",
+      "length": "1:27",
+      "video": "/assets/explainer-films/starlink-v3.mp4",
+      "poster": "/assets/explainer-films/starlink-v3.jpg",
+      "text": "The roughly two-tonne V3 satellite, the dispenser that slides them out of Starship, the laser links between them and what one full ship load would add to the network.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice.",
+      "portrait": true,
+      "note": "Made before Flight 15, which launched on 13 November 2026 and deployed all 26 satellites."
+    },
+    {
+      "id": "ai1-satellite",
+      "category": "SpaceX · xAI",
+      "title": "AI1: a data centre in orbit",
+      "length": "1:12",
+      "video": "/assets/explainer-films/ai1-satellite.mp4",
+      "poster": "/assets/explainer-films/ai1-satellite.jpg",
+      "text": "SpaceX’s planned 70 m solar-powered compute satellite, how it would cool itself and talk to the ground through Starlink, and the open questions on cost, radiation and repairs.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice. Earth imagery: NASA.",
+      "portrait": true
+    },
+    {
+      "id": "iss-deorbit",
+      "category": "SpaceX · NASA",
+      "title": "How SpaceX will bring down the space station",
+      "length": "2:05",
+      "video": "/assets/explainer-films/iss-deorbit.mp4",
+      "poster": "/assets/explainer-films/iss-deorbit.jpg",
+      "text": "NASA’s deorbit vehicle is a stretched Dragon with far more propellant and thrust. The plan, as it stands, ends over Point Nemo in the South Pacific around 2031.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice.",
+      "portrait": true
+    },
+    {
+      "id": "clocks-above-us",
+      "category": "Space science",
+      "title": "The clocks above us",
+      "length": "1:30",
+      "video": "/assets/explainer-films/clocks-above-us.mp4",
+      "poster": "/assets/explainer-films/clocks-above-us.jpg",
+      "text": "GPS only works because engineers correct for relativity. Satellite clocks run about 38 microseconds a day fast, which would become kilometres of error if nobody allowed for it.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice. Sources are shown on screen: R. W. Pogge (Ohio State), P. Misra (GPS World, 2023) and N. Ashby (Living Reviews, 2003)."
+    },
+    {
+      "id": "mars-blue-sunset",
+      "category": "Space science",
+      "title": "Where the sun sets blue",
+      "length": "1:02",
+      "video": "/assets/explainer-films/mars-blue-sunset.mp4",
+      "poster": "/assets/explainer-films/mars-blue-sunset.jpg",
+      "text": "On Mars the daytime sky is butterscotch and the sunset turns blue. Fine dust is the reason, and a rover has already photographed it.",
+      "credit": "A Supercharged Daily explainer. Animation is illustrative; narration is an AI voice. Photo: NASA’s Curiosity rover, NASA/JPL-Caltech/MSSS/Texas A&amp;M University.",
+      "portrait": true
+    },
+    {
       "id": "tesla-the-plan",
       "category": "Tesla",
       "title": "Tesla: The Plan",
@@ -1507,6 +1607,18 @@
       "text": "A short look at how far the Tesla and SpaceX roadmaps could run if everything lands. It is a scenario, not a schedule; the article separates what exists today from what does not.",
       "credit": "Supercharged Daily edit of official @Tesla, @SpaceX and @elonmusk footage. Music: \"Uprising\" by <a href=\"https://www.scottbuckley.com.au\">Scott Buckley</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.",
       "article": "/dispatch/tesla-dream-scenario.html"
+    }
+  ],
+  "graphics": [
+    {
+      "id": "catch-pins",
+      "title": "The catch pins",
+      "image": "/assets/explainer-films/catch-pins.webp",
+      "alt": "Technical breakdown of how Super Heavy is caught: a cutaway of the catch pin under a grid fin resting on the landing rail of the tower’s chopstick arm, with shock absorbers, pusher, a plan view, the pins on the Starship upper stage, and a four-step catch sequence.",
+      "caption": "A schematic, not to scale. Exact pin shapes are not published. Graphic by Supercharged Daily; sources are listed on the image.",
+      "link": "/explainers/booster-catch.html",
+      "width": 1440,
+      "height": 1800
     }
   ]
 }
