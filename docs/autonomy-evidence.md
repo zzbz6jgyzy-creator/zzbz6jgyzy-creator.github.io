@@ -35,6 +35,8 @@ The existing FSD Europe and Cybercab source ledgers are linked as **Site tracker
 
 The safety case study attributes Tesla's own methodology. It does not call all injury definitions equivalent, assign blame from a crash count or turn a manufacturer report into an independent audit. No real-fleet safety ranking was added.
 
+On 4 December 2026 the external sources were opened again and the twelve checks still held. The case study gained the two events Tesla leaves out of its injury count.
+
 ## Statistical lab
 
 The event-rate calculation is `events / miles * 1,000,000`, with finite positive exposure and a nonnegative integer event count. Blank, negative, fractional-event and nonfinite values produce an input message, rather than a misleading zero.

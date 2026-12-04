@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "FSD & Robotaxi evidence desk",
-  "reviewed": "2026-10-24",
+  "reviewed": "2026-12-04",
   "scope": "An independent guide to interpreting evidence, not a fleet counter or safety ranking.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "name": "Tesla FSD (Supervised) support",
       "kind": "Manufacturer",
       "url": "https://www.tesla.com/support/fsd",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Driver responsibilities and vehicle eligibility",
       "limit": "Product guidance from the manufacturer; not an independent safety assessment."
@@ -19,7 +19,7 @@
       "name": "Tesla Robotaxi rider guidance",
       "kind": "Manufacturer",
       "url": "https://www.tesla.com/support/robotaxi",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Service-area and booking guidance",
       "limit": "The app is the current booking check. A city listing is not coverage of every street."
@@ -29,7 +29,7 @@
       "name": "Tesla Robotaxi safety methodology",
       "kind": "Manufacturer",
       "url": "https://www.tesla.com/robotaxi/safety",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Published reporting period: 22 January–18 October 2026",
       "limit": "Manufacturer-defined endpoints and selected exposure; read definitions before comparing."
@@ -39,7 +39,7 @@
       "name": "NHTSA crash reporting: data & limitations",
       "kind": "Regulator",
       "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Standing General Order, ADS and Level 2 ADAS",
       "limit": "Reports are not exposure-normalized; reporting rules and data access differ."
@@ -49,7 +49,7 @@
       "name": "TxDMV automated vehicle programme",
       "kind": "Regulator",
       "url": "https://www.txdmv.gov/AVprogram",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Texas commercial automated-vehicle authorisation",
       "limit": "Authorisation describes a legal status, not a bookable ride or active fleet count."
@@ -59,7 +59,7 @@
       "name": "California DMV AV permit holders",
       "kind": "Regulator",
       "url": "https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Separate lists for drivered testing, driverless testing and deployment",
       "limit": "The sections have different update dates. Match the operator and permit category."
@@ -69,7 +69,7 @@
       "name": "California CPUC AV permits issued",
       "kind": "Regulator",
       "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/autonomous-vehicle-program-permits-issued",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Passenger-service pilot and deployment programmes",
       "limit": "Passenger-service permission is a separate question from a DMV testing permit."
@@ -79,7 +79,7 @@
       "name": "SAE driving automation taxonomy overview",
       "kind": "Standards body",
       "url": "https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/automation/driving-automation/level-4-high-driving-automation",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Public descriptions of supervision and defined operating conditions",
       "limit": "Public overview only. No paid standard was purchased and no Tesla product certification is inferred."
@@ -89,7 +89,7 @@
       "name": "FSD Europe source ledger",
       "kind": "Site tracker",
       "url": "/fsd-europe.html#method",
-      "reviewed": "2026-10-23",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Permission, Tesla listing and customer observations",
       "limit": "A secondary synthesis. Inspect the linked primary records for a specific country."
@@ -99,7 +99,7 @@
       "name": "Cybercab tracker methodology",
       "kind": "Site tracker",
       "url": "/cybercab.html#evidence",
-      "reviewed": "2026-10-23",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Registry totals, vehicle types and operating evidence",
       "limit": "Dated source records, not a live position or active-vehicle feed."
@@ -109,7 +109,7 @@
       "name": "Our statistical model and derivation",
       "kind": "Site method",
       "url": "#statistical-method",
-      "reviewed": "2026-10-24",
+      "reviewed": "2026-12-04",
       "date": null,
       "scope": "Illustrative event rates and a zero-event Poisson upper bound",
       "limit": "Arithmetic under explicit assumptions; not an estimate of Tesla or any competitor’s actual risk."
@@ -129,7 +129,7 @@
         "tesla-fsd",
         "sae"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "eligibility",
@@ -144,7 +144,7 @@
         "tesla-fsd",
         "eu-records"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "recognition",
@@ -158,7 +158,7 @@
       "sources": [
         "eu-records"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "texas-authorisation",
@@ -173,7 +173,7 @@
         "texas-av",
         "tesla-robotaxi"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "california-permit",
@@ -188,7 +188,7 @@
         "ca-dmv",
         "ca-cpuc"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "registered-fleet",
@@ -203,7 +203,7 @@
         "fleet-records",
         "texas-av"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "vehicle-service",
@@ -218,7 +218,7 @@
         "fleet-records",
         "tesla-robotaxi"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "service-area",
@@ -232,7 +232,7 @@
       "sources": [
         "tesla-robotaxi"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "demo-scope",
@@ -247,7 +247,7 @@
         "sae",
         "math-note"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "injury-endpoints",
@@ -262,7 +262,7 @@
         "tesla-safety",
         "nhtsa-sgo"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "crash-counts",
@@ -276,7 +276,7 @@
       "sources": [
         "nhtsa-sgo"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     },
     {
       "id": "zero-risk",
@@ -290,7 +290,7 @@
       "sources": [
         "math-note"
       ],
-      "reviewed": "2026-10-24"
+      "reviewed": "2026-12-04"
     }
   ]
 }

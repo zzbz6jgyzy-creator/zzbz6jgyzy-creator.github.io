@@ -6,6 +6,10 @@
 - Dispatch: Falcon 9 flew seven times in November, none with Starlink; six were Pentagon missions. USSF-380 launched 8:22pm PT on 29 Nov. Counts are ours from Launch Library 2, cross-checked with SpaceX and Space.com. Hero: U.S. Space Force / Airman Chrissy Shannon, USSF-432 from Vandenberg, 6 Nov 2026, public domain.
 - Also records the Iran follow-up on the original Post piece and USSF-380 on the NG-25 Cygnus XL piece.
 
+## 4 December 2026: Autonomy evidence desk re-checked
+
+- Sources and all twelve claim checks reviewed; added the events Tesla excludes from its Robotaxi injury count.
+
 ## 4 December 2026: Promise Tracker updated
 
 - Six claims added from the 3 December shareholder meeting.
