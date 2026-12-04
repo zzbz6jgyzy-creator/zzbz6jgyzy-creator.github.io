@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-04T14:44:06Z",
- "checked": "2026-12-04T14:44:06Z",
+ "updated": "2026-12-04T22:28:32Z",
+ "checked": "2026-12-04T22:28:32Z",
  "results": [
   {
    "id": "f6af629d-39b5-4f86-bc0c-f8776444a858",
@@ -233,7 +233,7 @@
      "name": null
     }
    },
-   "last_updated": "2026-12-03T15:14:36Z"
+   "last_updated": "2026-12-04T15:14:21Z"
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -266,8 +266,8 @@
    "window_end": "2026-12-04T13:24:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
    "status": {
-    "name": "Launch in Flight",
-    "abbrev": "In Flight"
+    "name": "Launch Successful",
+    "abbrev": "Success"
    },
    "net_precision": {
     "name": "Minute",
@@ -279,22 +279,22 @@
      "name": null
     }
    },
-   "last_updated": "2026-12-04T13:36:13Z"
+   "last_updated": "2026-12-04T18:58:58Z"
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-04T20:17:56Z",
-   "window_start": "2026-12-04T20:02:00Z",
-   "window_end": "2026-12-04T23:02:00Z",
+   "net": "2026-12-05T19:48:00Z",
+   "window_start": "2026-12-05T19:48:00Z",
+   "window_end": "2026-12-05T22:48:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
    "status": {
     "name": "Go for Launch",
     "abbrev": "Go"
    },
    "net_precision": {
-    "name": "Second",
-    "abbrev": "SEC"
+    "name": "Minute",
+    "abbrev": "MIN"
    },
    "pad": {
     "name": "Space Launch Complex 4E",
@@ -302,7 +302,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-04T12:32:39Z",
+   "last_updated": "2026-12-04T18:40:35Z",
    "mission": {
     "name": "NROL-132",
     "type": "Government/Top Secret",
@@ -316,9 +316,9 @@
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T15:54:00Z",
-   "window_start": "2026-12-06T15:54:00Z",
-   "window_end": "2026-12-06T15:54:00Z",
+   "net": "2026-12-07T15:50:00Z",
+   "window_start": "2026-12-07T15:50:00Z",
+   "window_end": "2026-12-07T15:50:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
    "status": {
     "name": "Go for Launch",
@@ -334,7 +334,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-03T21:07:22Z",
+   "last_updated": "2026-12-04T20:17:36Z",
    "mission": {
     "name": "OneWeb 21",
     "type": "Communications",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-04T14:44:06Z",
+ "checked": "2026-12-04T22:28:32Z",
  "editorialUpdated": "2026-11-17T08:45:00+00:00",
  "presets": [
   {
@@ -836,7 +836,7 @@
    "windowStart": "2026-12-04T12:55:00Z",
    "windowEnd": "2026-12-04T13:24:00Z",
    "vehicle": "",
-   "providerStatus": "Success",
+   "providerStatus": "Launch Successful",
    "pad": null
   },
   {
@@ -844,9 +844,9 @@
    "title": "Falcon 9 Block 5 | NROL-132",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-12-04T20:17:56Z",
+   "start": "2026-12-05T19:48:00Z",
    "end": "",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "precision": "datetime",
    "status": "Go",
    "note": "Government/Top Secret · Low Earth Orbit",
@@ -855,8 +855,8 @@
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "windowStart": "2026-12-04T20:02:00Z",
-   "windowEnd": "2026-12-04T23:02:00Z",
+   "windowStart": "2026-12-05T19:48:00Z",
+   "windowEnd": "2026-12-05T22:48:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch",
    "pad": {
@@ -874,9 +874,9 @@
    "title": "Falcon 9 Block 5 | OneWeb 21",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-12-06T15:54:00Z",
+   "start": "2026-12-07T15:50:00Z",
    "end": "",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "precision": "datetime",
    "status": "Go",
    "note": "Communications · Polar Orbit",
@@ -885,8 +885,8 @@
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "windowStart": "2026-12-06T15:54:00Z",
-   "windowEnd": "2026-12-06T15:54:00Z",
+   "windowStart": "2026-12-07T15:50:00Z",
+   "windowEnd": "2026-12-07T15:50:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch",
    "pad": {
