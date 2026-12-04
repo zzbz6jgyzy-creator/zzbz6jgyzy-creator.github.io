@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:37:29.747Z",
+  "updated": "2026-12-04T10:56:24.916Z",
   "changes": [
     {
       "type": "logged",
@@ -17,6 +17,23 @@
       "summary": "Optimus, Cybercab, FSD, Roadster, AI5 and the merger question nobody asked Musk: our full account of the 3 December meeting.",
       "title": "Tesla's 2026 shareholder meeting: everything Musk said",
       "id": "logged|dispatch:/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html|2026-12-04T09:38:19.000Z|Tesla's 2026 shareholder meeting: everything Musk said"
+    },
+    {
+      "type": "changed",
+      "factId": "promises:status-counts",
+      "topic": "promises",
+      "tracker": "promises",
+      "field": "status-counts",
+      "previous": "Delivered:6,Delivered late:11,In progress:15,Missed:27,Revised:5",
+      "next": "Delivered:7,Delivered late:11,In progress:19,Missed:28,Revised:5",
+      "at": "2026-12-04T00:00:00.000Z",
+      "evidence": "historical",
+      "source": "data/promises.json",
+      "sourceUrl": "",
+      "href": "/promise-tracker.html",
+      "summary": "Promise status mix changed from Delivered 6, Delivered late 11, In progress 15, Missed 27, Revised 5 to Delivered 7, Delivered late 11, In progress 19, Missed 28, Revised 5.",
+      "title": "Promise status mix",
+      "id": "changed|promises:status-counts|2026-12-04T00:00:00.000Z|Delivered:7,Delivered late:11,In progress:19,Missed:28,Revised:5"
     },
     {
       "type": "appeared",

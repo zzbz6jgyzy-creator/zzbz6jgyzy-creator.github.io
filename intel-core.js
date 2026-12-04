@@ -335,6 +335,11 @@
     return facts.filter((f) => !validateFact(f).length);
   }
 
+  // The status mix is stored compactly; space it out so it can wrap on a phone.
+  function readable(f, value) {
+    return f.field === "status-counts" ? String(value).replace(/:/g, " ").replace(/,/g, ", ") : value;
+  }
+
   function snapCount(row) {
     if (row == null) return 0;
     if (Array.isArray(row)) return Number(row[0]) || 0;
@@ -799,7 +804,7 @@
         source: f.source,
         sourceUrl: f.sourceUrl,
         href: f.href,
-        summary: f.label + " changed from " + old.value + " to " + f.value + ".",
+        summary: f.label + " changed from " + readable(f, old.value) + " to " + readable(f, f.value) + ".",
         title: f.label,
       };
       c.id = changeId(c);
