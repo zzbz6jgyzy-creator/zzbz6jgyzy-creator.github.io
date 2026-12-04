@@ -370,6 +370,13 @@
    "modelY": 734,
    "other": 0,
    "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
+  },
+  {
+   "date": "2026-12-04",
+   "cybercab": 1224,
+   "modelY": 734,
+   "other": 0,
+   "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
   }
  ],
  "vins": {
@@ -2336,7 +2343,7 @@
   "name": "Texas Robotaxi Database (FSD Database, mirrors TxDMV)",
   "url": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
  },
- "checked": "2026-12-03T19:01:19Z",
+ "checked": "2026-12-04T14:03:28Z",
  "observations": [
   {
    "at": "2026-10-23T17:57:18Z",
@@ -3077,6 +3084,14 @@
   {
    "at": "2026-12-03T19:01:19Z",
    "date": "2026-12-03",
+   "cybercab": 1224,
+   "modelY": 734,
+   "other": 0,
+   "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
+  },
+  {
+   "at": "2026-12-04T14:03:28Z",
+   "date": "2026-12-04",
    "cybercab": 1224,
    "modelY": 734,
    "other": 0,
