@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-04T09:38:19Z",
+  "updated": "2026-12-04T17:26:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-assisted-driving-china-france-vote.html",
+      "title": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",
+      "date": "2026-12-04T17:26:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-gigafactory-shanghai-aerial.jpg",
+      "summary": "On Friday Tesla began sending its supervised Tesla Assisted Driving upgrade, with city-street features like those in US FSD, to eligible HW4 cars in China, activation in two to six weeks. The same day, France's transport ministry said it will vote for EU-wide approval at the 15 Dec committee after Tesla made safety changes it asked for. What's actually approved, who's left out, and how much France's vote changes the EU math.",
+      "pinned": false,
+      "imageAlt": "Aerial view of Tesla's Gigafactory Shanghai, with large grey factory buildings, a parking area and green fields in front",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-gigafactory-shanghai-aerial",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",
+      "homeTitle": "Tesla starts FSD-style city driving in China; France will vote yes on EU approval",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html",
+      "title": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm, as the SpaceX merger talks aim for Christmas",
+      "date": "2026-12-04T17:24:00Z",
+      "topic": "tesla",
+      "tag": "Shareholders",
+      "image": "/assets/dispatch/robyn-denholm-cebit-2018.jpg",
+      "summary": "Tesla's SEC filing gives the final numbers from Thursday's annual meeting. Board chair Robyn Denholm was re-elected, but 24.4% of votes went against her, almost exactly her 2023 level, while opposition to JB Straubel halved and say-on-pay support rose to 86.6%. Denholm, who leads the merger committee, said there's no SpaceX agreement yet. CNBC reports the two sides are aiming for one by Christmas. The numbers, my math and what a merger vote would need.",
+      "pinned": false,
+      "imageAlt": "Robyn Denholm speaking into a handheld microphone on a conference stage, wearing a dark top and a blue patterned scarf",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/robyn-denholm-cebit-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm, as the SpaceX merger talks aim for Christmas",
+      "homeTitle": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/starlink-deorbit-1000-satellites.html",
+      "title": "Starlink is bringing down about 1,000 satellites under a new ground-contact rule. That's roughly 1 in 11 of its fleet in orbit",
+      "date": "2026-12-04T17:22:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-train-georgia-2020.jpg",
+      "summary": "Starlink said on 1 Dec that every satellite must now stay in continuous contact with the ground, and that it is commanding about 1,000 satellites into controlled deorbit to meet the rule. By Jonathan McDowell's count that's about 9% of the 11,181 Starlink satellites in orbit, and close to two-thirds of all the disposals SpaceX has done since 2019. What Starlink said, what it didn't, and what it could mean for coverage after a November with no Falcon 9 Starlink launches.",
+      "pinned": false,
+      "imageAlt": "A line of six bright Starlink satellites crossing a dark night sky over Georgia, photographed as a two-second exposure",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-train-georgia-2020",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Starlink is bringing down about 1,000 satellites under a new ground-contact rule. That's roughly 1 in 11 of its fleet in orbit",
+      "homeTitle": "Starlink is bringing down about 1,000 satellites under a new ground-contact rule",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/openai-models-stay-in-grok-build.html",
+      "title": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build after a new deal with SpaceX. Here's what they cost next to Grok",
+      "date": "2026-12-04T17:20:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "In August OpenAI said it would cut Cursor off after SpaceX bought it, citing Musk's companies' record on contracts. On 2 Dec it reversed course: a new agreement keeps OpenAI models in Grok Build, formerly Cursor, including the GPT-6.2 Astra model it had said it wouldn't provide. The timeline, the plans that get access, and a price comparison with Grok 4.7 and Claude from Grok Build's own docs.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks with blue lights in a data center corridor. Generic server room, not SpaceX or OpenAI equipment.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1275
+        ]
+      },
+      "seoTitle": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build after a new deal with SpaceX. Here's what they cost next to Grok",
+      "homeTitle": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build",
+      "minutes": 5
+    },
     {
       "url": "/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html",
       "title": "Tesla's 2026 shareholder meeting: everything Musk said",
@@ -12,6 +116,110 @@
       "pinned": false,
       "imageAlt": "Supercharged Daily",
       "author": "Alex R"
+    },
+    {
+      "url": "/dispatch/spacex-nvidia-kyber-galaxy.html",
+      "title": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
+      "date": "2026-12-01T17:26:00Z",
+      "topic": "spacex",
+      "tag": "Starmind",
+      "image": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+      "summary": "Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year.",
+      "pinned": false,
+      "imageAlt": "A tall black server rack lit from inside, labelled ASUS ESC AI POD NVIDIA GB200 NVL72, on a trade show floor",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvl72-rack-computex-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
+      "homeTitle": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
+      "title": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+      "date": "2026-12-01T17:24:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/kimbal-musk-davos-2018.jpg",
+      "summary": "Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and \"I think\" about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.",
+      "pinned": false,
+      "imageAlt": "Kimbal Musk in a white cowboy hat and dark patterned jacket, seated and listening at a conference",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/kimbal-musk-davos-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+      "homeTitle": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-europe-november-france-surge.html",
+      "title": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+      "date": "2026-12-01T17:22:00Z",
+      "topic": "tesla",
+      "tag": "Sales & markets",
+      "image": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+      "summary": "Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.",
+      "pinned": false,
+      "imageAlt": "A white new-generation Tesla Model Y parked on a city street lined with stone buildings and shopfronts",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-nancy-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+      "homeTitle": "Tesla's France registrations jumped almost sixfold in November",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/cursor-is-now-grok-build.html",
+      "title": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
+      "date": "2026-12-01T17:20:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks with blue lights in a data center corridor. Generic server room, not SpaceX equipment.",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1275
+        ]
+      },
+      "seoTitle": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
+      "homeTitle": "Cursor is now Grok Build. What changes for developers",
+      "minutes": 6
     },
     {
       "url": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",

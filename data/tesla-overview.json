@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-12-04T08:39:55Z",
+    "updated": "2026-12-04T17:28:45Z",
     "id": "2026.38.6.12",
     "firstSeen": "2026-12-03T02:47:53Z",
     "source": "https://teslascope.com/software",
-    "count": 6
+    "count": 7
   },
   "europe": {
     "updated": "2026-12-04",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-assisted-driving-china-france-vote.html",
+      "image": "/assets/dispatch/tesla-gigafactory-shanghai-aerial.jpg",
+      "title": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",
+      "summary": "On Friday Tesla began sending its supervised Tesla Assisted Driving upgrade, with city-street features like those in US FSD, to eligible HW4 cars in China, activation in two to six weeks. The same day, France's transport ministry said it will vote for EU-wide approval at the 15 Dec committee after Tesla made safety changes it asked for. What's actually approved, who's left out, and how much France's vote changes the EU math.",
+      "tag": "FSD",
+      "date": "2026-12-04T17:26:00Z",
+      "thumb": "/assets/dispatch/tesla-gigafactory-shanghai-aerial-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html",
+      "image": "/assets/dispatch/robyn-denholm-cebit-2018.jpg",
+      "title": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm, as the SpaceX merger talks aim for Christmas",
+      "summary": "Tesla's SEC filing gives the final numbers from Thursday's annual meeting. Board chair Robyn Denholm was re-elected, but 24.4% of votes went against her, almost exactly her 2023 level, while opposition to JB Straubel halved and say-on-pay support rose to 86.6%. Denholm, who leads the merger committee, said there's no SpaceX agreement yet. CNBC reports the two sides are aiming for one by Christmas. The numbers, my math and what a merger vote would need.",
+      "tag": "Shareholders",
+      "date": "2026-12-04T17:24:00Z",
+      "thumb": "/assets/dispatch/robyn-denholm-cebit-2018-480w.webp"
+    },
     {
       "url": "/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html",
       "image": "/assets/dispatch/giga-texas-building1.jpg",
@@ -182,6 +200,24 @@
       "thumb": "/assets/dispatch/giga-texas-building1-480w.webp"
     },
     {
+      "url": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
+      "image": "/assets/dispatch/kimbal-musk-davos-2018.jpg",
+      "title": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
+      "summary": "Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and \"I think\" about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.",
+      "tag": "Robotaxi",
+      "date": "2026-12-01T17:24:00Z",
+      "thumb": "/assets/dispatch/kimbal-musk-davos-2018-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-europe-november-france-surge.html",
+      "image": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+      "title": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
+      "summary": "Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.",
+      "tag": "Sales & markets",
+      "date": "2026-12-01T17:22:00Z",
+      "thumb": "/assets/dispatch/tesla-model-y-nancy-2026-480w.webp"
+    },
+    {
       "url": "/dispatch/spacex-tesla-merger-wsj-vote-math.html",
       "image": "/assets/dispatch/spacex-hq-hawthorne-2012.jpg",
       "title": "WSJ says a SpaceX-Tesla deal could land by year-end. CLSA's \"four shares\" math, and why the vote is harder than 50%",
@@ -189,43 +225,7 @@
       "tag": "Shareholders",
       "date": "2026-11-30T17:18:00Z",
       "thumb": "/assets/dispatch/spacex-hq-hawthorne-2012-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-supercharger-waitlist-restricted-access.html",
-      "image": "/assets/dispatch/supercharger-missoula-2022.jpg",
-      "title": "Skip Tesla's Supercharger waitlist and you now get a warning: repeat it and you may lose access to busy sites. How the queue works",
-      "summary": "Drivers who plug in at a busy Supercharger without joining Tesla's virtual Waitlist now get a \"Waitlist Required\" notice saying repeated violations may restrict their access to busy sites. Tesla hasn't said what that means. How the Waitlist works at its 300 US sites, what the warning does and doesn't do, and how to stay on the right side of it.",
-      "tag": "Charging",
-      "date": "2026-11-30T17:14:00Z",
-      "thumb": "/assets/dispatch/supercharger-missoula-2022-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-manual-battery-preconditioning.html",
-      "image": "/assets/dispatch/supercharger-inyokern-2026.jpg",
-      "title": "Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said",
-      "summary": "Tesla software update 2026.44.3.1, released 26 Nov, adds manual battery preconditioning for DC fast charging on every Model S, 3, X, Y and Cybertruck. Start about an hour before charging; the battery then holds its temperature for 30 minutes. How it compares with the automatic version, what else is in the update, and the open questions.",
-      "tag": "Software",
-      "date": "2026-11-29T17:12:00Z",
-      "thumb": "/assets/dispatch/supercharger-inyokern-2026-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-canada-china-quota-model-3-pause.html",
-      "image": "/assets/dispatch/giga-shanghai-aerial-2023.jpg",
-      "title": "Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows",
-      "summary": "Canada's quota for China-built EVs is 49,000 vehicles at a 6.1% tariff, and Global Affairs Canada's 27 Nov report shows 16,306 used and 32,694 left. Tesla still paused orders for its Shanghai-built Model 3 Premium in October, saying its import quota was exhausted. The month-by-month numbers, the 90% claim and what nobody has published.",
-      "tag": "Sales & markets",
-      "date": "2026-11-29T17:10:00Z",
-      "thumb": "/assets/dispatch/giga-shanghai-aerial-2023-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-annual-meeting-norway-denholm-vote.html",
-      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
-      "title": "Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis",
-      "summary": "Norges Bank Investment Management, which owns about 1% of Tesla, will vote against the advisory vote on 2025 executive pay at Tesla's 3 Dec annual meeting, where Musk's reported pay is $158.4 billion, and will back Musk, chair Robyn Denholm and JB Straubel — the opposite of ISS and Glass Lewis on Denholm.",
-      "tag": "Shareholders",
-      "date": "2026-11-28T17:28:00Z",
-      "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-04T09:38:19Z"
+  "articlesUpdated": "2026-12-04T17:26:00Z"
 }

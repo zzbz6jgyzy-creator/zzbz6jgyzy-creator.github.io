@@ -1,3 +1,16 @@
+## 4 Dec 2026
+
+- Dispatch (evening): eight original stories in one publish. Four are dated 4 Dec; four 1 Dec stories land late and keep their 1 Dec dates.
+- Tesla started pushing FSD-style city driving to eligible HW4 cars in China, and France said it will vote yes on EU approval on 15 Dec. France is a stated intention, not a cast vote; `/fsd-europe.html` is unchanged. Hero: China News Service, Gigafactory Shanghai aerial, 30 May 2023, CC BY 3.0.
+- Tesla's 8-K certified the 3 Dec AGM counts: Denholm 2,194,458,453 for and 709,659,884 against. CNBC reports a Christmas merger-talks target. Recap page updated. Hero: CeBIT Australia, Robyn Denholm, 16 May 2018, CC BY 2.0.
+- Starlink is commanding about 1,000 satellites into a controlled deorbit under a new continuous-ground-contact rule. Hero: Jud McCranie, Starlink train over Georgia, 28 Apr 2020, CC BY-SA 4.0 (amateur photo; not a SpaceX/official image).
+- OpenAI reversed its August cutoff: GPT-6.2 Astra and Sol are coming to Grok Build after a new SpaceX agreement. Embed-led; card reuses BalticServers, CC BY-SA 3.0 (generic server room).
+- 1 Dec, late: Nvidia and SpaceX unveiled Kyber Galaxy, a 72-GPU server for Starmind; Nvidia says the first flies in 2027 (a plan, not a booked mission). Hero: 极客湾Geekerwan, GB200 NVL72 rack at Computex 2024, CC BY 3.0, recropped.
+- 1 Dec, late: Kimbal Musk put Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas. Spoken estimate, not a Tesla disclosure. Hero: World Economic Forum / Ciaran McCrickard, Davos 2018, CC BY 2.0, bystanders blurred.
+- 1 Dec, late: Tesla's France registrations jumped almost sixfold in November; the other early European markets were flat. Germany's KBA line is the 4 Dec update, not folded into the six-market totals. Hero: Alexandre Prevot, Model Y in Nancy, 18 Jan 2026, CC BY-SA 4.0.
+- 1 Dec, late: Cursor was renamed Grok Build on 30 Nov; @Cursor becomes @Build on 7 Dec. Embed-led; same BalticServers card.
+- Cygnus XL: captured 2:54am ET and installed 5:37am ET on 1 Dec (NASA space station blog).
+
 ## 30 Nov 2026
 
 - Dispatch: SpaceX called the Washington Post's Iran-Starlink report "patently false" and asked for a retraction. President Trump said Iranian use was "possible"; Iran's foreign ministry called seized terminals "lawful spoils of war." Every Iran-use claim stays attributed to the Post. Hero: Ka23 13, Starlink dishes on a ship, 11 Jan 2025, CC BY 4.0 (illustration only).

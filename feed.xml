@@ -6,7 +6,43 @@
     <atom:link href="https://superchargeddaily.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Original Tesla, SpaceX and xAI reporting, plus tracker changes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:38:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:26:00 +0000</lastBuildDate>
+    <item>
+      <title>Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-assisted-driving-china-france-vote.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-assisted-driving-china-france-vote.html</guid>
+      <pubDate>Fri, 04 Dec 2026 17:26:00 +0000</pubDate>
+      <category>FSD</category>
+      <description>On Friday Tesla began sending its supervised Tesla Assisted Driving upgrade, with city-street features like those in US FSD, to eligible HW4 cars in China, activation in two to six weeks. The same day, France's transport ministry said it will vote for EU-wide approval at the 15 Dec committee after Tesla made safety changes it asked for. What's actually approved, who's left out, and how much France's vote changes the EU math.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-gigafactory-shanghai-aerial.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tesla's final vote count: 709.7 million shares voted against Robyn Denholm, as the SpaceX merger talks aim for Christmas</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html</guid>
+      <pubDate>Fri, 04 Dec 2026 17:24:00 +0000</pubDate>
+      <category>Shareholders</category>
+      <description>Tesla's SEC filing gives the final numbers from Thursday's annual meeting. Board chair Robyn Denholm was re-elected, but 24.4% of votes went against her, almost exactly her 2023 level, while opposition to JB Straubel halved and say-on-pay support rose to 86.6%. Denholm, who leads the merger committee, said there's no SpaceX agreement yet. CNBC reports the two sides are aiming for one by Christmas. The numbers, my math and what a merger vote would need.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/robyn-denholm-cebit-2018.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Starlink is bringing down about 1,000 satellites under a new ground-contact rule. That's roughly 1 in 11 of its fleet in orbit</title>
+      <link>https://superchargeddaily.com/dispatch/starlink-deorbit-1000-satellites.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/starlink-deorbit-1000-satellites.html</guid>
+      <pubDate>Fri, 04 Dec 2026 17:22:00 +0000</pubDate>
+      <category>Starlink</category>
+      <description>Starlink said on 1 Dec that every satellite must now stay in continuous contact with the ground, and that it is commanding about 1,000 satellites into controlled deorbit to meet the rule. By Jonathan McDowell's count that's about 9% of the 11,181 Starlink satellites in orbit, and close to two-thirds of all the disposals SpaceX has done since 2019. What Starlink said, what it didn't, and what it could mean for coverage after a November with no Falcon 9 Starlink launches.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/starlink-train-georgia-2020.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build after a new deal with SpaceX. Here's what they cost next to Grok</title>
+      <link>https://superchargeddaily.com/dispatch/openai-models-stay-in-grok-build.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/openai-models-stay-in-grok-build.html</guid>
+      <pubDate>Fri, 04 Dec 2026 17:20:00 +0000</pubDate>
+      <category>Grok</category>
+      <description>In August OpenAI said it would cut Cursor off after SpaceX bought it, citing Musk's companies' record on contracts. On 2 Dec it reversed course: a new agreement keeps OpenAI models in Grok Build, formerly Cursor, including the GPT-6.2 Astra model it had said it wouldn't provide. The timeline, the plans that get access, and a price comparison with Grok 4.7 and Claude from Grok Build's own docs.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tesla's 2026 shareholder meeting: everything Musk said</title>
       <link>https://superchargeddaily.com/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html</link>
@@ -15,6 +51,42 @@
       <category>Tesla</category>
       <description>Optimus, Cybercab, FSD, Roadster, AI5 and the merger question nobody asked Musk: our full account of the 3 December meeting.</description>
       <enclosure url="https://superchargeddaily.com/assets/dispatch/giga-texas-building1.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-nvidia-kyber-galaxy.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-nvidia-kyber-galaxy.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:26:00 +0000</pubDate>
+      <category>Starmind</category>
+      <description>Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/nvl72-rack-computex-2024.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger</title>
+      <link>https://superchargeddaily.com/dispatch/kimbal-musk-robotaxi-fleet-merger.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/kimbal-musk-robotaxi-fleet-merger.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:24:00 +0000</pubDate>
+      <category>Robotaxi</category>
+      <description>Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and &quot;I think&quot; about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/kimbal-musk-davos-2018.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-europe-november-france-surge.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-europe-november-france-surge.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:22:00 +0000</pubDate>
+      <category>Sales &amp; markets</category>
+      <description>Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-model-y-nancy-2026.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec</title>
+      <link>https://superchargeddaily.com/dispatch/cursor-is-now-grok-build.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/cursor-is-now-grok-build.html</guid>
+      <pubDate>Tue, 01 Dec 2026 17:20:00 +0000</pubDate>
+      <category>Grok</category>
+      <description>SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>SpaceX calls the Iran-Starlink story &quot;patently false.&quot; Trump says it's possible, and Iran calls seized terminals &quot;spoils of war&quot;</title>
@@ -654,78 +726,6 @@
       <category>FSD</category>
       <description>Finland’s Traficom has recognised the Dutch approval of Tesla Assisted Driving, formerly FSD (Supervised). That makes 11 EU countries, about 15.5% of the EU population as of 1 Jan 2026. Tesla says rollout begins soon, with no date.</description>
       <enclosure url="https://superchargeddaily.com/assets/dispatch/helsinki-lansivayla-tesla-model-3.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Security firm says 94.7% of live Grok Build apps opened without sign-in, including 24 from SpaceXSI staff (as of 10 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/grok-build-open-apps.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/grok-build-open-apps.html</guid>
-      <pubDate>Wed, 11 Nov 2026 14:55:53 +0000</pubDate>
-      <category>Grok</category>
-      <description>Claroc, which sells security for AI-built apps, says 35,578 of 37,571 live Grok Build apps opened for anyone as of 10 Nov 2026, including 24 built by SpaceXSI and X staff, which were pulled after reporters asked. This is a report, not a proven breach.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>FCC accepts SpaceX’s 800 MHz applications for filing. Comments are due 1 Dec 2026</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-fcc-800mhz-review.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-fcc-800mhz-review.html</guid>
-      <pubDate>Wed, 11 Nov 2026 08:43:07 +0000</pubDate>
-      <category>Starlink</category>
-      <description>The FCC has accepted SpaceX’s applications to take control of Grain Management’s 546 paired 800 MHz licenses for filing. That starts the review; it is not approval. Comments are due 1 Dec 2026, and the build-out rules Grain agreed to would pass to SpaceX if the transfer is approved.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/usda-fort-valley-broadband-tower.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX orders solar-cell factory gear from Germany, and Musk says 100 GW a year is already ordered (as of 10 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-singulus-100gw-solar.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-singulus-100gw-solar.html</guid>
-      <pubDate>Wed, 11 Nov 2026 02:35:00 +0000</pubDate>
-      <category>Starmind</category>
-      <description>SINGULUS says it has signed a contract with SpaceX for a turnkey heterojunction solar-cell line as SpaceX expands satellite manufacturing in Bastrop, Texas, with the first line worth more than €60 million and due in the first half of 2027. SpaceX and SINGULUS say production will scale to support more than 100 GW of equipment. Musk says 100 GW a year is already ordered.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/iss-sts134-solar-array-wings.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla comments on NHTSA’s plan to overhaul U.S. headlight rules, asking that cameras, software and more automaker seats be covered (as of 10 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/tesla-matrix-headlights-nhtsa.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-matrix-headlights-nhtsa.html</guid>
-      <pubDate>Tue, 10 Nov 2026 20:38:00 +0000</pubDate>
-      <category>Regulation</category>
-      <description>Tesla’s 9 Nov 2026 comment on NHTSA’s notice of intent to form a committee to modernize FMVSS 108 asks that the overhaul cover camera-guided matrix LED headlights and over-the-air changes, and that more automaker seats be added. This is a public comment, not a petition for rulemaking. No rule has changed.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-model-3-highland-osaka-ibaraki.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Grok 4.8 is in RL on a homemade C stack, with a soft Bot rollout pledged later this week (as of 10 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/grok-4-8-rl-c-stack.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/grok-4-8-rl-c-stack.html</guid>
-      <pubDate>Tue, 10 Nov 2026 14:41:15 +0000</pubDate>
-      <category>Grok</category>
-      <description>Elon Musk says SpaceXSI dropped JAX and SGLang for its own C/C++ code, Grok 4.8 pre-training is done and the model is now in RL (as of 10 Nov 2026). He pledged a soft rollout to Grok Bot users later this week, with no date, benchmarks or pricing yet.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/nvidia-gb200-nvl72-computex-2024.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>SpaceX wants a tax break for a $24 billion gas plant and super-compute facility at Starbase (as of 6 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-starbase-24b-gas-compute.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-starbase-24b-gas-compute.html</guid>
-      <pubDate>Tue, 10 Nov 2026 08:45:00 +0000</pubDate>
-      <category>Starbase</category>
-      <description>A City of Starbase notice says SpaceX plans a gas-fired power plant and super-compute facility on about 444 acres by the Port of Brownsville, with about $24 billion for the first phases (as of 6 Nov 2026). Two of the city's three commissioners work for SpaceX. Nothing is approved yet; a hearing is set for 9 Dec 2026.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/starbase-launch-site-early-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla pulls the Premium AWD Cybertruck. The Cyberbeast is the only trim left, at $109,990 (as of 10 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/cybertruck-cyberbeast-only.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/cybertruck-cyberbeast-only.html</guid>
-      <pubDate>Tue, 10 Nov 2026 02:42:00 +0000</pubDate>
-      <category>Cybertruck</category>
-      <description>Tesla stopped Premium AWD Cybertruck orders on Monday night and raised the Cyberbeast US starting price to $109,990, before destination and order fees. The cheapest orderable Cybertruck has gone up $40,000 since early August (as of 10 Nov 2026).</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/cybertruck-skoyen-2024.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Terafab is rush-ordering chip tools in Japan, with a plan 40 times Rapidus’s wafer capacity</title>
-      <link>https://superchargeddaily.com/dispatch/terafab-japan-rush-orders.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/terafab-japan-rush-orders.html</guid>
-      <pubDate>Mon, 09 Nov 2026 20:40:00 +0000</pubDate>
-      <category>Terafab</category>
-      <description>Nikkei reports Terafab’s procurement team visited Japanese equipment makers, placed orders due within months, and shared a 2032 target of 1 million wafers a month — about 40 times Rapidus’s planned ~25,000 wafers a month. Reported plan, not a company announcement.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/semiconductor-cleanroom-nasa.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Tracker: 2026.38.6.12</title>
