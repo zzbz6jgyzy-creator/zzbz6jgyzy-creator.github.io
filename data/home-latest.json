@@ -1,6 +1,38 @@
 {
  "cards": [
   {
+   "href": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
+   "img": "/assets/dispatch/tesla-model-3-wheel-pedals.jpg",
+   "tag": "Safety",
+   "h": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
+   "p": "NHTSA closed defect petition DP23002 on 4 Dec after almost three and a half years. The petition said a voltage dip could make older Teslas read a light pedal press as full throttle. NHTSA found no basis for the theory and says driver error was the likely cause. In the crashes with vehicle data, the accelerator was usually pressed hard and the brake untouched. The numbers, what the theory claimed and what the decision leaves open.",
+   "homeTitle": "Regulators reject a recall petition covering 2.2 million Teslas, citing driver error"
+  },
+  {
+   "href": "/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
+   "img": "/assets/dispatch/tesla-cybercab-display-2026.jpg",
+   "tag": "Robotaxi",
+   "h": "Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals",
+   "p": "Tesla said on 3 Dec that it has over 1,000 Cybercabs in Texas, Robotaxi in eight cities and 10 million autonomous miles, with Las Vegas, Jacksonville and Phoenix next. Las Vegas already has Waymo, Zoox and, since 2 Dec, Motional on Uber. Phoenix has had Waymo since 2020. How Tesla's count compares with the Texas register, and what's waiting in each city.",
+   "homeTitle": "Tesla says it has over 1,000 Cybercabs in Texas. Two of its next three cities already have driverless rivals"
+  },
+  {
+   "href": "/dispatch/tesla-europe-november-nine-markets.html",
+   "img": "/assets/dispatch/tesla-giga-berlin-aerial-2021.jpg",
+   "tag": "Sales",
+   "h": "Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France",
+   "p": "Germany, the UK and Italy have now reported November. Across nine European markets Tesla registered 32,964 cars, up about 74% on last November by my math. France did a lot of the work, but without France the other eight are still up about 37%, and only Norway and the Netherlands fell. The full table and year-to-date totals.",
+   "homeTitle": "Tesla's November in Europe: nine markets are up about 74%, and about 37% without France"
+  },
+  {
+   "href": "/dispatch/starlink-india-security-vietnam-factory-hub.html",
+   "img": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+   "tag": "Starlink",
+   "h": "Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub",
+   "p": "Starlink published a 'Starlink in India' explainer on 3 Dec saying it accepted every security condition, demonstrated compliance to more than 30 officials in October 2025 and is waiting only on final approvals and spectrum, four years after it applied. On 4 Dec in Hanoi, SpaceX told Vietnam's deputy prime minister it wants the country to be a regional and global hub for Starlink equipment. What each says, and what's a plan rather than a done deal.",
+   "homeTitle": "Starlink says it has accepted every Indian security condition. A day later, SpaceX pitched Vietnam as a Starlink factory hub"
+  },
+  {
    "href": "/dispatch/tesla-assisted-driving-china-france-vote.html",
    "img": "/assets/dispatch/tesla-gigafactory-shanghai-aerial.jpg",
    "tag": "FSD",
@@ -31,37 +63,6 @@
    "h": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build after a new deal with SpaceX. Here's what they cost next to Grok",
    "p": "In August OpenAI said it would cut Cursor off after SpaceX bought it, citing Musk's companies' record on contracts. On 2 Dec it reversed course: a new agreement keeps OpenAI models in Grok Build, formerly Cursor, including the GPT-6.2 Astra model it had said it wouldn't provide. The timeline, the plans that get access, and a price comparison with Grok 4.7 and Claude from Grok Build's own docs.",
    "homeTitle": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build"
-  },
-  {
-   "href": "/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html",
-   "img": "/assets/dispatch/giga-texas-building1.jpg",
-   "tag": "Tesla",
-   "h": "Tesla's 2026 shareholder meeting: everything Musk said",
-   "p": "Optimus, Cybercab, FSD, Roadster, AI5 and the merger question nobody asked Musk: our full account of the 3 December meeting."
-  },
-  {
-   "href": "/dispatch/spacex-nvidia-kyber-galaxy.html",
-   "img": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
-   "tag": "Starmind",
-   "h": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind satellites. Nvidia says the first one flies in 2027",
-   "p": "Nvidia announced Kyber Galaxy on 1 Dec, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs, 36 Vera CPUs, about a third of the size and weight of the ground rack, around half a tonne. What was announced, what is only planned, and how it compares with the single GPU flown in orbit last year.",
-   "homeTitle": "Nvidia and SpaceX unveil Kyber Galaxy, a 72-GPU server built for Starmind"
-  },
-  {
-   "href": "/dispatch/kimbal-musk-robotaxi-fleet-merger.html",
-   "img": "/assets/dispatch/kimbal-musk-davos-2018.jpg",
-   "tag": "Robotaxi",
-   "h": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars in Austin and Dallas, and makes the AI case for a SpaceX merger",
-   "p": "Tesla director Kimbal Musk said on Monday that Tesla has 700 Robotaxis on the road in Austin and \"I think\" about 1,000 more in Dallas, the first city split anyone at Tesla has given. That's about 92% of the 1,841 vehicles on Texas's register. He also said he's recused from merger talks but thinks Tesla and SpaceX have a better shot at AI as one company. What he said, how it checks out, and what it doesn't tell us.",
-   "homeTitle": "Kimbal Musk puts Tesla's Robotaxi fleet at about 1,700 cars"
-  },
-  {
-   "href": "/dispatch/tesla-europe-november-france-surge.html",
-   "img": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
-   "tag": "Sales & markets",
-   "h": "Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat",
-   "p": "Tesla registered 9,211 cars in France in November, up 478.9% and 2.4 times November 2024, and the Model Y was France's best-selling car. Across the six European markets that reported on 1 Dec, Tesla was up about 63%. Take France out and it was flat. Country-by-country numbers, why Norway fell 30%, and what a Norwegian VAT change could do to December.",
-   "homeTitle": "Tesla's France registrations jumped almost sixfold in November"
   }
  ],
  "pins": [
@@ -75,6 +76,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
+   "title": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
+   "tag": "Safety",
+   "date": "2026-12-05T17:20:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
+   "title": "Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals",
+   "tag": "Robotaxi",
+   "date": "2026-12-05T17:18:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-europe-november-nine-markets.html",
+   "title": "Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France",
+   "tag": "Sales",
+   "date": "2026-12-05T17:16:00Z"
+  },
+  {
+   "url": "/dispatch/starlink-india-security-vietnam-factory-hub.html",
+   "title": "Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub",
+   "tag": "Starlink",
+   "date": "2026-12-05T17:14:00Z"
+  },
   {
    "url": "/dispatch/tesla-assisted-driving-china-france-vote.html",
    "title": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",

@@ -1,3 +1,13 @@
+## 5 Dec 2026
+
+- Dispatch (evening): four original stories in one publish, all dated 5 Dec.
+- NHTSA denied defect petition DP23002 covering about 2.2 million 2013–2023 Teslas; it says driver error was the likely cause of the reported sudden-acceleration incidents. Federal Register notice still forthcoming. Hero: Everestnc, Model 3 wheel and pedals, 22 Sep 2026, CC BY 4.0.
+- Tesla said it now has over 1,000 Cybercabs in Texas and named Las Vegas, Jacksonville and Phoenix as the next Robotaxi cities. Two of those already have driverless rivals. Hero: JustAnotherCarDesigner, Cybercab display car, 19 Sep 2026, CC0; visitor faces blurred.
+- With Germany, the UK and Italy counted, Tesla's November in nine European markets is up about 74% by our math, and about 37% without France. Hero: Michael Wolf, Gigafactory Berlin under construction, 20 Sep 2021, CC BY-SA 3.0.
+- Starlink says it has accepted every Indian security condition and is waiting on approvals and spectrum. A day later SpaceX pitched Vietnam as a Starlink factory hub. Hero: Tony Webster, Starlink dish on a truck roof, 11 Oct 2023, CC BY 2.0.
+- Correction on the Kimbal Robotaxi piece: Tesla did not give a fleet count on stage at the 3 Dec meeting, but its X account posted "now over 1,000 Cybercabs in Texas" that afternoon.
+- Also records that Cybercab count and the next three cities on the AGM recap, the UK and Italy November figures on the France surge piece (nine-market total about 74%, not 75%), and Starlink's India FAQ on the Reliance reply. That page's sign-off now links to `/author.html`.
+
 ## 4 Dec 2026
 
 - Dispatch (evening): eight original stories in one publish. Four are dated 4 Dec; four 1 Dec stories land late and keep their 1 Dec dates.
