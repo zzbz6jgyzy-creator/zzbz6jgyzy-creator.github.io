@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-05T17:18:31.755Z",
+  "generatedAt": "2026-12-05T17:40:27.608Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -286,21 +286,72 @@
   ],
   "changes": [
     {
-      "type": "changed",
-      "factId": "tesla-software:most-common",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.38.5.11@34.6",
-      "next": "2026.38.5.11@34.5",
-      "at": "2026-12-05T17:18:25.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.38.5.11@34.6 to 2026.38.5.11@34.5.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-05T17:18:25.000Z|2026.38.5.11@34.5"
+      "type": "logged",
+      "factId": "dispatch:/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
+      "at": "2026-12-05T17:20:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
+      "href": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
+      "summary": "NHTSA closed defect petition DP23002 on 4 Dec after almost three and a half years. The petition said a voltage dip could make older Teslas read a light pedal press as full throttle. NHTSA found no basis for the theory and says driver error was the likely cause. In the crashes with vehicle data, the accelerator was usually pressed hard and the brake untouched. The numbers, what the theory claimed and what the decision leaves open.",
+      "title": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
+      "id": "logged|dispatch:/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html|2026-12-05T17:20:00.000Z|Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
+      "topic": "robotaxi",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals",
+      "at": "2026-12-05T17:18:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
+      "href": "/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
+      "summary": "Tesla said on 3 Dec that it has over 1,000 Cybercabs in Texas, Robotaxi in eight cities and 10 million autonomous miles, with Las Vegas, Jacksonville and Phoenix next. Las Vegas already has Waymo, Zoox and, since 2 Dec, Motional on Uber. Phoenix has had Waymo since 2020. How Tesla's count compares with the Texas register, and what's waiting in each city.",
+      "title": "Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals",
+      "id": "logged|dispatch:/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html|2026-12-05T17:18:00.000Z|Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-europe-november-nine-markets.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France",
+      "at": "2026-12-05T17:16:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-europe-november-nine-markets.html",
+      "href": "/dispatch/tesla-europe-november-nine-markets.html",
+      "summary": "Germany, the UK and Italy have now reported November. Across nine European markets Tesla registered 32,964 cars, up about 74% on last November by my math. France did a lot of the work, but without France the other eight are still up about 37%, and only Norway and the Netherlands fell. The full table and year-to-date totals.",
+      "title": "Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France",
+      "id": "logged|dispatch:/dispatch/tesla-europe-november-nine-markets.html|2026-12-05T17:16:00.000Z|Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/starlink-india-security-vietnam-factory-hub.html",
+      "topic": "starlink",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub",
+      "at": "2026-12-05T17:14:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/starlink-india-security-vietnam-factory-hub.html",
+      "href": "/dispatch/starlink-india-security-vietnam-factory-hub.html",
+      "summary": "Starlink published a 'Starlink in India' explainer on 3 Dec saying it accepted every security condition, demonstrated compliance to more than 30 officials in October 2025 and is waiting only on final approvals and spectrum, four years after it applied. On 4 Dec in Hanoi, SpaceX told Vietnam's deputy prime minister it wants the country to be a regional and global hub for Starlink equipment. What each says, and what's a plan rather than a done deal.",
+      "title": "Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub",
+      "id": "logged|dispatch:/dispatch/starlink-india-security-vietnam-factory-hub.html|2026-12-05T17:14:00.000Z|Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub"
     },
     {
       "type": "changed",
@@ -507,23 +558,6 @@
       "id": "logged|dispatch:/dispatch/tesla-europe-november-france-surge.html|2026-12-01T17:22:00.000Z|Tesla's France registrations jumped almost sixfold in November. In the other early European markets, it was flat"
     },
     {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/cursor-is-now-grok-build.html",
-      "topic": "grok",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
-      "at": "2026-12-01T17:20:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/cursor-is-now-grok-build.html",
-      "href": "/dispatch/cursor-is-now-grok-build.html",
-      "summary": "SpaceX renamed Cursor to Grok Build on 30 Nov, folding it into five Grok-branded products. The IDE, sessions and third-party models carry over unchanged; the Agents Window was rewritten and is 3x more responsive; the Grok Build terminal app gains Cursor's agent harness and imports Claude Code and Codex sessions; @Cursor tags switch to @Build from 7 Dec. What changes, what doesn't, and the 2027 Starmind line hidden at the end.",
-      "title": "Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec",
-      "id": "logged|dispatch:/dispatch/cursor-is-now-grok-build.html|2026-12-01T17:20:00.000Z|Cursor is now Grok Build. What changes for developers, and why @Cursor becomes @Build on 7 Dec"
-    },
-    {
       "type": "changed",
       "factId": "starlink:in-orbit",
       "topic": "starlink",
@@ -539,57 +573,6 @@
       "summary": "McDowell snapshot: inOrbit 11,185 → 11,181; working 11,171 → 11,166; operational 9,319 → 9,277. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-12-01T16:20:06.000Z|11181"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-denies-iran-starlink-trump-possible.html",
-      "topic": "starlink",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "SpaceX calls the Iran-Starlink story \"patently false.\" Trump says it's possible, and Iran calls seized terminals \"spoils of war\"",
-      "at": "2026-11-30T17:20:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
-      "href": "/dispatch/spacex-denies-iran-starlink-trump-possible.html",
-      "summary": "SpaceX says it has no evidence Iranian forces ever used Starlink and wants The Washington Post to retract its 28 Nov report. President Trump said on Sunday it was \"possible,\" Iran's foreign ministry called seized terminals \"lawful spoils of war\" on Monday, and the Post says it stands by its reporting. Who said what, and what is still unproven.",
-      "title": "SpaceX calls the Iran-Starlink story \"patently false.\" Trump says it's possible, and Iran calls seized terminals \"spoils of war\"",
-      "id": "logged|dispatch:/dispatch/spacex-denies-iran-starlink-trump-possible.html|2026-11-30T17:20:00.000Z|SpaceX calls the Iran-Starlink story \"patently false.\" Trump says it's possible, and Iran calls seized terminals \"spoils of war\""
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-tesla-merger-wsj-vote-math.html",
-      "topic": "tesla",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "WSJ says a SpaceX-Tesla deal could land by year-end. CLSA's \"four shares\" math, and why the vote is harder than 50%",
-      "at": "2026-11-30T17:18:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-tesla-merger-wsj-vote-math.html",
-      "href": "/dispatch/spacex-tesla-merger-wsj-vote-math.html",
-      "summary": "The Wall Street Journal reported on 29 Nov that SpaceX and Tesla are discussing an all-stock merger that could be agreed by year-end or soon after, with Tesla holders expected to want a premium of 20% or more. CLSA now models four SpaceX shares per Tesla share. What that is worth at Friday's close, what the analysts' premiums translate to, and why a majority of all Tesla shares could mean roughly 72% of outside votes cast.",
-      "title": "WSJ says a SpaceX-Tesla deal could land by year-end. CLSA's \"four shares\" math, and why the vote is harder than 50%",
-      "id": "logged|dispatch:/dispatch/spacex-tesla-merger-wsj-vote-math.html|2026-11-30T17:18:00.000Z|WSJ says a SpaceX-Tesla deal could land by year-end. CLSA's \"four shares\" math, and why the vote is harder than 50%"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/falcon-9-november-no-starlink.html",
-      "topic": "starship",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Falcon 9 flew seven times in November and none of them carried Starlink. Six were for the Pentagon",
-      "at": "2026-11-30T17:16:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/falcon-9-november-no-starlink.html",
-      "href": "/dispatch/falcon-9-november-no-starlink.html",
-      "summary": "With USSF-380 on 29 Nov, Falcon 9 ended November with seven launches: six national security missions from Vandenberg and one space station cargo flight. None carried Starlink satellites, the only such month in launch records going back to January 2025. The month-by-month numbers, what USSF-380 carried, and what SpaceX has said about moving Starlink to Starship.",
-      "title": "Falcon 9 flew seven times in November and none of them carried Starlink. Six were for the Pentagon",
-      "id": "logged|dispatch:/dispatch/falcon-9-november-no-starlink.html|2026-11-30T17:16:00.000Z|Falcon 9 flew seven times in November and none of them carried Starlink. Six were for the Pentagon"
     },
     {
       "type": "changed",
@@ -2334,14 +2317,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-11-17T08:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2355,14 +2338,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-12-05T14:38:02.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2376,35 +2359,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-05T17:18:31.755Z",
+      "lastChecked": "2026-12-05T17:40:27.608Z",
       "lastVerified": "2026-12-05T17:18:25.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2413,87 +2396,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.734Z",
-      "finished": "2026-12-05T17:18:31.741Z"
+      "started": "2026-12-05T17:40:27.589Z",
+      "finished": "2026-12-05T17:40:27.594Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.741Z",
-      "finished": "2026-12-05T17:18:31.741Z"
+      "started": "2026-12-05T17:40:27.594Z",
+      "finished": "2026-12-05T17:40:27.594Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.741Z",
-      "finished": "2026-12-05T17:18:31.741Z"
+      "started": "2026-12-05T17:40:27.594Z",
+      "finished": "2026-12-05T17:40:27.594Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.741Z",
-      "finished": "2026-12-05T17:18:31.748Z"
+      "started": "2026-12-05T17:40:27.594Z",
+      "finished": "2026-12-05T17:40:27.601Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.748Z",
-      "finished": "2026-12-05T17:18:31.751Z"
+      "started": "2026-12-05T17:40:27.601Z",
+      "finished": "2026-12-05T17:40:27.604Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.751Z",
-      "finished": "2026-12-05T17:18:31.752Z"
+      "started": "2026-12-05T17:40:27.604Z",
+      "finished": "2026-12-05T17:40:27.605Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.752Z",
-      "finished": "2026-12-05T17:18:31.752Z"
+      "started": "2026-12-05T17:40:27.605Z",
+      "finished": "2026-12-05T17:40:27.606Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.752Z",
-      "finished": "2026-12-05T17:18:31.753Z"
+      "started": "2026-12-05T17:40:27.606Z",
+      "finished": "2026-12-05T17:40:27.606Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.753Z",
-      "finished": "2026-12-05T17:18:31.753Z"
+      "started": "2026-12-05T17:40:27.606Z",
+      "finished": "2026-12-05T17:40:27.606Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.753Z",
-      "finished": "2026-12-05T17:18:31.754Z"
+      "started": "2026-12-05T17:40:27.606Z",
+      "finished": "2026-12-05T17:40:27.607Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.754Z",
-      "finished": "2026-12-05T17:18:31.755Z"
+      "started": "2026-12-05T17:40:27.607Z",
+      "finished": "2026-12-05T17:40:27.608Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.755Z",
-      "finished": "2026-12-05T17:18:31.755Z"
+      "started": "2026-12-05T17:40:27.608Z",
+      "finished": "2026-12-05T17:40:27.608Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-05T17:18:31.755Z",
-      "finished": "2026-12-05T17:18:31.755Z"
+      "started": "2026-12-05T17:40:27.608Z",
+      "finished": "2026-12-05T17:40:27.608Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-05T17:18:31.755Z",
+    "generatedAt": "2026-12-05T17:40:27.608Z",
     "factCount": 20,
-    "changeCount": 118,
+    "changeCount": 117,
     "conflictCount": 2,
     "issues": [
       {
