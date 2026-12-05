@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-05T00:15:13Z",
+  "updated": "2026-12-05T08:01:52Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 2973,
+  "fleet": 2975,
   "latest": "2026.38.6.12",
   "versions": [
     {
       "id": "2026.38.6.12",
       "date": "2026-12-03",
-      "count": 8,
-      "fleet": 2973,
-      "percent": 0.3,
+      "count": 23,
+      "fleet": 2975,
+      "percent": 0.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.2",
@@ -52,21 +52,21 @@
         "US"
       ],
       "countryCounts": {
-        "US": 8
+        "US": 23
       },
-      "pending": 23,
+      "pending": 10,
       "firstSeen": "2026-12-03T02:47:53Z",
-      "lastSeen": "2026-12-04T22:21:48Z"
+      "lastSeen": "2026-12-05T05:12:07Z"
     },
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 52,
-      "fleet": 2973,
-      "percent": 1.7,
+      "count": 66,
+      "fleet": 2975,
+      "percent": 2.2,
       "fsd": null,
       "fsdHw3": null,
-      "fsdHw4": null,
+      "fsdHw4": "14.3.13",
       "features": [
         {
           "title": "Minor Fixes",
@@ -79,6 +79,10 @@
         {
           "title": "Arrival Options",
           "text": "- You can now select an arrival option such as Parking Lot, Street, Driveway, and Pull Over for Robotaxi-style drop offs. - Your preferences for arrival options and preferred parking positions are persisted for each des\u2026"
+        },
+        {
+          "title": "Automatic Collision Evasion",
+          "text": "Automatic Collision Evasion activates Full Self-Driving (Supervised) to try to keep your vehicle safe and then continue driving. It can engage while you are driving manually and detects that you are not sufficiently att\u2026"
         },
         {
           "title": "Charger Network View",
@@ -95,10 +99,6 @@
         {
           "title": "FSD (Supervised) v14.3 Lite",
           "text": "FSD (Supervised) v14.3 Lite includes: - Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that ha\u2026"
-        },
-        {
-          "title": "Full Self-Driving (Supervised)",
-          "text": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other v\u2026"
         }
       ],
       "countries": [
@@ -106,9 +106,9 @@
         "GB",
         "DE",
         "CH",
+        "FR",
         "TW",
         "ES",
-        "FR",
         "NL",
         "AT",
         "SK",
@@ -118,16 +118,17 @@
         "CA",
         "PL",
         "IT",
-        "IE"
+        "IE",
+        "HU"
       ],
       "countryCounts": {
-        "US": 12,
+        "US": 23,
         "GB": 8,
         "DE": 7,
-        "CH": 5,
+        "CH": 6,
+        "FR": 4,
         "TW": 3,
         "ES": 3,
-        "FR": 3,
         "NL": 2,
         "AT": 1,
         "SK": 1,
@@ -137,17 +138,18 @@
         "CA": 1,
         "PL": 1,
         "IT": 1,
-        "IE": 1
+        "IE": 1,
+        "HU": 1
       },
-      "pending": 37,
+      "pending": 30,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-04T23:59:47Z"
+      "lastSeen": "2026-12-05T07:45:07Z"
     },
     {
       "id": "2026.38.6.6",
       "date": "2026-12-01",
       "count": 0,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -162,9 +164,9 @@
     {
       "id": "2026.44.3.1",
       "date": "2026-11-27",
-      "count": 126,
-      "fleet": 2973,
-      "percent": 4.2,
+      "count": 127,
+      "fleet": 2975,
+      "percent": 4.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -232,7 +234,7 @@
         "GB": 12,
         "DE": 9,
         "CH": 8,
-        "FR": 6,
+        "FR": 7,
         "CA": 4,
         "ES": 4,
         "TW": 3,
@@ -254,13 +256,13 @@
       },
       "pending": 11,
       "firstSeen": "2026-11-27T06:53:42Z",
-      "lastSeen": "2026-12-04T21:33:44Z"
+      "lastSeen": "2026-12-05T02:05:18Z"
     },
     {
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -276,7 +278,7 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 1.0,
       "fsd": null,
       "fsdHw3": null,
@@ -328,8 +330,8 @@
     {
       "id": "2026.44.1",
       "date": "2026-11-17",
-      "count": 533,
-      "fleet": 2973,
+      "count": 534,
+      "fleet": 2975,
       "percent": 17.9,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -401,7 +403,7 @@
         "PT"
       ],
       "countryCounts": {
-        "US": 349,
+        "US": 350,
         "GB": 32,
         "CA": 27,
         "FR": 17,
@@ -432,15 +434,15 @@
         "HK": 1,
         "PT": 1
       },
-      "pending": 22,
+      "pending": 21,
       "firstSeen": "2026-11-17T04:38:20Z",
-      "lastSeen": "2026-12-04T04:24:43Z"
+      "lastSeen": "2026-12-05T03:51:47Z"
     },
     {
       "id": "2026.38.5.13",
       "date": "2026-11-13",
       "count": 657,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 22.1,
       "fsd": null,
       "fsdHw3": null,
@@ -491,7 +493,7 @@
         "PR": 2,
         "MX": 2
       },
-      "pending": 19,
+      "pending": 18,
       "firstSeen": "2026-11-13T23:33:09Z",
       "lastSeen": "2026-12-04T21:34:09Z"
     },
@@ -499,7 +501,7 @@
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 47,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 1.6,
       "fsd": null,
       "fsdHw3": null,
@@ -570,7 +572,7 @@
       "id": "2026.38.5.12",
       "date": "2026-11-04",
       "count": 606,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 20.4,
       "fsd": null,
       "fsdHw3": null,
@@ -629,7 +631,7 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -684,7 +686,7 @@
       "id": "2026.38.6.1",
       "date": "2026-10-29",
       "count": 137,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 4.6,
       "fsd": null,
       "fsdHw3": null,
@@ -739,7 +741,7 @@
       "id": "2026.38.6",
       "date": "2026-10-29",
       "count": 354,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 11.9,
       "fsd": null,
       "fsdHw3": null,
@@ -870,7 +872,7 @@
       "id": "2026.38.5.6",
       "date": "2026-10-24",
       "count": 152,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 5.1,
       "fsd": null,
       "fsdHw3": null,
@@ -925,7 +927,7 @@
       "id": "2026.38.5.11",
       "date": "2026-10-24",
       "count": 1028,
-      "fleet": 2973,
+      "fleet": 2975,
       "percent": 34.6,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -978,7 +980,7 @@
         "PR": 2,
         "UA": 2
       },
-      "pending": 6,
+      "pending": 7,
       "firstSeen": "2026-10-24T19:43:09Z",
       "lastSeen": "2026-12-01T20:48:09Z"
     },
