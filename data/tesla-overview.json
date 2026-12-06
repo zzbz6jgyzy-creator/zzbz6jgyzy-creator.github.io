@@ -160,7 +160,7 @@
     ]
   },
   "software": {
-    "updated": "2026-12-06T04:05:33Z",
+    "updated": "2026-12-06T13:41:44Z",
     "id": "2026.38.6.12",
     "firstSeen": "2026-12-03T02:47:53Z",
     "source": "https://teslascope.com/software",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-robotaxi-austin-690-square-miles.html",
+      "image": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
+      "title": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'",
+      "summary": "Tesla's Robotaxi account posted a bigger Austin map on 2 Dec, pushing service north into Round Rock, Cedar Park, Pflugerville and Leander. Independent trackers put it at about 690 square miles as of 2 Dec, up from about 442 on 9 Nov and roughly 20 at launch in June 2025. How it compares with Waymo, what Musk said about highways, and what the map doesn't tell you.",
+      "tag": "Robotaxi",
+      "date": "2026-12-06T17:26:00Z",
+      "thumb": "/assets/dispatch/tesla-cybercab-san-mateo-2025-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-ai4-5-chip-cancelled-report.html",
+      "image": "/assets/dispatch/tesla-model-3-highland-interior.jpg",
+      "title": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
+      "summary": "The Information reported on 2 Dec that Tesla scrapped its AI4.5 car chip after it couldn't move data fast enough, ten days after Musk said Tesla cut its memory to save money. Tesla hasn't confirmed it. At the 3 Dec shareholder meeting Musk said cars stay on AI4 for now. Where each Tesla computer stands, and what's still unanswered.",
+      "tag": "Hardware",
+      "date": "2026-12-06T17:25:00Z",
+      "thumb": "/assets/dispatch/tesla-model-3-highland-interior-480w.webp"
+    },
     {
       "url": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
       "image": "/assets/dispatch/tesla-model-3-wheel-pedals.jpg",
@@ -207,25 +225,7 @@
       "tag": "FSD",
       "date": "2026-12-04T17:26:00Z",
       "thumb": "/assets/dispatch/tesla-gigafactory-shanghai-aerial-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html",
-      "image": "/assets/dispatch/robyn-denholm-cebit-2018.jpg",
-      "title": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm, as the SpaceX merger talks aim for Christmas",
-      "summary": "Tesla's SEC filing gives the final numbers from Thursday's annual meeting. Board chair Robyn Denholm was re-elected, but 24.4% of votes went against her, almost exactly her 2023 level, while opposition to JB Straubel halved and say-on-pay support rose to 86.6%. Denholm, who leads the merger committee, said there's no SpaceX agreement yet. CNBC reports the two sides are aiming for one by Christmas. The numbers, my math and what a merger vote would need.",
-      "tag": "Shareholders",
-      "date": "2026-12-04T17:24:00Z",
-      "thumb": "/assets/dispatch/robyn-denholm-cebit-2018-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-2026-shareholder-meeting-what-musk-said.html",
-      "image": "/assets/dispatch/giga-texas-building1.jpg",
-      "title": "Tesla's 2026 shareholder meeting: everything Musk said",
-      "summary": "Optimus, Cybercab, FSD, Roadster, AI5 and the merger question nobody asked Musk: our full account of the 3 December meeting.",
-      "tag": "Tesla",
-      "date": "2026-12-04T09:38:19Z",
-      "thumb": "/assets/dispatch/giga-texas-building1-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-05T17:20:00Z"
+  "articlesUpdated": "2026-12-06T17:28:00Z"
 }

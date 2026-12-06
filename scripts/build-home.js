@@ -249,7 +249,9 @@ const latestStories = (() => {
   try {
     return (JSON.parse(rd("data/articles.json")).articles || []).map((a) => {
       const p = a.picture, ok = p && p.base && ["avif", "webp"].every((ext) => fs.existsSync(path.join(R, `${p.base}-480w.${ext}`.replace(/^\//, ""))));
-      return ok ? a : { ...a, picture: null };
+      const row = ok ? a : { ...a, picture: null };
+      // Homepage-only shorter headlines (articles.json homeTitle) keep the 390px first-and-a-half-screen density.
+      return row.homeTitle ? { ...row, title: row.homeTitle } : row;
     });
   } catch (e) { return []; }
 })();

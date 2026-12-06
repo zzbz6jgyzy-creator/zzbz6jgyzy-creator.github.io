@@ -6,7 +6,43 @@
     <atom:link href="https://superchargeddaily.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Original Tesla, SpaceX and xAI reporting, plus tracker changes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:28:00 +0000</lastBuildDate>
+    <item>
+      <title>SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:28:00 +0000</pubDate>
+      <category>AI compute</category>
+      <description>SpaceX's 4 Dec SEC filing turns October's commitment letter, which described about $40 billion of principal, into a signed master lease for equipment costing up to about $51.3 billion, with weighted-average interest of about 8.28%. A day later Musk asked anyone with GB300s online right now to rent them to SpaceX for Grok inference. The terms, what changed since October, and Epoch's Colossus 2 numbers as of 6 Dec.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/nvl72-rack-computex-2024.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield. Jamie Dimon says he wants to test Starlink as a cable backup</title>
+      <link>https://superchargeddaily.com/dispatch/shotwell-starlink-kill-chain-starshield-dimon-cables.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/shotwell-starlink-kill-chain-starshield-dimon-cables.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:27:00 +0000</pubDate>
+      <category>Starlink</category>
+      <description>At the Reagan National Defense Forum on 5 Dec, SpaceX president Gwynne Shotwell said Starlink is a civil, commercial network that should not be used in the kill chain, and that SpaceX wants that traffic on the government-owned Starshield. On the same stage JPMorgan's Jamie Dimon said he wants to test Starlink V3 once it's available, because 'we are deeply reliant on somebody's cable.' Musk then replied that it will take V4, not V3. What was said, and what's still unconfirmed.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/gwynne-shotwell-nasa-2013.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-robotaxi-austin-690-square-miles.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-robotaxi-austin-690-square-miles.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:26:00 +0000</pubDate>
+      <category>Robotaxi</category>
+      <description>Tesla's Robotaxi account posted a bigger Austin map on 2 Dec, pushing service north into Round Rock, Cedar Park, Pflugerville and Leander. Independent trackers put it at about 690 square miles as of 2 Dec, up from about 442 on 9 Nov and roughly 20 at launch in June 2025. How it compares with Waymo, what Musk said about highways, and what the map doesn't tell you.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-ai4-5-chip-cancelled-report.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-ai4-5-chip-cancelled-report.html</guid>
+      <pubDate>Sun, 06 Dec 2026 17:25:00 +0000</pubDate>
+      <category>Hardware</category>
+      <description>The Information reported on 2 Dec that Tesla scrapped its AI4.5 car chip after it couldn't move data fast enough, ten days after Musk said Tesla cut its memory to save money. Tesla hasn't confirmed it. At the 3 Dec shareholder meeting Musk said cars stay on AI4 for now. Where each Tesla computer stands, and what's still unanswered.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-model-3-highland-interior.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes</title>
       <link>https://superchargeddaily.com/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html</link>
@@ -692,56 +728,12 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/willcox-playa-cochise-2014.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Grok Bot on Mac can now use Messages, Mail and Notes. Here's how it compares with the phone app</title>
-      <link>https://superchargeddaily.com/dispatch/grok-bot-mac-apple-apps.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/grok-bot-mac-apple-apps.html</guid>
-      <pubDate>Fri, 13 Nov 2026 14:53:12 +0000</pubDate>
-      <category>Grok</category>
-      <description>Grok Bot's Mac app can now connect to seven Apple apps, including Mail and Notes, which the phone version doesn't list. What each permission allows, what's missing, and which one to think twice about.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/macbook-pro-16-2021.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bloomberg says SpaceX and Tesla talks have moved to terms, with a December announcement possible (as of 12 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-tesla-merger-december.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-tesla-merger-december.html</guid>
-      <pubDate>Fri, 13 Nov 2026 08:59:43 +0000</pubDate>
-      <category>Tesla</category>
-      <description>Bloomberg, citing unnamed sources, said on 12 Nov 2026 that SpaceX and Tesla boards are negotiating terms and governance, with an announcement as soon as December or early 2027. Neither company has confirmed this. At Thursday's closes, a no-premium swap works out to about 2.84 SPCX shares per TSLA share. That figure is a calculation, not a reported term.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/starbase-boca-chica-june-2021.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nonprofits sue SpaceXSI and four other AI labs to freeze frontier AI. What a freeze could mean for Grok 4.8</title>
-      <link>https://superchargeddaily.com/dispatch/ai-freeze-lawsuit-spacexsi.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/ai-freeze-lawsuit-spacexsi.html</guid>
-      <pubDate>Fri, 13 Nov 2026 08:59:43 +0000</pubDate>
-      <category>Grok</category>
-      <description>Four nonprofits filed suit in San Francisco on 12 Nov 2026 asking a judge to bar Anthropic, Google, Meta, OpenAI and SpaceXSI from building anything more capable than what they had that day. What the complaint alleges about Grok. This is a complaint; no judge has ruled.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/sf-superior-courthouse.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla Robotaxi now runs 24/7 in all eight cities (as of 11 Nov 2026)</title>
-      <link>https://superchargeddaily.com/dispatch/robotaxi-24-7-every-city.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/robotaxi-24-7-every-city.html</guid>
-      <pubDate>Thu, 12 Nov 2026 14:54:53 +0000</pubDate>
-      <category>Robotaxi</category>
-      <description>Tesla's Robotaxi account says rides now run around the clock in every city where the service operates, as of 11 Nov 2026. That's 168 hours a week, up from 112 at the end of August. The 2am close lasted 12 days. When I wrote that change up, I projected 24/7 around New Year's Eve if Tesla kept its August-to-October pace. It got there about 50 days sooner.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-cybercab-harrison-sf-june-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tracker: Starlink in orbit</title>
+      <title>Tracker: Starlink McDowell snapshot</title>
       <link>https://superchargeddaily.com/starlink.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-06T02:36:40.000Z-11177</guid>
       <pubDate>Sun, 06 Dec 2026 02:36:40 +0000</pubDate>
       <category>starlink</category>
-      <description>Starlink in orbit changed from 11179 to 11177.</description>
-    </item>
-    <item>
-      <title>Tracker: Starlink McDowell snapshot</title>
-      <link>https://superchargeddaily.com/starlink.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-05T02:05:13.000Z-11179</guid>
-      <pubDate>Sat, 05 Dec 2026 02:05:13 +0000</pubDate>
-      <category>starlink</category>
-      <description>McDowell snapshot: inOrbit 11,181 → 11,179; working 11,166 → 11,164; operational 9,277 → 9,278. This is a published table snapshot, not a live operator feed.</description>
+      <description>McDowell snapshot: inOrbit 11,179 → 11,177; working 11,164 → 11,162. This is a published table snapshot, not a live operator feed.</description>
     </item>
     <item>
       <title>Tracker: 2026.38.6.12</title>
@@ -822,6 +814,14 @@
       <pubDate>Tue, 10 Nov 2026 11:51:51 +0000</pubDate>
       <category>software</category>
       <description>2026.38.4.5 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
+    </item>
+    <item>
+      <title>Tracker: 2026.38.5.12</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.38.5.12-2026-11-07T10:28:03.000Z-477</guid>
+      <pubDate>Sat, 07 Nov 2026 10:28:03 +0000</pubDate>
+      <category>software</category>
+      <description>2026.38.5.12 moved from 436 to 477 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
   </channel>
 </rss>
