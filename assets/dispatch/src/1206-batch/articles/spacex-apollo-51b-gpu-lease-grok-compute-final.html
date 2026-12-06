@@ -1,0 +1,70 @@
+<!-- slug: spacex-apollo-51b-gpu-lease-grok-compute | section: SpaceX > AI compute (topic spacex; also a Grok page card) | date: 6 Dec 2026 | byline: Alex R -->
+<!-- Path: /dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html -->
+<!-- <title>: SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok | Supercharged Daily -->
+<!-- meta description: SpaceX's 4 Dec SEC filing turns October's commitment letter, which described about $40 billion of principal, into a signed master lease for equipment costing up to about $51.3 billion, with weighted-average interest of about 8.28%. A day later Musk asked anyone with GB300s online right now to rent them to SpaceX for Grok inference. The terms, what changed since October, and Epoch's Colossus 2 numbers as of 6 Dec. -->
+<!-- Media: hero/card = existing live asset /assets/dispatch/nvl72-rack-computex-2024.jpg (already in the repo from the 1 Dec Kyber piece; copy also in /workspace/autopub/spacex-apollo-51b-gpu-lease-grok-compute/). 极客湾Geekerwan, CC BY 3.0, Wikimedia Commons, GB200 NVL72 rack (ASUS ESC AI POD) at Computex 2024; illustration only, not SpaceX hardware. Embed: https://x.com/elonmusk/status/2129238004443009475 (5 Dec 2026, 10:34am ET / 7:34am PT; oEmbed checked). -->
+<!-- Related (both ways): /dispatch/spacex-40b-gpu-lease.html, /dispatch/colossus-2-epoch-largest-ai-data-center.html, /dispatch/spacex-compute-prices-google-more.html, /dispatch/anthropic-spacex-compute-3-1b.html -->
+<!-- TIME-SENSITIVE: update when the first lease tranche is drawn or Musk names a rental deal; Epoch figures change often. Times ET with PT in brackets. -->
+<article class="article">
+  <p class="eyebrow">SpaceX · AI compute · 6 Dec 2026</p>
+  <h1>SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok</h1>
+  <p class="standfirst"><strong>SpaceX has signed the final version of its GPU lease with an entity managed by an affiliate of Apollo Global Management. Its 4 Dec SEC filing puts the equipment at up to about $51.3 billion, with weighted-average interest of about 8.28%. October's filing described about $40 billion of principal; the new filing's comparable figure is about $43.6 billion. The next morning Musk said SpaceX "desperately" wants to rent outside compute for Grok inference so its own unrented Colossus 2 capacity can go to training. Here are the terms, what changed, and how big Colossus 2 is as of 6 Dec.</strong></p>
+  <p class="meta"><span>From <a href="/author.html">Alex R</a></span><span>SpaceX · News &amp; analysis</span></p>
+  <p class="sd-disclosure">The editor holds Tesla and SpaceX shares. Supercharged Daily is independent and not affiliated with Tesla or SpaceX. Nothing here is financial advice.</p>
+
+  <figure class="sd-hero">
+    <img src="/assets/dispatch/nvl72-rack-computex-2024.jpg" alt="A server rack built around Nvidia's GB200 NVL72, on display at the Computex trade show in 2024" width="1600" height="900" style="width:100%;height:auto;" fetchpriority="high" decoding="async">
+    <figcaption><small>A server rack built around Nvidia's GB200 NVL72 at Computex 2024, shown for illustration. This is not SpaceX hardware. Photo: 极客湾Geekerwan, <a href="https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_von_der_COMPUTEX_2024_(_%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_20.png">via Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, cropped by Supercharged Daily.</small></figcaption>
+  </figure>
+
+  <h2>What the filing says</h2>
+  <p>SpaceX filed a <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm">Form 8-K</a> after the market closed on Friday, 4 Dec, at 4:13pm ET (1:13pm PT). It says SpaceX signed a definitive Master Equipment Lease Agreement on 1 Dec with an entity managed by an affiliate of Apollo Global Management. The lessor buys "graphics processing unit pods and related equipment" for data centers SpaceX picks, then leases them to SpaceX.</p>
+  <p>The headline number: the lessor will buy the equipment for "an aggregate purchase price of up to approximately $51.3 billion." That's a ceiling, and the filing doesn't say how much has been drawn. The gear arrives in tranches, and each tranche gets its own lease schedule of about five years. Rent is paid quarterly and generally equals one-nineteenth of that tranche's financed cost plus interest, at a weighted-average rate of about 8.28% over the life of the leases.</p>
+  <p>SpaceX also has to put money down. Before each tranche is acquired it must make an initial rent payment of 15% of that tranche, which the filing puts at about $7.7 billion in total if all the equipment is bought. SpaceX expects the part of the rent that covers financed cost to total about $43.6 billion over the lease terms. At the end of each lease it "may buy the related Equipment for nominal consideration, once all amounts due have been paid." That points to SpaceX ending up with the GPUs, though the filing doesn't put it that way.</p>
+
+  <h2>October's promise next to December's contract</h2>
+  <p>In October SpaceX had only a <a href="https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/0001104659-26-118614-index.htm">binding commitment letter</a>, which I wrote up in <a href="/dispatch/spacex-40b-gpu-lease.html">"SpaceX's $40 billion GPU deal"</a>. Here's how the two filings line up. They don't always measure the same thing, as the notes below the table explain.</p>
+  <div class="sd-table-wrap" tabindex="0"><table class="sd-table">
+    <thead><tr><th>Term</th><th>Oct 26 filing</th><th>Dec 4 filing</th></tr></thead>
+    <tbody>
+      <tr><td>Status</td><td>Commitment letter (24 Oct)</td><td>Signed master lease (1 Dec)</td></tr>
+      <tr><td>Money figure</td><td>About $40B of aggregate principal payments</td><td>Up to about $51.3B equipment purchase price; about $43.6B financed-cost rent</td></tr>
+      <tr><td>Initial rent</td><td>Not stated</td><td>15% of each tranche (about $7.7B if all drawn)</td></tr>
+      <tr><td>Quarterly rent</td><td>1/20 of financed cost, plus interest</td><td>1/19 of financed cost, plus interest</td></tr>
+      <tr><td>Interest</td><td>Fixed rate, set at pricing</td><td>Weighted average of about 8.28%</td></tr>
+      <tr><td>Term</td><td>About 5 to 5.25 years</td><td>About 5 years</td></tr>
+      <tr><td>End of lease</td><td>Not stated</td><td>May buy for nominal sum once all amounts are paid</td></tr>
+    </tbody>
+  </table></div>
+  <p>Two of those numbers are easy to confuse. October's $40 billion was the total of principal payments. The December filing's comparable figure is the financed-cost rent of about $43.6 billion, which is about 9% higher, by my math. The $51.3 billion is a different measure, the equipment purchase price, which October's filing never gave. By my math, $51.3 billion less the 15% initial rent of about $7.7 billion gives the $43.6 billion the filing quotes. October's filing said the lease schedules would start in the first half of 2027 as GPUs arrive. The new filing gives no delivery dates. Nineteen quarterly payments come to 4.75 years, by my math, which fits a term of about five years.</p>
+
+  <h2>A day later: "please reach out"</h2>
+  <figure class="figure-embed">
+    <blockquote class="twitter-tweet" data-dnt="true" data-theme="dark"><p lang="en" dir="ltr">SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.<br><br>Prices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.<br><br>We ourselves desperately want to rent AI/SI compute for…</p>&mdash; Elon Musk (@elonmusk) <a href="https://x.com/elonmusk/status/2129238004443009475">December 5, 2026</a></blockquote>
+    <figcaption><small>Post: Elon Musk (<a href="https://x.com/elonmusk">@elonmusk</a>), 10:34am ET (7:34am PT) on Saturday, 5 Dec 2026. Embedded from X.</small></figcaption>
+  </figure>
+  <p>On Saturday morning Musk <a href="https://x.com/elonmusk/status/2129238004443009475">posted</a> that SpaceX "desperately" wants "to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training!" and asked anyone with capacity "available right now" to get in touch. Three hours later he <a href="https://x.com/elonmusk/status/2129282755578020014">narrowed it</a>: "it only matters if you have GB300s that are actually online right now, not at some point in the future, and you have good software and physical security."</p>
+  <p>He was replying to <a href="https://x.com/SemiAnalysis_/status/2128883383258239007">SemiAnalysis</a>, which said on 4 Dec that GPU rental contract prices for B300s and GB300s "eased 10% MoM in November," and that for many contracts it was the first month-on-month easing it had seen. Musk's answer splits the market in two. Big, tightly networked blocks, the kind used to train models, are getting more expensive. Small blocks of under about 5,000 GPUs are getting cheaper. He made the same split on 28 Nov, in a post I covered in <a href="/dispatch/spacex-compute-prices-google-more.html">this piece</a>.</p>
+  <p>Note the word "unrented." Epoch lists Anthropic, Cursor and Reflection as outside users of Colossus 2, alongside SpaceXAI itself; <a href="/dispatch/anthropic-spacex-compute-3-1b.html">Anthropic's compute deal</a> is covered separately. What Musk describes is SpaceX renting other people's GPUs for Grok inference, so that its own capacity that isn't rented out can go to training. He gave no price, contract length or amount.</p>
+
+  <h2>How big Colossus 2 is now</h2>
+  <p>As of 6 Dec, the research group <a href="https://epoch.ai/data/data-centers">Epoch AI</a> ranks Colossus 2 in Memphis as the largest AI data center it tracks, by power and by compute. Epoch's latest satellite image of the site is dated 10 Nov.</p>
+  <div class="sd-table-wrap" tabindex="0"><table class="sd-table">
+    <thead><tr><th>Data center</th><th>IT power (Epoch, as of 6 Dec)</th></tr></thead>
+    <tbody>
+      <tr><td>SpaceXAI Colossus 2, Memphis</td><td>1,246 MW</td></tr>
+      <tr><td>Anthropic-Amazon New Carlisle, Indiana</td><td>1,037 MW</td></tr>
+      <tr><td>OpenAI Stargate Abilene, Texas</td><td>824 MW</td></tr>
+      <tr><td>Meta Prometheus, Ohio</td><td>676 MW</td></tr>
+    </tbody>
+  </table></div>
+  <p>Epoch estimates Colossus 2 at 1.475 million H100-equivalents. When I <a href="/dispatch/colossus-2-epoch-largest-ai-data-center.html">covered its ranking on 2 Nov</a>, the figure was about 1.11 million, so that's up about a third in a month, by my math. On Sunday Musk quoted a post that gave Epoch's 1,246 MW figure and wrote: "Colossus 2 will be ~double that number within ~30 days" (<a href="https://x.com/elonmusk/status/2129507934644396418">post</a>, 4:27am ET / 1:27am PT). He didn't say whether "that number" means megawatts or H100-equivalents. If it's power, doubling would be about 2.5 gigawatts, by my math. That's his forecast. Epoch's own projection for Q1 2027 is 1,776 MW and about 2.12 million H100-equivalents, which is about 43% more power than today, by my math, so Musk's figure is well ahead of Epoch's.</p>
+
+  <h2>What to watch</h2>
+  <p>The first tranche: when SpaceX makes its first 15% initial rent payment and how many GPUs it covers. The filing gives no dates. Whether anyone answers Musk's call with GB300s that are already running. And whether Colossus 2 gets anywhere near doubling by early January, against Epoch's own Q1 2027 projection of 1,776 MW.</p>
+
+  <h2>My read</h2>
+  <p>The October number undersold the deal, though less than the headline gap suggests: on the filing's own financed-cost measure it's about $43.6 billion against $40 billion. What's new is a signed contract with a ceiling of about $51.3 billion of GPUs, weighted-average interest of about 8.28%, and a 15% initial rent on each tranche. In the same week SpaceX is asking to rent more. I read that as SpaceX wanting compute it can switch on today, whatever the size of the order book. That's my inference; Musk gave no figures. Would you rather SpaceX rent Grok's inference out or keep building its own? <a href="#discussion">Tell me below</a>.</p>
+  <p class="signoff">— <a href="/author.html">Alex R</a></p>
+  <p class="credits"><small>Sources: SpaceX Form 8-K, <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm">4 Dec 2026</a> and <a href="https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/0001104659-26-118614-index.htm">26 Oct 2026</a>; Elon Musk on X (<a href="https://x.com/elonmusk/status/2129238004443009475">5 Dec</a>, <a href="https://x.com/elonmusk/status/2129282755578020014">5 Dec</a>, <a href="https://x.com/elonmusk/status/2129507934644396418">6 Dec</a>); <a href="https://x.com/SemiAnalysis_/status/2128883383258239007">SemiAnalysis on X, 4 Dec</a>; <a href="https://epoch.ai/data/data-centers">Epoch AI data center database</a> (read 6 Dec). Photo: 极客湾Geekerwan / Wikimedia Commons, CC BY 3.0. Dollar and percentage comparisons marked "my math" are my own arithmetic.</small></p>
+</article>
