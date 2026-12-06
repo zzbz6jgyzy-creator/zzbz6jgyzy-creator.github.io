@@ -1,6 +1,38 @@
 {
  "cards": [
   {
+   "href": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
+   "img": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+   "tag": "AI compute",
+   "h": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",
+   "p": "SpaceX's 4 Dec SEC filing turns October's commitment letter, which described about $40 billion of principal, into a signed master lease for equipment costing up to about $51.3 billion, with weighted-average interest of about 8.28%. A day later Musk asked anyone with GB300s online right now to rent them to SpaceX for Grok inference. The terms, what changed since October, and Epoch's Colossus 2 numbers as of 6 Dec.",
+   "homeTitle": "SpaceX signs its GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute"
+  },
+  {
+   "href": "/dispatch/shotwell-starlink-kill-chain-starshield-dimon-cables.html",
+   "img": "/assets/dispatch/gwynne-shotwell-nasa-2013.jpg",
+   "tag": "Starlink",
+   "h": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield. Jamie Dimon says he wants to test Starlink as a cable backup",
+   "p": "At the Reagan National Defense Forum on 5 Dec, SpaceX president Gwynne Shotwell said Starlink is a civil, commercial network that should not be used in the kill chain, and that SpaceX wants that traffic on the government-owned Starshield. On the same stage JPMorgan's Jamie Dimon said he wants to test Starlink V3 once it's available, because 'we are deeply reliant on somebody's cable.' Musk then replied that it will take V4, not V3. What was said, and what's still unconfirmed.",
+   "homeTitle": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield"
+  },
+  {
+   "href": "/dispatch/tesla-robotaxi-austin-690-square-miles.html",
+   "img": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
+   "tag": "Robotaxi",
+   "h": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'",
+   "p": "Tesla's Robotaxi account posted a bigger Austin map on 2 Dec, pushing service north into Round Rock, Cedar Park, Pflugerville and Leander. Independent trackers put it at about 690 square miles as of 2 Dec, up from about 442 on 9 Nov and roughly 20 at launch in June 2025. How it compares with Waymo, what Musk said about highways, and what the map doesn't tell you.",
+   "homeTitle": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's"
+  },
+  {
+   "href": "/dispatch/tesla-ai4-5-chip-cancelled-report.html",
+   "img": "/assets/dispatch/tesla-model-3-highland-interior.jpg",
+   "tag": "Hardware",
+   "h": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
+   "p": "The Information reported on 2 Dec that Tesla scrapped its AI4.5 car chip after it couldn't move data fast enough, ten days after Musk said Tesla cut its memory to save money. Tesla hasn't confirmed it. At the 3 Dec shareholder meeting Musk said cars stay on AI4 for now. Where each Tesla computer stands, and what's still unanswered.",
+   "homeTitle": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4"
+  },
+  {
    "href": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
    "img": "/assets/dispatch/tesla-model-3-wheel-pedals.jpg",
    "tag": "Safety",
@@ -31,38 +63,6 @@
    "h": "Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub",
    "p": "Starlink published a 'Starlink in India' explainer on 3 Dec saying it accepted every security condition, demonstrated compliance to more than 30 officials in October 2025 and is waiting only on final approvals and spectrum, four years after it applied. On 4 Dec in Hanoi, SpaceX told Vietnam's deputy prime minister it wants the country to be a regional and global hub for Starlink equipment. What each says, and what's a plan rather than a done deal.",
    "homeTitle": "Starlink says it has accepted every Indian security condition. A day later, SpaceX pitched Vietnam as a Starlink factory hub"
-  },
-  {
-   "href": "/dispatch/tesla-assisted-driving-china-france-vote.html",
-   "img": "/assets/dispatch/tesla-gigafactory-shanghai-aerial.jpg",
-   "tag": "FSD",
-   "h": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",
-   "p": "On Friday Tesla began sending its supervised Tesla Assisted Driving upgrade, with city-street features like those in US FSD, to eligible HW4 cars in China, activation in two to six weeks. The same day, France's transport ministry said it will vote for EU-wide approval at the 15 Dec committee after Tesla made safety changes it asked for. What's actually approved, who's left out, and how much France's vote changes the EU math.",
-   "homeTitle": "Tesla starts FSD-style city driving in China; France will vote yes on EU approval"
-  },
-  {
-   "href": "/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html",
-   "img": "/assets/dispatch/robyn-denholm-cebit-2018.jpg",
-   "tag": "Shareholders",
-   "h": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm, as the SpaceX merger talks aim for Christmas",
-   "p": "Tesla's SEC filing gives the final numbers from Thursday's annual meeting. Board chair Robyn Denholm was re-elected, but 24.4% of votes went against her, almost exactly her 2023 level, while opposition to JB Straubel halved and say-on-pay support rose to 86.6%. Denholm, who leads the merger committee, said there's no SpaceX agreement yet. CNBC reports the two sides are aiming for one by Christmas. The numbers, my math and what a merger vote would need.",
-   "homeTitle": "Tesla's final vote count: 709.7 million shares voted against Robyn Denholm"
-  },
-  {
-   "href": "/dispatch/starlink-deorbit-1000-satellites.html",
-   "img": "/assets/dispatch/starlink-train-georgia-2020.jpg",
-   "tag": "Starlink",
-   "h": "Starlink is bringing down about 1,000 satellites under a new ground-contact rule. That's roughly 1 in 11 of its fleet in orbit",
-   "p": "Starlink said on 1 Dec that every satellite must now stay in continuous contact with the ground, and that it is commanding about 1,000 satellites into controlled deorbit to meet the rule. By Jonathan McDowell's count that's about 9% of the 11,181 Starlink satellites in orbit, and close to two-thirds of all the disposals SpaceX has done since 2019. What Starlink said, what it didn't, and what it could mean for coverage after a November with no Falcon 9 Starlink launches.",
-   "homeTitle": "Starlink is bringing down about 1,000 satellites under a new ground-contact rule"
-  },
-  {
-   "href": "/dispatch/openai-models-stay-in-grok-build.html",
-   "img": "/assets/dispatch/balticservers-data-center.jpg",
-   "tag": "Grok",
-   "h": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build after a new deal with SpaceX. Here's what they cost next to Grok",
-   "p": "In August OpenAI said it would cut Cursor off after SpaceX bought it, citing Musk's companies' record on contracts. On 2 Dec it reversed course: a new agreement keeps OpenAI models in Grok Build, formerly Cursor, including the GPT-6.2 Astra model it had said it wouldn't provide. The timeline, the plans that get access, and a price comparison with Grok 4.7 and Claude from Grok Build's own docs.",
-   "homeTitle": "OpenAI backs down: GPT-6.2 Astra and Sol are coming to Grok Build"
   }
  ],
  "pins": [
@@ -76,6 +76,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
+   "title": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",
+   "tag": "AI compute",
+   "date": "2026-12-06T17:28:00Z"
+  },
+  {
+   "url": "/dispatch/shotwell-starlink-kill-chain-starshield-dimon-cables.html",
+   "title": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield. Jamie Dimon says he wants to test Starlink as a cable backup",
+   "tag": "Starlink",
+   "date": "2026-12-06T17:27:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-robotaxi-austin-690-square-miles.html",
+   "title": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'",
+   "tag": "Robotaxi",
+   "date": "2026-12-06T17:26:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-ai4-5-chip-cancelled-report.html",
+   "title": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
+   "tag": "Hardware",
+   "date": "2026-12-06T17:25:00Z"
+  },
   {
    "url": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
    "title": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",

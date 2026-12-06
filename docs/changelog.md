@@ -1,3 +1,12 @@
+## 6 Dec 2026
+
+- Dispatch (evening): four original stories in one publish, all dated 6 Dec.
+- SpaceX signed the Apollo-affiliate GPU lease on 1 Dec. The 4 Dec 8-K puts the equipment at up to about $51.3 billion and the financed-cost rent at about $43.6 billion, with weighted-average interest of about 8.28%. Musk then asked to rent outside GB300s for Grok inference. Hero: existing live NVL72 rack at Computex 2024, 极客湾Geekerwan, CC BY 3.0 (illustration, not SpaceX hardware).
+- Shotwell said Starlink "was being misused in the kill chain" and wants that traffic on Starshield. Jamie Dimon said he wants to test Starlink as a cable backup. Hero: NASA/Jay Westcott, Gwynne Shotwell, 13 Nov 2013, public domain (2013 file photo, not from the forum).
+- Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk said highway operations are "coming soon". Hero: Steve Jurvetson, Cybercab in San Mateo, 26 Jul 2025, CC BY 4.0; faces and plate blurred.
+- The Information reported on 2 Dec that Tesla has cancelled AI4.5. Tesla hasn't confirmed it. Hero: Ethan Llamas, Model 3 Highland interior, 25 Jul 2025, CC BY-SA 4.0 (no people in frame).
+- Also records the signed lease on the October GPU-lease piece, Epoch's 1,246 MW Colossus 2 figure, the AI4.5 report on the AI5/AI4 piece (2 Dec, not 3 Dec), the 690-square-mile Austin measurement on the 9 Nov geofence piece, Shotwell's kill-chain line on the Starshield cap piece, and Vandenberg's 81st launch of 2026. Sign-off links on those six pages now point to `/author.html`.
+
 ## 5 Dec 2026
 
 - Dispatch (evening): four original stories in one publish, all dated 5 Dec.

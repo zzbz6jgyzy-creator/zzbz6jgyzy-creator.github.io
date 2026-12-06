@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-05T17:20:00Z",
+  "updated": "2026-12-06T17:28:00Z",
   "articles": [
+    {
+      "url": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
+      "title": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",
+      "date": "2026-12-06T17:28:00Z",
+      "topic": "spacex",
+      "tag": "AI compute",
+      "image": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+      "summary": "SpaceX's 4 Dec SEC filing turns October's commitment letter, which described about $40 billion of principal, into a signed master lease for equipment costing up to about $51.3 billion, with weighted-average interest of about 8.28%. A day later Musk asked anyone with GB300s online right now to rent them to SpaceX for Grok inference. The terms, what changed since October, and Epoch's Colossus 2 numbers as of 6 Dec.",
+      "pinned": false,
+      "imageAlt": "A server rack built around Nvidia's GB200 NVL72, on display at the Computex trade show in 2024",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvl72-rack-computex-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",
+      "homeTitle": "SpaceX signs its GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute",
+      "minutes": 7
+    },
+    {
+      "url": "/dispatch/shotwell-starlink-kill-chain-starshield-dimon-cables.html",
+      "title": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield. Jamie Dimon says he wants to test Starlink as a cable backup",
+      "date": "2026-12-06T17:27:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/gwynne-shotwell-nasa-2013.jpg",
+      "summary": "At the Reagan National Defense Forum on 5 Dec, SpaceX president Gwynne Shotwell said Starlink is a civil, commercial network that should not be used in the kill chain, and that SpaceX wants that traffic on the government-owned Starshield. On the same stage JPMorgan's Jamie Dimon said he wants to test Starlink V3 once it's available, because 'we are deeply reliant on somebody's cable.' Musk then replied that it will take V4, not V3. What was said, and what's still unconfirmed.",
+      "pinned": false,
+      "imageAlt": "SpaceX president Gwynne Shotwell speaking into a microphone at a panel table",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gwynne-shotwell-nasa-2013",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield. Jamie Dimon says he wants to test Starlink as a cable backup",
+      "homeTitle": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/tesla-robotaxi-austin-690-square-miles.html",
+      "title": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'",
+      "date": "2026-12-06T17:26:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
+      "summary": "Tesla's Robotaxi account posted a bigger Austin map on 2 Dec, pushing service north into Round Rock, Cedar Park, Pflugerville and Leander. Independent trackers put it at about 690 square miles as of 2 Dec, up from about 442 on 9 Nov and roughly 20 at launch in June 2025. How it compares with Waymo, what Musk said about highways, and what the map doesn't tell you.",
+      "pinned": false,
+      "imageAlt": "A champagne-colored Tesla Cybercab with its doors raised, parked outdoors under a tent at a car show",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-cybercab-san-mateo-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'",
+      "homeTitle": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-ai4-5-chip-cancelled-report.html",
+      "title": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
+      "date": "2026-12-06T17:25:00Z",
+      "topic": "tesla",
+      "tag": "Hardware",
+      "image": "/assets/dispatch/tesla-model-3-highland-interior.jpg",
+      "summary": "The Information reported on 2 Dec that Tesla scrapped its AI4.5 car chip after it couldn't move data fast enough, ten days after Musk said Tesla cut its memory to save money. Tesla hasn't confirmed it. At the 3 Dec shareholder meeting Musk said cars stay on AI4 for now. Where each Tesla computer stands, and what's still unanswered.",
+      "pinned": false,
+      "imageAlt": "The dashboard of a Tesla Model 3 Highland, showing the steering wheel and the central touchscreen",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-3-highland-interior",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
+      "homeTitle": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4",
+      "minutes": 6
+    },
     {
       "url": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
       "title": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
