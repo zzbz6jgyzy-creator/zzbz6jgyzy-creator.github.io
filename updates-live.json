@@ -1,16 +1,69 @@
 {
-  "updated": "2026-12-07T02:55:09Z",
+  "updated": "2026-12-07T13:49:36Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3015,
-  "latest": "2026.45.3.1",
+  "fleet": 3023,
+  "latest": "2026.38.6.13",
   "versions": [
+    {
+      "id": "2026.38.6.13",
+      "date": "2026-12-07",
+      "count": 2,
+      "fleet": 3023,
+      "percent": 0.1,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": "15.0.3",
+      "features": [
+        {
+          "title": "Bike Rack Mode",
+          "text": "With Bike Rack Mode, you can now engage FSD (Supervised) and Autosteer when a bike rack or similar hitch accessory is installed. When Bike Rack Mode is enabled, FSD (Supervised) pulls over near your destination and does\u2026"
+        },
+        {
+          "title": "FSD (Supervised) v15.0.3",
+          "text": "v15 upgrades every part of the end-to-end driving network. Includes: - Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and d\u2026"
+        },
+        {
+          "title": "Speed Camera Slowdown",
+          "text": "FSD (Supervised) can now slow down when it detects a speed camera. Press the accelerator or increase your speed profile to cancel the slowdown. If you cancel twice at the same camera, your Tesla saves that location and\u2026"
+        },
+        {
+          "title": "Tesla Reality View",
+          "text": "- New real-time generative driving visualization that continuously streams a view from an arbitrary virtual camera situated above your vehicle, enabling you to see and control what FSD is planning to do. - Select betwee\u2026"
+        },
+        {
+          "title": "Apple Music",
+          "text": "Add songs to your Apple Music queue directly from Search results and Artist pages. Tap and hold a song, or tap the three-dot menu to play next, add to queue, save to your library, or mark as a favorite. Requires an acti\u2026"
+        },
+        {
+          "title": "Automatic Navigation",
+          "text": "Automatic Navigation now adapts to your routine. In addition to Home, Work, and upcoming calendar events, your vehicle can now suggest and route to the places you visit regularly, like a school drop-off on the way to wo\u2026"
+        },
+        {
+          "title": "Camera Preview",
+          "text": "You can now open Camera Preview at any time, even if your Tesla is not in Park. Go to Controls > Service > Camera Preview and tap on any camera view to see it individually. Tap the grid button to switch back to all came\u2026"
+        },
+        {
+          "title": "Caraoke with Scoring",
+          "text": "Caraoke now scores your singing while in Park. Earn stars and track your high scores in the My Karaoke tab. On the rear display, tap the queue button to show a QR code for passengers to scan and add songs to the queue f\u2026"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "countryCounts": {
+        "US": 2
+      },
+      "pending": 2,
+      "firstSeen": "2026-12-07T07:28:09Z",
+      "lastSeen": "2026-12-07T11:06:18Z"
+    },
     {
       "id": "2026.45.3.1",
       "date": "2026-12-06",
-      "count": 1,
-      "fleet": 3015,
-      "percent": 0.0,
+      "count": 2,
+      "fleet": 3023,
+      "percent": 0.1,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -41,20 +94,22 @@
         }
       ],
       "countries": [
-        "NL"
+        "NL",
+        "IT"
       ],
       "countryCounts": {
-        "NL": 1
+        "NL": 1,
+        "IT": 1
       },
-      "pending": 2,
+      "pending": 1,
       "firstSeen": "2026-12-06T23:28:21Z",
-      "lastSeen": "2026-12-07T00:58:54Z"
+      "lastSeen": "2026-12-07T07:25:51Z"
     },
     {
       "id": "2026.38.6.12",
       "date": "2026-12-03",
       "count": 31,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 1.0,
       "fsd": null,
       "fsdHw3": null,
@@ -106,9 +161,9 @@
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 113,
-      "fleet": 3015,
-      "percent": 3.7,
+      "count": 126,
+      "fleet": 3023,
+      "percent": 4.2,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -156,6 +211,7 @@
         "NL",
         "ES",
         "AT",
+        "UA",
         "DK",
         "MY",
         "NO",
@@ -166,19 +222,19 @@
         "CA",
         "SE",
         "BG",
-        "UA",
         "SK"
       ],
       "countryCounts": {
-        "US": 52,
-        "GB": 13,
+        "US": 61,
+        "GB": 14,
         "DE": 9,
         "CH": 8,
-        "FR": 5,
+        "FR": 6,
         "TW": 5,
-        "NL": 3,
+        "NL": 4,
         "ES": 3,
         "AT": 2,
+        "UA": 2,
         "DK": 1,
         "MY": 1,
         "NO": 1,
@@ -189,18 +245,17 @@
         "CA": 1,
         "SE": 1,
         "BG": 1,
-        "UA": 1,
         "SK": 1
       },
-      "pending": 52,
+      "pending": 38,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-07T01:46:11Z"
+      "lastSeen": "2026-12-07T11:01:07Z"
     },
     {
       "id": "2026.38.6.6",
       "date": "2026-12-01",
       "count": 0,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -216,7 +271,7 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 131,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 4.3,
       "fsd": null,
       "fsdHw3": null,
@@ -313,7 +368,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -329,7 +384,7 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 1.0,
       "fsd": null,
       "fsdHw3": null,
@@ -382,7 +437,7 @@
       "id": "2026.44.1",
       "date": "2026-11-17",
       "count": 534,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 17.7,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -492,8 +547,8 @@
     {
       "id": "2026.38.5.13",
       "date": "2026-11-13",
-      "count": 663,
-      "fleet": 3015,
+      "count": 664,
+      "fleet": 3023,
       "percent": 22.0,
       "fsd": null,
       "fsdHw3": null,
@@ -539,20 +594,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 625,
+        "US": 626,
         "CA": 34,
         "PR": 2,
         "MX": 2
       },
-      "pending": 15,
+      "pending": 14,
       "firstSeen": "2026-11-13T23:33:09Z",
-      "lastSeen": "2026-12-07T01:42:46Z"
+      "lastSeen": "2026-12-07T03:49:45Z"
     },
     {
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 47,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 1.6,
       "fsd": null,
       "fsdHw3": null,
@@ -623,8 +678,8 @@
       "id": "2026.38.5.12",
       "date": "2026-11-04",
       "count": 606,
-      "fleet": 3015,
-      "percent": 20.1,
+      "fleet": 3023,
+      "percent": 20.0,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -682,7 +737,7 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -737,7 +792,7 @@
       "id": "2026.38.6.1",
       "date": "2026-10-29",
       "count": 137,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 4.5,
       "fsd": null,
       "fsdHw3": null,
@@ -792,7 +847,7 @@
       "id": "2026.38.6",
       "date": "2026-10-29",
       "count": 354,
-      "fleet": 3015,
+      "fleet": 3023,
       "percent": 11.7,
       "fsd": null,
       "fsdHw3": null,
@@ -923,8 +978,8 @@
       "id": "2026.38.5.11",
       "date": "2026-10-24",
       "count": 1028,
-      "fleet": 3015,
-      "percent": 34.1,
+      "fleet": 3023,
+      "percent": 34.0,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -976,66 +1031,9 @@
         "PR": 2,
         "UA": 2
       },
-      "pending": 7,
+      "pending": 6,
       "firstSeen": "2026-10-24T19:43:09Z",
       "lastSeen": "2026-12-01T20:48:09Z"
-    },
-    {
-      "id": "2026.38.5.10",
-      "date": "2026-10-20",
-      "count": 93,
-      "fleet": 3001,
-      "percent": 3.1,
-      "fsd": null,
-      "fsdHw3": "14.3 Lite",
-      "fsdHw4": "14.3.13",
-      "features": [
-        {
-          "title": "Arrival Options",
-          "text": "- You can now select an arrival option such as Parking Lot, Street, Driveway, and Pull Over for Robotaxi-style drop offs. - Your preferences for arrival options and preferred parking positions are persisted for each des\u2026"
-        },
-        {
-          "title": "Automatic Collision Evasion",
-          "text": "Automatic Collision Evasion activates Full Self-Driving (Supervised) to try to keep your vehicle safe and then continue driving. It can engage while you are driving manually and detects that you are not sufficiently att\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3 Lite",
-          "text": "FSD (Supervised) v14.3 Lite includes: - Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that ha\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3.13",
-          "text": "Full Self-Driving (Supervised) v14.3.13 includes: - Upgraded the Reinforcement Learning (RL) stage of training the FSD neural network, resulting in improvements in a wide variety of driving scenarios. - Upgraded the neu\u2026"
-        },
-        {
-          "title": "Full Self-Driving (Supervised)",
-          "text": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other v\u2026"
-        },
-        {
-          "title": "Speed Profiles",
-          "text": "FSD (Supervised) will now determine the appropriate speed based on a mix of driver profile, speed limit, and surrounding traffic. - Introduced new Speed Profile SLOTH, which comes with lower speeds & more conservative l\u2026"
-        },
-        {
-          "title": "Start Self-Driving from Park",
-          "text": "A button will appear on the screen when driver requirements are met. Driver requirements include (but are not limited to): - Driver is seated in driver's seat - Driver is buckled - Cabin Camera is unobstructed Brake Con\u2026"
-        },
-        {
-          "title": "UI Improvements",
-          "text": "Adjust settings like the Speed Profile and Arrival Options directly from the Self-Driving visualization on the center display."
-        }
-      ],
-      "countries": [
-        "US",
-        "CA",
-        "MX"
-      ],
-      "countryCounts": {
-        "US": 89,
-        "CA": 2,
-        "MX": 2
-      },
-      "pending": 0,
-      "firstSeen": "2026-10-20T07:52:55Z",
-      "lastSeen": "2026-10-25T23:43:42Z"
     }
   ]
 }
