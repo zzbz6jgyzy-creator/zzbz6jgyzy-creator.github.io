@@ -1,6 +1,38 @@
 {
  "cards": [
   {
+   "href": "/dispatch/tesla-spacex-merger-talks-ended.html",
+   "img": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+   "tag": "Business",
+   "h": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
+   "p": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla traded about 11% lower as of 12:36pm ET (9:36am PT), wiping about $174 billion off its market value by my math; SpaceX was down about 3%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
+   "homeTitle": "Tesla and SpaceX call off their merger talks after failing to agree on price"
+  },
+  {
+   "href": "/dispatch/tesla-giga-shanghai-5-millionth-car.html",
+   "img": "/assets/dispatch/tesla-giga-shanghai-aerial-2023.jpg",
+   "tag": "Production",
+   "h": "Giga Shanghai has built 5 million Teslas. Its latest million took 364 days, the fastest yet",
+   "p": "Tesla's Shanghai factory built its 5 millionth vehicle, a Model Y L, on Monday, 7 Dec, 364 days after its 4 millionth. Every million-car stretch since 2022, how that works out to one car about every 31 seconds, and the export numbers behind it, including how much of this year's output has gone abroad.",
+   "homeTitle": "Giga Shanghai has built 5 million Teslas, and the latest million took 364 days"
+  },
+  {
+   "href": "/dispatch/spacex-super-heavy-booster-to-florida-39a.html",
+   "img": "/assets/dispatch/starship-tower-lc39a-2022.jpg",
+   "tag": "Starship",
+   "h": "SpaceX sends a Super Heavy booster to Florida by sea, the first step toward Starship launches from the Apollo pad",
+   "p": "SpaceX laid a Super Heavy booster on its side in the Starbase Gigabay on 5 Dec and rolled it to the Port of Brownsville on 6-7 Dec for a barge trip to Florida, without its 33 engines. Trackers identify it as Booster 24. What waits at Kennedy's Pad 39A, how many Starship launches each pad's environmental review covers, and what SpaceX hasn't said.",
+   "homeTitle": "SpaceX sends a Super Heavy booster to Florida by sea"
+  },
+  {
+   "href": "/dispatch/blue-origin-10-billion-140-billion-vs-spacex.html",
+   "img": "/assets/dispatch/new-glenn-ng2-launch-2025.jpg",
+   "tag": "Competition",
+   "h": "Blue Origin raises more than $10 billion at a valuation above $140 billion. SpaceX's stock market value is about 12.5 times that",
+   "p": "Blue Origin's first outside funding round, led by Coatue and Jeff Bezos with Amazon, Nvidia and OpenAI joining, values it at more than $140 billion, per Blue Origin. What the money is for, how New Glenn's record compares with Falcon and Starship this year, and a rough side-by-side with SpaceX's stock market value.",
+   "homeTitle": "Blue Origin raises more than $10 billion at a valuation above $140 billion"
+  },
+  {
    "href": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
    "img": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
    "tag": "AI compute",
@@ -31,38 +63,6 @@
    "h": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
    "p": "The Information reported on 2 Dec that Tesla scrapped its AI4.5 car chip after it couldn't move data fast enough, ten days after Musk said Tesla cut its memory to save money. Tesla hasn't confirmed it. At the 3 Dec shareholder meeting Musk said cars stay on AI4 for now. Where each Tesla computer stands, and what's still unanswered.",
    "homeTitle": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4"
-  },
-  {
-   "href": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
-   "img": "/assets/dispatch/tesla-model-3-wheel-pedals.jpg",
-   "tag": "Safety",
-   "h": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
-   "p": "NHTSA closed defect petition DP23002 on 4 Dec after almost three and a half years. The petition said a voltage dip could make older Teslas read a light pedal press as full throttle. NHTSA found no basis for the theory and says driver error was the likely cause. In the crashes with vehicle data, the accelerator was usually pressed hard and the brake untouched. The numbers, what the theory claimed and what the decision leaves open.",
-   "homeTitle": "Regulators reject a recall petition covering 2.2 million Teslas, citing driver error"
-  },
-  {
-   "href": "/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
-   "img": "/assets/dispatch/tesla-cybercab-display-2026.jpg",
-   "tag": "Robotaxi",
-   "h": "Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals",
-   "p": "Tesla said on 3 Dec that it has over 1,000 Cybercabs in Texas, Robotaxi in eight cities and 10 million autonomous miles, with Las Vegas, Jacksonville and Phoenix next. Las Vegas already has Waymo, Zoox and, since 2 Dec, Motional on Uber. Phoenix has had Waymo since 2020. How Tesla's count compares with the Texas register, and what's waiting in each city.",
-   "homeTitle": "Tesla says it has over 1,000 Cybercabs in Texas. Two of its next three cities already have driverless rivals"
-  },
-  {
-   "href": "/dispatch/tesla-europe-november-nine-markets.html",
-   "img": "/assets/dispatch/tesla-giga-berlin-aerial-2021.jpg",
-   "tag": "Sales",
-   "h": "Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France",
-   "p": "Germany, the UK and Italy have now reported November. Across nine European markets Tesla registered 32,964 cars, up about 74% on last November by my math. France did a lot of the work, but without France the other eight are still up about 37%, and only Norway and the Netherlands fell. The full table and year-to-date totals.",
-   "homeTitle": "Tesla's November in Europe: nine markets are up about 74%, and about 37% without France"
-  },
-  {
-   "href": "/dispatch/starlink-india-security-vietnam-factory-hub.html",
-   "img": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
-   "tag": "Starlink",
-   "h": "Starlink says it has accepted every Indian security condition and is only waiting on approvals and spectrum. A day later, SpaceX pitched Vietnam as a Starlink factory hub",
-   "p": "Starlink published a 'Starlink in India' explainer on 3 Dec saying it accepted every security condition, demonstrated compliance to more than 30 officials in October 2025 and is waiting only on final approvals and spectrum, four years after it applied. On 4 Dec in Hanoi, SpaceX told Vietnam's deputy prime minister it wants the country to be a regional and global hub for Starlink equipment. What each says, and what's a plan rather than a done deal.",
-   "homeTitle": "Starlink says it has accepted every Indian security condition. A day later, SpaceX pitched Vietnam as a Starlink factory hub"
   }
  ],
  "pins": [
@@ -76,6 +76,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/tesla-spacex-merger-talks-ended.html",
+   "title": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
+   "tag": "Business",
+   "date": "2026-12-07T17:36:54Z"
+  },
+  {
+   "url": "/dispatch/tesla-giga-shanghai-5-millionth-car.html",
+   "title": "Giga Shanghai has built 5 million Teslas. Its latest million took 364 days, the fastest yet",
+   "tag": "Production",
+   "date": "2026-12-07T17:35:54Z"
+  },
+  {
+   "url": "/dispatch/spacex-super-heavy-booster-to-florida-39a.html",
+   "title": "SpaceX sends a Super Heavy booster to Florida by sea, the first step toward Starship launches from the Apollo pad",
+   "tag": "Starship",
+   "date": "2026-12-07T17:34:54Z"
+  },
+  {
+   "url": "/dispatch/blue-origin-10-billion-140-billion-vs-spacex.html",
+   "title": "Blue Origin raises more than $10 billion at a valuation above $140 billion. SpaceX's stock market value is about 12.5 times that",
+   "tag": "Competition",
+   "date": "2026-12-07T17:33:54Z"
+  },
   {
    "url": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
    "title": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",
