@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-07T02:30:08Z",
+ "checked": "2026-12-07T13:10:43Z",
  "editorialUpdated": "2026-11-17T08:45:00+00:00",
  "presets": [
   {
@@ -949,36 +949,6 @@
     "lon": -120.611,
     "az": 186,
     "coast": "west"
-   }
-  },
-  {
-   "id": "ll2-d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "title": "Falcon Heavy | Griffin Mission One",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2027-01-06T00:00:00Z",
-   "end": "",
-   "date": "2027-01-06",
-   "precision": "day",
-   "status": "TBD",
-   "note": "Lunar Exploration · Lunar Orbit",
-   "where": "Launch Complex 39A · Kennedy Space Center, FL, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "windowStart": "2027-01-06T00:00:00Z",
-   "windowEnd": "2027-01-06T00:00:00Z",
-   "vehicle": "Falcon Heavy",
-   "providerStatus": "To Be Determined",
-   "pad": {
-    "id": "lc39a",
-    "name": "Kennedy · LC-39A",
-    "short": "KSC",
-    "lat": 28.6082,
-    "lon": -80.6043,
-    "az": 48,
-    "coast": "east"
    }
   }
  ]
