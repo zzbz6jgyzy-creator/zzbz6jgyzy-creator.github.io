@@ -1,15 +1,60 @@
 {
-  "updated": "2026-12-06T21:32:00Z",
+  "updated": "2026-12-07T02:55:09Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3011,
-  "latest": "2026.38.6.12",
+  "fleet": 3015,
+  "latest": "2026.45.3.1",
   "versions": [
+    {
+      "id": "2026.45.3.1",
+      "date": "2026-12-06",
+      "count": 1,
+      "fleet": 3015,
+      "percent": 0.0,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": null,
+      "features": [
+        {
+          "title": "Tesla Assisted Driving",
+          "text": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles\u2026"
+        },
+        {
+          "title": "Tesla Assisted Driving v14.3.13",
+          "text": "Tesla Assisted Driving v14.3.13 includes: - Upgraded the Reinforcement Learning (RL) stage of training the TAD neural network, resulting in improvements in a wide variety of driving scenarios. - Upgraded the neural netw\u2026"
+        },
+        {
+          "title": "Charger Network View",
+          "text": "Charger pins on the map now cluster at normal zoom levels, showing network coverage as you zoom out. Additional third-party fast charger locations have also been added."
+        },
+        {
+          "title": "FSD (Supervised) Naming Update",
+          "text": "This change only updates the name of certain features and text in your vehicle, and does not change the way your features behave."
+        },
+        {
+          "title": "Manual Battery Preconditioning",
+          "text": "You can now manually precondition your battery to reach its optimal temperature before fast charging to save time. Start preconditioning about one hour before you plan to charge. Once the optimal temperature is reached,\u2026"
+        },
+        {
+          "title": "Security Improvements",
+          "text": "This update includes important security fixes and improvements."
+        }
+      ],
+      "countries": [
+        "NL"
+      ],
+      "countryCounts": {
+        "NL": 1
+      },
+      "pending": 2,
+      "firstSeen": "2026-12-06T23:28:21Z",
+      "lastSeen": "2026-12-07T00:58:54Z"
+    },
     {
       "id": "2026.38.6.12",
       "date": "2026-12-03",
-      "count": 30,
-      "fleet": 3011,
+      "count": 31,
+      "fleet": 3015,
       "percent": 1.0,
       "fsd": null,
       "fsdHw3": null,
@@ -52,18 +97,18 @@
         "US"
       ],
       "countryCounts": {
-        "US": 30
+        "US": 31
       },
-      "pending": 1,
+      "pending": 0,
       "firstSeen": "2026-12-03T02:47:53Z",
-      "lastSeen": "2026-12-06T01:11:11Z"
+      "lastSeen": "2026-12-06T23:29:45Z"
     },
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 99,
-      "fleet": 3011,
-      "percent": 3.3,
+      "count": 113,
+      "fleet": 3015,
+      "percent": 3.7,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -107,9 +152,9 @@
         "DE",
         "CH",
         "FR",
-        "ES",
         "TW",
         "NL",
+        "ES",
         "AT",
         "DK",
         "MY",
@@ -125,14 +170,14 @@
         "SK"
       ],
       "countryCounts": {
-        "US": 41,
+        "US": 52,
         "GB": 13,
         "DE": 9,
         "CH": 8,
         "FR": 5,
+        "TW": 5,
+        "NL": 3,
         "ES": 3,
-        "TW": 3,
-        "NL": 2,
         "AT": 2,
         "DK": 1,
         "MY": 1,
@@ -147,15 +192,15 @@
         "UA": 1,
         "SK": 1
       },
-      "pending": 48,
+      "pending": 52,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-06T21:08:57Z"
+      "lastSeen": "2026-12-07T01:46:11Z"
     },
     {
       "id": "2026.38.6.6",
       "date": "2026-12-01",
       "count": 0,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -171,8 +216,8 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 131,
-      "fleet": 3011,
-      "percent": 4.4,
+      "fleet": 3015,
+      "percent": 4.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -260,7 +305,7 @@
         "BG": 1,
         "BE": 1
       },
-      "pending": 10,
+      "pending": 8,
       "firstSeen": "2026-11-27T06:53:42Z",
       "lastSeen": "2026-12-06T16:26:07Z"
     },
@@ -268,7 +313,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -284,7 +329,7 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 1.0,
       "fsd": null,
       "fsdHw3": null,
@@ -337,7 +382,7 @@
       "id": "2026.44.1",
       "date": "2026-11-17",
       "count": 534,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 17.7,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -447,8 +492,8 @@
     {
       "id": "2026.38.5.13",
       "date": "2026-11-13",
-      "count": 662,
-      "fleet": 3011,
+      "count": 663,
+      "fleet": 3015,
       "percent": 22.0,
       "fsd": null,
       "fsdHw3": null,
@@ -495,19 +540,19 @@
       ],
       "countryCounts": {
         "US": 625,
-        "CA": 33,
+        "CA": 34,
         "PR": 2,
         "MX": 2
       },
       "pending": 15,
       "firstSeen": "2026-11-13T23:33:09Z",
-      "lastSeen": "2026-12-06T10:53:07Z"
+      "lastSeen": "2026-12-07T01:42:46Z"
     },
     {
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 47,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 1.6,
       "fsd": null,
       "fsdHw3": null,
@@ -578,7 +623,7 @@
       "id": "2026.38.5.12",
       "date": "2026-11-04",
       "count": 606,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 20.1,
       "fsd": null,
       "fsdHw3": null,
@@ -637,7 +682,7 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -692,7 +737,7 @@
       "id": "2026.38.6.1",
       "date": "2026-10-29",
       "count": 137,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 4.5,
       "fsd": null,
       "fsdHw3": null,
@@ -747,8 +792,8 @@
       "id": "2026.38.6",
       "date": "2026-10-29",
       "count": 354,
-      "fleet": 3011,
-      "percent": 11.8,
+      "fleet": 3015,
+      "percent": 11.7,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -875,65 +920,10 @@
       "lastSeen": "2026-12-03T00:38:24Z"
     },
     {
-      "id": "2026.38.5.6",
-      "date": "2026-10-24",
-      "count": 152,
-      "fleet": 3011,
-      "percent": 5.0,
-      "fsd": null,
-      "fsdHw3": null,
-      "fsdHw4": "14.3.12",
-      "features": [
-        {
-          "title": "Arrival Options",
-          "text": "- You can now select an arrival option such as Carpark, Indoor Carpark, Street, Driveway, and Pull Over for Robotaxi-style drop offs. - Your preferences for arrival options and preferred parking positions are persisted\u2026"
-        },
-        {
-          "title": "Brake Confirm",
-          "text": "Brake Confirm for the Start Self-Driving button is now defaulted off. When disabled, Start Self-Driving will not require you to press and release the brake to confirm engagement. You can enable Brake Confirm in Self-Dri\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3.12 Down Under",
-          "text": "Full Self-Driving (Supervised) v14.3.12 includes: - Upgraded the Reinforcement Learning (RL) stage of training the FSD neural network, resulting in improvements in a wide variety of driving scenarios. - Upgraded the neu\u2026"
-        },
-        {
-          "title": "Speed Profiles",
-          "text": "FSD (Supervised) will now determine the appropriate speed based on a mix of driver profile, speed limit, and surrounding traffic. - Driver profile now has a stronger impact on behavior. The more assertive the profile, t\u2026"
-        },
-        {
-          "title": "UI Improvements",
-          "text": "- You can now view your Self-Driving stats under Controls > Self-Driving. - Start Self-Driving with a tap of the touchscreen from Park, or any time during your drive. - Adjust settings like the Speed Profile and Arrival\u2026"
-        },
-        {
-          "title": "Apple Music",
-          "text": "Add songs to your Apple Music queue directly from Search results and Artist pages. Tap and hold a song, or tap the three-dot menu to play next, add to queue, save to your library, or mark as a favorite. Requires an acti\u2026"
-        },
-        {
-          "title": "Automatic Navigation",
-          "text": "Automatic Navigation now adapts to your routine. In addition to Home, Work, and upcoming calendar events, your vehicle can now suggest and route to the places you visit regularly, like a school drop-off on the way to wo\u2026"
-        },
-        {
-          "title": "Camera Preview",
-          "text": "You can now open Camera Preview at any time, even if your Tesla is not in Park. Go to Controls > Service > Camera Preview and tap on any camera view to see it individually. Tap the grid button to switch back to all came\u2026"
-        }
-      ],
-      "countries": [
-        "AU",
-        "NZ"
-      ],
-      "countryCounts": {
-        "AU": 144,
-        "NZ": 8
-      },
-      "pending": 2,
-      "firstSeen": "2026-10-24T19:52:52Z",
-      "lastSeen": "2026-11-30T16:44:08Z"
-    },
-    {
       "id": "2026.38.5.11",
       "date": "2026-10-24",
       "count": 1028,
-      "fleet": 3011,
+      "fleet": 3015,
       "percent": 34.1,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
