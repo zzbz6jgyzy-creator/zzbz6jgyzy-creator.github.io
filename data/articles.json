@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-06T17:28:00Z",
+  "updated": "2026-12-07T17:36:54Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-spacex-merger-talks-ended.html",
+      "title": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
+      "date": "2026-12-07T17:36:54Z",
+      "topic": "tesla",
+      "tag": "Business",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "summary": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla traded about 11% lower as of 12:36pm ET (9:36am PT), wiping about $174 billion off its market value by my math; SpaceX was down about 3%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
+      "pinned": false,
+      "imageAlt": "The long grey concrete and glass side of Tesla Gigafactory Texas Building 1 under a clear sky, with grass in front",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-building-1-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
+      "homeTitle": "Tesla and SpaceX call off their merger talks after failing to agree on price",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-giga-shanghai-5-millionth-car.html",
+      "title": "Giga Shanghai has built 5 million Teslas. Its latest million took 364 days, the fastest yet",
+      "date": "2026-12-07T17:35:54Z",
+      "topic": "tesla",
+      "tag": "Production",
+      "image": "/assets/dispatch/tesla-giga-shanghai-aerial-2023.jpg",
+      "summary": "Tesla's Shanghai factory built its 5 millionth vehicle, a Model Y L, on Monday, 7 Dec, 364 days after its 4 millionth. Every million-car stretch since 2022, how that works out to one car about every 31 seconds, and the export numbers behind it, including how much of this year's output has gone abroad.",
+      "pinned": false,
+      "imageAlt": "Aerial view of Tesla Gigafactory Shanghai: large dark grey factory halls with the Tesla logo, a car lot and green fields in front",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-giga-shanghai-aerial-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Giga Shanghai has built 5 million Teslas. Its latest million took 364 days, the fastest yet",
+      "homeTitle": "Giga Shanghai has built 5 million Teslas, and the latest million took 364 days",
+      "minutes": 4
+    },
+    {
+      "url": "/dispatch/spacex-super-heavy-booster-to-florida-39a.html",
+      "title": "SpaceX sends a Super Heavy booster to Florida by sea, the first step toward Starship launches from the Apollo pad",
+      "date": "2026-12-07T17:34:54Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-tower-lc39a-2022.jpg",
+      "summary": "SpaceX laid a Super Heavy booster on its side in the Starbase Gigabay on 5 Dec and rolled it to the Port of Brownsville on 6-7 Dec for a barge trip to Florida, without its 33 engines. Trackers identify it as Booster 24. What waits at Kennedy's Pad 39A, how many Starship launches each pad's environmental review covers, and what SpaceX hasn't said.",
+      "pinned": false,
+      "imageAlt": "Black and white photo across water of Launch Complex 39A, showing the tall Starship launch tower under construction beside the Falcon pad tower and a water tower",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-tower-lc39a-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX sends a Super Heavy booster to Florida by sea, the first step toward Starship launches from the Apollo pad",
+      "homeTitle": "SpaceX sends a Super Heavy booster to Florida by sea",
+      "minutes": 4
+    },
+    {
+      "url": "/dispatch/blue-origin-10-billion-140-billion-vs-spacex.html",
+      "title": "Blue Origin raises more than $10 billion at a valuation above $140 billion. SpaceX's stock market value is about 12.5 times that",
+      "date": "2026-12-07T17:33:54Z",
+      "topic": "spacex",
+      "tag": "Competition",
+      "image": "/assets/dispatch/new-glenn-ng2-launch-2025.jpg",
+      "summary": "Blue Origin's first outside funding round, led by Coatue and Jeff Bezos with Amazon, Nvidia and OpenAI joining, values it at more than $140 billion, per Blue Origin. What the money is for, how New Glenn's record compares with Falcon and Starship this year, and a rough side-by-side with SpaceX's stock market value.",
+      "pinned": false,
+      "imageAlt": "A white New Glenn rocket climbs into a clear blue sky above a large cloud of exhaust at Cape Canaveral",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/new-glenn-ng2-launch-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Blue Origin raises more than $10 billion at a valuation above $140 billion. SpaceX's stock market value is about 12.5 times that",
+      "homeTitle": "Blue Origin raises more than $10 billion at a valuation above $140 billion",
+      "minutes": 5
+    },
     {
       "url": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
       "title": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",

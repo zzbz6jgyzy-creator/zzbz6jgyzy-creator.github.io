@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-12-07T02:55:09Z",
-    "id": "2026.45.3.1",
-    "firstSeen": "2026-12-06T23:28:21Z",
+    "updated": "2026-12-07T13:49:36Z",
+    "id": "2026.38.6.13",
+    "firstSeen": "2026-12-07T07:28:09Z",
     "source": "https://teslascope.com/software",
-    "count": 1
+    "count": 2
   },
   "europe": {
     "updated": "2026-12-04",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-spacex-merger-talks-ended.html",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "title": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
+      "summary": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla traded about 11% lower as of 12:36pm ET (9:36am PT), wiping about $174 billion off its market value by my math; SpaceX was down about 3%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
+      "tag": "Business",
+      "date": "2026-12-07T17:36:54Z",
+      "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-giga-shanghai-5-millionth-car.html",
+      "image": "/assets/dispatch/tesla-giga-shanghai-aerial-2023.jpg",
+      "title": "Giga Shanghai has built 5 million Teslas. Its latest million took 364 days, the fastest yet",
+      "summary": "Tesla's Shanghai factory built its 5 millionth vehicle, a Model Y L, on Monday, 7 Dec, 364 days after its 4 millionth. Every million-car stretch since 2022, how that works out to one car about every 31 seconds, and the export numbers behind it, including how much of this year's output has gone abroad.",
+      "tag": "Production",
+      "date": "2026-12-07T17:35:54Z",
+      "thumb": "/assets/dispatch/tesla-giga-shanghai-aerial-2023-480w.webp"
+    },
     {
       "url": "/dispatch/tesla-robotaxi-austin-690-square-miles.html",
       "image": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
@@ -207,25 +225,7 @@
       "tag": "Robotaxi",
       "date": "2026-12-05T17:18:00Z",
       "thumb": "/assets/dispatch/tesla-cybercab-display-2026-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-europe-november-nine-markets.html",
-      "image": "/assets/dispatch/tesla-giga-berlin-aerial-2021.jpg",
-      "title": "Tesla's November in Europe: with Germany, the UK and Italy counted, nine markets are up about 74%, and still up about 37% without France",
-      "summary": "Germany, the UK and Italy have now reported November. Across nine European markets Tesla registered 32,964 cars, up about 74% on last November by my math. France did a lot of the work, but without France the other eight are still up about 37%, and only Norway and the Netherlands fell. The full table and year-to-date totals.",
-      "tag": "Sales",
-      "date": "2026-12-05T17:16:00Z",
-      "thumb": "/assets/dispatch/tesla-giga-berlin-aerial-2021-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-assisted-driving-china-france-vote.html",
-      "image": "/assets/dispatch/tesla-gigafactory-shanghai-aerial.jpg",
-      "title": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",
-      "summary": "On Friday Tesla began sending its supervised Tesla Assisted Driving upgrade, with city-street features like those in US FSD, to eligible HW4 cars in China, activation in two to six weeks. The same day, France's transport ministry said it will vote for EU-wide approval at the 15 Dec committee after Tesla made safety changes it asked for. What's actually approved, who's left out, and how much France's vote changes the EU math.",
-      "tag": "FSD",
-      "date": "2026-12-04T17:26:00Z",
-      "thumb": "/assets/dispatch/tesla-gigafactory-shanghai-aerial-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-06T17:28:00Z"
+  "articlesUpdated": "2026-12-07T17:36:54Z"
 }

@@ -1,3 +1,12 @@
+## 7 Dec 2026
+
+- Dispatch (evening): four original stories in one publish, all dated 7 Dec. Share prices on the merger lead and the Blue Origin piece are as of 12:36pm ET (9:36am PT) on Monday (Yahoo Finance, intraday).
+- Tesla and SpaceX ended their merger talks after the special committees could not agree on terms, including valuation. Tesla stock fell as much as 13% on Monday. Hero: existing live Gigafactory Texas Building 1, Larry D. Moore, CC BY 4.0 (June 2022 file photo; reused from 28 Nov).
+- Giga Shanghai built its 5 millionth Tesla, a Model Y L; the latest million took 364 days. Hero: China News Service, Gigafactory Shanghai aerial, 30 May 2023, CC BY 3.0 (file photo).
+- SpaceX sent a Super Heavy booster to Florida by sea, the first step toward Starship launches from LC-39A. Booster number and route are tracker-sourced. Hero: Charles Boyer, Starship tower at LC-39A, 2022, CC BY 2.0 (file photo; the site has changed).
+- Blue Origin raised more than $10 billion at a valuation above $140 billion. SpaceX's stock-market value is about 12.5 times that by my math. Hero: U.S. Space Force / Samuel Becker, New Glenn NG-2, 13 Nov 2025, public domain.
+- Also records the ended talks on the WSJ vote-math piece, the AGM/Christmas piece and the December-talks piece, and two more proposed FAA rule changes on the 10,000-launches piece. Sign-off links on those four pages now point to `/author.html`.
+
 ## 6 Dec 2026
 
 - Dispatch (evening): four original stories in one publish, all dated 6 Dec.
