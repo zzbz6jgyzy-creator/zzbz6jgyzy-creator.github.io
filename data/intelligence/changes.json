@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-07T02:55:13.905Z",
+  "updated": "2026-12-07T13:07:46.076Z",
   "changes": [
     {
-      "type": "changed",
-      "factId": "tesla-software:newest-reporting",
+      "type": "appeared",
+      "factId": "tesla-software:wave:2026.45.3.1",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "newest-reporting",
-      "previous": "2026.38.6.12",
-      "next": "2026.45.3.1",
+      "field": "wave:2026.45.3.1",
+      "previous": "0",
+      "next": "1",
       "at": "2026-12-07T02:55:09.000Z",
       "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3015 cars)",
+      "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Newest reporting build changed from 2026.38.6.12 to 2026.45.3.1.",
-      "title": "Newest reporting build",
-      "id": "changed|tesla-software:newest-reporting|2026-12-07T02:55:09.000Z|2026.45.3.1"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.45.3.1 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
+      "title": "2026.45.3.1",
+      "id": "appeared|tesla-software:wave:2026.45.3.1|2026-12-07T02:55:09.000Z|1"
     },
     {
       "type": "logged",
@@ -1054,23 +1054,6 @@
       "summary": "2026.38.5.12 moved from 59 to 242 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.38.5.12",
       "id": "changed|tesla-software:wave:2026.38.5.12|2026-11-06T03:43:35.000Z|242"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.38.5.12",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.38.5.12",
-      "previous": "15",
-      "next": "59",
-      "at": "2026-11-05T23:42:36.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.38.5.12 moved from 15 to 59 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.38.5.12",
-      "id": "changed|tesla-software:wave:2026.38.5.12|2026-11-05T23:42:36.000Z|59"
     },
     {
       "type": "logged",
