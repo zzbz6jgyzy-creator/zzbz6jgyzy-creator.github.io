@@ -4,7 +4,7 @@ Free reads only. No Electrek.
 - Tesla 8-K https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm: committees "unable to reach agreement on the terms, including among other things, with respect to valuation"; talks terminated; committee dissolved; advisers terminated (from my 7 Dec read).
 - SpaceX 8-K https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm: unable to agree on price and other terms; committee dissolved; stand-alone strategy.
 - Share counts: Tesla 3,952,757,946 (10-Q cover, 15 Oct); SpaceX 13,581,063,709 Class A+B (10-Q cover, 15 Oct).
-## Prices (Yahoo Finance chart API, daily closes)
+## Prices (Yahoo Finance chart API, daily closes) [original 12:09pm ET XPR-time snapshot; the 8 Dec 12:24pm ET snapshot, the Price block and the record-claim section below supersede the Tue figures here]
 TSLA: 23 Nov 385.46; 20 Oct 373.71; 3 Dec 424.76; 4 Dec 410.65; 7 Dec 368.12; 8 Dec quote 356.60 at 17:09 UTC (12:09pm ET). SPCX: 3 Dec 138.74; 4 Dec 132.01; 7 Dec 128.20; 8 Dec 131.36.
 ## My math
 - Mon: 368.12/410.65-1 = -10.36%. Value change 3,952,757,946 x (410.65-368.12) = $168.1B (matches Yahoo's ~$168B).
