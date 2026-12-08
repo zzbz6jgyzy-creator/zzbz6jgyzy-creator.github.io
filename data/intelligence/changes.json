@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-08T14:40:19.391Z",
+  "updated": "2026-12-08T16:07:00.098Z",
   "changes": [
     {
       "type": "changed",
-      "factId": "tesla-software:most-common",
+      "factId": "tesla-software:wave:2026.44.3.2",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.38.5.11@33.7",
-      "next": "2026.38.5.11@33.3",
+      "field": "wave:2026.44.3.2",
+      "previous": "172",
+      "next": "286",
       "at": "2026-12-08T14:40:11.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.38.5.11@33.7 to 2026.38.5.11@33.3.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-08T14:40:11.000Z|2026.38.5.11@33.3"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.3.2 moved from 172 to 286 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.3.2",
+      "id": "changed|tesla-software:wave:2026.44.3.2|2026-12-08T14:40:11.000Z|286"
     },
     {
       "type": "changed",
@@ -1071,23 +1071,6 @@
       "summary": "SpaceX’s 7 Nov update, “Returning Starship to the Launch Site”, says Flight 15 will attempt the first Ship catch at Starbase. After a passively safe suborbital ascent, teams go or no-go for orbit, deploy Starlink V3 (including three heatshield-camera satellites), then coast about 21 hours. Controllers will only commit to a Starbase catch if internally developed, FAA-approved return conditions are met.",
       "title": "Flight 15 change",
       "id": "logged|starship:schedule|2026-11-07T00:00:00.000Z|SpaceX’s 7 Nov update, “Returning Starship to the Launch Site”, says Flight 15 will attempt the first Ship catch at Starbase. After a passively safe suborbital ascent, teams go or no-go for orbit, deploy Starlink V3 (including three heatshield-camera satellites), then coast about 21 hours. Controllers will only commit to a Starbase catch if internally developed, FAA-approved return conditions are met."
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.38.5.12",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.38.5.12",
-      "previous": "322",
-      "next": "404",
-      "at": "2026-11-06T23:33:52.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.38.5.12 moved from 322 to 404 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.38.5.12",
-      "id": "changed|tesla-software:wave:2026.38.5.12|2026-11-06T23:33:52.000Z|404"
     },
     {
       "type": "logged",
