@@ -1,3 +1,12 @@
+## 8 Dec 2026
+
+- Dispatch (evening): four original stories in one publish, all dated 8 Dec. Tuesday figures on the lead are stamped as of 12:24pm ET (9:24am PT) (Yahoo Finance chart API). Monday closes on the live merger page are now official closes, not the 12:36pm ET intraday stamp.
+- Tesla lost about $168 billion of market value on Monday 7 Dec, its second-biggest one-day dollar drop after 23 July ($214.5 billion, WSJ). Twelve of 13 investors Reuters asked say a SpaceX deal could still come back. Published at `/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html` (slug changed from XPR's "record" wording so the URL matches the ranking). Hero: Tumbenhaur, Tesla Palo Alto HQ, 22 Aug 2010, CC BY-SA 3.0.
+- FAA proposed two more Part 450 changes, published in the Federal Register 8 Dec: ground safety at commercial pads on federal land (91 FR 80117) and debris-risk analysis limited to members of the public (91 FR 80122). Comments due 7 Jan 2027. Hero: U.S. Air Force / Tech. Sgt. Jim Araos, Vandenberg Falcon 9, 2018, public domain.
+- SpaceX launched the first 32 of Eutelsat's 669 OneWeb replacement satellites from Vandenberg on 7 Dec. Hero: Charles & Maggie Boyer, OneWeb 17 from Cape Canaveral, 9 Mar 2023, CC BY 2.0.
+- FSD v15.0.3 is reaching a few more HW4 Model Ys with unchanged release notes. Musk said on 21 Nov that v15 "goes to wide release next month"; 23 days remain as of 8 Dec. Hero: BuickRiviera99, 2024 Model Y, 21 Aug 2026, CC BY-SA 4.0.
+- Also records Monday's close on the merger-ended page, the Monday drop on the AGM page, Federal Register publication on the 10,000-launches page, the OneWeb launch on the November Falcon 9 page, v15.0.3 on the first-wave page, the passed 1 Dec FCC comment deadline (no SpaceX 8 Dec filing found), and SpaceX's own 7 Dec Florida Starship update on the booster-to-Florida page. Sign-off links on the FSD first-wave and FCC pages now point to `/author.html`.
+
 ## 7 Dec 2026
 
 - Dispatch (evening): four original stories in one publish, all dated 7 Dec. Share prices on the merger lead and the Blue Origin piece are as of 12:36pm ET (9:36am PT) on Monday (Yahoo Finance, intraday).
