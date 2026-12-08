@@ -1,11 +1,43 @@
 {
  "cards": [
   {
+   "href": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
+   "img": "/assets/dispatch/tesla-palo-alto-hq-2010.jpg",
+   "tag": "Business",
+   "h": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
+   "p": "Tesla closed at $368.12 on Monday, down 10.4%, about $168 billion of market value by my math and its second-largest one-day dollar loss after July's $214.5 billion. JPMorgan, Baird and CFRA moved; Reuters found 12 of 13 investors think a deal could return. Closing prices, analyst actions and the gap math.",
+   "homeTitle": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars"
+  },
+  {
+   "href": "/dispatch/faa-two-part-450-proposals-ground-safety-public-exposure.html",
+   "img": "/assets/dispatch/vandenberg-falcon-9-launch-2018.jpg",
+   "tag": "Regulation",
+   "h": "FAA proposes two more launch-rule changes, on ground safety at pads on federal land and on who counts in debris-risk analysis. Comments are due 7 January",
+   "p": "The FAA proposed two more Part 450 changes on 7-8 Dec: an exception from ground-safety rules for commercial pads on federal launch land, and a one-word fix limiting debris risk analysis to the public. Docket numbers, the cost estimate, the May 2025 policy it replaces, and how to comment by 7 Jan.",
+   "homeTitle": "FAA proposes two more launch-rule changes. Comments are due 7 January"
+  },
+  {
+   "href": "/dispatch/eutelsat-oneweb-renewal-first-32-falcon-9.html",
+   "img": "/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg",
+   "tag": "Launches",
+   "h": "SpaceX launches the first 32 of Eutelsat's 669 OneWeb replacement satellites. A Starlink rival is renewing its network on a Falcon 9",
+   "p": "Eutelsat launched the first 32 of 669 Airbus-built OneWeb replacement satellites on a SpaceX Falcon 9 from Vandenberg on 7 Dec. The order book, what 32 of 669 means, the one-day slip, and why a Starlink rival is flying on SpaceX.",
+   "homeTitle": "SpaceX launches the first 32 of Eutelsat's 669 OneWeb replacement satellites"
+  },
+  {
+   "href": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
+   "img": "/assets/dispatch/tesla-model-y-2024-front-left.jpg",
+   "tag": "FSD",
+   "h": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+   "p": "FSD v15.0.3 started reaching a few US HW4 Model Ys on 6-7 Dec with release notes identical to v15.0.2. Tracker counts, build gaps against v14.3's pace, and Musk's 21 Nov post saying v15 goes to wide release \"next month\".",
+   "homeTitle": "FSD v15.0.3 reaches a few more cars with no new release notes"
+  },
+  {
    "href": "/dispatch/tesla-spacex-merger-talks-ended.html",
    "img": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
    "tag": "Business",
    "h": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
-   "p": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla traded about 11% lower as of 12:36pm ET (9:36am PT), wiping about $174 billion off its market value by my math; SpaceX was down about 3%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
+   "p": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla closed down 10.4%, wiping about $168 billion off its market value by my math; SpaceX closed down 2.9%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
    "homeTitle": "Tesla and SpaceX call off their merger talks after failing to agree on price"
   },
   {
@@ -31,38 +63,6 @@
    "h": "Blue Origin raises more than $10 billion at a valuation above $140 billion. SpaceX's stock market value is about 12.5 times that",
    "p": "Blue Origin's first outside funding round, led by Coatue and Jeff Bezos with Amazon, Nvidia and OpenAI joining, values it at more than $140 billion, per Blue Origin. What the money is for, how New Glenn's record compares with Falcon and Starship this year, and a rough side-by-side with SpaceX's stock market value.",
    "homeTitle": "Blue Origin raises more than $10 billion at a valuation above $140 billion"
-  },
-  {
-   "href": "/dispatch/spacex-apollo-51b-gpu-lease-grok-compute.html",
-   "img": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
-   "tag": "AI compute",
-   "h": "SpaceX signs its Apollo-affiliate GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute for Grok",
-   "p": "SpaceX's 4 Dec SEC filing turns October's commitment letter, which described about $40 billion of principal, into a signed master lease for equipment costing up to about $51.3 billion, with weighted-average interest of about 8.28%. A day later Musk asked anyone with GB300s online right now to rent them to SpaceX for Grok inference. The terms, what changed since October, and Epoch's Colossus 2 numbers as of 6 Dec.",
-   "homeTitle": "SpaceX signs its GPU lease at up to $51.3 billion, then Musk says it 'desperately' wants to rent more compute"
-  },
-  {
-   "href": "/dispatch/shotwell-starlink-kill-chain-starshield-dimon-cables.html",
-   "img": "/assets/dispatch/gwynne-shotwell-nasa-2013.jpg",
-   "tag": "Starlink",
-   "h": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield. Jamie Dimon says he wants to test Starlink as a cable backup",
-   "p": "At the Reagan National Defense Forum on 5 Dec, SpaceX president Gwynne Shotwell said Starlink is a civil, commercial network that should not be used in the kill chain, and that SpaceX wants that traffic on the government-owned Starshield. On the same stage JPMorgan's Jamie Dimon said he wants to test Starlink V3 once it's available, because 'we are deeply reliant on somebody's cable.' Musk then replied that it will take V4, not V3. What was said, and what's still unconfirmed.",
-   "homeTitle": "Shotwell says Starlink 'was being misused in the kill chain' and wants that traffic moved to Starshield"
-  },
-  {
-   "href": "/dispatch/tesla-robotaxi-austin-690-square-miles.html",
-   "img": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
-   "tag": "Robotaxi",
-   "h": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's there. Musk says highway operations are 'coming soon'",
-   "p": "Tesla's Robotaxi account posted a bigger Austin map on 2 Dec, pushing service north into Round Rock, Cedar Park, Pflugerville and Leander. Independent trackers put it at about 690 square miles as of 2 Dec, up from about 442 on 9 Nov and roughly 20 at launch in June 2025. How it compares with Waymo, what Musk said about highways, and what the map doesn't tell you.",
-   "homeTitle": "Trackers put Tesla's Austin Robotaxi zone at about 690 square miles, over four times Waymo's"
-  },
-  {
-   "href": "/dispatch/tesla-ai4-5-chip-cancelled-report.html",
-   "img": "/assets/dispatch/tesla-model-3-highland-interior.jpg",
-   "tag": "Hardware",
-   "h": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4. What that means for new cars, for HW3 owners, and for AI5",
-   "p": "The Information reported on 2 Dec that Tesla scrapped its AI4.5 car chip after it couldn't move data fast enough, ten days after Musk said Tesla cut its memory to save money. Tesla hasn't confirmed it. At the 3 Dec shareholder meeting Musk said cars stay on AI4 for now. Where each Tesla computer stands, and what's still unanswered.",
-   "homeTitle": "Tesla has reportedly cancelled AI4.5, the car computer meant to follow AI4"
   }
  ],
  "pins": [
@@ -76,6 +76,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
+   "title": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
+   "tag": "Business",
+   "date": "2026-12-08T17:37:04Z"
+  },
+  {
+   "url": "/dispatch/faa-two-part-450-proposals-ground-safety-public-exposure.html",
+   "title": "FAA proposes two more launch-rule changes, on ground safety at pads on federal land and on who counts in debris-risk analysis. Comments are due 7 January",
+   "tag": "Regulation",
+   "date": "2026-12-08T17:36:04Z"
+  },
+  {
+   "url": "/dispatch/eutelsat-oneweb-renewal-first-32-falcon-9.html",
+   "title": "SpaceX launches the first 32 of Eutelsat's 669 OneWeb replacement satellites. A Starlink rival is renewing its network on a Falcon 9",
+   "tag": "Launches",
+   "date": "2026-12-08T17:35:04Z"
+  },
+  {
+   "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
+   "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+   "tag": "FSD",
+   "date": "2026-12-08T17:34:04Z"
+  },
   {
    "url": "/dispatch/tesla-spacex-merger-talks-ended.html",
    "title": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",

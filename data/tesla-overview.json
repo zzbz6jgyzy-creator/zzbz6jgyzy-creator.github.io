@@ -173,10 +173,28 @@
   },
   "stories": [
     {
+      "url": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
+      "image": "/assets/dispatch/tesla-palo-alto-hq-2010.jpg",
+      "title": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
+      "summary": "Tesla closed at $368.12 on Monday, down 10.4%, about $168 billion of market value by my math and its second-largest one-day dollar loss after July's $214.5 billion. JPMorgan, Baird and CFRA moved; Reuters found 12 of 13 investors think a deal could return. Closing prices, analyst actions and the gap math.",
+      "tag": "Business",
+      "date": "2026-12-08T17:37:04Z",
+      "thumb": "/assets/dispatch/tesla-palo-alto-hq-2010-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
+      "image": "/assets/dispatch/tesla-model-y-2024-front-left.jpg",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+      "summary": "FSD v15.0.3 started reaching a few US HW4 Model Ys on 6-7 Dec with release notes identical to v15.0.2. Tracker counts, build gaps against v14.3's pace, and Musk's 21 Nov post saying v15 goes to wide release \"next month\".",
+      "tag": "FSD",
+      "date": "2026-12-08T17:34:04Z",
+      "thumb": "/assets/dispatch/tesla-model-y-2024-front-left-480w.webp"
+    },
+    {
       "url": "/dispatch/tesla-spacex-merger-talks-ended.html",
       "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
       "title": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
-      "summary": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla traded about 11% lower as of 12:36pm ET (9:36am PT), wiping about $174 billion off its market value by my math; SpaceX was down about 3%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
+      "summary": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla closed down 10.4%, wiping about $168 billion off its market value by my math; SpaceX closed down 2.9%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
       "tag": "Business",
       "date": "2026-12-07T17:36:54Z",
       "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
@@ -207,25 +225,7 @@
       "tag": "Hardware",
       "date": "2026-12-06T17:25:00Z",
       "thumb": "/assets/dispatch/tesla-model-3-highland-interior-480w.webp"
-    },
-    {
-      "url": "/dispatch/nhtsa-tesla-sudden-acceleration-petition-denied.html",
-      "image": "/assets/dispatch/tesla-model-3-wheel-pedals.jpg",
-      "title": "Regulators reject a recall petition covering 2.2 million Teslas and call driver error the likely cause of 'sudden acceleration' crashes",
-      "summary": "NHTSA closed defect petition DP23002 on 4 Dec after almost three and a half years. The petition said a voltage dip could make older Teslas read a light pedal press as full throttle. NHTSA found no basis for the theory and says driver error was the likely cause. In the crashes with vehicle data, the accelerator was usually pressed hard and the brake untouched. The numbers, what the theory claimed and what the decision leaves open.",
-      "tag": "Safety",
-      "date": "2026-12-05T17:20:00Z",
-      "thumb": "/assets/dispatch/tesla-model-3-wheel-pedals-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html",
-      "image": "/assets/dispatch/tesla-cybercab-display-2026.jpg",
-      "title": "Tesla says it now has more than 1,000 Cybercabs in Texas. Two of its next three Robotaxi cities already have driverless rivals",
-      "summary": "Tesla said on 3 Dec that it has over 1,000 Cybercabs in Texas, Robotaxi in eight cities and 10 million autonomous miles, with Las Vegas, Jacksonville and Phoenix next. Las Vegas already has Waymo, Zoox and, since 2 Dec, Motional on Uber. Phoenix has had Waymo since 2020. How Tesla's count compares with the Texas register, and what's waiting in each city.",
-      "tag": "Robotaxi",
-      "date": "2026-12-05T17:18:00Z",
-      "thumb": "/assets/dispatch/tesla-cybercab-display-2026-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-07T17:36:54Z"
+  "articlesUpdated": "2026-12-08T17:37:04Z"
 }
