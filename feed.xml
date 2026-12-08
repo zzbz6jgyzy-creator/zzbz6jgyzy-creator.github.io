@@ -728,6 +728,22 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/spacex-starbase-highway-2023.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Tracker: 2026.44.3.2</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.3.2-2026-12-08T03:13:54.000Z-172</guid>
+      <pubDate>Tue, 08 Dec 2026 03:13:54 +0000</pubDate>
+      <category>software</category>
+      <description>2026.44.3.2 moved from 126 to 172 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+    </item>
+    <item>
+      <title>Tracker: Starlink McDowell snapshot</title>
+      <link>https://superchargeddaily.com/starlink.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-08T01:54:02.000Z-11175</guid>
+      <pubDate>Tue, 08 Dec 2026 01:54:02 +0000</pubDate>
+      <category>starlink</category>
+      <description>McDowell snapshot: inOrbit 11,177 → 11,175; working 11,162 → 11,160. This is a published table snapshot, not a live operator feed.</description>
+    </item>
+    <item>
       <title>Tracker: 2026.38.6.13</title>
       <link>https://superchargeddaily.com/updates.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.38.6.13-2026-12-07T13:49:36.000Z-2</guid>
@@ -744,28 +760,12 @@
       <description>2026.45.3.1 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
     </item>
     <item>
-      <title>Tracker: Starlink McDowell snapshot</title>
-      <link>https://superchargeddaily.com/starlink.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-06T02:36:40.000Z-11177</guid>
-      <pubDate>Sun, 06 Dec 2026 02:36:40 +0000</pubDate>
-      <category>starlink</category>
-      <description>McDowell snapshot: inOrbit 11,179 → 11,177; working 11,164 → 11,162. This is a published table snapshot, not a live operator feed.</description>
-    </item>
-    <item>
       <title>Tracker: 2026.38.6.12</title>
       <link>https://superchargeddaily.com/updates.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.38.6.12-2026-12-03T13:54:31.000Z-3</guid>
       <pubDate>Thu, 03 Dec 2026 13:54:31 +0000</pubDate>
       <category>software</category>
       <description>2026.38.6.12 first appeared in the Teslascope sample with 3 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.44.3.2</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.44.3.2-2026-12-03T13:54:31.000Z-17</guid>
-      <pubDate>Thu, 03 Dec 2026 13:54:31 +0000</pubDate>
-      <category>software</category>
-      <description>2026.44.3.2 first appeared in the Teslascope sample with 17 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
     </item>
     <item>
       <title>Tracker: Texas Cybercab count</title>
