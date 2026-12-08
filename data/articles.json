@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-07T17:36:54Z",
+  "updated": "2026-12-08T17:37:04Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
+      "title": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
+      "date": "2026-12-08T17:37:04Z",
+      "topic": "tesla",
+      "tag": "Business",
+      "image": "/assets/dispatch/tesla-palo-alto-hq-2010.jpg",
+      "summary": "Tesla closed at $368.12 on Monday, down 10.4%, about $168 billion of market value by my math and its second-largest one-day dollar loss after July's $214.5 billion. JPMorgan, Baird and CFRA moved; Reuters found 12 of 13 investors think a deal could return. Closing prices, analyst actions and the gap math.",
+      "pinned": false,
+      "imageAlt": "The entrance of Tesla Motors' Palo Alto headquarters in 2010, with a red TESLA sign above a glass entrance and trees in front",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-palo-alto-hq-2010",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
+      "homeTitle": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars",
+      "minutes": 7
+    },
+    {
+      "url": "/dispatch/faa-two-part-450-proposals-ground-safety-public-exposure.html",
+      "title": "FAA proposes two more launch-rule changes, on ground safety at pads on federal land and on who counts in debris-risk analysis. Comments are due 7 January",
+      "date": "2026-12-08T17:36:04Z",
+      "topic": "spacex",
+      "tag": "Regulation",
+      "image": "/assets/dispatch/vandenberg-falcon-9-launch-2018.jpg",
+      "summary": "The FAA proposed two more Part 450 changes on 7-8 Dec: an exception from ground-safety rules for commercial pads on federal launch land, and a one-word fix limiting debris risk analysis to the public. Docket numbers, the cost estimate, the May 2025 policy it replaces, and how to comment by 7 Jan.",
+      "pinned": false,
+      "imageAlt": "A long-exposure night photo of a Falcon 9 launch from Vandenberg: a bright orange streak rising from the glowing horizon, with a thinner second streak beside it",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/vandenberg-falcon-9-launch-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "FAA proposes two more launch-rule changes, on ground safety at pads on federal land and on who counts in debris-risk analysis. Comments are due 7 January",
+      "homeTitle": "FAA proposes two more launch-rule changes. Comments are due 7 January",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/eutelsat-oneweb-renewal-first-32-falcon-9.html",
+      "title": "SpaceX launches the first 32 of Eutelsat's 669 OneWeb replacement satellites. A Starlink rival is renewing its network on a Falcon 9",
+      "date": "2026-12-08T17:35:04Z",
+      "topic": "spacex",
+      "tag": "Launches",
+      "image": "/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg",
+      "summary": "Eutelsat launched the first 32 of 669 Airbus-built OneWeb replacement satellites on a SpaceX Falcon 9 from Vandenberg on 7 Dec. The order book, what 32 of 669 means, the one-day slip, and why a Starlink rival is flying on SpaceX.",
+      "pinned": false,
+      "imageAlt": "A Falcon 9 rocket climbs through a deep blue sky trailing an orange flame, with thin cloud behind it",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/falcon-9-oneweb-17-launch-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX launches the first 32 of Eutelsat's 669 OneWeb replacement satellites. A Starlink rival is renewing its network on a Falcon 9",
+      "homeTitle": "SpaceX launches the first 32 of Eutelsat's 669 OneWeb replacement satellites",
+      "minutes": 5
+    },
+    {
+      "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+      "date": "2026-12-08T17:34:04Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-2024-front-left.jpg",
+      "summary": "FSD v15.0.3 started reaching a few US HW4 Model Ys on 6-7 Dec with release notes identical to v15.0.2. Tracker counts, build gaps against v14.3's pace, and Musk's 21 Nov post saying v15 goes to wide release \"next month\".",
+      "pinned": false,
+      "imageAlt": "A white Tesla Model Y parked in a lot, seen from the front left",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-2024-front-left",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+      "homeTitle": "FSD v15.0.3 reaches a few more cars with no new release notes",
+      "minutes": 5
+    },
     {
       "url": "/dispatch/tesla-spacex-merger-talks-ended.html",
       "title": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
@@ -8,7 +112,7 @@
       "topic": "tesla",
       "tag": "Business",
       "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
-      "summary": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla traded about 11% lower as of 12:36pm ET (9:36am PT), wiping about $174 billion off its market value by my math; SpaceX was down about 3%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
+      "summary": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla closed down 10.4%, wiping about $168 billion off its market value by my math; SpaceX closed down 2.9%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
       "pinned": false,
       "imageAlt": "The long grey concrete and glass side of Tesla Gigafactory Texas Building 1 under a clear sky, with grass in front",
       "author": "Alex R",
