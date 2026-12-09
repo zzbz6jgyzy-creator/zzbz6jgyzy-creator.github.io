@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-08T18:06:41.148Z",
+  "updated": "2026-12-09T00:58:07.528Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "starlink:in-orbit",
+      "topic": "starlink",
+      "tracker": "starlink",
+      "field": "in-orbit",
+      "previous": "11175",
+      "next": "11171",
+      "at": "2026-12-08T18:12:56.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Jonathan McDowell Starlink statistics",
+      "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
+      "href": "/starlink.html",
+      "summary": "Starlink in orbit changed from 11175 to 11171.",
+      "title": "Starlink in orbit",
+      "id": "changed|starlink:in-orbit|2026-12-08T18:12:56.000Z|11171"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
