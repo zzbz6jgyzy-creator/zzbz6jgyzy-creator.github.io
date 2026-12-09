@@ -16,6 +16,6 @@ test('each trim says whether it can be ordered, with a dated source, and a bad a
   bad=copy();bad.trims[1].availability.sources=['nope'];assert.throws(()=>M.validate(bad),/availability/);
   bad=copy();bad.trims[1].availability.asOf='25 Nov';assert.throws(()=>M.validate(bad),/availability/);
   const html=V.comparison(d,{trim:'premium',compare:'cyberbeast',part:'steer',unit:'mi',weight:'lb'});
-  assert.match(html,/not orderable now/);assert.match(html,/Not orderable, as of 25 Nov 2026/);assert.match(html,/Orderable, as of 25 Nov 2026/);
+  assert.match(html,/not orderable as of 25 Nov 2026/);assert.match(html,/Not orderable, as of 25 Nov 2026/);assert.match(html,/Orderable, as of 25 Nov 2026/);
   assert.ok(!/<img onerror/.test(html));
 });

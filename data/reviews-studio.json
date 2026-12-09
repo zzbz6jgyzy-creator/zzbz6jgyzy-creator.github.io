@@ -534,7 +534,7 @@
           "paragraphs": [
             "Cybertruck makes the most sense when you start with its pickup brief. The bed, cabin storage and electric drivetrain can support work, outdoor equipment and a different kind of daily routine from a crossover. The visual statement is obvious; the more interesting question is which engineering and utility features you will use repeatedly.",
             "Steer-by-wire and rear steering are central parts of its identity. They change how steering input and vehicle direction are managed, but a turning-system description is not a substitute for testing the vehicle in your own space. Try parking, tight turns and the access routes you use. A capable steering system does not make the physical body smaller.",
-            "Cybertruck versions are not equipped identically. Tesla’s US product page listed Dual Motor All-Wheel Drive, Premium All-Wheel Drive and Cyberbeast as of 25 Oct 2026. Since 10 Nov 2026 the Cyberbeast has been the only version open for new orders (reported by Supercharged Daily on 10 Nov and Not a Tesla App on 25 Nov), so check what is on sale before you plan around a version. Suspension, outlets, cabin equipment and capability should be checked against the selected version. Choose the specification around the job, then decide which performance and equipment upgrades make that job more enjoyable."
+            "Cybertruck versions are not equipped identically. Tesla’s US product page listed Dual Motor All-Wheel Drive, Premium All-Wheel Drive and Cyberbeast as of 25 Oct 2026. As of 25 Nov 2026 the Cyberbeast was the only version open for new orders, after Premium orders ended on 9 Nov (reported by Supercharged Daily on 10 Nov and Not a Tesla App on 25 Nov), so check what is on sale before you plan around a version. Suspension, outlets, cabin equipment and capability should be checked against the selected version. Choose the specification around the job, then decide which performance and equipment upgrades make that job more enjoyable."
           ]
         },
         {
@@ -648,7 +648,13 @@
           ]
         ],
         "note": "Tesla’s listed figures for this configuration, as of 25 Oct 2026. Do not combine this with the base Dual Motor AWD equipment list: that version lists 7,500 lb towing. Actual vehicle load labels and operating conditions control."
-      }
+      },
+      "updated": "2026-12-09",
+      "updateNote": "added US ordering status as of 25 Nov 2026; specification sentences are now dated 25 Oct 2026.",
+      "sourceRefs": [
+        "lineup-nata",
+        "lineup-sd"
+      ]
     }
   ],
   "sources": [
@@ -721,6 +727,20 @@
       "url": "https://www.tesla.com/support/autopilot",
       "note": "Driver-assistance scope; verify installed equipment, supervision and local availability.",
       "reviewed": "2026-10-25"
+    },
+    {
+      "id": "lineup-nata",
+      "name": "Not a Tesla App: Cyberbeast price rise and the end of Cybertruck leases",
+      "url": "https://www.notateslaapp.com/news/5079/tesla-raises-cyberbeast-price-again-ends-cybertruck-leases",
+      "note": "Reported US ordering status as of 25 Nov 2026.",
+      "reviewed": "2026-12-09"
+    },
+    {
+      "id": "lineup-sd",
+      "name": "Supercharged Daily: Cybertruck is now Cyberbeast-only",
+      "url": "https://superchargeddaily.com/dispatch/cybertruck-cyberbeast-only.html",
+      "note": "Our 10 Nov 2026 report.",
+      "reviewed": "2026-12-09"
     }
   ]
 }
