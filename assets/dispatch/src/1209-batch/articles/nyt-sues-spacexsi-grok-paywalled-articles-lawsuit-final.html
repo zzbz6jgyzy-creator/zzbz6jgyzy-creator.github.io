@@ -1,0 +1,65 @@
+<!-- slug: nyt-sues-spacexsi-grok-paywalled-articles-lawsuit | section: SpaceX/xAI > Grok / legal (topic spacex) | date: 9 Dec 2026 | byline: Alex R -->
+<!-- Path: /dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html -->
+<!-- <title>: The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices | Supercharged Daily -->
+<!-- meta description: The New York Times sued SpaceX Super Intelligence on 7 Dec, alleging Grok was trained on its articles, retrieves paywalled stories at answer time and stripped copyright notices. What the 41-page complaint claims, what it asks for, and what is not known. -->
+<!-- Media: hero/card = /workspace/autopub/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit/new-york-times-building-eighth-avenue.jpg (1600x900) -> /assets/dispatch/new-york-times-building-eighth-avenue.jpg. Wikimedia Commons "New York Times Building.jpg", Eden, Janine and Jim, CC BY 2.0, 13 Oct 2011; cropped 16:9 from a portrait original; building exterior, no people, no plates; licence re-verified via the Commons API 9 Dec; not already used on the site. No embed. -->
+<!-- Related (both ways): /dispatch/grok-virginia-oregon-lawsuits.html, /dispatch/grok-api-watermark.html -->
+<!-- TIME-SENSITIVE: The Wednesday SPCX price is intraday as of 12:22pm ET (9:22am PT) 9 Dec; if this publishes after the 4pm ET close, swap in Wednesday's close ("closed at $N on Wednesday") or cut that sentence. Update when SpaceXSI responds (answer or motion to dismiss), a scheduling order is issued, or other publishers join. Times ET with PT in brackets. -->
+<article class="article">
+  <p class="eyebrow">SpaceX · Grok · Legal · 9 Dec 2026</p>
+  <h1>The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices, and asks for the models to be destroyed</h1>
+  <p class="standfirst"><strong>On 7 December the New York Times Company sued SpaceX Super Intelligence, the SpaceX unit behind Grok, in federal court in San Francisco. Its 41-page complaint makes three separate allegations: that Grok was trained on millions of Times articles, that Grok fetches and reproduces paywalled articles when asked about the news, and that copyright notices were stripped from the training data. It seeks damages, an injunction and destruction of the models. SpaceXSI hasn't responded publicly, and none of it is proven.</strong></p>
+  <p class="meta"><span>From <a href="/author.html">Alex R</a></span><span>SpaceX · News &amp; analysis</span></p>
+  <p class="sd-disclosure">The editor holds Tesla and SpaceX shares. Supercharged Daily is independent and not affiliated with Tesla or SpaceX. Nothing here is financial advice.</p>
+  <figure class="sd-hero">
+    <img src="/assets/dispatch/new-york-times-building-eighth-avenue.jpg" alt="The upper floors of the New York Times Building in Manhattan seen from street level under an overcast sky" width="1600" height="900" style="width:100%;height:auto;" fetchpriority="high" decoding="async">
+    <figcaption><small>The New York Times Building in Manhattan (file photo, 2011). Photo: Eden, Janine and Jim, <a href="https://commons.wikimedia.org/wiki/File:New_York_Times_Building.jpg">via Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped by Supercharged Daily.</small></figcaption>
+  </figure>
+
+  <h2>What was filed</h2>
+  <p>The New York Times Company sued SpaceX Super Intelligence LLC, the SpaceX unit that runs Grok, on Monday 7 December in the Northern District of California. I read the <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf">41-page complaint</a> on CourtListener instead of relying on summaries. The complaint describes SpaceXSI as the successor to, or current operating company of, xAI Corp. and SpaceXAI Corp., and as a wholly owned SpaceX subsidiary. Everything below is the Times' allegation. Nothing in it has been tested in court.</p>
+  <div class="sd-table-wrap" tabindex="0"><table class="sd-table">
+    <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+    <tbody>
+      <tr><td>Case</td><td>New York Times Company v. SpaceX Super Intelligence LLC, 5:26-cv-15533 (N.D. Cal.)</td></tr>
+      <tr><td>Filed</td><td>Mon 7 Dec 2026 (the time of day isn't shown on the docket)</td></tr>
+      <tr><td>Judge</td><td>William H. Orrick, assigned 8 Dec per the <a href="https://www.courtlistener.com/docket/75434550/new-york-times-company-v-spacex-super-intelligence-llc/">docket</a></td></tr>
+      <tr><td>Counts</td><td>I: copyright infringement (17 U.S.C. § 501). II: removal of copyright management information (17 U.S.C. § 1202)</td></tr>
+      <tr><td>Asks for</td><td>Statutory and compensatory damages, restitution, a permanent injunction, and destruction of "all Grok or other LLM models and training sets that incorporate Times Works" under 17 U.S.C. § 503(b). Jury trial demanded</td></tr>
+      <tr><td>Plaintiff's lawyers</td><td>Susman Godfrey LLP</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sd-table-note">Source: the complaint (Doc. 1) and the CourtListener docket as last updated 8 Dec. The complaint names no dollar amount; "billions" comes from <a href="https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html">CNBC's</a> description of the filing.</p>
+
+  <h2>Three different allegations</h2>
+  <p>The complaint is easier to read as three separate stories about how Times text ends up in Grok. They rest on different technical facts, so a court could treat them differently.</p>
+
+  <h3>1. Training</h3>
+  <p>The Times says Grok's models were built on copies of its articles. It points to Common Crawl, a public archive of web pages that SpaceXSI has said its own training corpus resembles, and says nytimes.com is the most heavily represented proprietary site in a filtered English-language 2019 snapshot, at 100 million tokens. It also says Common Crawl holds at least 16 million unique records of Times content across News, Cooking, Wirecutter and The Athletic. Whether Grok's training actually used those records is an allegation "on information and belief." The complaint doesn't have SpaceXSI's training-set list.</p>
+  <p>The stronger evidence it offers is output. When prompted with the title or the opening of an article, the complaint says, Grok 4.7 returned long passages of the 4 July 2020 story "239 Experts With One Big Claim: The Coronavirus Is Airborne," Grok 4.6 completed most of "DNA Evidence Can Be Fabricated, Scientists Show," and Grok 4.5 reproduced large parts of a third article. The Times argues that a model can't recite text it never saw. The complaint also says, again on information and belief, that SpaceXSI trained on outputs from OpenAI models that had memorized Times articles. SpaceXSI's own public training summary for Grok 4.7, which the complaint cites, says its crawler collected data from January 2024 to August 2026 and that it holds private datasets from third parties it doesn't name.</p>
+
+  <h3>2. Retrieval at answer time</h3>
+  <p>This is the part with the most direct consequence for Grok users. A trained model can't know about yesterday's news, so Grok pulls in live web pages when you ask about current events, a step the complaint calls "grounding." The Times says Grok does that with its paywalled articles even though its terms of service prohibit it, and that Grok sometimes returns the full text.</p>
+  <p>The examples are specific. One is a Times story on the US shooting down Iranian missiles and drones in the Strait of Hormuz. Another is a Times article about a Delaware beach, where Grok allegedly said it "may be behind a paywall," offered more excerpts, and then produced the rest when asked. The complaint reproduces a Grok step labelled "fetching article continuation" that says it was "brows[ing] the page directly to bypass the paywall and retrieve the full text." For The Athletic, it says Grok returned the entire article on Alec Bohm's parents and the lawsuit, then noted the piece was from "a paywalled source." Wirecutter and a second Athletic piece are in there too. The Times adds that Grok also reconstructs paywalled articles by stitching together fragments from other pages.</p>
+  <p>The complaint ties this to how SpaceXSI sells the product. It quotes a Grok marketing page that tells users to "track breaking news" in real time, and a description of Musk's plan to use AI to "combine breaking news and social commentary." It argues Grok then replaces a visit to the Times, which cuts subscription and advertising revenue.</p>
+
+  <h3>3. Stripped copyright notices</h3>
+  <p>Count II is narrower. The Times says each page it publishes carries a copyright notice and a link to its terms, and that SpaceXSI removed that information while scraping and preparing training data, so the models wouldn't display it and the copying would be harder to spot. Section 1202 claims turn on intent, and the complaint pleads it "upon information and belief."</p>
+
+  <h2>What the complaint says about Musk</h2>
+  <p>On willfulness, the Times quotes Musk's public comments. It cites his November 2023 remark at the Times' DealBook Summit that AI models are all "trained on copyrighted data. Obviously," and his line that by the time lawsuits are decided "we'll have Digital God." It also cites his April 2025 endorsement of a proposal to "delete all IP law." The complaint's source for the first two is a Techdirt write-up. I haven't checked those quotes against the original recordings, so treat them as the Times' account of what he said.</p>
+
+  <h2>What isn't known yet</h2>
+  <ul>
+   <li><strong>SpaceXSI's response.</strong> CNBC reported on Tuesday that SpaceXSI didn't immediately respond to a request for comment. I found no filed answer or motion; the docket's last entry I could see was the 8 Dec judge assignment.</li>
+   <li><strong>Dollar figure.</strong> None is in the complaint. The complaint says the Times owns more than 10 million registered works and attaches 31 exhibits of specific ones, but I found no count of works at issue in the text.</li>
+   <li><strong>Product impact.</strong> The destruction request is a demand in a complaint. Nothing changes for Grok or Grok in Tesla cars until a court rules, and that is a long way off.</li>
+  </ul>
+  <p>CNBC says this appears to be the first suit by a US news outlet against SpaceXSI over AI training. The Times has been suing OpenAI and Microsoft over similar claims since 2023, and OpenAI has denied the allegations in that case. SpaceX shares closed at $128.20 on Monday 7 December and $135.13 on Tuesday, and traded at $136.70 as of 12:22pm ET (9:22am PT) on Wednesday (Yahoo Finance chart data). I'm not claiming the suit moved the price either way.</p>
+
+  <h2>My read</h2>
+  <p>The retrieval claim is the one to watch, because it describes a product behavior anyone can test and the complaint puts screenshots in front of the judge. Training claims depend on what SpaceXSI trained on, which only discovery will show. I hold SpaceX shares, as the disclosure at the top says, so weigh my take with that in mind. I'd still rather see the facts than the framing. If you use Grok for news, does it show you where an answer came from? <a href="#comments">Tell me below</a>.</p>
+
+  <p class="signoff">— <a href="/author.html">Alex R</a></p>
+  <p class="credits"><small>Sources: <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf">Complaint, NYT v. SpaceXSI, Doc. 1 (CourtListener/RECAP)</a>; <a href="https://www.courtlistener.com/docket/75434550/new-york-times-company-v-spacex-super-intelligence-llc/">CourtListener docket 5:26-cv-15533</a>; <a href="https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html">CNBC, 8 Dec</a>; Yahoo Finance chart data for SPCX. Every allegation is the Times' and unproven. Image: Eden, Janine and Jim / Wikimedia Commons, CC BY 2.0.</small></p>
+</article>
