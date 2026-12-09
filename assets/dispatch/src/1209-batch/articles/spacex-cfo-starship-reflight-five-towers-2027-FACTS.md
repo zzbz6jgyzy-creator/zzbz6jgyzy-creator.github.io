@@ -16,4 +16,5 @@
 - CHANGE: "The FAA is drafting a programmatic EIS" -> "preparing". The draft is already published and comments have closed, so "drafting" was inaccurate.
 - CHANGE: prices refreshed. SPCX $136.70 and TSLA $356.09 as of 12:22pm ET (9:22am PT) (Yahoo chart API). Closes unchanged: SPCX $128.20 (7 Dec) and $135.13 (8 Dec); TSLA $364.70 (8 Dec). TIME-SENSITIVE: after 4pm ET, swap in Wednesday's closes, or drop the paragraph if closes can't be sourced.
 - CHANGE (hero): XPR's starship-on-pad-night-flight-5.jpg is the same Commons photo as the live /assets/dispatch/starship-ift5-jurvetson.jpg (used on starship-moon-refuel-22-vs-8). The article now reuses the live file. Steve Jurvetson, CC BY 2.0, licence re-checked via the Commons API 9 Dec.
+- CHANGE: hero alt text had unescaped double quotes inside the attribute (broken HTML); replaced with the live alt used for this same file on starship-moon-refuel-22-vs-8.
 - Links to article 4; the two must publish in the same PR. Slug unchanged.
