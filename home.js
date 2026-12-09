@@ -35,7 +35,7 @@
   const card = document.querySelector("[data-top-story]");
   const more = document.querySelector("[data-top-more]");
   if (!card) return;
-  const label = { tesla: "Tesla", spacex: "SpaceX", grok: "xAI", xai: "xAI", x: "X" };
+  const label = { tesla: "Tesla", spacex: "SpaceX", grok: "SpaceXSI", xai: "SpaceXSI", x: "X" };
   const clean = (s) => (s || "").replace(/\s+-\s+[^-]+$/, "").trim();
   fetch("/news-data.json", { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : null))

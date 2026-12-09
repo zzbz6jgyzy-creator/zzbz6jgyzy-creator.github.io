@@ -5,7 +5,7 @@
   const GROUPS = {
     tesla: "Tesla",
     spacex: "SpaceX",
-    xai: "xAI",
+    xai: "SpaceXSI",
   };
 
   const CURATED = [

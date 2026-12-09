@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-09T15:04:11.754Z",
+  "updated": "2026-12-09T15:43:18.297Z",
   "changes": [
-    {
-      "type": "changed",
-      "factId": "production:event:tesla-2026-asm",
-      "topic": "production",
-      "tracker": "launches",
-      "field": "event:tesla-2026-asm",
-      "previous": "2026-12-03T21:00:00.000Z|scheduled",
-      "next": "2026-12-03T21:00:00.000Z|ended",
-      "at": "2026-12-09T14:55:00.000Z",
-      "evidence": "officially_confirmed",
-      "source": "https://www.votetesla.com/annual-meeting-details/",
-      "sourceUrl": "",
-      "href": "https://www.votetesla.com/annual-meeting-details/",
-      "summary": "Tesla 2026 Annual Meeting of Shareholders changed from 2026-12-03T21:00:00.000Z|scheduled to 2026-12-03T21:00:00.000Z|ended.",
-      "title": "Tesla 2026 Annual Meeting of Shareholders",
-      "id": "changed|production:event:tesla-2026-asm|2026-12-09T14:55:00.000Z|2026-12-03T21:00:00.000Z|ended"
-    },
     {
       "type": "changed",
       "factId": "tesla-software:wave:2026.38.6.13",
@@ -425,23 +408,6 @@
       "summary": "McDowell snapshot: inOrbit 11,181 → 11,179; working 11,166 → 11,164; operational 9,277 → 9,278. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-12-05T02:05:13.000Z|11179"
-    },
-    {
-      "type": "changed",
-      "factId": "starship:next-flight",
-      "topic": "starship",
-      "tracker": "starship",
-      "field": "next-flight",
-      "previous": "16|2026-12-01|none",
-      "next": "16||none",
-      "at": "2026-12-04T00:00:00.000Z",
-      "evidence": "estimated",
-      "source": "FAA planning slides",
-      "sourceUrl": "",
-      "href": "/starship.html",
-      "summary": "Next Starship flight changed from 16|2026-12-01|none to 16||none.",
-      "title": "Next Starship flight",
-      "id": "changed|starship:next-flight|2026-12-04T00:00:00.000Z|16||none"
     },
     {
       "type": "appeared",

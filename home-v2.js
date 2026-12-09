@@ -122,7 +122,7 @@ const sdJSON = (() => {
     $("[data-hv-feed]").innerHTML = items.map((it) => {
       const meta = `${it.source || ""} · ${ago(it.published)}`.replace(/^ · /, "");
       if (!pairer) {
-        return `<li><a class="hv-f-off" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><span class="hv-f-t">${esc({ tesla: "Tesla", spacex: "SpaceX", grok: "xAI", xai: "xAI", x: "X" }[it.topic] || "News")}</span><span class="hv-f-h">${esc((it.title || "").replace(/\s+-\s+[^-]+$/, ""))}<span class="hv-f-ext" aria-hidden="true"> ↗</span></span><span class="hv-f-m">${esc(meta)}</span></a></li>`;
+        return `<li><a class="hv-f-off" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><span class="hv-f-t">${esc({ tesla: "Tesla", spacex: "SpaceX", grok: "SpaceXSI", xai: "SpaceXSI", x: "X" }[it.topic] || "News")}</span><span class="hv-f-h">${esc((it.title || "").replace(/\s+-\s+[^-]+$/, ""))}<span class="hv-f-ext" aria-hidden="true"> ↗</span></span><span class="hv-f-m">${esc(meta)}</span></a></li>`;
       }
       return pairer.itemHtml(it, pairer.pairItem(it, arts, used), esc, meta);
     }).join("");
