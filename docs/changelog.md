@@ -1,3 +1,7 @@
+## 9 Dec 2026 (SpaceXSI wording)
+
+- Site-level "xAI" wording is now "SpaceXSI": footer and "not affiliated" lines, menus, newsletter bands, page descriptions, topic labels and the About, Author, Newsletter, 404 and wallpapers pages. Left as xAI on purpose: the Grok guide's explanation of the rename, promise records and quotes, the Colossus facility name and "xAI says" attributions. The promise tracker says "SpaceXSI (formerly xAI)" because its records are from before the rename.
+
 ## 9 Dec 2026 (SEO)
 
 - Search titles: 101 Dispatch articles had a hand-written `seoTitle` equal to the full headline (up to 170 characters), so Google would cut them. Each now has a 45 to 60 character title built only from facts in its headline. Social cards and structured data still use the full headline. The long-title test passes again.

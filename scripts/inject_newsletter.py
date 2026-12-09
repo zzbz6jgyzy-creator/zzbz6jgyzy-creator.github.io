@@ -65,7 +65,7 @@ TRACKERS = {
     "fsd-tracker.html": ("tesla-software", "FSD changes, safety claims and the week in Tesla — one free Sunday email."),
     "see-the-launch.html": ("spacex", "Next launch windows and whether you can see them — one free Sunday email."),
     "roadster.html": ("roadster", "Roadster specs, the reveal and the week in Tesla — one free Sunday email."),
-    "promise-tracker.html": ("website", "Sourced Tesla, SpaceX and SpaceXSI claims, plus the week’s stories — one free Sunday email."),
+    "promise-tracker.html": ("website", "Sourced Tesla, SpaceX and SpaceXSI (formerly xAI) claims, plus the week’s stories — one free Sunday email."),
 }
 TRACKER_HEADING = "Get the weekly tracker digest"
 
