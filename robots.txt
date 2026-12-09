@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /preview/
+Disallow: /assets/dispatch/src/
 
 Sitemap: https://superchargeddaily.com/sitemap.xml
 Sitemap: https://superchargeddaily.com/sitemap-news.xml
