@@ -1,3 +1,8 @@
+## 9 Dec 2026 (SEO)
+
+- Search titles: 101 Dispatch articles had a hand-written `seoTitle` equal to the full headline (up to 170 characters), so Google would cut them. Each now has a 45 to 60 character title built only from facts in its headline. Social cards and structured data still use the full headline. The long-title test passes again.
+- `robots.txt` disallows `/assets/dispatch/src/` (unpublished drafts). `twitter:site` and `twitter:creator` added to the Cybertruck and Model 3 explorers.
+
 ## 9 Dec 2026
 
 - Full tracker audit (`docs/audit-2026-12-09.md`). Cybertruck explorer and review now say only the Cyberbeast is orderable in the US, with dated sources. Tesla annual meeting marked ended. Starship Flight 16 shown as undated until SpaceX announces one. FSD atlas gains Tesla China's 4 Dec assisted-driving rollout. Grok page says "Grok Build (formerly Cursor)".
