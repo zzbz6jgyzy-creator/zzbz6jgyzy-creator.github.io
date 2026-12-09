@@ -1,3 +1,7 @@
+## 9 Dec 2026
+
+- Full tracker audit (`docs/audit-2026-12-09.md`). Cybertruck explorer and review now say only the Cyberbeast is orderable in the US, with dated sources. Tesla annual meeting marked ended. Starship Flight 16 shown as undated until SpaceX announces one. FSD atlas gains Tesla China's 4 Dec assisted-driving rollout. Grok page says "Grok Build (formerly Cursor)".
+
 ## 8 Dec 2026
 
 - Dispatch (evening): four original stories in one publish, all dated 8 Dec. Tuesday figures on the lead are stamped as of 12:24pm ET (9:24am PT) (Yahoo Finance chart API). Monday closes on the live merger page are now official closes, not the 12:36pm ET intraday stamp.

@@ -5,3 +5,17 @@ test('payload counts tongue once, keeps trailer mass separate and checks all thr
 test('power runtime uses allocated energy only and enforces the chosen source limit',()=>{const x=M.power({budget:60,load:1000,loss:10},d.powerModes[0]);assert.equal(x.delivered,54);assert.equal(x.hours,54);assert.throws(()=>M.power({budget:60,load:2500,loss:10},d.powerModes[0]));assert.doesNotThrow(()=>M.power({budget:60,load:2500,loss:10},d.powerModes[1]));assert.throws(()=>M.power({budget:60,load:0,loss:10},d.powerModes[0]));assert.throws(()=>M.power({budget:60,load:1000,loss:100},d.powerModes[0]));});
 test('preferences do not retain personal labels and reference curves cannot silently change scope',()=>{assert.deepEqual(M.preferences(d,{trim:'dual-motor',compare:'cyberbeast',unit:'km',weight:'kg',label:2000,vin:'private'}),{trim:'dual-motor',compare:'cyberbeast',unit:'km',weight:'kg'});assert.equal(M.preferences(d,'{broken').trim,'premium');assert.equal(M.fromURL(d,'?trim=dual-motor#payload').tool,'payload');assert.equal(M.fromURL(d,'#lv').part,'lv');assert.equal(M.sample(d,40)[1],168);assert.deepEqual(d.curve.points,[[10,269],[20,249],[30,210],[40,168],[50,137],[60,105],[70,88],[80,86]]);const bad=structuredClone(d);bad.curve.averageKw=NaN;assert.throws(()=>M.validate(bad));});
 test('static guide, licensing, safe text and deterministic output survive enhancement failure',()=>{const h=V.build(d);assert.equal((h.match(/<h1>/g)||[]).length,1);assert.equal((h.match(/data-system="/g)||[]).length,19);assert.equal((h.match(/data-tool-panel="/g)||[]).length,3);assert.match(h,/CC BY 4.0/);assert.doesNotMatch(h,/<iframe|modulepreload/);assert.match(h,/Historical/);assert.equal(M.esc('<script>'),'&lt;script&gt;');const root=fs.mkdtempSync(path.join(os.tmpdir(),'ct-studio-'));fs.mkdirSync(path.join(root,'data'));for(const f of ['cybertruck-explorer.html','news.html','data/cybertruck-studio.json','data/pages.json'])fs.copyFileSync(new URL('../'+f,import.meta.url),path.join(root,f));buildCybertruckStudio(root);const files=['cybertruck-explorer.html','cybertruck-parts.js','data/pages.json'],a=files.map(f=>fs.readFileSync(path.join(root,f),'utf8'));buildCybertruckStudio(root);assert.deepEqual(files.map(f=>fs.readFileSync(path.join(root,f),'utf8')),a);fs.rmSync(root,{recursive:true});});
+
+test('each trim says whether it can be ordered, with a dated source, and a bad availability is rejected',()=>{
+  M.validate(d);
+  const by=Object.fromEntries(d.trims.map(t=>[t.id,t.availability]));
+  assert.equal(by['dual-motor'].status,'paused');assert.equal(by.premium.status,'paused');assert.equal(by.cyberbeast.status,'orderable');
+  assert.ok(d.trims.every(t=>t.availability.asOf&&t.availability.sources.every(id=>d.sources.some(s=>s.id===id))));
+  const copy=()=>structuredClone(d);
+  let bad=copy();bad.trims[1].availability.status='sold-out';assert.throws(()=>M.validate(bad),/availability/);
+  bad=copy();bad.trims[1].availability.sources=['nope'];assert.throws(()=>M.validate(bad),/availability/);
+  bad=copy();bad.trims[1].availability.asOf='25 Nov';assert.throws(()=>M.validate(bad),/availability/);
+  const html=V.comparison(d,{trim:'premium',compare:'cyberbeast',part:'steer',unit:'mi',weight:'lb'});
+  assert.match(html,/not orderable now/);assert.match(html,/Not orderable, as of 25 Nov 2026/);assert.match(html,/Orderable, as of 25 Nov 2026/);
+  assert.ok(!/<img onerror/.test(html));
+});

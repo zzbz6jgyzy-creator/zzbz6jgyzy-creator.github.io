@@ -22,3 +22,4 @@ html[data-theme=light] .cts{--ct-bg:#f5f6f8;--ct-panel:#fff;--ct-line:#cdd2db;--
 @media(max-width:600px){.cts-hero-image{margin-top:0}.cts-hero-image img{height:300px;object-position:58% 62%}}
 html[data-theme=light] .cts-stage figcaption,html[data-theme=light] .cts-stage figcaption a{color:#c7c9cf}
 html[data-theme=light] .cts-system-icon,html[data-theme=light] .cts-charge-notes span,html[data-theme=light] .cts-charge-context article>span{color:#b91431}
+.cts-avail{margin:14px 0 0;padding:10px 12px;border-left:3px solid var(--ct-muted);background:rgba(255,255,255,.04);font-size:14px;line-height:1.5;color:var(--ct-text)}.cts-avail-paused{border-left-color:#f0b429}.cts-avail-orderable{border-left-color:#4ade80}.cts-avail strong{display:block}html[data-theme=light] .cts-avail{background:rgba(0,0,0,.04)}html[data-theme=light] .cts-avail-paused{border-left-color:#9a6700}html[data-theme=light] .cts-avail-orderable{border-left-color:#15803d}

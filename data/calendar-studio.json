@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-17T08:45:00+00:00",
+ "updated": "2026-12-09T14:55:00+00:00",
  "launchChecked": "2026-12-09T12:43:28Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -697,41 +697,6 @@
    "providerStatus": "Launch Successful"
   },
   {
-   "id": "starship-16",
-   "title": "Starship Flight 16",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2026-12-01T12:00:00Z",
-   "end": "",
-   "date": "2026-12-01",
-   "precision": "month",
-   "status": "expected",
-   "note": "SpaceX has not announced a date, window or vehicles for Flight 16 (checked 17 Nov 2026). FAA CADENA air-traffic planning slides in October listed a no-earlier-than date of 10 Dec 2026 from Kennedy LC-39A, as a possible first Florida Starship flight. NASASpaceflight has also discussed a later window. Those figures are planning or reporting, not a SpaceX date.",
-   "where": "",
-   "href": "",
-   "sources": [
-    {
-     "href": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-     "label": "nasaspaceflight.com"
-    },
-    {
-     "href": "https://www.advanced-television.com/2026/10/20/starship-15-scheduled-for-november-with-dual-catch/",
-     "label": "advanced-television.com"
-    },
-    {
-     "href": "https://behindtheblack.com/behind-the-black/points-of-information/faa-provides-tentative-dates-for-two-starship-launches-and-next-new-glenn-launch/",
-     "label": "behindtheblack.com"
-    },
-    {
-     "href": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
-     "label": "nasaspaceflight.com"
-    }
-   ],
-   "origin": "Editorial calendar",
-   "providerId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "providerStatus": "To Be Determined"
-  },
-  {
    "id": "tesla-2026-asm",
    "title": "Tesla 2026 Annual Meeting of Shareholders",
    "group": "tesla",
@@ -740,18 +705,18 @@
    "end": "",
    "date": "2026-12-03",
    "precision": "datetime",
-   "status": "scheduled",
-   "note": "Thu 3 Dec 2026, 3:00 p.m. CT (21:00 UTC / 21:00 Dublin). Virtual meeting at virtualshareholdermeeting.com/TSLA2026; limited in-person at Giga Texas. Record date 13 Oct 2026. In-person drawing deadline was Fri 6 Nov 2026, 11:59 p.m. CT; selections go out the week of 16 Nov. Source: votetesla.com/annual-meeting-details/ (checked 17 Nov 2026).",
+   "status": "ended",
+   "note": "Held Thu 3 Dec 2026, 3:00 p.m. CT (21:00 UTC / 21:00 Dublin), as a virtual meeting with limited in-person attendance at Giga Texas. Tesla filed the final vote results with the SEC afterwards. See our reports on what Musk said and on the final vote count. Source for the meeting details: votetesla.com/annual-meeting-details/.",
    "where": "",
    "href": "https://www.votetesla.com/annual-meeting-details/",
    "sources": [
     {
-     "href": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf",
-     "label": "sec.gov"
-    },
-    {
      "href": "https://www.votetesla.com/annual-meeting-details/",
      "label": "votetesla.com"
+    },
+    {
+     "href": "https://superchargeddaily.com/dispatch/tesla-agm-final-votes-denholm-merger-christmas.html",
+     "label": "superchargeddaily.com"
     }
    ],
    "origin": "Editorial calendar",
@@ -2173,6 +2138,45 @@
    "href": "",
    "sources": [],
    "origin": "Editorial calendar"
+  },
+  {
+   "id": "starship-16",
+   "title": "Starship Flight 16",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "",
+   "end": "",
+   "date": "",
+   "precision": "unknown",
+   "status": "expected",
+   "note": "SpaceX has not announced a date, window or vehicles for Flight 16: its launches page lists no Starship flight (checked 9 Dec 2026). Starlust reports that an FAA CADENA planning list shows no earlier than 16 Dec 2026, with Booster 23 and Ship 43, neither yet static fired (as of 4 Dec 2026). A planning slide is not a launch date. Per our 7 Dec report, SpaceX posted on 5 Dec that a Super Heavy booster was being prepared for transport to Florida; that is also not a launch date.",
+   "where": "",
+   "href": "",
+   "sources": [
+    {
+     "href": "https://www.spacex.com/launches",
+     "label": "spacex.com"
+    },
+    {
+     "href": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/",
+     "label": "starlust.org"
+    },
+    {
+     "href": "https://x.com/SpaceX",
+     "label": "x.com"
+    },
+    {
+     "href": "https://superchargeddaily.com/dispatch/spacex-super-heavy-booster-to-florida-39a.html",
+     "label": "superchargeddaily.com"
+    },
+    {
+     "href": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
+     "label": "nasaspaceflight.com"
+    }
+   ],
+   "origin": "Editorial calendar",
+   "providerId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "providerStatus": "To Be Determined"
   }
  ]
 }
