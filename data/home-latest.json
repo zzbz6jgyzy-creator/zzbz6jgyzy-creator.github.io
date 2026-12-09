@@ -1,6 +1,38 @@
 {
  "cards": [
   {
+   "href": "/dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html",
+   "img": "/assets/dispatch/new-york-times-building-eighth-avenue.jpg",
+   "tag": "Legal",
+   "h": "The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices, and asks for the models to be destroyed",
+   "p": "The New York Times sued SpaceX Super Intelligence on 7 Dec, alleging Grok was trained on its articles, retrieves paywalled stories at answer time and stripped copyright notices. What the 41-page complaint claims, what it asks for, and what is not known.",
+   "homeTitle": "The New York Times sues SpaceXSI over Grok, targeting training, paywalled retrieval and stripped copyright notices"
+  },
+  {
+   "href": "/dispatch/tesla-2026-holiday-update-fsd-v15-announced-not-shipped.html",
+   "img": "/assets/dispatch/tesla-model-y-l-rear-three-quarter-showroom.jpg",
+   "tag": "FSD",
+   "h": "Tesla announces its 2026 Holiday Update with FSD v15 on top and Grok for Intel cars. It says \"rolling out shortly,\" and no owner has it yet",
+   "p": "Tesla posted the 2026 Holiday Release on 8 Dec: FSD v15, Grok for Intel Model 3/Y, Grok texting, XL font, rear view camera and more. No version, date or eligibility list yet. What the post says against Musk's \"wide release next month\" and who is expected to get what.",
+   "homeTitle": "Tesla announces its 2026 Holiday Update with FSD v15 on top. It says \"rolling out shortly,\" and no owner has it yet"
+  },
+  {
+   "href": "/dispatch/spacex-cfo-starship-reflight-five-towers-2027.html",
+   "img": "/assets/dispatch/starship-ift5-jurvetson.jpg",
+   "tag": "Starship",
+   "h": "SpaceX's CFO says Starship refly comes in the first half of 2027 and launches multiple times a week by the end of it. This year's four flights were 46 to 66 days apart",
+   "p": "At the Wells Fargo TMT Summit on 9 Dec, SpaceX CFO Bret Johnsen laid out Starship reflight in H1 2027, five towers by end of 2027, Louisiana in 2028, and Tesla commercial ties. A table of each target, plus the 2026 flight gaps and FAA limits it will have to meet.",
+   "homeTitle": "SpaceX's CFO says Starship refly comes in the first half of 2027 and launches multiple times a week by the end of it"
+  },
+  {
+   "href": "/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html",
+   "img": "/assets/dispatch/starship-booster-tower-catch-flight-5.jpg",
+   "tag": "Starship",
+   "h": "Starship Flight 16 has airspace windows from 16 to 22 December, but SpaceX hasn't set a date. What is confirmed and what is still ahead",
+   "p": "Starship Flight 16 has a reported airspace notice for 16 to 22 Dec and an FAA planning date of no earlier than 16 Dec, but SpaceX has announced no date. A table of what SpaceX has confirmed (ship static fire) and what is secondhand (booster, NOTAM, licence).",
+   "homeTitle": "Starship Flight 16 has airspace windows from 16 to 22 December, but SpaceX hasn't set a date"
+  },
+  {
    "href": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
    "img": "/assets/dispatch/tesla-palo-alto-hq-2010.jpg",
    "tag": "Business",
@@ -28,41 +60,9 @@
    "href": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
    "img": "/assets/dispatch/tesla-model-y-2024-front-left.jpg",
    "tag": "FSD",
-   "h": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+   "h": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 22 days are left",
    "p": "FSD v15.0.3 started reaching a few US HW4 Model Ys on 6-7 Dec with release notes identical to v15.0.2. Tracker counts, build gaps against v14.3's pace, and Musk's 21 Nov post saying v15 goes to wide release \"next month\".",
    "homeTitle": "FSD v15.0.3 reaches a few more cars with no new release notes"
-  },
-  {
-   "href": "/dispatch/tesla-spacex-merger-talks-ended.html",
-   "img": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
-   "tag": "Business",
-   "h": "Tesla and SpaceX call off their merger talks after failing to agree on price. Tesla stock fell as much as 13% on Monday",
-   "p": "Both companies told the SEC early Monday that their special committees couldn't agree on terms, including valuation, and have been dissolved. Tesla closed down 10.4%, wiping about $168 billion off its market value by my math; SpaceX closed down 2.9%. The filings, the seven-week timeline, and the price gap that analysts say sank it.",
-   "homeTitle": "Tesla and SpaceX call off their merger talks after failing to agree on price"
-  },
-  {
-   "href": "/dispatch/tesla-giga-shanghai-5-millionth-car.html",
-   "img": "/assets/dispatch/tesla-giga-shanghai-aerial-2023.jpg",
-   "tag": "Production",
-   "h": "Giga Shanghai has built 5 million Teslas. Its latest million took 364 days, the fastest yet",
-   "p": "Tesla's Shanghai factory built its 5 millionth vehicle, a Model Y L, on Monday, 7 Dec, 364 days after its 4 millionth. Every million-car stretch since 2022, how that works out to one car about every 31 seconds, and the export numbers behind it, including how much of this year's output has gone abroad.",
-   "homeTitle": "Giga Shanghai has built 5 million Teslas, and the latest million took 364 days"
-  },
-  {
-   "href": "/dispatch/spacex-super-heavy-booster-to-florida-39a.html",
-   "img": "/assets/dispatch/starship-tower-lc39a-2022.jpg",
-   "tag": "Starship",
-   "h": "SpaceX sends a Super Heavy booster to Florida by sea, the first step toward Starship launches from the Apollo pad",
-   "p": "SpaceX laid a Super Heavy booster on its side in the Starbase Gigabay on 5 Dec and rolled it to the Port of Brownsville on 6-7 Dec for a barge trip to Florida, without its 33 engines. Trackers identify it as Booster 24. What waits at Kennedy's Pad 39A, how many Starship launches each pad's environmental review covers, and what SpaceX hasn't said.",
-   "homeTitle": "SpaceX sends a Super Heavy booster to Florida by sea"
-  },
-  {
-   "href": "/dispatch/blue-origin-10-billion-140-billion-vs-spacex.html",
-   "img": "/assets/dispatch/new-glenn-ng2-launch-2025.jpg",
-   "tag": "Competition",
-   "h": "Blue Origin raises more than $10 billion at a valuation above $140 billion. SpaceX's stock market value is about 12.5 times that",
-   "p": "Blue Origin's first outside funding round, led by Coatue and Jeff Bezos with Amazon, Nvidia and OpenAI joining, values it at more than $140 billion, per Blue Origin. What the money is for, how New Glenn's record compares with Falcon and Starship this year, and a rough side-by-side with SpaceX's stock market value.",
-   "homeTitle": "Blue Origin raises more than $10 billion at a valuation above $140 billion"
   }
  ],
  "pins": [
@@ -76,6 +76,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html",
+   "title": "The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices, and asks for the models to be destroyed",
+   "tag": "Legal",
+   "date": "2026-12-09T17:29:33Z"
+  },
+  {
+   "url": "/dispatch/tesla-2026-holiday-update-fsd-v15-announced-not-shipped.html",
+   "title": "Tesla announces its 2026 Holiday Update with FSD v15 on top and Grok for Intel cars. It says \"rolling out shortly,\" and no owner has it yet",
+   "tag": "FSD",
+   "date": "2026-12-09T17:28:33Z"
+  },
+  {
+   "url": "/dispatch/spacex-cfo-starship-reflight-five-towers-2027.html",
+   "title": "SpaceX's CFO says Starship refly comes in the first half of 2027 and launches multiple times a week by the end of it. This year's four flights were 46 to 66 days apart",
+   "tag": "Starship",
+   "date": "2026-12-09T17:27:33Z"
+  },
+  {
+   "url": "/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html",
+   "title": "Starship Flight 16 has airspace windows from 16 to 22 December, but SpaceX hasn't set a date. What is confirmed and what is still ahead",
+   "tag": "Starship",
+   "date": "2026-12-09T17:26:33Z"
+  },
   {
    "url": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
    "title": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
@@ -96,7 +120,7 @@
   },
   {
    "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-   "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+   "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 22 days are left",
    "tag": "FSD",
    "date": "2026-12-08T17:34:04Z"
   },

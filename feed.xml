@@ -6,7 +6,43 @@
     <atom:link href="https://superchargeddaily.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Original Tesla, SpaceX and SpaceXSI reporting, plus tracker changes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:37:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:29:33 +0000</lastBuildDate>
+    <item>
+      <title>The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices, and asks for the models to be destroyed</title>
+      <link>https://superchargeddaily.com/dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html</guid>
+      <pubDate>Wed, 09 Dec 2026 17:29:33 +0000</pubDate>
+      <category>Legal</category>
+      <description>The New York Times sued SpaceX Super Intelligence on 7 Dec, alleging Grok was trained on its articles, retrieves paywalled stories at answer time and stripped copyright notices. What the 41-page complaint claims, what it asks for, and what is not known.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/new-york-times-building-eighth-avenue.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tesla announces its 2026 Holiday Update with FSD v15 on top and Grok for Intel cars. It says &quot;rolling out shortly,&quot; and no owner has it yet</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-2026-holiday-update-fsd-v15-announced-not-shipped.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-2026-holiday-update-fsd-v15-announced-not-shipped.html</guid>
+      <pubDate>Wed, 09 Dec 2026 17:28:33 +0000</pubDate>
+      <category>FSD</category>
+      <description>Tesla posted the 2026 Holiday Release on 8 Dec: FSD v15, Grok for Intel Model 3/Y, Grok texting, XL font, rear view camera and more. No version, date or eligibility list yet. What the post says against Musk's &quot;wide release next month&quot; and who is expected to get what.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-model-y-l-rear-three-quarter-showroom.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>SpaceX's CFO says Starship refly comes in the first half of 2027 and launches multiple times a week by the end of it. This year's four flights were 46 to 66 days apart</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-cfo-starship-reflight-five-towers-2027.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-cfo-starship-reflight-five-towers-2027.html</guid>
+      <pubDate>Wed, 09 Dec 2026 17:27:33 +0000</pubDate>
+      <category>Starship</category>
+      <description>At the Wells Fargo TMT Summit on 9 Dec, SpaceX CFO Bret Johnsen laid out Starship reflight in H1 2027, five towers by end of 2027, Louisiana in 2028, and Tesla commercial ties. A table of each target, plus the 2026 flight gaps and FAA limits it will have to meet.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/starship-ift5-jurvetson.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Starship Flight 16 has airspace windows from 16 to 22 December, but SpaceX hasn't set a date. What is confirmed and what is still ahead</title>
+      <link>https://superchargeddaily.com/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html</guid>
+      <pubDate>Wed, 09 Dec 2026 17:26:33 +0000</pubDate>
+      <category>Starship</category>
+      <description>Starship Flight 16 has a reported airspace notice for 16 to 22 Dec and an FAA planning date of no earlier than 16 Dec, but SpaceX has announced no date. A table of what SpaceX has confirmed (ship static fire) and what is secondhand (booster, NOTAM, licence).</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/starship-booster-tower-catch-flight-5.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back</title>
       <link>https://superchargeddaily.com/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html</link>
@@ -35,7 +71,7 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left</title>
+      <title>FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 22 days are left</title>
       <link>https://superchargeddaily.com/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html</link>
       <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html</guid>
       <pubDate>Tue, 08 Dec 2026 17:34:04 +0000</pubDate>
@@ -690,42 +726,6 @@
       <category>Tesla / Robotaxi</category>
       <description>Tesla's Robotaxi zone in Miami now reaches downtown and Brickell. Trackers put it at about 59 square miles, up roughly 90%. Waymo's Miami area has been 150 square miles since May.</description>
       <enclosure url="https://superchargeddaily.com/assets/dispatch/brickell-miami-night-2024.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Starship V4 by the numbers: a 70-meter ship, nine engines and propellant at a quarter of the price per ton</title>
-      <link>https://superchargeddaily.com/dispatch/starship-v4-70m-nine-engines.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/starship-v4-70m-nine-engines.html</guid>
-      <pubDate>Mon, 16 Nov 2026 16:45:00 +0000</pubDate>
-      <category>SpaceX / Starship</category>
-      <description>A day after SpaceX caught a ship for the first time, Elon Musk gave the first firm size for the next version: about 70 meters long, more than 60% more propellant and nine engines instead of six. These are plans, not hardware. Here's how they compare with the V3 ship SpaceX lists today.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/starbase-rocket-garden-sunset-2024.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Fifteen flights to a caught ship: every Starship flight, explosions included</title>
-      <link>https://superchargeddaily.com/dispatch/starship-every-flight-1-to-15.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/starship-every-flight-1-to-15.html</guid>
-      <pubDate>Mon, 16 Nov 2026 11:28:00 +0000</pubDate>
-      <category>SpaceX / Starship</category>
-      <description>Starship's first flight in April 2023 ended with SpaceX commanding its flight termination system on a tumbling rocket. On Saturday, Nov 14, 2026, the tower at Starbase caught a Starship upper stage for the first time. This is the whole run, flight by flight, including the vehicles SpaceX lost on the way.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/starship-every-flight-poster.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The Pentagon is paying SpaceX $9.9M to study a laser-link mismatch in its missile-tracking satellites</title>
-      <link>https://superchargeddaily.com/dispatch/spacex-plaser-missile-tracking-study.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-plaser-missile-tracking-study.html</guid>
-      <pubDate>Sun, 15 Nov 2026 14:51:09 +0000</pubDate>
-      <category>SpaceX / Starshield &amp; defense</category>
-      <description>The Space Development Agency awarded SpaceX $9,921,992 to study how its Plaser laser terminal can carry data from missile-tracking satellites that use a different optical standard. What was bought, what wasn't, and why a small contract points at a big problem.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/sda-tranche1-falcon9-vandenberg-2025-09-10-card.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The Grok Bot team says it shipped 11,000 pull requests in a month. Here's how, and what the numbers leave out</title>
-      <link>https://superchargeddaily.com/dispatch/grok-bot-team-11000-prs.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/grok-bot-team-11000-prs.html</guid>
-      <pubDate>Sun, 15 Nov 2026 14:51:09 +0000</pubDate>
-      <category>Grok / Grok Bot</category>
-      <description>In a talk posted 14 Nov, Grok Bot engineer Lauren Tan said her team merged 11,000 pull requests in a month with about 0.5% reverted, and that agents now merge most of their own code. The method, the math, and the caveats.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/lauren-tan-dotjs-2018.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Tracker: 2026.38.6.13</title>
