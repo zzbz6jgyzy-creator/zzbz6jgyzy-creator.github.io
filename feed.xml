@@ -728,36 +728,28 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/lauren-tan-dotjs-2018.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Tracker: Starlink in orbit</title>
-      <link>https://superchargeddaily.com/starlink.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-08T18:12:56.000Z-11171</guid>
-      <pubDate>Tue, 08 Dec 2026 18:12:56 +0000</pubDate>
-      <category>starlink</category>
-      <description>Starlink in orbit changed from 11175 to 11171.</description>
+      <title>Tracker: 2026.38.6.13</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.38.6.13-2026-12-09T01:00:51.000Z-92</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:51 +0000</pubDate>
+      <category>software</category>
+      <description>2026.38.6.13 moved from 44 to 92 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
       <title>Tracker: 2026.44.3.2</title>
       <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.3.2-2026-12-08T14:40:11.000Z-286</guid>
-      <pubDate>Tue, 08 Dec 2026 14:40:11 +0000</pubDate>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.3.2-2026-12-09T01:00:51.000Z-359</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:51 +0000</pubDate>
       <category>software</category>
-      <description>2026.44.3.2 moved from 172 to 286 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+      <description>2026.44.3.2 moved from 286 to 359 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
       <title>Tracker: Starlink McDowell snapshot</title>
       <link>https://superchargeddaily.com/starlink.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-08T01:54:02.000Z-11175</guid>
-      <pubDate>Tue, 08 Dec 2026 01:54:02 +0000</pubDate>
+      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-08T18:12:56.000Z-11171</guid>
+      <pubDate>Tue, 08 Dec 2026 18:12:56 +0000</pubDate>
       <category>starlink</category>
-      <description>McDowell snapshot: inOrbit 11,177 → 11,175; working 11,162 → 11,160. This is a published table snapshot, not a live operator feed.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.38.6.13</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.38.6.13-2026-12-07T13:49:36.000Z-2</guid>
-      <pubDate>Mon, 07 Dec 2026 13:49:36 +0000</pubDate>
-      <category>software</category>
-      <description>2026.38.6.13 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
+      <description>McDowell snapshot: inOrbit 11,175 → 11,171; working 11,160 → 11,156. This is a published table snapshot, not a live operator feed.</description>
     </item>
     <item>
       <title>Tracker: 2026.45.3.1</title>
@@ -822,6 +814,14 @@
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
       <category>starship</category>
       <description>SpaceX: Mechazilla catches Starship! Congratulations to the entire SpaceX team on this incredible achievement! First ship return-to-launch-site catch at Starbase, 4:21 p.m. ET (1:21 p.m. PT). Booster 22 was not caught (Gulf splashdown, 13 Nov).</description>
+    </item>
+    <item>
+      <title>Tracker: 2026.39.100</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.39.100-2026-11-11T22:19:33.000Z-11</guid>
+      <pubDate>Wed, 11 Nov 2026 22:19:33 +0000</pubDate>
+      <category>software</category>
+      <description>2026.39.100 first appeared in the Teslascope sample with 11 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-09T02:51:36.768Z",
+  "generatedAt": "2026-12-09T12:40:55.829Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -2368,14 +2368,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-11-17T08:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2389,14 +2389,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-12-09T02:51:34.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2410,35 +2410,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-12-04T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-09T02:51:36.768Z",
+      "lastChecked": "2026-12-09T12:40:55.829Z",
       "lastVerified": "2026-12-09T01:00:51.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2447,85 +2447,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.749Z",
-      "finished": "2026-12-09T02:51:36.753Z"
+      "started": "2026-12-09T12:40:55.739Z",
+      "finished": "2026-12-09T12:40:55.817Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.753Z",
-      "finished": "2026-12-09T02:51:36.753Z"
+      "started": "2026-12-09T12:40:55.817Z",
+      "finished": "2026-12-09T12:40:55.817Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.753Z",
-      "finished": "2026-12-09T02:51:36.754Z"
+      "started": "2026-12-09T12:40:55.817Z",
+      "finished": "2026-12-09T12:40:55.818Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.754Z",
-      "finished": "2026-12-09T02:51:36.760Z"
+      "started": "2026-12-09T12:40:55.818Z",
+      "finished": "2026-12-09T12:40:55.823Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.760Z",
-      "finished": "2026-12-09T02:51:36.763Z"
+      "started": "2026-12-09T12:40:55.823Z",
+      "finished": "2026-12-09T12:40:55.826Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.763Z",
-      "finished": "2026-12-09T02:51:36.764Z"
+      "started": "2026-12-09T12:40:55.826Z",
+      "finished": "2026-12-09T12:40:55.826Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.764Z",
-      "finished": "2026-12-09T02:51:36.764Z"
+      "started": "2026-12-09T12:40:55.826Z",
+      "finished": "2026-12-09T12:40:55.827Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.764Z",
-      "finished": "2026-12-09T02:51:36.765Z"
+      "started": "2026-12-09T12:40:55.827Z",
+      "finished": "2026-12-09T12:40:55.827Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.765Z",
-      "finished": "2026-12-09T02:51:36.765Z"
+      "started": "2026-12-09T12:40:55.827Z",
+      "finished": "2026-12-09T12:40:55.827Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.765Z",
-      "finished": "2026-12-09T02:51:36.767Z"
+      "started": "2026-12-09T12:40:55.827Z",
+      "finished": "2026-12-09T12:40:55.828Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.767Z",
-      "finished": "2026-12-09T02:51:36.767Z"
+      "started": "2026-12-09T12:40:55.828Z",
+      "finished": "2026-12-09T12:40:55.828Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.767Z",
-      "finished": "2026-12-09T02:51:36.767Z"
+      "started": "2026-12-09T12:40:55.828Z",
+      "finished": "2026-12-09T12:40:55.828Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-09T02:51:36.767Z",
-      "finished": "2026-12-09T02:51:36.768Z"
+      "started": "2026-12-09T12:40:55.828Z",
+      "finished": "2026-12-09T12:40:55.829Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-09T02:51:36.768Z",
+    "generatedAt": "2026-12-09T12:40:55.829Z",
     "factCount": 20,
     "changeCount": 120,
     "conflictCount": 2,
