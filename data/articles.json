@@ -1,6 +1,107 @@
 {
-  "updated": "2026-12-08T17:37:04Z",
+  "updated": "2026-12-09T17:29:33Z",
   "articles": [
+    {
+      "url": "/dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html",
+      "title": "The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices, and asks for the models to be destroyed",
+      "date": "2026-12-09T17:29:33Z",
+      "topic": "spacex",
+      "tag": "Legal",
+      "image": "/assets/dispatch/new-york-times-building-eighth-avenue.jpg",
+      "summary": "The New York Times sued SpaceX Super Intelligence on 7 Dec, alleging Grok was trained on its articles, retrieves paywalled stories at answer time and stripped copyright notices. What the 41-page complaint claims, what it asks for, and what is not known.",
+      "pinned": false,
+      "imageAlt": "The upper floors of the New York Times Building in Manhattan seen from street level under an overcast sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/new-york-times-building-eighth-avenue",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "The New York Times sues SpaceXSI over Grok",
+      "homeTitle": "The New York Times sues SpaceXSI over Grok, targeting training, paywalled retrieval and stripped copyright notices"
+    },
+    {
+      "url": "/dispatch/tesla-2026-holiday-update-fsd-v15-announced-not-shipped.html",
+      "title": "Tesla announces its 2026 Holiday Update with FSD v15 on top and Grok for Intel cars. It says \"rolling out shortly,\" and no owner has it yet",
+      "date": "2026-12-09T17:28:33Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-l-rear-three-quarter-showroom.jpg",
+      "summary": "Tesla posted the 2026 Holiday Release on 8 Dec: FSD v15, Grok for Intel Model 3/Y, Grok texting, XL font, rear view camera and more. No version, date or eligibility list yet. What the post says against Musk's \"wide release next month\" and who is expected to get what.",
+      "pinned": false,
+      "imageAlt": "A Tesla Model Y L in a showroom, seen from the rear three-quarter angle",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-l-rear-three-quarter-showroom",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla announces 2026 Holiday Update with FSD v15",
+      "homeTitle": "Tesla announces its 2026 Holiday Update with FSD v15 on top. It says \"rolling out shortly,\" and no owner has it yet"
+    },
+    {
+      "url": "/dispatch/spacex-cfo-starship-reflight-five-towers-2027.html",
+      "title": "SpaceX's CFO says Starship refly comes in the first half of 2027 and launches multiple times a week by the end of it. This year's four flights were 46 to 66 days apart",
+      "date": "2026-12-09T17:27:33Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-ift5-jurvetson.jpg",
+      "summary": "At the Wells Fargo TMT Summit on 9 Dec, SpaceX CFO Bret Johnsen laid out Starship reflight in H1 2027, five towers by end of 2027, Louisiana in 2028, and Tesla commercial ties. A table of each target, plus the 2026 flight gaps and FAA limits it will have to meet.",
+      "pinned": false,
+      "imageAlt": "A fully stacked SpaceX Starship stands lit up beside its launch tower at night at Starbase, Texas, behind a beach barrier painted with the words We Are Explorers",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-ift5-jurvetson",
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX CFO: Starship reflight in first half 2027",
+      "homeTitle": "SpaceX's CFO says Starship refly comes in the first half of 2027 and launches multiple times a week by the end of it"
+    },
+    {
+      "url": "/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html",
+      "title": "Starship Flight 16 has airspace windows from 16 to 22 December, but SpaceX hasn't set a date. What is confirmed and what is still ahead",
+      "date": "2026-12-09T17:26:33Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-booster-tower-catch-flight-5.jpg",
+      "summary": "Starship Flight 16 has a reported airspace notice for 16 to 22 Dec and an FAA planning date of no earlier than 16 Dec, but SpaceX has announced no date. A table of what SpaceX has confirmed (ship static fire) and what is secondhand (booster, NOTAM, licence).",
+      "pinned": false,
+      "imageAlt": "A Super Heavy booster descending toward the Starbase launch tower with its arms extended, seen at dusk",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-booster-tower-catch-flight-5",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Starship Flight 16 has airspace windows, no date",
+      "homeTitle": "Starship Flight 16 has airspace windows from 16 to 22 December, but SpaceX hasn't set a date"
+    },
     {
       "url": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
       "title": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
@@ -81,7 +182,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 23 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 22 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

@@ -1,3 +1,12 @@
+## 9 Dec 2026 (evening dispatch)
+
+- Dispatch (evening): four original stories in one publish, all dated 9 Dec. SPCX and TSLA figures on the NYT and SpaceX CFO pieces are stamped as of 12:22pm ET (9:22am PT) (Yahoo Finance chart API). Market still open at packaging; swap to Wednesday closes if this lands after 4pm ET.
+- The New York Times sued SpaceXSI on 7 Dec over Grok training, paywalled retrieval and stripped copyright notices, and asked for the models to be destroyed. Everything is the Times' allegation. Hero: Eden, Janine and Jim, New York Times Building, 13 Oct 2011, CC BY 2.0.
+- Tesla posted its 2026 Holiday Release on 8 Dec with FSD v15 first and "rolling out shortly". Teslascope and Not a Tesla App showed no 2026.44.25 build as of midday ET 9 Dec. Hero: Ethan Llamas, Model Y L showroom, 18 Apr 2026, CC BY-SA 4.0, cropped and partly blurred.
+- SpaceX CFO Bret Johnsen told the Wells Fargo TMT Summit that Starship reflight comes in the first half of 2027 and cadence should reach multiple times a week by the end of it. Hero: Steve Jurvetson, Starship before IFT-5, 12 Oct 2024, CC BY 2.0 (reused live file).
+- Starship Flight 16 has reported airspace windows for 16–22 Dec. SpaceX has announced no date. Hero: Steve Jurvetson, booster catch on Flight 5, 13 Oct 2024, CC BY 2.0, new 16:9 crop.
+- Also records the NYT suit on the Virginia/Oregon Grok suits page, the Holiday Release on the FSD v15.0.3 and first-wave pages (the requested tesla-fsd-v15-next-month page does not exist, so that line went on first-wave), Johnsen's Cape Canaveral tower line on the booster-to-Florida page, his valuation line on the merger-ended page, the closed FAA PEIS comment period on the Mexico airspace page, and Flight 16's reported windows on the Flight 15 recap. The FSD v15.0.3 headline's remaining-days count is now 22.
+
 ## 9 Dec 2026 (SpaceXSI wording)
 
 - Site-level "xAI" wording is now "SpaceXSI": footer and "not affiliated" lines, menus, newsletter bands, page descriptions, topic labels and the About, Author, Newsletter, 404 and wallpapers pages. Left as xAI on purpose: the Grok guide's explanation of the rename, promise records and quotes, the Colossus facility name and "xAI says" attributions. The promise tracker says "SpaceXSI (formerly xAI)" because its records are from before the rename.
