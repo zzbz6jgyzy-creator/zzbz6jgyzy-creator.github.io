@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09T01:00:51Z",
+  "updated": "2026-12-09T12:56:11Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3123,
+  "fleet": 3504,
   "latest": "2026.38.200",
   "versions": [
     {
       "id": "2026.38.200",
       "date": "2026-12-08",
       "count": 0,
-      "fleet": 3123,
+      "fleet": 3504,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -24,9 +24,9 @@
     {
       "id": "2026.38.6.13",
       "date": "2026-12-07",
-      "count": 92,
-      "fleet": 3123,
-      "percent": 2.9,
+      "count": 314,
+      "fleet": 3504,
+      "percent": 9.0,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.3",
@@ -66,21 +66,25 @@
       ],
       "countries": [
         "US",
-        "CA"
+        "CA",
+        "MX",
+        "PR"
       ],
       "countryCounts": {
-        "US": 87,
-        "CA": 4
+        "US": 300,
+        "CA": 11,
+        "MX": 1,
+        "PR": 1
       },
-      "pending": 278,
+      "pending": 64,
       "firstSeen": "2026-12-07T07:28:09Z",
-      "lastSeen": "2026-12-09T01:00:14Z"
+      "lastSeen": "2026-12-09T12:30:22Z"
     },
     {
       "id": "2026.45.3.1",
       "date": "2026-12-06",
       "count": 3,
-      "fleet": 3123,
+      "fleet": 3504,
       "percent": 0.1,
       "fsd": null,
       "fsdHw3": null,
@@ -127,8 +131,8 @@
       "id": "2026.38.6.12",
       "date": "2026-12-03",
       "count": 31,
-      "fleet": 3123,
-      "percent": 1.0,
+      "fleet": 3504,
+      "percent": 0.9,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.2",
@@ -179,9 +183,9 @@
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 359,
-      "fleet": 3123,
-      "percent": 11.5,
+      "count": 427,
+      "fleet": 3504,
+      "percent": 12.2,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -231,59 +235,59 @@
         "ES",
         "TW",
         "AT",
+        "PL",
         "UA",
         "CZ",
         "NO",
-        "PL",
+        "SE",
+        "IT",
         "BE",
         "PT",
-        "IT",
-        "SE",
-        "HU",
-        "IE",
         "MY",
+        "HU",
         "IS",
+        "IE",
         "BG",
         "HK",
         "SK"
       ],
       "countryCounts": {
-        "US": 216,
-        "GB": 30,
-        "DE": 16,
-        "FR": 14,
-        "NL": 12,
-        "CA": 9,
-        "CH": 8,
+        "US": 264,
+        "GB": 35,
+        "DE": 20,
+        "FR": 17,
+        "NL": 13,
+        "CA": 11,
+        "CH": 9,
         "DK": 7,
         "ES": 6,
         "TW": 5,
         "AT": 5,
+        "PL": 5,
         "UA": 4,
         "CZ": 4,
         "NO": 4,
-        "PL": 3,
+        "SE": 3,
+        "IT": 3,
         "BE": 2,
         "PT": 2,
-        "IT": 2,
-        "SE": 2,
-        "HU": 1,
-        "IE": 1,
         "MY": 1,
+        "HU": 1,
         "IS": 1,
+        "IE": 1,
         "BG": 1,
         "HK": 1,
         "SK": 1
       },
-      "pending": 160,
+      "pending": 141,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-09T00:50:10Z"
+      "lastSeen": "2026-12-09T12:50:32Z"
     },
     {
       "id": "2026.38.6.6",
       "date": "2026-12-01",
       "count": 0,
-      "fleet": 3123,
+      "fleet": 3504,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -299,8 +303,8 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 132,
-      "fleet": 3123,
-      "percent": 4.2,
+      "fleet": 3504,
+      "percent": 3.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -388,7 +392,7 @@
         "BG": 1,
         "BE": 1
       },
-      "pending": 2,
+      "pending": 1,
       "firstSeen": "2026-11-27T06:53:42Z",
       "lastSeen": "2026-12-07T20:47:23Z"
     },
@@ -396,7 +400,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3123,
+      "fleet": 3504,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -412,8 +416,8 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 3123,
-      "percent": 1.0,
+      "fleet": 3504,
+      "percent": 0.9,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.1",
@@ -464,9 +468,9 @@
     {
       "id": "2026.44.1",
       "date": "2026-11-17",
-      "count": 538,
-      "fleet": 3123,
-      "percent": 17.2,
+      "count": 540,
+      "fleet": 3504,
+      "percent": 15.4,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -537,7 +541,7 @@
         "PT"
       ],
       "countryCounts": {
-        "US": 354,
+        "US": 356,
         "GB": 32,
         "CA": 27,
         "FR": 17,
@@ -568,16 +572,16 @@
         "HK": 1,
         "PT": 1
       },
-      "pending": 14,
+      "pending": 12,
       "firstSeen": "2026-11-17T04:38:20Z",
-      "lastSeen": "2026-12-08T23:32:13Z"
+      "lastSeen": "2026-12-09T10:40:50Z"
     },
     {
       "id": "2026.38.5.13",
       "date": "2026-11-13",
-      "count": 669,
-      "fleet": 3123,
-      "percent": 21.4,
+      "count": 676,
+      "fleet": 3504,
+      "percent": 19.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -622,20 +626,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 631,
+        "US": 638,
         "CA": 34,
         "PR": 2,
         "MX": 2
       },
-      "pending": 10,
+      "pending": 9,
       "firstSeen": "2026-11-13T23:33:09Z",
-      "lastSeen": "2026-12-08T22:08:21Z"
+      "lastSeen": "2026-12-09T12:04:20Z"
     },
     {
       "id": "2026.39.100",
       "date": "2026-11-11",
-      "count": 47,
-      "fleet": 3123,
+      "count": 51,
+      "fleet": 3504,
       "percent": 1.5,
       "fsd": null,
       "fsdHw3": null,
@@ -680,34 +684,34 @@
         "DK",
         "BE",
         "IT",
+        "LT",
         "SK",
         "FI",
-        "LT",
         "EE",
         "SI"
       ],
       "countryCounts": {
-        "NL": 17,
-        "CZ": 7,
+        "NL": 19,
+        "CZ": 8,
         "DK": 6,
         "BE": 6,
         "IT": 6,
+        "LT": 2,
         "SK": 1,
         "FI": 1,
-        "LT": 1,
         "EE": 1,
         "SI": 1
       },
-      "pending": 6,
+      "pending": 5,
       "firstSeen": "2026-11-11T16:28:06Z",
-      "lastSeen": "2026-12-01T20:45:10Z"
+      "lastSeen": "2026-12-09T09:45:04Z"
     },
     {
       "id": "2026.38.5.12",
       "date": "2026-11-04",
       "count": 606,
-      "fleet": 3123,
-      "percent": 19.4,
+      "fleet": 3504,
+      "percent": 17.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -765,8 +769,8 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 3123,
-      "percent": 1.3,
+      "fleet": 3504,
+      "percent": 1.2,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -812,16 +816,16 @@
         "LT": 1,
         "EE": 1
       },
-      "pending": 1,
+      "pending": 0,
       "firstSeen": "2026-10-29T19:53:31Z",
       "lastSeen": "2026-11-10T00:00:59Z"
     },
     {
       "id": "2026.38.6.1",
       "date": "2026-10-29",
-      "count": 137,
-      "fleet": 3123,
-      "percent": 4.4,
+      "count": 140,
+      "fleet": 3504,
+      "percent": 4.0,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -832,31 +836,31 @@
         },
         {
           "title": "Apple Music",
-          "text": "Go to Search, select Apple Music, then tap Library to find the songs, albums, and playlists you've added"
+          "text": "Add songs to your Apple Music queue directly from Search results and Artist pages. Tap and hold a song, or tap the three-dot menu to play next, add to queue, save to your library, or mark as a favorite. Requires an acti\u2026"
         },
         {
-          "title": "Halloween Mode",
-          "text": "Spread holiday fear year round with Halloween Mode. Put a Ghost Costume on your car visualization. Turn on Trick or Treat Mode to play spooky sounds and flicker the lights when visitors approach. Schedule a haunting lig\u2026"
+          "title": "Automatic Navigation",
+          "text": "Automatic Navigation now adapts to your routine. In addition to Home, Work, and upcoming calendar events, your vehicle can now suggest and route to the places you visit regularly, like a school drop-off on the way to wo\u2026"
         },
         {
-          "title": "Security Improvements",
-          "text": "This update includes important security fixes and improvements."
+          "title": "Camera Preview",
+          "text": "You can now open Camera Preview at any time, even if your Tesla is not in Park. Go to Controls > Service > Camera Preview and tap on any camera view to see it individually. Tap the grid button to switch back to all came\u2026"
         },
         {
-          "title": "Set Arrival Energy",
-          "text": "Set your desired Arrival Energy for any trip from your phone. Open the location tab in the Tesla Mobile App, enter your destination, and tap Set Arrival Energy. Requires Mobile App v4.58.0 or later."
+          "title": "Caraoke with Scoring",
+          "text": "Caraoke now scores your singing while in Park. Earn stars and track your high scores in the My Karaoke tab. On the rear display, tap the queue button to show a QR code for passengers to scan and add songs to the queue f\u2026"
         },
         {
-          "title": "Supercharger Site Maps",
-          "text": "You can now see a detailed view of select Tesla Superchargers by tapping \"View Site Map.\" When navigating to a pilot location, the site layout and live occupancy (Available / Occupied / Down) will be displayed upon arri\u2026"
+          "title": "Custom Wraps",
+          "text": "Use the Mobile App to upload custom wrap designs from images on your phone and send directly to your Tesla. Go to Creations > Wrap > Upload. Requires Mobile App v4.59.0 or later. To access in car, go to App Launcher > T\u2026"
         },
         {
-          "title": "Visual Updates",
-          "text": "The center display now features higher quality images of your Tesla, and an enhanced park scene environment."
+          "title": "Driving Visualization",
+          "text": "Customize your Self-Driving zoom preference. Pinch the visualization or select one of the presets in Controls > Self-Driving > Visualization Camera Zoom."
         },
         {
-          "title": "Wheel Selection",
-          "text": "Choose from new wheel options to customize the appearance of your Tesla."
+          "title": "Estimated Range",
+          "text": "Your estimated battery range now incorporates additional characteristics related to battery aging over time."
         }
       ],
       "countries": [
@@ -864,19 +868,19 @@
         "NZ"
       ],
       "countryCounts": {
-        "AU": 129,
+        "AU": 132,
         "NZ": 8
       },
       "pending": 8,
       "firstSeen": "2026-10-29T19:53:31Z",
-      "lastSeen": "2026-11-28T16:18:10Z"
+      "lastSeen": "2026-12-09T07:55:58Z"
     },
     {
       "id": "2026.38.6",
       "date": "2026-10-29",
       "count": 354,
-      "fleet": 3123,
-      "percent": 11.3,
+      "fleet": 3504,
+      "percent": 10.1,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
