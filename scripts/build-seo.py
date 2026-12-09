@@ -120,9 +120,9 @@ def about_html():
         "\n          <!-- seo:about -->\n"
         '          <aside class="sd-about" aria-label="About Supercharged Daily">\n'
         '            <p class="sd-about-kicker">About</p>\n'
-        "            <p>Supercharged Daily is an independent fan site covering Tesla, SpaceX and xAI (including Grok), from "
+        "            <p>Supercharged Daily is an independent fan site covering Tesla, SpaceX and SpaceXSI (including Grok), from "
         f'<a href="/author.html">{AUTHOR}</a>. '
-        "Not affiliated with Tesla, SpaceX or xAI.</p>\n"
+        "Not affiliated with Tesla, SpaceX or SpaceXSI.</p>\n"
         '            <p><a href="/about.html">About this site</a> · <a href="/editorial.html">Editorial policy</a></p>\n'
         "          </aside>\n"
         "          <!-- /seo:about -->"
@@ -284,8 +284,8 @@ def about_page():
     ld["url"] = SITE + "/"
     ld["email"] = "superchargeddaily@gmail.com"
     ld["description"] = (
-        "Independent fan site covering Tesla, SpaceX and xAI (including Grok), from Alex R. "
-        "Not affiliated with Tesla, SpaceX or xAI."
+        "Independent fan site covering Tesla, SpaceX and SpaceXSI (including Grok), from Alex R. "
+        "Not affiliated with Tesla, SpaceX or SpaceXSI."
     )
     block = (
         "\n    <!-- seo:ld -->\n"

@@ -10,7 +10,7 @@
   "use strict";
 
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const TOPICS = { tesla: "Tesla", spacex: "SpaceX", xai: "xAI", x: "X" };
+  const TOPICS = { tesla: "Tesla", spacex: "SpaceX", xai: "SpaceXSI", x: "X" };
   const STATUS = { disclosed: "Disclosed", reported: "Reported", target: "Target", estimate: "Estimate" };
   const ENT = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 

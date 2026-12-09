@@ -23,7 +23,7 @@ AUTHOR_MAIN = """
         <article class="article">
           <p>I started Supercharged Daily because I enjoy creating content and sharing it. Tesla and SpaceX are what I follow, so that is what this site covers.</p>
           <p>I drive a white 2024 Tesla Model 3. A lot of the owner notes come from using the car.</p>
-          <p>I own shares in Tesla and SpaceX. Nothing on this site is financial advice. Supercharged Daily is independent and not affiliated with Tesla, SpaceX or xAI.</p>
+          <p>I own shares in Tesla and SpaceX. Nothing on this site is financial advice. Supercharged Daily is independent and not affiliated with Tesla, SpaceX or SpaceXSI.</p>
           <p>Follow on X at <a href="https://x.com/ALJR86">@ALJR86</a>, or email <a href="mailto:superchargeddaily@gmail.com">superchargeddaily@gmail.com</a>.</p>
           <p><a href="/about.html">About this site</a> · <a href="/editorial.html">Editorial policy</a> · <a href="/contact.html">Contact</a></p>
         </article>
@@ -33,7 +33,7 @@ EDITORIAL_MAIN = """
         <section class="page-hero">
           <p class="eyebrow">Editorial</p>
           <h1>How we source, date and correct this site</h1>
-          <p>Supercharged Daily is original reporting and sourced trackers. It is not a wire rewrite desk, and it is not affiliated with Tesla, SpaceX or xAI.</p>
+          <p>Supercharged Daily is original reporting and sourced trackers. It is not a wire rewrite desk, and it is not affiliated with Tesla, SpaceX or SpaceXSI.</p>
         </section>
         <article class="article">
           <h2>Sourcing</h2>
@@ -184,7 +184,7 @@ TERMS_MAIN = """
         </section>
         <article class="article">""" + DRAFT_NOTE + """
           <h2>About the site</h2>
-          <p>Supercharged Daily is an independent fan site covering Tesla, SpaceX and xAI (including Grok). It is not affiliated with, endorsed by or sponsored by any of them. Their names and trademarks belong to them.</p>
+          <p>Supercharged Daily is an independent fan site covering Tesla, SpaceX and SpaceXSI (including Grok). It is not affiliated with, endorsed by or sponsored by any of them. Their names and trademarks belong to them.</p>
           <h2>Not financial or professional advice</h2>
           <p>Everything here is for information. Nothing is financial, investment, legal or safety advice. The editor owns Tesla and SpaceX shares. Do your own research before you make decisions.</p>
           <h2>Accuracy</h2>

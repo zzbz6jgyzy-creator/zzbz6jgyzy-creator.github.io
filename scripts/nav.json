@@ -60,7 +60,7 @@
    ],
    "feature": {
     "title": "Your Sunday, supercharged.",
-    "text": "The week’s Tesla, SpaceX and xAI stories. Free in your inbox.",
+    "text": "The week’s Tesla, SpaceX and SpaceXSI stories. Free in your inbox.",
     "label": "Preview the briefing",
     "href": "/newsletter.html",
     "art": "briefing"
@@ -220,7 +220,7 @@
   {
    "id": "pn-grok",
    "label": "Grok",
-   "intro": "Grok and xAI, explained and tracked.",
+   "intro": "Grok and SpaceXSI, explained and tracked.",
    "landing": [
     "Grok overview",
     "/grok.html"
@@ -267,11 +267,11 @@
       [
        "Release notes",
        "/grok.html#latest",
-       "Dated Grok and xAI releases",
+       "Dated Grok and SpaceXSI releases",
        "clock"
       ],
       [
-       "Grok and xAI stories",
+       "Grok and SpaceXSI stories",
        "/dispatch.html?topic=xai",
        "Our reporting",
        "article"

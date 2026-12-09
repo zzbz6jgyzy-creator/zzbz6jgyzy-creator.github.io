@@ -4,7 +4,7 @@
   root.SDCalendarStudio = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function(Merge) {
   "use strict";
-  const GROUPS = { tesla: "Tesla", spacex: "SpaceX", xai: "xAI" }, DAY = 864e5;
+  const GROUPS = { tesla: "Tesla", spacex: "SpaceX", xai: "SpaceXSI" }, DAY = 864e5;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const url = (s) => /^https?:\/\//i.test(s || "") || /^\/(?!\/)/.test(s || "") ? s : "";
   // Launch Library 2 only powers countdowns in the background; never link readers to its feed or API.

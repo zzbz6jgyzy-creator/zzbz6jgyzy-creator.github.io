@@ -43,7 +43,7 @@
     if (topic === "tesla-software") return ["tesla-software", "Tesla software on Supercharged Daily", "FSD, software updates and My Tesla notes — free, every Sunday."];
     if (topic === "spacex") return ["spacex", "SpaceX on Supercharged Daily", "Starship flights, Starlink and Falcon dates — the week in one Sunday email."];
     if (topic === "tesla") return ["tesla", "Tesla on Supercharged Daily", "Reviews, buying notes and the latest Tesla news — free, every Sunday."];
-    return ["website", "Get Supercharged Daily", "The week’s Tesla, SpaceX, xAI and X stories plus $TSLA and $SPCX moves. Free, every Sunday."];
+    return ["website", "Get Supercharged Daily", "The week’s Tesla, SpaceX, SpaceXSI and X stories plus $TSLA and $SPCX moves. Free, every Sunday."];
   };
   if (has("band") && !document.querySelector("[data-band-slot] .sd-band") && !document.querySelector('.nl-end, #newsletter, [data-newsletter]:not(.sd-pop):not(.sd-band)')) {
     const [topic, heading, blurb] = bandCopy();
@@ -75,7 +75,7 @@
       const p = document.createElement("div");
       p.className = "sd-pop"; p.setAttribute("role", "dialog"); p.setAttribute("aria-label", "Newsletter signup"); p.setAttribute("data-newsletter", "pop");
       p.innerHTML = `<button class="sd-x" type="button" aria-label="Close">×</button><h2>Enjoying this?</h2>
-        <p>Get the week in Tesla, SpaceX and xAI in one free Sunday email.</p>${form("sd-pop-email")}
+        <p>Get the week in Tesla, SpaceX and SpaceXSI in one free Sunday email.</p>${form("sd-pop-email")}
         <p class="newsletter-status" data-newsletter-status role="status"></p>`;
       document.body.appendChild(p);
       const close = () => p.remove();
@@ -95,7 +95,7 @@
       && store.get(SUBKEY) !== "1" && !(Number(store.get(BARKEY)) > Date.now())) {
     const bar = document.createElement("aside");
     bar.className = "sd-bar"; bar.hidden = true; bar.setAttribute("aria-label", "Newsletter signup");
-    bar.innerHTML = `<p><b>Free Sunday briefing</b><span>Tesla, SpaceX and xAI in one email.</span></p>
+    bar.innerHTML = `<p><b>Free Sunday briefing</b><span>Tesla, SpaceX and SpaceXSI in one email.</span></p>
       <a class="sd-btn" href="#newsletter" data-bar-go>Sign up</a>
       <button class="sd-x" type="button" aria-label="Close newsletter bar">×</button>`;
     document.body.appendChild(bar);

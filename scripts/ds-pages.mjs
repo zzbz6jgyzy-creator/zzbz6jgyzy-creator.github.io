@@ -262,7 +262,7 @@ export function calendarTracker(live) {
   const asOf = (live.match(/Launch times as of ([^<.]+)\./) || [])[1];
   if (!asOf) throw new Error("calendar.html: launch-times stamp missing");
   const mast = DS.masthead({
-    kicker: "Tesla, SpaceX and xAI",
+    kicker: "Tesla, SpaceX and SpaceXSI",
     title: "Launch calendar",
     dek: "Launches, Tesla events and earnings calls, with how certain each date is.",
     metaHtml: `Launch times as of ${DS.esc(asOf.trim())} · Targets can change`,

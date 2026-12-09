@@ -125,7 +125,7 @@ def write_feed(articles, changes, built):
         "    <title>Supercharged Daily</title>\n"
         "    <link>%s/</link>\n"
         "    <atom:link href=\"%s/feed.xml\" rel=\"self\" type=\"application/rss+xml\" />\n"
-        "    <description>Original Tesla, SpaceX and xAI reporting, plus tracker changes.</description>\n"
+        "    <description>Original Tesla, SpaceX and SpaceXSI reporting, plus tracker changes.</description>\n"
         "    <language>en-gb</language>\n"
         "    <lastBuildDate>%s</lastBuildDate>\n"
         "%s\n"

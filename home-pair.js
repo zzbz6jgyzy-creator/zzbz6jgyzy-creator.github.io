@@ -122,7 +122,7 @@
   };
 
   const itemHtml = (it, pair, esc, meta) => {
-    const lab = { tesla: "Tesla", spacex: "SpaceX", grok: "xAI", xai: "xAI", x: "X" };
+    const lab = { tesla: "Tesla", spacex: "SpaceX", grok: "SpaceXSI", xai: "SpaceXSI", x: "X" };
     const off = String((it && it.title) || "").replace(/\s+-\s+[^-]+$/, "");
     const on = pair
       ? `<a class="hv-f-on" href="${esc(pair.href)}">On this site · ${esc(pair.label)}</a>`

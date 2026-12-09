@@ -5,7 +5,7 @@
   const root = document.querySelector("[data-articles]");
   if (!root) return;
   const PAGE = 24;
-  const TOPICS = { tesla: "Tesla", spacex: "SpaceX", xai: "xAI", x: "X" };
+  const TOPICS = { tesla: "Tesla", spacex: "SpaceX", xai: "SpaceXSI", x: "X" };
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const lead = root.querySelector("[data-art-lead]"), list = root.querySelector("[data-art-list]"),
     more = root.querySelector("[data-art-more]"), chips = root.querySelector("[data-art-filters]"), count = root.querySelector("[data-art-count]");
