@@ -17,7 +17,16 @@
       "clearance": "10 in",
       "equipment": "18- or 20-inch wheels; front display; verify installed suspension and outlet equipment.",
       "rollout": false,
-      "source": "tesla"
+      "source": "tesla",
+      "availability": {
+        "status": "paused",
+        "asOf": "2026-11-25",
+        "text": "Orders paused since 6 Nov 2026, still paused on 25 Nov (reported, not seen on Tesla’s own page by us).",
+        "sources": [
+          "lineup-nata",
+          "lineup-sd"
+        ]
+      }
     },
     {
       "id": "premium",
@@ -32,7 +41,16 @@
       "clearance": "16 in · Extract Mode",
       "equipment": "20-inch wheels; adaptive air suspension, rear display and onboard outlet equipment are configuration-dependent references.",
       "rollout": false,
-      "source": "tesla"
+      "source": "tesla",
+      "availability": {
+        "status": "paused",
+        "asOf": "2026-11-25",
+        "text": "Orders ended on 9 Nov 2026, still closed on 25 Nov (reported, not seen on Tesla’s own page by us).",
+        "sources": [
+          "lineup-nata",
+          "lineup-sd"
+        ]
+      }
     },
     {
       "id": "cyberbeast",
@@ -47,7 +65,15 @@
       "clearance": "16 in · Extract Mode",
       "equipment": "Performance reference on 20-inch wheels. Acceleration subtracts rollout. Check current equipment and tyres.",
       "rollout": true,
-      "source": "tesla"
+      "source": "tesla",
+      "availability": {
+        "status": "orderable",
+        "asOf": "2026-11-25",
+        "text": "The only Cybertruck trim orderable in the US on 25 Nov 2026, from $114,990 before destination and fees, with leases ended, and estimated deliveries March to June 2027 (all reported).",
+        "sources": [
+          "lineup-nata"
+        ]
+      }
     }
   ],
   "sources": [
@@ -169,6 +195,20 @@
       "url": "https://sketchfab.com/3d-models/tesla-cybertruck-587a0833e60f465090145b139f6c1bfc",
       "type": "media",
       "checked": "2026-10-26"
+    },
+    {
+      "id": "lineup-nata",
+      "label": "Not a Tesla App: the Cyberbeast is the only Cybertruck trim still orderable, with leases ended (25 Nov 2026)",
+      "url": "https://www.notateslaapp.com/news/5079/tesla-raises-cyberbeast-price-again-ends-cybertruck-leases",
+      "type": "reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "lineup-sd",
+      "label": "Supercharged Daily: Tesla pulls the Premium AWD Cybertruck (10 Nov 2026)",
+      "url": "https://superchargeddaily.com/dispatch/cybertruck-cyberbeast-only.html",
+      "type": "reference",
+      "checked": "2026-12-09"
     }
   ],
   "parts": [

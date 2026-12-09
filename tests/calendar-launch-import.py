@@ -57,7 +57,14 @@ class Adapter(unittest.TestCase):
     if item.get('window_start'):item['window_start']=ago
     if item.get('window_end'):item['window_end']=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=20,minutes=-10)).strftime('%Y-%m-%dT%H:%M:%SZ')
    prev_path=pathlib.Path(temp)/'previous.json';prev_path.write_text(json.dumps(prev))
-   r=subprocess.run(['python3',str(ROOT/'scripts/fetch-launches.py'),'--input',str(ROOT/'tests/fixtures/ll2-calendar-v23.json'),'--previous-input',str(prev_path),'--output',str(target)],capture_output=True)
+   upcoming=json.loads((ROOT/'tests/fixtures/ll2-calendar-v23.json').read_text())
+   for index,item in enumerate(upcoming.get('results') or []):
+    soon=datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(days=3+index)
+    item['net']=soon.strftime('%Y-%m-%dT%H:%M:%SZ')
+    if item.get('window_start'):item['window_start']=item['net']
+    if item.get('window_end'):item['window_end']=(soon+datetime.timedelta(minutes=10)).strftime('%Y-%m-%dT%H:%M:%SZ')
+   upcoming_path=pathlib.Path(temp)/'upcoming.json';upcoming_path.write_text(json.dumps(upcoming))
+   r=subprocess.run(['python3',str(ROOT/'scripts/fetch-launches.py'),'--input',str(upcoming_path),'--previous-input',str(prev_path),'--output',str(target)],capture_output=True)
    self.assertEqual(r.returncode,0,r.stderr)
    data=json.loads(target.read_text());ids={row['id'] for row in data['results']}
    self.assertIn('crew-13-fixture',ids);self.assertEqual(next(row['status']['abbrev'] for row in data['results'] if row['id']=='e2886a96-5ce9-4f45-872f-4e25a00be837'),'Success')
