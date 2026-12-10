@@ -244,6 +244,15 @@
       "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
       "date": "2026-12-09",
       "checked": "2026-12-10"
+    },
+    {
+      "id": "x-robotaxi-miami",
+      "outlet": "Tesla Robotaxi on X",
+      "kind": "primary",
+      "title": "Post: \"Cybercab is all yours, Miami. Book your ride in the Robotaxi app\"",
+      "url": "https://x.com/robotaxi/status/2131056484650037700",
+      "date": "2026-12-10",
+      "checked": "2026-12-10"
     }
   ],
   "metrics": [
@@ -686,6 +695,15 @@
       "title": "CBS Miami: official Miami Cybercab launch on 10 Dec",
       "text": "CBS Miami reports Tesla's official Cybercab launch in Miami is Thursday 10 December, its third city after Austin and Dallas, and that some riders have already taken rides. Tesla's Robotaxi account had posted \"12/10\" on 2 December.",
       "source": "cbs-miami"
+    },
+    {
+      "id": "cybercab-miami-open",
+      "date": "2026-12-10",
+      "type": "milestone",
+      "display": "10 Dec 2026",
+      "title": "Tesla says Cybercab rides are open in Miami",
+      "text": "Tesla's Robotaxi account posted \"Cybercab is all yours, Miami. Book your ride in the Robotaxi app\" at 11am EST on 10 December. Miami is the third Cybercab city after Austin and Dallas, and the first outside Texas. Tesla gave no Miami fleet size, fares or Cybercab service area.",
+      "source": "x-robotaxi-miami"
     }
   ],
   "promises": [
@@ -803,11 +821,11 @@
     },
     {
       "q": "Where can I ride one?",
-      "a": "Austin and Dallas, with the official Miami launch on 10 December (reported). Tesla's Robotaxi account posted \"Howdy Dallas. Cybercab has arrived in your city\" on 19 November, and Teslarati reports public rides opened that day; riders book through the Robotaxi app. CBS Miami reported on 9 December that the official Miami launch is Thursday 10 December and that some riders had already taken Cybercab rides. Tesla has not said how many Cybercabs are in Dallas or Miami. Its Robotaxi service already runs in more cities with Model Y cars; see the live tracker.",
+      "a": "Austin, Dallas and Miami, booked through the Robotaxi app. Tesla's Robotaxi account posted \"Howdy Dallas. Cybercab has arrived in your city\" on 19 November, and Teslarati reports public rides opened that day. For Miami it posted \"Cybercab is all yours, Miami\" at 11am EST on 10 December. Tesla has not said how many Cybercabs serve Dallas or Miami, or which parts of each service area they cover. Its Robotaxi service already runs in more cities with Model Y cars; see the live tracker.",
       "sources": [
         "x-robotaxi-dallas",
         "teslarati-dallas",
-        "cbs-miami"
+        "x-robotaxi-miami"
       ]
     },
     {
@@ -819,6 +837,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-10",
+      "kind": "update",
+      "text": "Miami: Tesla's Robotaxi account posted \"Cybercab is all yours, Miami\" at 11am EST on 10 December. Added to the timeline, and the riding answer now lists Austin, Dallas and Miami."
+    },
     {
       "date": "2026-12-10",
       "kind": "update",
