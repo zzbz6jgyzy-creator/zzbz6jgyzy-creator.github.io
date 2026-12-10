@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:27:24.005Z",
+  "updated": "2026-12-10T15:55:20.521Z",
   "changes": [
     {
       "type": "changed",
@@ -34,6 +34,23 @@
       "summary": "2026.44.3.2 moved from 427 to 531 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.3.2",
       "id": "changed|tesla-software:wave:2026.44.3.2|2026-12-10T04:18:00.000Z|531"
+    },
+    {
+      "type": "changed",
+      "factId": "promises:status-counts",
+      "topic": "promises",
+      "tracker": "promises",
+      "field": "status-counts",
+      "previous": "Delivered:7,Delivered late:11,In progress:19,Missed:28,Revised:5",
+      "next": "Delivered:7,Delivered late:11,In progress:20,Missed:28,Revised:5",
+      "at": "2026-12-10T00:00:00.000Z",
+      "evidence": "historical",
+      "source": "data/promises.json",
+      "sourceUrl": "",
+      "href": "/promise-tracker.html",
+      "summary": "Promise status mix changed from Delivered 7, Delivered late 11, In progress 19, Missed 28, Revised 5 to Delivered 7, Delivered late 11, In progress 20, Missed 28, Revised 5.",
+      "title": "Promise status mix",
+      "id": "changed|promises:status-counts|2026-12-10T00:00:00.000Z|Delivered:7,Delivered late:11,In progress:20,Missed:28,Revised:5"
     },
     {
       "type": "logged",
