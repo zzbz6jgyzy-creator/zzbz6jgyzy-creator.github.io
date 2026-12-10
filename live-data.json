@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-24T17:20:00+00:00",
-  "note": "status: scheduled|live|ended. 'live' forces the banner on; otherwise it shows from start-30min to end. RULE: once the official stream is known, fallbackUrl MUST be the direct stream URL (YouTube watch URL, or x.com/i/broadcasts/... for X-only) and postUrl the official broadcast post; never a profile page.",
+  "note": "status: scheduled|live|ended. Set 'live' only for verified coverage. The homepage retains scheduled coverage until its end without declaring it live. RULE: once the official stream is known, fallbackUrl MUST be the direct stream URL (YouTube watch URL, or x.com/i/broadcasts/... for X-only) and postUrl the official broadcast post; never a profile page.",
   "events": [
     {
       "id": "tesla-annual-meeting-2026",

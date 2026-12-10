@@ -9,6 +9,7 @@ on:
       - 'scripts/js-bundles.json'
       - 'tests/*home_studio*'
       - 'tests/home-studio*'
+      - 'tests/live-launch-window.test.js'
       - '.github/workflows/home-studio-checks.yml'
   workflow_dispatch:
 permissions:
@@ -32,6 +33,7 @@ jobs:
         run: |
           python tests/test_home_studio.py
           node scripts/test-home-tracker-data.mjs
+          node --test tests/live-launch-window.test.js
           python scripts/build-wayfinding.py --check
           node scripts/build-js.mjs
           python scripts/inject-js-bundles.py
