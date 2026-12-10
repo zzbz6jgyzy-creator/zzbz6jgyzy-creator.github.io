@@ -43,7 +43,7 @@ async def main():
    assert any(SNAPSHOT in u for u in reqs),(mode,'cached page did not re-check');assert not errors,errors;await ctx.close()
   ctx=await browser.new_context(viewport={'width':390,'height':980},reduced_motion='reduce',accept_downloads=True);page=await ctx.new_page();await ctx.add_init_script("Object.defineProperty(navigator,'clipboard',{value:{writeText:async value=>{window._copied=value}}})")
   await page.route('**/*',route);await page.goto(SITE+'/cybercab.html?city=dallas#cities');await page.locator('#mw-app[data-enhanced="true"]').wait_for()
-  assert await page.locator('#mw-city-select').input_value()=='dallas';assert 'Announced target' in await page.locator('#mw-city-detail').inner_text()
+  assert await page.locator('#mw-city-select').input_value()=='dallas';assert 'Cybercab rides listed' in await page.locator('#mw-city-detail').inner_text()
   await page.locator('#mw-city-detail [data-follow-city]').click();assert await page.locator('#mw-city-detail [data-follow-city]').get_attribute('aria-pressed')=='true'
   await page.locator('[data-vehicle="model_y"]').click();assert 'Robotaxi service listed' in await page.locator('#mw-city-detail').inner_text()
   await page.locator('#mw-city-search').fill('Florida');assert await page.locator('.mw-city-card').count()==4

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "editorial": {
     "schemaVersion": 1,
-    "updated": "2026-11-17",
-    "revision": "2026-11-17.1",
+    "updated": "2026-12-10",
+    "revision": "2026-12-10.1",
     "scope": "Tesla Cybercab and Model Y Robotaxi",
     "sources": [
       {
@@ -253,6 +253,54 @@
         "type": "tracker",
         "publishedAt": "2026-11-16",
         "checkedAt": "2026-11-17"
+      },
+      {
+        "id": "s-7189efa0c7f7",
+        "label": "Tesla on X: over 1,000 Cybercabs in Texas, fleet past 10 million autonomous miles, Robotaxi in eight cities",
+        "url": "https://x.com/Tesla/status/2128604219531989330",
+        "type": "manufacturer",
+        "publishedAt": "2026-12-03",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-0ddff3161f4f",
+        "label": "Tesla Robotaxi on X, 19 Nov 2026: “Howdy Dallas. Cybercab has arrived in your city”",
+        "url": "https://x.com/robotaxi/status/2123458263522107564",
+        "type": "manufacturer",
+        "publishedAt": "2026-11-19",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-a568f302e809",
+        "label": "Teslarati, 19 Nov 2026: Tesla opens public Cybercab rides in Dallas",
+        "url": "https://teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas",
+        "type": "media",
+        "publishedAt": "2026-11-19",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-c5d31e3ad7bc",
+        "label": "Tesla Robotaxi on X, 2 Dec 2026: “12/10”, reported as the Miami Cybercab launch date",
+        "url": "https://x.com/robotaxi/status/2127949844925026805",
+        "type": "manufacturer",
+        "publishedAt": "2026-12-02",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-e79da092e38a",
+        "label": "Not a Tesla App, 2 Dec 2026: Tesla to launch Cybercab rides in Miami on 10 December",
+        "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10",
+        "type": "media",
+        "publishedAt": "2026-12-02",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-8b1377b79b80",
+        "label": "CBS Miami, 9 Dec 2026: Tesla’s official Miami Cybercab launch is Thursday 10 Dec; some riders have already ridden",
+        "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+        "type": "media",
+        "publishedAt": "2026-12-09",
+        "checkedAt": "2026-12-10"
       }
     ],
     "cities": [
@@ -342,13 +390,13 @@
           "note": "Tesla lists Robotaxi service in limited parts of this city. The app is the current check for bookings and availability."
         },
         "cybercab": {
-          "status": "announced",
+          "status": "available",
           "evidence": [
-            "s-0cffd265d479",
-            "s-6e3ef17542df"
+            "s-0ddff3161f4f",
+            "s-a568f302e809"
           ],
-          "date": null,
-          "note": "Tesla lists only Austin for current Cybercab rides. Tesla said on its Q3 call that Dallas is next, in November; an exact launch day is not established."
+          "date": "2026-11-19",
+          "note": "Tesla’s Robotaxi account posted on 19 Nov: “Howdy Dallas. Cybercab has arrived in your city.” Teslarati reports public rides opened that day in the Robotaxi app. Tesla gave no Dallas Cybercab fleet size or service area."
         },
         "supervision": {
           "status": "manufacturer_no_onboard_monitor",
@@ -534,12 +582,14 @@
           "note": "Tesla lists Robotaxi service in limited parts of this city. The app is the current check for bookings and availability."
         },
         "cybercab": {
-          "status": "not_listed",
+          "status": "announced",
           "evidence": [
-            "s-0cffd265d479"
+            "s-c5d31e3ad7bc",
+            "s-e79da092e38a",
+            "s-8b1377b79b80"
           ],
-          "date": null,
-          "note": "Not listed in the checked Cybercab availability source. This does not establish an absence of tests or sightings."
+          "date": "2026-12-10",
+          "note": "Tesla’s Robotaxi account posted “12/10” on 2 Dec, which Not a Tesla App reports as the launch date for public Cybercab rides in Miami. CBS Miami reported on 9 Dec that the official launch is Thursday 10 Dec and that some riders had already taken Cybercab rides. Tesla has not given a Miami Cybercab fleet size."
         },
         "supervision": {
           "status": "manufacturer_no_onboard_monitor",
@@ -1286,9 +1336,76 @@
           "s-80bc2d308a86"
         ],
         "type": "manufacturer"
+      },
+      {
+        "id": "texas-1000-company",
+        "date": "2026-12-03",
+        "precision": "day",
+        "city": null,
+        "vehicle": "cybercab",
+        "kind": "company_claim",
+        "title": "Tesla says there are over 1,000 Cybercabs in Texas",
+        "summary": "Tesla’s own statement on X, which also says its fleet has driven over 10 million autonomous miles and names the eight Robotaxi cities this tracker lists. It is a company figure, not independent live fleet data.",
+        "evidence": [
+          "s-7189efa0c7f7"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "dallas-cybercab-19nov",
+        "date": "2026-11-19",
+        "precision": "day",
+        "city": "dallas",
+        "vehicle": "cybercab",
+        "kind": "service",
+        "title": "Tesla says Cybercab has arrived in Dallas",
+        "summary": "Tesla’s @robotaxi account posted “Howdy Dallas. Cybercab has arrived in your city” at 16:47 UTC on 19 Nov 2026. Teslarati reports public rides opened that day through the Robotaxi app. Tesla gave no Dallas fleet size or Cybercab service area.",
+        "evidence": [
+          "s-0ddff3161f4f",
+          "s-a568f302e809"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "miami-cybercab-10dec",
+        "date": "2026-12-10",
+        "precision": "day",
+        "city": "miami",
+        "vehicle": "cybercab",
+        "kind": "announcement",
+        "title": "Miami Cybercab launch set for 10 Dec",
+        "summary": "Tesla’s @robotaxi account posted “12/10” on 2 Dec, which Not a Tesla App reports as the launch date for public Cybercab rides in Miami, the first Cybercab city outside Texas. CBS Miami reported on 9 Dec that the official launch is Thursday 10 Dec and that some riders had already taken Cybercab rides.",
+        "evidence": [
+          "s-c5d31e3ad7bc",
+          "s-e79da092e38a",
+          "s-8b1377b79b80"
+        ],
+        "type": "manufacturer"
       }
     ],
     "companyClaims": [
+      {
+        "id": "texas-1000",
+        "label": "Cybercabs in Texas",
+        "value": "1,000+",
+        "date": "2026-12-03",
+        "scope": "Texas; Tesla statement on X",
+        "evidence": [
+          "s-7189efa0c7f7"
+        ],
+        "note": "Company figure. Tesla did not say how many are carrying passengers or in service at once, and no independent live active-fleet total is established. The Texas registry count on this page is a different measure."
+      },
+      {
+        "id": "fleet-10m-miles",
+        "label": "Autonomous miles Tesla says its entire fleet has driven",
+        "value": "10M+",
+        "date": "2026-12-03",
+        "scope": "Entire fleet; Tesla statement on X",
+        "evidence": [
+          "s-7189efa0c7f7"
+        ],
+        "note": "Company figure with no breakdown by city, vehicle or supervision. Not independently verified."
+      },
       {
         "id": "austin-300",
         "label": "Cybercabs serving Austin",
@@ -1335,10 +1452,11 @@
         "id": "live-fleet-unknown",
         "city": null,
         "title": "No verified live Cybercab fleet total",
-        "summary": "Registration counts and Tesla’s 300+ Austin statement are different measures. Neither is a live operating counter.",
+        "summary": "Registration counts and Tesla’s own statements (300+ Cybercabs serving Austin on 10 Oct; over 1,000 Cybercabs in Texas on 3 Dec) are different measures. None of them is a live operating counter.",
         "evidence": [
           "s-fef316c7def7",
-          "s-ea5d5c90d766"
+          "s-ea5d5c90d766",
+          "s-7189efa0c7f7"
         ]
       }
     ]

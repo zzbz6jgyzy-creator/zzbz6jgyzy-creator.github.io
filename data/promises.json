@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-10",
  "promises": [
   {
    "id": "fsd-90-percent-2013",
@@ -420,10 +420,20 @@
       "date": "2026-10-11"
      },
      "date": "2026-10-11"
+    },
+    {
+     "text": "Tesla said there are now over 1,000 Cybercabs in Texas.",
+     "source": {
+      "outlet": "Tesla on X",
+      "title": "There are now over 1,000 Cybercabs in Texas",
+      "url": "https://x.com/Tesla/status/2128604219531989330",
+      "date": "2026-12-03"
+     },
+     "date": "2026-12-03"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-10",
    "outcome_date": "2026-04-24"
   },
   {
@@ -723,10 +733,20 @@
       "date": "2026-11-11"
      },
      "date": "2026-11-11"
+    },
+    {
+     "text": "Tesla said Robotaxi runs in eight cities (Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa and Orlando), with Las Vegas named among the next. It gave no population share.",
+     "source": {
+      "outlet": "Tesla on X",
+      "title": "There are now over 1,000 Cybercabs in Texas",
+      "url": "https://x.com/Tesla/status/2128604219531989330",
+      "date": "2026-12-03"
+     },
+     "date": "2026-12-03"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-11-11"
+   "last_verified": "2026-12-10"
   },
   {
    "id": "optimus-factories-2025",
@@ -2405,13 +2425,13 @@
   },
   {
    "id": "cybercab-sales-december-2026",
-   "title": "\"Just a few\" Cybercabs sold in December 2026",
+   "title": "\"A few\" Cybercabs sold in December 2026",
    "company": "Tesla",
    "topic": "Robotaxi / Cybercab",
    "person": "Elon Musk",
    "role": "CEO, Tesla",
    "said_on": "2026-12-03",
-   "quote": "Musk said Tesla will sell just a few Cybercabs this month.",
+   "quote": "Musk said Tesla is going to sell a few Cybercabs this month.",
    "quote_type": "paraphrase",
    "source": {
     "outlet": "TeslaNorth",
@@ -2423,8 +2443,8 @@
    "status": "In progress",
    "evidence": [],
    "revisions": [],
-   "last_verified": "2026-12-04",
-   "note": "Sales are expected to scale in 2027. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+   "last_verified": "2026-12-10",
+   "note": "Sales are expected to scale in 2027. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript. Corrected on 10 Dec 2026: the title and paraphrase said “just a few”, which went further than the transcript's “gonna sell a few cybercabs this month”."
   },
   {
    "id": "fsd-eu-china-approval-december-2026",
@@ -2444,10 +2464,95 @@
    },
    "deadline": "2026-12-31",
    "status": "In progress",
-   "evidence": [],
+   "evidence": [
+    {
+     "text": "France's transport ministry said it will vote in favour of authorising Tesla Assisted Driving across the EU at the 15 December technical committee, after Tesla made changes France asked for. Authorisation still needs a qualified majority of member states.",
+     "source": {
+      "outlet": "French Ministry of Transport",
+      "title": "Système de conduite assistée de Tesla : après son adaptation, la France soutient le déploiement",
+      "url": "https://www.ecologie.gouv.fr/presse/systeme-conduite-assistee-tesla-apres-son-adaptation-france-soutient-deploiement",
+      "date": "2026-12-04"
+     },
+     "date": "2026-12-04"
+    },
+    {
+     "text": "Tesla China's support page said eligible cars should be ready for supervised city-street features in about two to six weeks. Tesla China did not tell reporters whether this is the approval Musk described.",
+     "source": {
+      "outlet": "Supercharged Daily",
+      "title": "Tesla starts pushing FSD-style city driving to cars in China, and France says it will vote yes on EU approval on 15 Dec",
+      "url": "https://superchargeddaily.com/dispatch/tesla-assisted-driving-china-france-vote.html",
+      "date": "2026-12-04"
+     },
+     "date": "2026-12-04"
+    }
+   ],
    "revisions": [],
-   "last_verified": "2026-12-04",
+   "last_verified": "2026-12-10",
    "note": "Regulators decide the timing, not Tesla. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
+  },
+  {
+   "id": "fsd-v15-wide-release-december-2026",
+   "title": "FSD v15 \"goes to wide release next month\"",
+   "company": "Tesla",
+   "topic": "FSD / autonomy",
+   "person": "Elon Musk",
+   "role": "CEO, Tesla",
+   "said_on": "2026-11-21",
+   "quote": "FSD V15 goes to wide release next month. It will be something special.",
+   "quote_type": "exact",
+   "source": {
+    "outlet": "TeslaNorth",
+    "title": "Tesla FSD v15 Is Headed for a December Release, Musk Says",
+    "url": "https://teslanorth.com/2026/11/21/tesla-fsd-v15-december-wide-release/",
+    "date": "2026-11-21"
+   },
+   "deadline": "2026-12-31",
+   "status": "In progress",
+   "evidence": [
+    {
+     "text": "FSD v15.0.3 reached a few more US HW4 Model Ys from 6 to 7 December with release notes unchanged from v15.0.2. Tesla Oracle put the rollout below 1% about a day in.",
+     "source": {
+      "outlet": "Supercharged Daily",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 22 days are left",
+      "url": "https://superchargeddaily.com/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
+      "date": "2026-12-08"
+     },
+     "date": "2026-12-07"
+    },
+    {
+     "text": "Tesla posted that its 2026 Holiday Release is \"rolling out shortly\", with Full Self-Driving v15 as the first item. It gave no date or list of eligible cars.",
+     "source": {
+      "outlet": "Tesla on X",
+      "title": "2026 Holiday Release rolling out shortly, here's what to expect",
+      "url": "https://x.com/Tesla/status/2130392430231093463",
+      "date": "2026-12-08"
+     },
+     "date": "2026-12-08"
+    },
+    {
+     "text": "Not a Tesla App reported that Tesla appears to have started rolling out FSD v15.1 to employees, seen on a Cybertruck with software 2026.44.25.5 and on a Model 3. It says every public v15 release so far has gone to HW4 Model Ys only.",
+     "source": {
+      "outlet": "Not a Tesla App",
+      "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Adds Support Model 3 and Cybertruck",
+      "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
+      "date": "2026-12-09"
+     },
+     "date": "2026-12-09"
+    },
+    {
+     "text": "Teslarati reported that Tesla has started expanding FSD v15 across the US after the Early Access wave that began on 21 November, with v15.0.3 reaching AI4 (HW4) Model Ys. It said trackers show limited penetration so far and expects Model 3 and Cybertruck in the coming weeks.",
+     "source": {
+      "outlet": "Teslarati",
+      "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+      "date": "2026-12-09"
+     },
+     "date": "2026-12-09"
+    }
+   ],
+   "revisions": [],
+   "last_verified": "2026-12-10",
+   "note": "Musk wrote this on X on 21 Nov 2026 at the end of a longer post, and answered \"Yeah\" when asked whether v15 would come with a holiday update. He gave no date or list of eligible cars, and \"wide release\" is not defined."
   },
   {
    "id": "unsupervised-fsd-everywhere-2027",

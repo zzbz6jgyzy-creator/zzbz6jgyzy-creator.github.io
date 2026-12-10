@@ -425,6 +425,12 @@
       "precision": "year",
       "approximate": true,
       "basis": "The statement names 2028 without a month."
+    },
+    "fsd-v15-wide-release-december-2026": {
+      "label": "December 2026",
+      "precision": "month",
+      "approximate": true,
+      "basis": "\"Next month\" was written on 21 November 2026."
     }
   }
 }

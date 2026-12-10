@@ -14,20 +14,20 @@ const d=M.normalize(raw,guide);
 const record=id=>d.records.find(p=>p.id===id);
 const copy=()=>structuredClone(raw);
 
-test('the dated source retains all 70 claim records with independent company and topic fields',()=>{
-  assert.equal(d.updated,'2026-12-04');
-  assert.equal(d.records.length,70);
-  assert.equal(new Set(d.records.map(p=>p.id)).size,70);
-  assert.deepEqual(Object.fromEntries(d.companies.map(c=>[c,d.records.filter(p=>p.company===c).length])),{SpaceX:16,Tesla:50,xAI:4});
+test('the dated source retains all 71 claim records with independent company and topic fields',()=>{
+  assert.equal(d.updated,'2026-12-10');
+  assert.equal(d.records.length,71);
+  assert.equal(new Set(d.records.map(p=>p.id)).size,71);
+  assert.deepEqual(Object.fromEntries(d.companies.map(c=>[c,d.records.filter(p=>p.company===c).length])),{SpaceX:16,Tesla:51,xAI:4});
   assert.equal(d.topics.length,13);
-  assert.equal(d.records.filter(p=>p.quote_type==='exact').length,51);
+  assert.equal(d.records.filter(p=>p.quote_type==='exact').length,52);
   assert.equal(d.records.filter(p=>p.quote_type==='paraphrase').length,19);
 });
 
 test('status totals describe claims, not distinct product deliveries',()=>{
   const counts=M.counts(d);
-  assert.deepEqual(counts,{'Delivered':7,'Delivered late':11,'In progress':19,'Missed':28,'Revised':5});
-  assert.equal(Object.values(counts).reduce((n,x)=>n+x,0),70);
+  assert.deepEqual(counts,{'Delivered':7,'Delivered late':11,'In progress':20,'Missed':28,'Revised':5});
+  assert.equal(Object.values(counts).reduce((n,x)=>n+x,0),71);
   const completed=d.records.filter(p=>p.status==='Delivered'||p.status==='Delivered late');
   assert.equal(completed.length,18);
   assert.ok(new Set(completed.map(p=>p.outcome_date)).size<completed.length,'multiple claim records share a recorded outcome date');
@@ -141,7 +141,7 @@ test('upcoming cards exclude elapsed windows but do not relabel those source rec
   assert.ok(rows.every(p=>p.status==='In progress'&&M.target(p,d).end>now));
   for(let i=1;i<rows.length;i++)assert.ok(M.target(rows[i],d).end>=M.target(rows[i-1],d).end);
   assert.equal(M.upcoming(d,Date.UTC(2100,0,1)).length,0);
-  assert.equal(M.counts(d)['In progress'],19);
+  assert.equal(M.counts(d)['In progress'],20);
 });
 
 test('share links whitelist descriptive filters and never contain local watchlists or coordinates',()=>{
@@ -170,10 +170,10 @@ test('viewers retain every quoted/paraphrased statement, scope note and source c
 
 test('graphics count actual claims and only draw outcomes present in the saved source',()=>{
   const V=require('../promise-studio-view.js'),hero=V.heroGraphic(d),timeline=V.timeline(d,d.records);
-  assert.equal((hero.match(/class="pr-matrix-tile /g)||[]).length,70);
+  assert.equal((hero.match(/class="pr-matrix-tile /g)||[]).length,71);
   assert.match(hero,/Tiles count claims, not distinct products or deliveries/);
   assert.equal((timeline.match(/<circle[^>]+class="pr-timeline-outcome"/g)||[]).length,d.records.filter(p=>p.outcome_date).length);
-  assert.equal((timeline.match(/<rect[^>]+class="pr-timeline-target"/g)||[]).length,68);
+  assert.equal((timeline.match(/<rect[^>]+class="pr-timeline-target"/g)||[]).length,69);
   assert.match(timeline,/2031/);assert.match(timeline,/diamonds are editorial verification dates/);
   assert.doesNotMatch(timeline,/\d+ days (?:left|overdue)/);
 });
@@ -210,8 +210,8 @@ test('the saved ledger rebuilds deterministically, retains all source evidence a
     assert.equal(JSON.parse(pages).pages.filter(x=>x.url.startsWith('/promise-tracker.html')).length,6);
     const ids=[...first.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
     assert.equal(ids.length,new Set(ids).size,'every saved element has a unique ID');
-    assert.equal((first.match(/data-pr-record="/g)||[]).length,70);
-    assert.equal((first.match(/class="pr-static-evidence"/g)||[]).length,70);
+    assert.equal((first.match(/data-pr-record="/g)||[]).length,71);
+    assert.equal((first.match(/class="pr-static-evidence"/g)||[]).length,71);
     assert.equal((first.match(/<h1\b/g)||[]).length,1);
     for(const p of d.records){assert.ok(ids.includes(p.id),p.id+' legacy anchor');assert.ok(first.includes(M.esc(p.quote)),p.id+' saved statement');}
     const schema=JSON.parse(first.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);

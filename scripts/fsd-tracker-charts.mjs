@@ -60,7 +60,8 @@ export function buildLines(sw,c=false){
   const cols=['#ff3e60','#86dccb','#f3c47a','#b4bcff','#7ea6ff','#c98cff'];
   const W=c?420:720,H=c?320:360,L=c?46:52,R=c?14:18,T=20,B=44,pw=W-L-R,ph=H-T-B,n=sw.days.length;
   const raw=Math.max(...sw.builds.flatMap(b=>b.counts)),step=raw>2000?500:raw>800?200:100,max=Math.ceil(raw*1.05/step)*step;
-  const x=i=>L+pw*i/(n-1),y=v=>T+ph-ph*v/max,id=c?'c':'';
+  // One decimal is finer than a device pixel at this viewBox; full float precision made each point ~25 bytes as the window grew.
+  const r1=v=>Math.round(v*10)/10,x=i=>r1(L+pw*i/(n-1)),y=v=>r1(T+ph-ph*v/max),id=c?'c':'';
   let s=`<svg class="ft-chart${c?' ft-c':''}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="ft-b-t${id} ft-b-d${id}" focusable="false"><title id="ft-b-t${id}">Cars Teslascope has seen on each of the ${sw.builds.length} builds with the most cars, running totals</title><desc id="ft-b-d${id}">One line per build from ${dayLabel(sw.days[0])} to ${dayLabel(sw.days.at(-1))}. Newer builds climb in turn as they roll out; older builds level off. The key below gives the latest totals.</desc>`;
   for(let i=0;i<=4;i++){const v=max*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="ft-grid"/><text x="${L-10}" y="${y(v)+4}" class="ft-ax" text-anchor="end">${v.toLocaleString('en-GB')}</text>`;}
   sw.builds.forEach((b,j)=>{s+=`<polyline points="${b.counts.map((v,i)=>`${x(i)},${y(v)}`).join(' ')}" fill="none" stroke="${cols[j]}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${x(n-1)}" cy="${y(b.counts.at(-1))}" r="3.6" fill="${cols[j]}"/>`;});

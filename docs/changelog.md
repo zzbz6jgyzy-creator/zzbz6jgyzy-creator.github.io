@@ -1,3 +1,8 @@
+## 10 Dec 2026
+
+- Full audit and tracker update (`docs/audit-2026-12-10.md`). Starship Flight 16: Ship 43 static fire (SpaceX, 6 Dec), Booster 23 at Pad 2 (Drive Tesla Canada, 9 Dec), FAA licence change still needed (NASASpaceFlight, 4 Dec), reported 16–22 Dec airspace windows; still no official date. FSD Europe: France will vote for EU-wide deployment on 15 Dec (transport ministry, 4 Dec; the profile had said France opposed it), and v14.3.13 is rolling out in Europe. FSD tracker re-pinned to Teslascope's 10 Dec snapshot, with Teslascope's own label for builds our records have not reviewed, plus the Holiday Release, v15.1 to employees and v15.0.3's US expansion. Cybercab: Tesla's 1,000+ in Texas claim (3 Dec), Dallas available from 19 Nov, Miami announced for 10 Dec; the guide and homepage follow. Grok Bot v1.10.0. Promise tracker: new FSD v15 wide-release record, new evidence on three records, and the December Cybercab sales record no longer says "just a few" (71 records).
+- FSD tracker chart points are rounded to one decimal, bringing the page back under its 280 KB budget (285 KB to 275 KB).
+
 ## 9 Dec 2026 (evening dispatch)
 
 - Dispatch (evening): four original stories in one publish, all dated 9 Dec. SPCX and TSLA figures on the NYT and SpaceX CFO pieces are stamped as of 12:22pm ET (9:22am PT) (Yahoo Finance chart API). Market still open at packaging; swap to Wednesday closes if this lands after 4pm ET.
