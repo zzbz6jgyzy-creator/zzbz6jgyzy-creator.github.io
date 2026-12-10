@@ -110,3 +110,9 @@ html body.ds-hub .ds-hub-stories :is(.to-story > a, .sx-story, .gx-story > a) { 
 html body.ds-hub .ds-hub-stories :is(.to-story, .sx-story, .gx-story) h3 { font-size: var(--ds-fs-18) !important; }
 html body.ds-hub .ds-hub-stories :is(.to-story > a > div, .sx-story > div, .gx-story > a > div) > p:not(:first-child) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 }
+
+/* Keep the first news headline in view on phones without shrinking text or tap targets. */
+@media (max-width: 767px) {
+  html body.ds-hub .sx-studio .ds-hub-stories .ds-section-head { padding-block-start: var(--ds-sp-1); }
+  html body.ds-hub .sx-studio .ds-hub-stories .sx-stories { margin-block-start: var(--ds-sp-1); }
+}

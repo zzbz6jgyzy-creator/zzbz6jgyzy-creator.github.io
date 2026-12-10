@@ -7,7 +7,7 @@
   var now = q.get('livenow') ? new Date(q.get('livenow')).getTime() : Date.now();
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function safeUrl(u) { return /^https:\/\//.test(u || '') ? u : '#'; }
+  function safeUrl(u) { return /^(https:\/\/|\/calendar\.html(?:\?event=ll2-[\w%-]+)?$)/.test(u || '') ? u : '#'; }
   function tzName(d) { // visitor's own zone, short form (BST, EDT, CET…)
     try { var p = new Intl.DateTimeFormat(undefined, {timeZoneName:'short'}).formatToParts(d).filter(function (x) { return x.type === 'timeZoneName'; })[0]; return p ? p.value : ''; } catch (err) { return ''; }
   }
@@ -19,23 +19,23 @@
     if (e.timeTbc) return s + ' · time TBC';
     return s + ' · ' + new Intl.DateTimeFormat(undefined, {hour:'2-digit', minute:'2-digit'}).format(d) + ' ' + tzName(d);
   }
-  // Every upcoming SpaceX launch from data/launches.json (LL2, refreshed hourly) becomes a live-card event.
-  // Watch goes to SpaceX's own X account, never to the LL2 API. Starship stays on data/events.json.
+  // Automatic LL2 entries link to the mission calendar. Verified direct streams are
+  // configured in live-data.json and take precedence over the same automatic entry.
   function ll2Events(L, have) {
     return ((L && L.results) || []).map(function (r) {
       var parts = String(r.name || '').split(' | '), rocket = (parts[0] || '').replace(/\s*Block \d+$/, ''), mission = parts[1] || parts[0] || '';
       var p = (r.net_precision && r.net_precision.abbrev) || '', s = (r.status && r.status.abbrev) || '';
-      if (!r.net || /starship/i.test(r.name) || !/^(SEC|MIN|HR|HOUR|DAY)?$/.test(p) || /^(Success|Failure|Partial Failure)$/.test(s)) return null;
+      if (!r.net || !r.id || /starship/i.test(r.name) || !/^(SEC|MIN|HR|HOUR|DAY)?$/.test(p) || /^(TBD|In Flight|Success|Failure|Partial Failure|Scrubbed|Cancelled|Canceled)$/i.test(s)) return null;
       var t = new Date(r.net).getTime();
-      // scrubbed / on hold / TBD, already lifted off, or timed NET passed 30+ min without lift-off
-      // Past NET or already lifting off is not a homepage live card.
-      if (/^(Hold|TBD)$/.test(s) || now - t >= 0 || (/^(SEC|MIN)?$/.test(p) && now - t > H / 2)) return null;
+      var windowEnd = Date.parse(r.window_end);
+      var hasWindow = Number.isFinite(windowEnd) && windowEnd > t;
+      if (!Number.isFinite(t) || now >= (hasWindow ? windowEnd : t) || (s === 'Hold' && !hasWindow)) return null;
       if (have.some(function (e) { return e.page === 'starship' && Math.abs(new Date(e.start) - t) < 6 * H; })) return null;
       var day = p === 'DAY';
       return { id: 'll2-' + r.id, page: 'starship', title: rocket + ' \u00b7 ' + mission.replace(/^Starlink Group /, 'Starlink '),
-        start: day ? r.net.slice(0, 10) + 'T00:00:00Z' : r.net, end: day ? r.net.slice(0, 10) + 'T23:59:00Z' : new Date(t + H).toISOString(),
+        start: day ? r.net.slice(0, 10) + 'T00:00:00Z' : r.net, end: day ? r.net.slice(0, 10) + 'T23:59:00Z' : new Date(hasWindow ? windowEnd : t).toISOString(),
         net: day || undefined, timeTbc: (p === 'HR' || p === 'HOUR') || undefined, status: 'scheduled', provider: 'link',
-        fallbackUrl: 'https://x.com/SpaceX', fallbackLabel: 'Webcast on X (@SpaceX)', source: 'https://thespacedevs.com/llapi',
+        fallbackUrl: '/calendar.html?event=ll2-' + encodeURIComponent(r.id), fallbackLabel: 'Mission details', source: 'https://thespacedevs.com/llapi',
         image: /falcon/i.test(rocket) ? '/assets/live/falcon9.jpg' : '', imageCredit: /falcon/i.test(rocket) ? 'Photo: U.S. Space Force/Senior Airman Samuel Becker, public domain' : '' };
     }).filter(Boolean);
   }
@@ -74,12 +74,12 @@
     var chip = e.timeTbc ? 'Time TBC' : e.net ? 'NET' : tz;
     var thumb = e.image ? liveThumb(e.thumb || e.image, e.title) : '';
     var credit = e.image && e.imageCredit ? '<small class="lw-cr">' + esc(e.imageCredit) + '</small>' : '';
-    var head = function (txt) { return '<div class="lw-head"><span class="lw-dot"></span><span>' + txt + '</span><span class="lw-host">' + (canEmbed ? 'Streamed here on Supercharged Daily' : 'Direct link to the official stream') + '</span></div>'; };
+    var head = function (txt) { return '<div class="lw-head"><span class="lw-dot"></span><span>' + txt + '</span><span class="lw-host">' + (canEmbed ? 'Streamed here on Supercharged Daily' : e.fallbackLabel === 'Mission details' ? 'Launch calendar' : 'Direct link to the official stream') + '</span></div>'; };
     var meta = '<p class="lw-when">' + esc(dateTxt) + ' <span class="lv-tz">' + esc(chip) + '</span></p>';
     if (!live && page === 'home' && window.SDHomeNext) {
       slot.classList.add('lv-home-next');
       slot.innerHTML = window.SDHomeNext.html(e, {dateText: dateTxt, chip: chip, url: streamUrl(e), now: now});
-      if (window.SDCountdown) window.SDCountdown.tick(); // the shared countdown ticks every second
+      if (window.SDCountdown) window.SDCountdown.tick(q.get('livenow') ? now : undefined);
       return;
     }
     if (!live && slim) { // >72h out: slim one-line card (fixed 56px, see live.css .lw-slim)
@@ -94,7 +94,7 @@
       slot.innerHTML = '<div class="lw' + (reduce ? ' lv-still' : '') + '">' + head('Next live stream') + '<div class="lw-body">' + thumb +
         '<div class="lw-info"><h3 class="lw-title">' + esc(e.title) + '</h3>' + meta +
         (timed ? '<div class="lw-cd" aria-live="off"></div>' : '') +
-        '<div class="lw-acts"><a class="lw-btn lw-btn-soft" href="' + esc(streamUrl(e)) + '" target="_blank" rel="noopener"><span class="lw-play"></span>' + 'Watch the live stream \u2197' + '</a>' +
+        '<div class="lw-acts"><a class="lw-btn lw-btn-soft" href="' + esc(streamUrl(e)) + '" target="_blank" rel="noopener"><span class="lw-play"></span>' + (e.fallbackLabel === 'Mission details' ? 'Mission details' : 'Watch the live stream') + ' \u2197' + '</a>' +
         '<a class="lw-cal" href="/calendar.html">All events \u2192</a></div>' +
         (e.source ? '<small class="lw-cr">Source · ' + esc((e.source || '').replace(/^https?:\/\//, '').split('/')[0]) + '</small>' : '') +
         credit + '</div></div></div>';
@@ -154,15 +154,25 @@
       // remounted into .hv-live-top (order 0 on phones) shifts the first
       // screen by ~148px and fails the 320px studio CLS check.
       if (String(e.id || '').indexOf('ll2-') === 0) return false;
-      return e.status === 'live' || (!e.timeTbc && !e.net && now >= s - H / 2); }).sort(function (a, b) { // several live: featured/major first, then latest start
+      return e.status === 'live' || (page !== 'home' && !e.timeTbc && !e.net && now >= s - H / 2); }).sort(function (a, b) { // several live: featured/major first, then latest start
         var pa = (a.featured || (shared[a.id] && shared[a.id].major)) ? 1 : 0, pb = (b.featured || (shared[b.id] && shared[b.id].major)) ? 1 : 0;
         return (pb - pa) || (new Date(b.start) - new Date(a.start)); })[0];
     var byStart = function (a, b) { return new Date(a.start) - new Date(b.start); };
     var future = ev.filter(function (e) { return new Date(e.start) > now; }).sort(byStart);
     var feat = ev.filter(function (e) { return e.featured && !live; })[0]; // featured event (e.g. Roadster) leads until it ends
-    var next = feat || future.filter(function (e) { return !e.timeTbc && !e.net; })[0] || future[0]; // TBC/NET only if nothing timed
+    var openWindow = page === 'home' && ev.filter(function (e) { return !e.net && !e.timeTbc && new Date(e.start) <= now; }).sort(byStart)[0];
+    var next = feat || openWindow || future.filter(function (e) { return !e.timeTbc && !e.net; })[0] || future[0]; // TBC/NET only if nothing timed
     var e = live || next;
     var pre = document.querySelector('section.lv[data-prebuilt]');
+    var compact = !live && page === 'home' && window.SDHomeNext;
+    if (compact && !pre) pre = document.querySelector('section.lv.lv-home-next');
+    var refresh = function (e) {
+      if (q.get('livenow')) return;
+      var start = Date.parse(e.start), end = Date.parse(e.end);
+      if (end <= now) return;
+      var wait = start > now ? start - now : Math.min(end - now, 60000);
+      if (wait > 0) setTimeout(run, Math.min(wait, 864e5) + 100);
+    };
     // Next-stream cards keep the prerendered node. Remounting one is a
     // layout shift on the 320px first screen. Empty still removes it.
     // NET/TBC update the chip in place so quality journeys stay valid.
@@ -173,6 +183,19 @@
         var wrap = pre.parentElement;
         pre.remove();
         if (wrap && wrap.classList && wrap.classList.contains('hv-event')) wrap.style.minHeight = wrap.style.minHeight || '151px';
+        return;
+      }
+      if (compact) {
+        var zone = tzName(new Date(e.start)), full = when(e);
+        var displayDate = e.timeTbc || e.net ? full.replace(' · time TBC', '').replace(/^NET /, '') : (zone ? full.slice(0, -(zone.length + 1)) : full);
+        var html = window.SDHomeNext.html(e, {dateText: displayDate, chip: e.timeTbc ? 'Time TBC' : e.net ? 'NET' : zone, url: streamUrl(e)});
+        if (pre.sdCompactHtml !== html) {
+          pre.innerHTML = html;
+          pre.sdCompactHtml = html;
+        }
+        if (window.SDCountdown) window.SDCountdown.tick(q.get('livenow') ? now : undefined);
+        pre.removeAttribute('data-prebuilt');
+        refresh(e);
         return;
       }
       var titleEl = pre.querySelector('.lw-title');
@@ -207,6 +230,7 @@
     if (mount) mount.appendChild(slot); else { var main = document.querySelector('main'); main.parentNode.insertBefore(slot, main); }
     var collapsed = !!(mount && mount.hasAttribute('data-collapsed'));
     render(slot, e, !!live, collapsed, slim);
+    if (compact) { refresh(e); return; }
     var flip = live ? new Date(e.end) - now : slim && page !== 'home' ? new Date(e.start) - 72 * H - now : (!e.timeTbc && !e.net ? new Date(e.start) - H / 2 - now : 0); // home stays compact until go-live
     if (flip > 0 && flip < 864e5 && !q.get('livenow')) setTimeout(run, flip + 1e3);
   }).catch(function () {});
