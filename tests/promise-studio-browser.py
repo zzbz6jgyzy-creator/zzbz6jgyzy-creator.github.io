@@ -51,8 +51,8 @@ async def main():
    assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,theme,mode,'initial overflow')
    ids=await page.locator('[id]').evaluate_all('(els)=>els.map(x=>x.id)');assert len(ids)==len(set(ids)),'duplicate page IDs'
    if mode in ['nojs','malformed']:
-    assert await page.locator('[data-pr-record]').count()==70
-    assert await page.locator('.pr-static-evidence').count()==70
+    assert await page.locator('[data-pr-record]').count()==71
+    assert await page.locator('.pr-static-evidence').count()==71
     assert await page.locator('#pr-controls').is_hidden()
     assert await page.locator('[data-pr-watchlist]').first.is_hidden()
     assert await page.locator('[data-pr-save]').first.is_hidden()
@@ -65,15 +65,15 @@ async def main():
     await page.wait_for_function("document.querySelector('.pr-studio').dataset.enhanced==='true'")
     if width in [390,1440]and mode=='normal':await page.screenshot(path=str(OUT/f'hero-{width}-{theme}.png'))
     if mode in ['normal','blocked-storage']:
-     await count(page,70);assert await page.locator('#pr-results [data-pr-record]').count()==12
+     await count(page,71);assert await page.locator('#pr-results [data-pr-record]').count()==12
      await tap(page,'[data-pr-page="2"]');assert await page.locator('#pr-results [data-pr-record]').count()==12
-     await tap(page,'#pr-reset');await count(page,70)
+     await tap(page,'#pr-reset');await count(page,71)
      await page.locator('#pr-company').select_option('SpaceX');await count(page,16)
      await page.locator('#pr-topic').select_option('Grok / xAI');await count(page,1)
      assert await page.locator('#pr-results [data-pr-record]').get_attribute('data-pr-record')=='grok-bot-enterprise-few-weeks'
      await tap(page,'#pr-reset')
      await tap(page,'[data-pr-status="Delivered"]');await count(page,7)
-     await page.locator('[data-pr-status="Delivered"]').press('Home');await count(page,70)
+     await page.locator('[data-pr-status="Delivered"]').press('Home');await count(page,71)
      await page.locator('#pr-query').fill('EU-wide');await count(page,1)
      await tap(page,'#pr-results [data-pr-save="'+FIRST+'"]')
      assert await page.locator('#pr-saved-count').inner_text()=='1'
@@ -93,7 +93,7 @@ async def main():
      await page.keyboard.press('Escape');assert await page.locator('#pr-dialog').is_hidden()
      focus=await page.evaluate('({id:document.activeElement.id,open:document.activeElement.dataset.prOpen})');assert focus['id']=='pr-query'or focus['open']==FIRST,focus
      await tap(page,'#pr-reset');await tap(page,'[data-pr-view="timeline"]')
-     assert await page.locator('.pr-timeline-row').count()==70
+     assert await page.locator('.pr-timeline-row').count()==71
      assert '2031'in await page.locator('.pr-timeline-axis').inner_text()
      assert await page.locator('.pr-timeline-outcome').count()==18
      assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,theme,mode,'timeline overflow')
@@ -130,7 +130,7 @@ async def main():
      await count(page,1);assert await page.locator('#pr-company').input_value()=='SpaceX';assert await page.locator('#pr-topic').input_value()=='Grok / xAI';assert await page.locator('.pr-timeline-row').count()==1
      await tap(page,'[data-pr-view="cards"]');assert await page.locator('#pr-results [data-pr-record]').get_attribute('data-pr-record')=='grok-bot-enterprise-few-weeks'
     elif mode=='bad-shared':
-     await count(page,70);assert await page.locator('#pr-company').input_value()=='';assert await page.locator('#pr-dialog').is_hidden();assert await page.locator('#pr-results [data-pr-record]').count()==12
+     await count(page,71);assert await page.locator('#pr-company').input_value()=='';assert await page.locator('#pr-dialog').is_hidden();assert await page.locator('#pr-results [data-pr-record]').count()==12
    assert not errors,(width,theme,mode,errors)
    assert not any('/data/promises.json'in u for u in requests),'source fetched despite a complete embedded snapshot'
    print('PASS',width,theme,mode,flush=True);await context.close()

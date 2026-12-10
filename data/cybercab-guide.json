@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-21",
+  "reviewed": "2026-12-10",
   "sources": [
     {
       "id": "drive-2024",
@@ -208,6 +208,42 @@
       "url": "https://teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas",
       "date": "2026-11-19",
       "checked": "2026-11-21"
+    },
+    {
+      "id": "x-tesla-texas-1000",
+      "outlet": "Tesla on X",
+      "kind": "primary",
+      "title": "Post: \"There are now over 1,000 Cybercabs in Texas\"",
+      "url": "https://x.com/Tesla/status/2128604219531989330",
+      "date": "2026-12-03",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "x-robotaxi-dallas",
+      "outlet": "Tesla Robotaxi on X",
+      "kind": "primary",
+      "title": "Post: \"Howdy Dallas. Cybercab has arrived in your city\"",
+      "url": "https://x.com/robotaxi/status/2123458263522107564",
+      "date": "2026-11-19",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "x-robotaxi-1210",
+      "outlet": "Tesla Robotaxi on X",
+      "kind": "primary",
+      "title": "Post: \"12/10\" (reported as the Miami Cybercab launch date)",
+      "url": "https://x.com/robotaxi/status/2127949844925026805",
+      "date": "2026-12-02",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "cbs-miami",
+      "outlet": "CBS Miami",
+      "kind": "reporting",
+      "title": "Tesla launches Cybercab rides in Miami, its third city for the driverless two-seaters",
+      "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+      "date": "2026-12-09",
+      "checked": "2026-12-10"
     }
   ],
   "metrics": [
@@ -235,14 +271,17 @@
       "source": "q3-update"
     },
     {
-      "id": "austin-fleet",
-      "label": "Cybercabs serving Austin",
-      "value": "300+",
+      "id": "texas-fleet",
+      "label": "Cybercabs in Texas",
+      "value": "1,000+",
       "unit": "company claim",
-      "detail": "Tesla's Robotaxi account posted \"300+ Cybercabs serving Austin – an 8x increase in 30 days\". It is a count of vehicles in service, not of deliveries, and Tesla gave no breakdown.",
+      "detail": "Tesla posted on 3 December: \"There are now over 1,000 Cybercabs in Texas\", adding that its fleet has driven over 10 million autonomous miles. It is a count of vehicles, not of deliveries or of cars in service at once, and Tesla gave no breakdown. On 10 October its Robotaxi account had said \"300+ Cybercabs serving Austin\".",
       "status": "disclosed",
-      "asOf": "2026-10-10",
-      "source": "x-robotaxi-300"
+      "asOf": "2026-12-03",
+      "source": "x-tesla-texas-1000",
+      "also": [
+        "x-robotaxi-300"
+      ]
     },
     {
       "id": "nhtsa",
@@ -266,7 +305,7 @@
       "label": "Cybercabs for customers",
       "value": "Invite-only orders",
       "unit": "opened 13 Nov 2026",
-      "detail": "Electrek reports Tesla invited \"select customers\" to buy a Cybercab for personal use, with delivery limited to supported Robotaxi service areas. No customer deliveries had been reported by 21 Nov 2026. On the Q3 call Lars Moravy had said Tesla was \"trying to get Cybercabs to customers by the end of this year, 2026\".",
+      "detail": "Electrek reports Tesla invited \"select customers\" to buy a Cybercab for personal use, with delivery limited to supported Robotaxi service areas. We found no report of a customer delivery as of 10 Dec 2026. On the Q3 call Lars Moravy had said Tesla was \"trying to get Cybercabs to customers by the end of this year, 2026\".",
       "status": "reported",
       "asOf": "2026-11-13",
       "source": "electrek-orders",
@@ -629,6 +668,24 @@
       "title": "Teslarati: public Cybercab rides open in Dallas",
       "text": "Teslarati reports Tesla opened public Cybercab rides in Dallas, the second city after Austin, following a post from its Robotaxi account. It gives no Dallas fleet size or service area.",
       "source": "teslarati-dallas"
+    },
+    {
+      "id": "texas-1000",
+      "date": "2026-12-03",
+      "type": "milestone",
+      "display": "3 Dec 2026",
+      "title": "Tesla says there are over 1,000 Cybercabs in Texas",
+      "text": "Tesla's post also says its fleet has driven over 10 million autonomous miles and lists eight Robotaxi cities. It gives no count of cars in service at once.",
+      "source": "x-tesla-texas-1000"
+    },
+    {
+      "id": "cybercab-miami",
+      "date": "2026-12-09",
+      "type": "report",
+      "display": "9 Dec 2026",
+      "title": "CBS Miami: official Miami Cybercab launch on 10 Dec",
+      "text": "CBS Miami reports Tesla's official Cybercab launch in Miami is Thursday 10 December, its third city after Austin and Dallas, and that some riders have already taken rides. Tesla's Robotaxi account had posted \"12/10\" on 2 December.",
+      "source": "cbs-miami"
     }
   ],
   "promises": [
@@ -710,8 +767,9 @@
     },
     {
       "q": "How many Cybercabs are there?",
-      "a": "Tesla says 300+ serve Austin (10 October). It has not published a production total. The >125,000 a year figure is installed capacity, which Tesla itself says is not the current production rate. For registrations and live counts use the live tracker.",
+      "a": "Tesla said on 3 December that there are over 1,000 Cybercabs in Texas; on 10 October it had said 300+ were serving Austin. It has not published a production total or how many are in service at once. The >125,000 a year figure is installed capacity, which Tesla itself says is not the current production rate. For registrations and live counts use the live tracker.",
       "sources": [
+        "x-tesla-texas-1000",
         "x-robotaxi-300",
         "q3-update"
       ]
@@ -745,10 +803,11 @@
     },
     {
       "q": "Where can I ride one?",
-      "a": "Austin and Dallas. Teslarati reports Tesla opened public Cybercab rides in Dallas on 19 November after a post from its Robotaxi account, the second city after Austin; riders book through the Robotaxi app. On the Q3 call Ashok Elluswamy had said \"next month, we'll be launching in Dallas\". Tesla has not said how many Cybercabs are in Dallas. Its Robotaxi service already runs in more cities with Model Y cars; see the live tracker.",
+      "a": "Austin and Dallas, with the official Miami launch on 10 December (reported). Tesla's Robotaxi account posted \"Howdy Dallas. Cybercab has arrived in your city\" on 19 November, and Teslarati reports public rides opened that day; riders book through the Robotaxi app. CBS Miami reported on 9 December that the official Miami launch is Thursday 10 December and that some riders had already taken Cybercab rides. Tesla has not said how many Cybercabs are in Dallas or Miami. Its Robotaxi service already runs in more cities with Model Y cars; see the live tracker.",
       "sources": [
+        "x-robotaxi-dallas",
         "teslarati-dallas",
-        "q3-call"
+        "cbs-miami"
       ]
     },
     {
@@ -760,6 +819,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-10",
+      "kind": "update",
+      "text": "Fleet figure updated: Tesla said on 3 December that there are over 1,000 Cybercabs in Texas. That replaces its 10 October figure of 300+ serving Austin in the state-of-play numbers, the capacity note and the fleet answer; the October figure stays in the timeline. We found no report of a customer delivery as of 10 December. Where to ride: CBS Miami reported on 9 December that the official Cybercab launch in Miami is 10 December, now in the timeline and the riding answer, which also cites Tesla's own 19 November Dallas post."
+    },
     {
       "date": "2026-11-21",
       "kind": "correction",
@@ -872,9 +936,10 @@
     "source": "q3-update",
     "asOf": "2026-10-21",
     "fleet": {
-      "value": 300,
-      "asOf": "2026-10-10",
-      "source": "x-robotaxi-300"
+      "value": 1000,
+      "asOf": "2026-12-03",
+      "source": "x-tesla-texas-1000",
+      "label": "Cybercabs Tesla says are in Texas"
     },
     "steps": [
       100,

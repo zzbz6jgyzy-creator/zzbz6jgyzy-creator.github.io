@@ -62,7 +62,7 @@ async def main():
                             await page.locator('#mw-app[data-enhanced="true"]').wait_for()
                             await page.locator('.mw-tabs [data-mw-route="cities"]').click()
                             await page.locator('#mw-city-select').select_option('dallas')
-                            assert 'Announced target' in await page.locator('#mw-city-detail').inner_text()
+                            assert 'Cybercab rides listed' in await page.locator('#mw-city-detail').inner_text()
                             assert 'Robotaxi service listed' in await page.locator('#mw-city-detail').inner_text()
                             if mode=='blocked':await page.locator('.mw-refresh-note').wait_for()
                         else:

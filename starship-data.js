@@ -1,5 +1,5 @@
 window.STARSHIP = {
-  updated: "2026-12-04",
+  updated: "2026-12-10",
   note:
     "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). SpaceX has not announced a Flight 16 date. Not affiliated with SpaceX.",
   next: {
@@ -11,18 +11,21 @@ window.STARSHIP = {
     booster: "B23",
     ship: "S43",
     block: "",
-    headline: "No official date · 16 Dec reported",
+    headline: "No official date · 16–22 Dec windows reported",
     tested:
-      "SpaceX has not announced a date for Flight 16. Starlust reports that an FAA CADENA planning list now shows no earlier than 16 December 2026, with Booster 23 and Ship 43, neither yet static fired (checked 4 Dec 2026). A planning slide is not a launch date.",
+      "SpaceX has not announced a date for Flight 16, and its launches page listed no Starship flight when we checked on 10 Dec 2026. SpaceX posted on 6 Dec that Ship 43 completed a full-duration six-engine static fire. Drive Tesla Canada reports that Booster 23 reached Pad 2 on 9 Dec for its own static fire, and NASASpaceFlight reported on 4 Dec that a modification to the FAA launch licence is still needed. A reported airspace notice has daily windows from 16 to 22 Dec, 3:00 to 4:55pm CT, but doesn't name Flight 16. A hazard notice or planning date is not a launch date.",
     objectives: [],
     coverage: [
+      { label: "What is confirmed for Flight 16 (9 Dec)", url: "/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html" },
+      { label: "SpaceX: Ship 43 static fire (6 Dec)", url: "https://x.com/SpaceX/status/2129625872361525345" },
+      { label: "Drive Tesla Canada: 16–22 Dec hazard windows", url: "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/" },
+      { label: "NASASpaceFlight: licence change still needed (4 Dec)", url: "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/" },
       { label: "Starlust: 16 Dec planning date", url: "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/" },
       { label: "Flight 15 recap", url: "/dispatch/starship-flight-15-full-recap.html" },
       { label: "Flight 15 hub", url: "/starship-flight-15.html" },
       { label: "Ship 42 hub", url: "/ship-42.html" },
       { label: "Starship tracker", url: "/starship.html" },
       { label: "SpaceX launches", url: "https://www.spacex.com/launches" },
-      { label: "SpaceX on X", url: "https://x.com/SpaceX" },
       { label: "Calendar", url: "/calendar.html" },
     ],
   },

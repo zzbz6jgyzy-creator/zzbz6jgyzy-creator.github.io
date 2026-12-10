@@ -1,8 +1,8 @@
 // Generated from data/fsd-europe.json by scripts/build-fsd-europe.mjs. Edit the JSON source.
 window.FSD_EUROPE = {
   "schemaVersion": 1,
-  "updated": "2026-12-04",
-  "revision": "2026-12-04.1",
+  "updated": "2026-12-10",
+  "revision": "2026-12-10.1",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -801,20 +801,22 @@ window.FSD_EUROPE = {
         ]
       },
       "context": {
-        "summary": "Opposes in current form; wants EU-level decision",
+        "summary": "Will vote for EU-wide deployment at the 15 Dec committee (transport ministry, 4 Dec 2026); no national recognition",
         "evidence": [
+          "s-fr-ministry-20261204",
           "s-976ccc18b5b3",
           "s-ceb8f4f6d674",
           "s-ddf43be4eb49"
         ],
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-10",
         "note": "Imported editorial context; follow the linked dated sources. It is not a recorded committee vote."
       },
       "sourceIds": [
         "s-c55a052f27a6",
         "s-976ccc18b5b3",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-fr-ministry-20261204"
       ],
       "status": "watch",
       "stage": "watch",
@@ -827,6 +829,10 @@ window.FSD_EUROPE = {
         {
           "label": "Tesla Assisted Driving availability and conditions",
           "url": "https://www.tesla.com/nl_NL/support/tesla-assisted-driving"
+        },
+        {
+          "label": "French transport ministry, 4 Dec",
+          "url": "https://www.ecologie.gouv.fr/presse/systeme-conduite-assistee-tesla-apres-son-adaptation-france-soutient-deploiement"
         },
         {
           "label": "Reuters, 3 Sep",
@@ -2811,6 +2817,22 @@ window.FSD_EUROPE = {
       "type": "media",
       "checkedAt": "2026-12-04",
       "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "s-fr-ministry-20261204",
+      "url": "https://www.ecologie.gouv.fr/presse/systeme-conduite-assistee-tesla-apres-son-adaptation-france-soutient-deploiement",
+      "label": "French transport ministry press release, 4 Dec 2026: France will vote for EU-wide deployment of Tesla Assisted Driving at the 15 Dec technical committee",
+      "type": "authority",
+      "checkedAt": "2026-12-10",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "s-nata-tad-v14313-20261207",
+      "url": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
+      "label": "Not a Tesla App, 7 Dec 2026: Tesla Assisted Driving v14.3.13 rolling out in Europe with 2026.45.3.1",
+      "type": "media",
+      "checkedAt": "2026-12-10",
+      "publishedAt": "2026-12-07"
     }
   ],
   "events": [
@@ -3221,9 +3243,51 @@ window.FSD_EUROPE = {
       ],
       "sourceType": "media",
       "reviewedAt": "2026-11-25"
+    },
+    {
+      "id": "event-fr-statement-2026-12-04",
+      "date": "2026-12-04",
+      "precision": "day",
+      "country": "FR",
+      "type": "statement",
+      "summary": "France's transport ministry says it will vote for EU-wide deployment of Tesla Assisted Driving at the 15 Dec technical committee, after Tesla made safety changes that France and other member states asked for following UTAC road tests in August and September. The ministry says that if a qualified majority approves, Tesla can deploy in France by over-the-air update. No national recognition.",
+      "evidence": [
+        "s-fr-ministry-20261204"
+      ],
+      "sourceType": "authority",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": "event-tad-v14313-2026-12-07",
+      "date": "2026-12-07",
+      "precision": "day",
+      "country": null,
+      "type": "software",
+      "summary": "Not a Tesla App reports Tesla Assisted Driving v14.3.13 rolling out to European customers with software 2026.45.3.1, first spotted by the FSD Europe account on X. This is not a Tesla company post.",
+      "evidence": [
+        "s-nata-tad-v14313-20261207"
+      ],
+      "sourceType": "media",
+      "reviewedAt": "2026-12-10"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-07",
+      "code": "",
+      "type": "software",
+      "text": "Not a Tesla App reports Tesla Assisted Driving v14.3.13 rolling out to European customers with software 2026.45.3.1. Not a Tesla company post.",
+      "source": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
+      "evidence": "media"
+    },
+    {
+      "date": "2026-12-04",
+      "code": "FR",
+      "type": "statement",
+      "text": "France's transport ministry says it will vote for EU-wide deployment of Tesla Assisted Driving at the 15 December technical committee, after Tesla made changes France and other member states asked for. Authorisation still needs a qualified majority of member states. Until this statement our France profile said it opposed the system in its current form.",
+      "source": "https://www.ecologie.gouv.fr/presse/systeme-conduite-assistee-tesla-apres-son-adaptation-france-soutient-deploiement",
+      "evidence": "authority"
+    },
     {
       "date": "2026-12-03",
       "code": "",
@@ -3514,8 +3578,9 @@ window.FSD_EUROPE = {
         "s-eae2f83674a8"
       ]
     },
-    "summary": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision.",
+    "summary": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision. France's transport ministry said on 4 December that it will vote in favour.",
     "evidence": [
+      "s-fr-ministry-20261204",
       "s-nbc-changes-202612",
       "s-nfsd-agm-20261203",
       "s-cna-tad-postpone-20261125",
@@ -3526,10 +3591,11 @@ window.FSD_EUROPE = {
     "reportedMeeting": {
       "date": "2026-12-15",
       "confirmed": false,
-      "note": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision.",
+      "note": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision. France's transport ministry said on 4 December that it will vote in favour.",
       "evidence": [
         "s-cna-tad-postpone-20261125",
-        "s-nbc-changes-202612"
+        "s-nbc-changes-202612",
+        "s-fr-ministry-20261204"
       ]
     }
   },

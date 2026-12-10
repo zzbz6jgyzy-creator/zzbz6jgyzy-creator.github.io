@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T14:55:00+00:00",
+ "updated": "2026-12-10T14:30:00+00:00",
  "launchChecked": "2026-12-10T04:06:38Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -2157,7 +2157,7 @@
    "date": "",
    "precision": "unknown",
    "status": "expected",
-   "note": "SpaceX has not announced a date, window or vehicles for Flight 16: its launches page lists no Starship flight (checked 9 Dec 2026). Starlust reports that an FAA CADENA planning list shows no earlier than 16 Dec 2026, with Booster 23 and Ship 43, neither yet static fired (as of 4 Dec 2026). A planning slide is not a launch date. Per our 7 Dec report, SpaceX posted on 5 Dec that a Super Heavy booster was being prepared for transport to Florida; that is also not a launch date.",
+   "note": "SpaceX has not announced a date, window or vehicles for Flight 16: its launches page lists no Starship flight (checked 10 Dec 2026). SpaceX posted on 6 Dec that Ship 43 completed a full-duration six-engine static fire; reports name Ship 43 and Booster 23 as the Flight 16 vehicles. Drive Tesla Canada reports that Booster 23 reached Pad 2 on 9 Dec for its own static fire, and that an airspace notice has daily windows from 16 to 22 Dec, 3:00 to 4:55pm CT, without naming Flight 16. An FAA planning slide is reported to list no earlier than 16 Dec. None of these is a launch date.",
    "where": "",
    "href": "",
    "sources": [
@@ -2166,15 +2166,19 @@
      "label": "spacex.com"
     },
     {
+     "href": "https://x.com/SpaceX/status/2129625872361525345",
+     "label": "x.com"
+    },
+    {
+     "href": "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/",
+     "label": "driveteslacanada.ca"
+    },
+    {
      "href": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/",
      "label": "starlust.org"
     },
     {
-     "href": "https://x.com/SpaceX/status/2129243969599254697",
-     "label": "x.com"
-    },
-    {
-     "href": "https://superchargeddaily.com/dispatch/spacex-super-heavy-booster-to-florida-39a.html",
+     "href": "https://superchargeddaily.com/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html",
      "label": "superchargeddaily.com"
     }
    ],
