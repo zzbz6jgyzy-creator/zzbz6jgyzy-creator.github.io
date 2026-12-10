@@ -40,3 +40,4 @@ Date: 10 Dec 2026 (as of ~12:08pm ET / 9:08am PT). Section: Tesla > Software / F
 - CHANGE: TSLA $349.97 as of 12:15pm ET (9:15am PT).
 - Branch split 58.9 / 29.5 / 11.6 verified on Not a Tesla App's /software-updates page (TeslaFi).
 - Hero: Aos.1905, CC BY 4.0, own work (Commons API 10 Dec). Display car at AEON Mall Ibaraki; the only figure is a mannequin; no people; the "MODEL Y" placard is not a plate. A different file from the live Model 3 Highland Osaka photo.
+- CHANGE: headline "and is limited to employees" became "and has reportedly reached only employees". Employee-only status is Not a Tesla App's report ("likely only rolling out to employees for now"), not Tesla's.
