@@ -37,9 +37,9 @@ function eligible(events, page, now) {
   );
 }
 
-function isLive(e, now, H) {
+function isLive(e, now, H, page) {
   if (!e || String(e.id || "").indexOf("ll2-") === 0) return false;
-  return e.status === "live" || (!e.timeTbc && !e.net && now >= new Date(e.start) - H / 2);
+  return e.status === "live" || (page !== "home" && !e.timeTbc && !e.net && now >= new Date(e.start) - H / 2);
 }
 
 // Prebuilt card pick. Returns null when something is already live — live.js
@@ -51,9 +51,11 @@ function pickNextEvent(events, opts) {
   const H = (opts && opts.H) || 36e5;
   const list = eligible(withSharedDates(events, shared), page, now);
   const evs = page === "home" ? list.filter(keepOnHome) : list;
-  if (evs.some((e) => isLive(e, now, H))) return null;
+  if (evs.some((e) => isLive(e, now, H, page))) return null;
   const fut = evs.filter((e) => new Date(e.start) > now).sort((a, b) => new Date(a.start) - new Date(b.start));
-  return evs.find((x) => x.featured) || fut.find((x) => !x.timeTbc && !x.net) || fut[0] || null;
+  const open = page === "home" && evs.filter((e) => !e.net && !e.timeTbc && new Date(e.start) <= now)
+    .sort((a, b) => new Date(a.start) - new Date(b.start))[0];
+  return evs.find((x) => x.featured) || open || fut.find((x) => !x.timeTbc && !x.net) || fut[0] || null;
 }
 
 // Mirror of live.js ll2Events(): upcoming LL2 launches (data/launches.json) as live-card events.
@@ -62,15 +64,17 @@ function ll2Events(L, have, H, now) {
   return ((L && L.results) || []).map((r) => {
     const parts = String(r.name || "").split(" | "), rocket = (parts[0] || "").replace(/\s*Block \d+$/, ""), mission = parts[1] || parts[0] || "";
     const p = (r.net_precision && r.net_precision.abbrev) || "", s = (r.status && r.status.abbrev) || "";
-    if (!r.net || /starship/i.test(r.name) || !/^(SEC|MIN|HR|HOUR|DAY)?$/.test(p) || /^(Success|Failure|Partial Failure)$/.test(s)) return null;
+    if (!r.net || !r.id || /starship/i.test(r.name) || !/^(SEC|MIN|HR|HOUR|DAY)?$/.test(p) || /^(TBD|In Flight|Success|Failure|Partial Failure|Scrubbed|Cancelled|Canceled)$/i.test(s)) return null;
     const t = new Date(r.net).getTime();
-    if (/^(Hold|TBD)$/.test(s) || now - t >= 0 || (/^(SEC|MIN)?$/.test(p) && now - t > H / 2)) return null;
+    const windowEnd = Date.parse(r.window_end);
+    const hasWindow = Number.isFinite(windowEnd) && windowEnd > t;
+    if (!Number.isFinite(t) || now >= (hasWindow ? windowEnd : t) || (s === "Hold" && !hasWindow)) return null;
     if ((have || []).some((e) => e.page === "starship" && Math.abs(new Date(e.start) - t) < 6 * H)) return null;
     const day = p === "DAY", falcon = /falcon/i.test(rocket);
     return { id: "ll2-" + r.id, page: "starship", title: rocket + " \u00b7 " + mission.replace(/^Starlink Group /, "Starlink "),
-      start: day ? r.net.slice(0, 10) + "T00:00:00Z" : r.net, end: day ? r.net.slice(0, 10) + "T23:59:00Z" : new Date(t + H).toISOString(),
+      start: day ? r.net.slice(0, 10) + "T00:00:00Z" : r.net, end: day ? r.net.slice(0, 10) + "T23:59:00Z" : new Date(hasWindow ? windowEnd : t).toISOString(),
       net: day || undefined, timeTbc: (p === "HR" || p === "HOUR") || undefined, status: "scheduled", provider: "link",
-      fallbackUrl: "https://x.com/SpaceX", fallbackLabel: "Webcast on X (@SpaceX)", source: "https://thespacedevs.com/llapi",
+      fallbackUrl: "/calendar.html?event=ll2-" + encodeURIComponent(r.id), fallbackLabel: "Mission details", source: "https://thespacedevs.com/llapi",
       image: falcon ? "/assets/live/falcon9.jpg" : "", imageCredit: falcon ? "Photo: U.S. Space Force/Senior Airman Samuel Becker, public domain" : "" };
   }).filter(Boolean);
 }

@@ -140,11 +140,11 @@ function eventCardFor(page) {
   try {
   const d = JSON.parse(rd("live-data.json")), shared = (ev && ev.events) || {}, now = Date.now(), H = 36e5;
   let L = null; try { L = JSON.parse(rd("data/launches.json")); } catch (_) {}
-  const all = (d.events || []).concat(ll2Events(L, (d.events || []).filter((x) => x.status !== "ended"), H));
+  const all = (d.events || []).concat(ll2Events(L, (d.events || []).filter((x) => x.status !== "ended"), H, now));
   const e = pickNextEvent(all, { page, shared, now, H });
   if (!e) return "";
     const canEmbed = e.provider === "youtube" || e.provider === "x";
-    const url = e.provider === "youtube" && /^[\w-]{6,20}$/.test(e.embedId || "") ? "https://www.youtube.com/watch?v=" + e.embedId : (/^https:\/\//.test(e.fallbackUrl || e.postUrl || "") ? (e.fallbackUrl || e.postUrl) : "/calendar.html");
+    const url = e.provider === "youtube" && /^[\w-]{6,20}$/.test(e.embedId || "") ? "https://www.youtube.com/watch?v=" + e.embedId : (/^(https:\/\/|\/calendar\.html\?event=ll2-[\w%-]+$)/.test(e.fallbackUrl || e.postUrl || "") ? (e.fallbackUrl || e.postUrl) : "/calendar.html");
     const o = { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" };
     const dm = /^(\d{4})-(\d\d)-(\d\d)/.exec(e.start || ""), dayD = (e.timeTbc || e.net) && dm ? new Date(Date.UTC(+dm[1], dm[2] - 1, +dm[3], 12)) : new Date(e.start);
     const date = new Intl.DateTimeFormat("en-GB", o).format(dayD) + (e.timeTbc || e.net ? "" : " · " + new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" }).format(new Date(e.start)));

@@ -40,8 +40,9 @@
       if (sub && el.getAttribute("data-after-sub")) sub.textContent = el.getAttribute("data-after-sub");
     }
   }
-  function tick() {
-    var now = Date.now();
+  var preview = typeof location !== "undefined" ? new URLSearchParams(location.search).get("livenow") : null;
+  function tick(now) {
+    if (!Number.isFinite(now)) now = Date.parse(preview) || Date.now();
     document.querySelectorAll("[data-countdown]").forEach(function (el) { render(el, now); });
   }
   function start() { tick(); setInterval(tick, 1000); }
