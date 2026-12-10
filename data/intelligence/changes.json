@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-10T19:54:56.816Z",
+  "updated": "2026-12-10T21:12:55.146Z",
   "changes": [
-    {
-      "type": "changed",
-      "factId": "tesla-software:most-common",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.38.5.13@19.2",
-      "next": "2026.38.5.13@19.1",
-      "at": "2026-12-10T19:54:51.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.38.5.13@19.2 to 2026.38.5.13@19.1.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-10T19:54:51.000Z|2026.38.5.13@19.1"
-    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/cochise-county-approves-spacex-colossus-3-7-2-vote-water-conditions-appeal.html",
