@@ -173,6 +173,24 @@
   },
   "stories": [
     {
+      "url": "/dispatch/eu-tesla-assisted-driving-vote-december-15-caliber-survey-52-percent.html",
+      "image": "/assets/dispatch/berlaymont-building-brussels.jpg",
+      "title": "Europeans are split on Tesla's supervised driving ahead of a possible EU vote. Support is weakest where people already use it",
+      "summary": "A Caliber survey for Reuters finds 52% support Tesla's driving system in six EU countries, only 42% in the Netherlands where it is already in use. An EU vote is possible on 15 Dec.",
+      "tag": "FSD in Europe",
+      "date": "2026-12-11T17:32:12Z",
+      "thumb": "/assets/dispatch/berlaymont-building-brussels-480w.webp"
+    },
+    {
+      "url": "/dispatch/wells-fargo-starts-tesla-equal-weight-345-target-sum-of-the-parts-what-it-assumes.html",
+      "image": "/assets/dispatch/tesla-factory-fremont-2011.jpg",
+      "title": "Wells Fargo starts Tesla at Equal Weight with a $345 target. The stock was already there after five lower closes",
+      "summary": "Wells Fargo initiated Tesla at Equal Weight, $345, a sum of the parts with robotaxi at $555 billion. TSLA was $346.04 at 12:26pm ET after five lower closes.",
+      "tag": "Business",
+      "date": "2026-12-11T17:31:12Z",
+      "thumb": "/assets/dispatch/tesla-factory-fremont-2011-480w.webp"
+    },
+    {
       "url": "/dispatch/tesla-cybercab-miami-launch-5-dollar-rides-fleet-size-unconfirmed.html",
       "image": "/assets/dispatch/brickell-downtown-miami-dec-2023.jpg",
       "title": "Tesla opens Cybercab rides in Miami at $5 a ride, its third Cybercab city. The fleet count is still not public",
@@ -207,25 +225,7 @@
       "tag": "FSD",
       "date": "2026-12-09T17:28:33Z",
       "thumb": "/assets/dispatch/tesla-model-y-l-rear-three-quarter-showroom-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-second-biggest-one-day-loss-merger-reset.html",
-      "image": "/assets/dispatch/tesla-palo-alto-hq-2010.jpg",
-      "title": "Tesla lost about $168 billion in market value in one day, its second-biggest drop in dollars. Twelve of 13 investors Reuters asked say the SpaceX deal could come back",
-      "summary": "Tesla closed at $368.12 on Monday, down 10.4%, about $168 billion of market value by my math and its second-largest one-day dollar loss after July's $214.5 billion. JPMorgan, Baird and CFRA moved; Reuters found 12 of 13 investors think a deal could return. Closing prices, analyst actions and the gap math.",
-      "tag": "Business",
-      "date": "2026-12-08T17:37:04Z",
-      "thumb": "/assets/dispatch/tesla-palo-alto-hq-2010-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "image": "/assets/dispatch/tesla-model-y-2024-front-left.jpg",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 21 days are left",
-      "summary": "FSD v15.0.3 started reaching a few US HW4 Model Ys on 6-7 Dec with release notes identical to v15.0.2. Tracker counts, build gaps against v14.3's pace, and Musk's 21 Nov post saying v15 goes to wide release \"next month\".",
-      "tag": "FSD",
-      "date": "2026-12-08T17:34:04Z",
-      "thumb": "/assets/dispatch/tesla-model-y-2024-front-left-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-10T17:25:39Z"
+  "articlesUpdated": "2026-12-11T17:34:12Z"
 }
