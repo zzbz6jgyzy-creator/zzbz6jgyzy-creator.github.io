@@ -11,7 +11,7 @@ const sdJSON = (() => {
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const fmtDay = (d, o) => new Intl.DateTimeFormat(undefined, o || { day: "numeric", month: "short" }).format(d);
-  const t = $("[data-hv-today]"); if (t) { const now = new Date(); t.textContent = fmtDay(now, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); t.setAttribute("datetime", now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0")); }
+  const t = $("[data-hv-today]"); if (t) { const now = new Date(); t.textContent = fmtDay(now, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
 
   // Lead story: data/home-latest.json, written by build-home.js with this page from the newest Dispatch
   // cards plus any pinned story. The page already shows them; repainting matters when a pin has expired since the last
@@ -71,6 +71,8 @@ const sdJSON = (() => {
   }).catch(() => {});
   // Shared dates (/data/events.json) override the starship-data.js fallback
   const evReady = sdJSON("/data/events.json").catch(() => null).then((j) => {
+    // A failed fetch keeps the printed card: it may carry a newer date than the starship-data.js fallback.
+    if (!j) return;
     const ev = j && j.events && S && S.next ? j.events["starship-flight-" + S.next.flight] : null;
     if (ev && S && S.next && (ev.start || ev.date)) {
       S.next.start = ev.start || (ev.date + "T00:00:00Z");

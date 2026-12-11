@@ -236,6 +236,9 @@ main.ds-home :is(.hv-front, .hv-latest, .hv-mc-in, .ds-home-signup, .hs-tools, .
 .ds-home .hv-latest .ds-story { grid-template-columns: minmax(0, 1fr) 112px; align-items: center; padding: var(--ds-sp-4) 0; }
 .ds-home .hv-latest .ds-story-thumb { aspect-ratio: 4 / 3; border-radius: 10px; }
 .ds-home .hv-latest li[hidden], .ds-home .hv-side-list li[hidden] { display: none; }
+/* Latest photo credits: shown with the big grid photos (760px+); phone thumbnails are small and credited on the article */
+.ds-home .hv-latest .hv-credit { display: none; }
+@media (min-width: 760px) { .ds-home .hv-latest .hv-credit { display: block; margin-top: var(--ds-sp-2); } }
 
 @media (min-width: 760px) {
   .ds-home .pv-lead { margin: 0; }
@@ -302,8 +305,8 @@ main.ds-home :is(.hv-front, .hv-latest, .hv-mc-in, .ds-home-signup, .hs-tools, .
 .ds-home .mc-i .hv-t-k { margin: 0 0 var(--ds-sp-3); font: 500 var(--ds-fs-12) / 1.3 var(--ds-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ds-ink-2); }
 .ds-home .mc-i .hv-t-k a { color: inherit; text-decoration: none; display: flex; justify-content: space-between; gap: var(--ds-sp-2); }
 .ds-home .mc-i .hv-t-k a::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.ds-home .mc-i .hv-t-k a::after { content: "↗"; font-family: var(--ds-font); letter-spacing: 0; color: var(--ds-ink-2); transition: transform var(--ds-dur-2) var(--ds-ease); }
-.ds-home .mc-i:hover .hv-t-k a::after { transform: translate(2px, -2px); color: var(--ds-ink); }
+.ds-home .mc-i .hv-t-k a::after { content: "↗"; font-family: var(--ds-font); letter-spacing: 0; color: var(--ds-ink-2); }
+.ds-home .mc-i:hover .hv-t-k a::after { color: var(--ds-ink); }
 .ds-home .mc-i .hv-t-k a:focus-visible { outline: none; }
 .ds-home .mc-i:has(.hv-t-k a:focus-visible) { outline: 2px solid var(--ds-accent); outline-offset: 2px; }
 .ds-home .mc-v { display: block; font: 400 clamp(1.5rem, 1.2rem + 1.1vw, 2rem) / 1.15 Michroma, var(--ds-font); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -399,12 +402,12 @@ html[data-theme="light"] .ds-home :is(.mc-bar i, .mc-k).orb { background: color-
   .ds-home .pv-lead .hv-lead-media img { animation: hv-settle 14s var(--ds-ease) both; }
   .ds-home .hv-side .hv-side-media img, .ds-home .hv-latest .ds-story-thumb img { transition: transform 0.8s var(--ds-ease); }
   .ds-home .hv-side:hover .hv-side-media img, .ds-home .hv-latest .ds-story:hover .ds-story-thumb img { transform: scale(1.04); }
-  .ds-home .hv-pulse { animation: hv-pulse 2.4s ease-out 2; }
+  .ds-home .mc-i .hv-t-k a::after { transition: transform var(--ds-dur-2) var(--ds-ease); }
+  .ds-home .mc-i:hover .hv-t-k a::after { transform: translate(2px, -2px); }
   .ds-home .mc-i:hover { transform: translateY(-2px); }
   .ds-home .mc-i { transition: border-color var(--ds-dur-2) var(--ds-ease), transform var(--ds-dur-2) var(--ds-ease); }
 }
 @keyframes hv-settle { from { transform: scale(1.05); } to { transform: scale(1); } }
-@keyframes hv-pulse { 0% { box-shadow: 0 0 0 0 rgba(227, 25, 55, 0.55); } 70% { box-shadow: 0 0 0 9px rgba(227, 25, 55, 0); } 100% { box-shadow: 0 0 0 0 rgba(227, 25, 55, 0); } }
 
 /* Sections below the panel keep their plain heads on the shared edge */
 .ds-home .ds-home-signup { margin-block: var(--ds-sp-7) 0; }
@@ -423,4 +426,4 @@ html[data-theme="light"] .ds-home :is(.mc-bar i, .mc-k).orb { background: color-
 }
 .ds-home .hs-tools .ds-section-head, .ds-home .hs-calendar .ds-section-head { margin-bottom: var(--ds-sp-3); }
 /* Legacy widget labels drawn at 8-11px are held to the 12px floor */
-html main.ds-home :is(.lw-when, .lw-when time, .lv-tz, .lh-next-label, .lh-cd-label, .lh-cd-time, .lh-next-links a, .hs-hero-signup .sd-btn, .hs-form-note, .hs-sample-link, .hs-author, .hs-author a, .hv-c-w, .hv-head a, .intel-chip, .intel-k, .intel-m, .intel-m time, .intel-ev, .hv-f-t, .hv-f-m, .hv-f-on) { font-size: var(--ds-fs-12) !important; }
+html main.ds-home :is(.hs-footpaths span, .lw-when, .lw-when time, .lv-tz, .lh-next-label, .lh-cd-label, .lh-cd-time, .lh-next-links a, .hs-hero-signup .sd-btn, .hs-form-note, .hs-sample-link, .hs-author, .hs-author a, .hv-c-w, .hv-head a, .intel-chip, .intel-k, .intel-m, .intel-m time, .intel-ev, .hv-f-t, .hv-f-m, .hv-f-on) { font-size: var(--ds-fs-12) !important; }

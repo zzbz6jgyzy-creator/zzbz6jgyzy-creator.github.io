@@ -156,7 +156,7 @@
     const pc = (v) => (100 * v / t.launched).toFixed(2) + "%";
     const bar = '<div class="mc-viz"><div class="mc-bar" role="img" aria-label="' + esc(num(t.launched) + " launched: " + num(t.operational) + " in operational shells, " + num(elsewhere) + " elsewhere in orbit, " + num(reentered) + " reentered and " + num(t.failedToOrbit) + " that failed to reach orbit") + '">' +
       '<i class="ops" style="width:' + pc(t.operational) + '"></i><i class="orb" style="width:' + pc(elsewhere) + '"></i><i class="re" style="width:' + pc(t.down) + '"></i></div>' +
-      legend([["ops", num(t.operational) + " in operational shells"], ["orb", num(elsewhere) + " elsewhere in orbit"], ["re", num(reentered) + " reentered"]]) + "</div>";
+      legend([["ops", num(t.operational) + " in operational shells"], ["orb", num(elsewhere) + " elsewhere in orbit"], ["re", num(t.down) + " reentered or failed to orbit"]]) + "</div>";
     const body = '<strong class="mc-v">' + num(t.inOrbit) + "</strong>" + p("hv-t-s", esc("satellites in orbit, of " + num(t.launched) + " launched")) +
       p("mc-after", esc(num(t.working) + " working, by McDowell’s classification (not a service test)")) + bar +
       p("mc-src", esc("Independent count by Jonathan McDowell" + (shortDay(L.updated) ? " · " + shortDay(L.updated) : "")));

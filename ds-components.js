@@ -85,7 +85,7 @@
     }
     return (
       '<ol class="ds-story-list"' + (o.id ? ' id="' + esc(o.id) + '"' : "") + (o.label ? ' aria-label="' + esc(o.label) + '"' : "") + ">" +
-      out.map((a) => "<li>" + story(a, o) + "</li>").join("") + "</ol>"
+      out.map((a) => "<li>" + story(a, o) + (o.credits && a.credit ? '<p class="' + esc(o.credits) + '">' + esc(a.credit) + "</p>" : "") + "</li>").join("") + "</ol>"
     );
   }
 

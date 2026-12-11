@@ -35,7 +35,11 @@ const creditFor = (url) => {
     if (!m) return "";
     const cap = decode(strip(m[1])), c = cap.match(/^[\s\S]*\b(?:Photo|Image): (.+?)(?:, (?:cropped|edited|partly)[^.]*)?\.?$/);
     if (!c) return "";
-    return (/file photo/i.test(cap) ? "File photo · " : "") + c[1].replace(/, via /, " / ");
+    // Stop after the licence: some captions describe the scene after the credit.
+    const lic = c[1].match(/^[\s\S]*?\b(?:CC[ -]?BY(?:-SA|-ND)?(?: \d\.\d)?|CC0(?: \d\.\d)?|public domain)/i);
+    const who = (lic ? lic[0] : c[1]).replace(/, via /, " / ").replace(/,? (?:resized|cropped|edited)[^,.]*$/i, "");
+    const label = /file photo/i.test(cap) ? "File photo · " : /illustrat|not (?:spacex|tesla|the|a) /i.test(cap) ? "Illustration · " : "";
+    return label + who;
   } catch (e) { return ""; }
 };
 // "10 Dec · By Alex R · 8 min read" under the lead headline.
@@ -114,6 +118,7 @@ if (process.argv.includes("--trackers-only")) {
   const file = path.join(R, "index.html"), before = rd("index.html");
   const marker = /<!--hv:trk-->[\s\S]*?<!--\/hv:trk-->/;
   if (!marker.test(before)) throw new Error("homepage tracker markers missing");
+  if (!trkHtml) { console.log("homepage trackers: nothing valid to write; kept as is"); process.exit(0); }
   const after = before.replace(marker, () => `<!--hv:trk-->${trkHtml}<!--/hv:trk-->`);
   if (after !== before) fs.writeFileSync(file, after);
   console.log(after === before ? "homepage trackers unchanged" : "homepage trackers updated");
@@ -245,7 +250,7 @@ const lastUpdated = (() => {
 const DS = require("../ds-components.js");
 const masthead = DS.masthead({ small: true, title: "Tesla, SpaceX and SpaceXSI news", className: "ds-home-mast",
   // The reader's own date, filled in by home-v2.js; the line keeps its height so nothing moves when it appears.
-  kickerHtml: '<p class="hv-dateline"><time data-hv-today></time></p>', extraHtml: lastUpdated });
+  kickerHtml: '<p class="hv-dateline"><span data-hv-today></span></p>', extraHtml: lastUpdated });
 // Stories after the lead: two photo stories beside it, then six in the "Latest" photo grid. Picture sets list only the
 // widths whose AVIF and WebP files exist on disk.
 const latestStories = (() => {
@@ -258,15 +263,17 @@ const latestStories = (() => {
     });
   } catch (e) { return []; }
 })();
-const sideStories = latestStories.filter((a) => a.url && a.title && (!L || a.url !== L.href)).slice(0, 2);
+// Credits travel with every big photo; a picture whose article gives no credit stays out of the side slots.
+for (const a of latestStories) if (a.picture && a.url) a.credit = creditFor(a.url);
+const sideStories = latestStories.filter((a) => a.url && a.title && (!L || a.url !== L.href) && (!a.picture || a.credit)).slice(0, 2);
 const sideHtml = '<ol class="ds-story-list hv-side-list" aria-label="More top stories">' + sideStories.map((a) => {
-  const credit = a.picture ? creditFor(a.url) : "";
+  const credit = a.picture ? a.credit : "";
   const meta = [DS.fmtDay(a.date), a.minutes ? a.minutes + " min read" : ""].filter(Boolean).join(" · ");
-  const media = a.picture ? '<span class="hv-side-media">' + DS.picture(a.picture, { alt: "", sizes: "(min-width:1100px) 420px, (min-width:760px) 46vw, 112px", maxWidth: 960 }) + "</span>" : "";
+  const media = a.picture ? '<span class="hv-side-media">' + DS.picture(a.picture, { alt: "", sizes: "(min-width:1100px) 420px, (min-width:760px) 46vw, 112px", maxWidth: 960, loading: "eager" }) + "</span>" : "";
   return `<li><a class="ds-story hv-side${media ? "" : " ds-story--text"}" href="${esc(a.url)}" data-topic="${esc(a.topic || "")}"><span class="ds-story-text"><span class="ds-story-tag">${esc(a.tag || DS.TOPICS[a.topic] || "Dispatch")}</span><span class="ds-story-title">${esc(a.title)}</span><span class="ds-story-meta">${esc(meta)}</span></span>${media}</a>${credit ? `<p class="hv-credit">${esc(credit)}</p>` : ""}</li>`;
 }).join("") + "</ol>";
 const latest = DS.storyList(latestStories, { limit: 6, exclude: (L ? [L.href] : []).concat(sideStories.map((a) => a.url)), label: "Latest stories",
-  thumbSizes: "(min-width:1100px) 380px, (min-width:760px) 45vw, 112px", thumbMax: 960 });
+  thumbSizes: "(min-width:1100px) 380px, (min-width:760px) 45vw, 112px", thumbMax: 960, credits: "hv-credit" });
 
 // One main signup on the homepage: the hero form. The old bottom band (a second full form) was removed on
 // 9 Nov 2026; on phones grow.js shows a slim bar (data-bar) that jumps back to the hero form instead.
