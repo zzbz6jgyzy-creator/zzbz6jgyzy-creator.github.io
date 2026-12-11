@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-09T17:29:33Z",
+  "updated": "2026-12-10T17:25:39Z",
   "articles": [
+    {
+      "url": "/dispatch/cochise-county-approves-spacex-colossus-3-7-2-vote-water-conditions-appeal.html",
+      "title": "Cochise County approves SpaceX's Colossus 3 campus 7-2 after a nine-hour hearing. The permit adds two water conditions and can be appealed for 15 days",
+      "date": "2026-12-10T17:25:39Z",
+      "topic": "spacex",
+      "tag": "SpaceX / Compute",
+      "image": "/assets/dispatch/sandhill-cranes-whitewater-draw-2018.jpg",
+      "summary": "Cochise County's Planning and Zoning Commission voted 7-2 on 9 Dec to approve SpaceX's Colossus 3 permit with 15 conditions, including offsetting all water use. What was decided, the water gaps, the 15-day appeal window and what is still ahead.",
+      "pinned": false,
+      "imageAlt": "Hundreds of sandhill cranes standing in a dry grass field in southeastern Arizona with low hills behind",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/sandhill-cranes-whitewater-draw-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Cochise County approves SpaceX's Colossus 3 7-2",
+      "homeTitle": "Cochise County approves SpaceX's Colossus 3 campus 7-2 after a nine-hour hearing",
+      "minutes": 8
+    },
+    {
+      "url": "/dispatch/tesla-cybercab-miami-launch-5-dollar-rides-fleet-size-unconfirmed.html",
+      "title": "Tesla opens Cybercab rides in Miami at $5 a ride, its third Cybercab city. The fleet count is still not public",
+      "date": "2026-12-10T17:24:39Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/brickell-downtown-miami-dec-2023.jpg",
+      "summary": "Tesla opened Cybercab rides to the public in Miami at 11am ET on 10 Dec, its first Cybercab city outside Texas, with $5 launch fares. What Tesla posted, what it hasn't said about fleet size, and how Florida law treats robotaxis.",
+      "pinned": false,
+      "imageAlt": "Glass towers on Brickell Key in Miami reflected in calm water under a clear blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/brickell-downtown-miami-dec-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla opens Cybercab rides in Miami at $5 a ride",
+      "homeTitle": "Tesla opens Cybercab rides in Miami at $5 a ride, its third Cybercab city",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/tesla-holiday-update-build-2026-44-25-5-employees-fsd-v15-1-owners-not-yet.html",
+      "title": "Tesla's Holiday Update has a build number but no owners yet. 2026.44.25.5 carries FSD v15.1 and has reportedly reached only employees",
+      "date": "2026-12-10T17:23:39Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-juniper-osaka-display.jpg",
+      "summary": "Tesla's 2026 Holiday Update build 2026.44.25.5 reached employees on 9 Dec with FSD v15.1 on Model 3 and Cybertruck, but trackers show no customer cars as of noon ET on 10 Dec. What is confirmed, what is a tracker's guess, and what to watch.",
+      "pinned": false,
+      "imageAlt": "A white Tesla Model Y on display in a shopping mall, seen from the front left with a light bar across the nose",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-juniper-osaka-display",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla Holiday Update has a build but no owners yet",
+      "homeTitle": "Tesla's Holiday Update has a build number but no owners yet",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/tesla-matthews-dry-electrode-settlement-8-k-what-it-says.html",
+      "title": "Tesla and Matthews settle their dry battery electrode fight. The 8-K discloses a patent license, no price and no equipment list",
+      "date": "2026-12-10T17:22:39Z",
+      "topic": "tesla",
+      "tag": "Batteries",
+      "image": "/assets/dispatch/gigafactory-texas-southwest-corner-2022.jpg",
+      "summary": "Tesla and Matthews International settled their two-year dry battery electrode dispute on 9 Dec. What Matthews' SEC filing says Tesla gets, what Matthews keeps, and what it leaves out, including any dollar figure.",
+      "pinned": false,
+      "imageAlt": "A large grey-white factory building under construction with cranes and bare red earth in the foreground under a clear blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-southwest-corner-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla and Matthews settle dry electrode fight",
+      "homeTitle": "Tesla and Matthews settle their dry battery electrode fight",
+      "minutes": 6
+    },
     {
       "url": "/dispatch/nyt-sues-spacexsi-grok-paywalled-articles-lawsuit.html",
       "title": "The New York Times sues SpaceXSI over Grok. The complaint targets training, paywalled retrieval and stripped copyright notices, and asks for the models to be destroyed",
@@ -186,7 +290,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 22 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 21 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

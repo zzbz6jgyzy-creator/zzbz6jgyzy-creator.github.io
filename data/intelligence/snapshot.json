@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:55:20.521Z",
+  "generatedAt": "2026-12-10T21:12:55.146Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -148,9 +148,9 @@
       "field": "newest-reporting",
       "value": "2026.38.6.13",
       "label": "Newest reporting build",
-      "at": "2026-12-10T15:24:58.000Z",
+      "at": "2026-12-10T19:54:51.000Z",
       "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3529 cars)",
+      "source": "Teslascope sample (3533 cars)",
       "sourceUrl": "https://teslascope.com/software",
       "href": "/updates.html",
       "summary": "A version appearing in a public sample is not the same as Tesla offering it to a given car."
@@ -174,9 +174,9 @@
       "topic": "tesla-software",
       "tracker": "software",
       "field": "most-common",
-      "value": "2026.38.5.13@19.2",
+      "value": "2026.38.5.13@19.1",
       "label": "Most common sample build",
-      "at": "2026-12-10T15:24:58.000Z",
+      "at": "2026-12-10T19:54:51.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
@@ -218,7 +218,7 @@
       "field": "tx-cybercab",
       "value": "1224",
       "label": "Texas Cybercab registrations",
-      "at": "2026-12-09T00:00:00.000Z",
+      "at": "2026-12-10T00:00:00.000Z",
       "evidence": "independently_corroborated",
       "source": "Texas DMV list via fsddb.com",
       "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
