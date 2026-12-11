@@ -6,6 +6,7 @@
 - A Caliber survey reported by Reuters finds 52% support for Tesla's supervised driving across six EU countries, weakest in the Netherlands (42%) and Belgium (44%), where it is already in use. A Commission draft TCMV agenda for 15 Dec lists the Tesla item "with possible vote"; the vote is still framed as possible. Hero: KenSwe72, Berlaymont building, Brussels, 14 May 2017, CC BY 4.0.
 - Wells Fargo started Tesla at Equal Weight with a $345 target (TheFly; Investing.com). The stock sat just above that after five lower closes through 10 Dec. Component figures are from an AI-assisted Investing.com report. Hero: Maurizio Pesce, Tesla Factory Fremont, 1 Oct 2011, CC BY 2.0; two background workers' faces blurred at packaging.
 - Also records the TPWD meeting on the Boca Chica park page and the booster-to-Florida page; the Southaven wall on Colossus 2 and Cochise; the Caliber survey on the TCMV postponement page, FSD Europe, Italy and Finland; Wells Fargo on the merger-ended page, the Miami Cybercab launch and the Monday-loss piece; and Flight 16's SpaceNotices NET 20 Dec line (secondhand) with Booster 23 still ahead. PR #351 was left alone.
+- Restored the Caliber survey update on FSD Europe after the post-merge homepage pre-render rebuilt that tracker and dropped the line. The note now sits outside the snapshot mount so later tracker rebuilds keep it.
 
 ## 11 Dec 2026
 
