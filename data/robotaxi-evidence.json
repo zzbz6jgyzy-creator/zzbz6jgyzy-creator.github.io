@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-10",
-  "revision": "2026-12-10.2",
+  "updated": "2026-12-11",
+  "revision": "2026-12-11.1",
   "scope": "Tesla Cybercab and Model Y Robotaxi",
   "sources": [
     {
@@ -347,6 +347,14 @@
       "type": "manufacturer",
       "publishedAt": "2026-12-10",
       "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "s-667d710a5deb",
+      "label": "Tesla Robotaxi on X, 16:29 UTC 10 Dec 2026 (11:29am EST): “All Cybercab rides in Miami are currently $5”",
+      "url": "https://x.com/robotaxi/status/2131063801030336881",
+      "type": "manufacturer",
+      "publishedAt": "2026-12-10",
+      "checkedAt": "2026-12-11"
     }
   ],
   "cities": [
@@ -631,10 +639,11 @@
         "status": "available",
         "evidence": [
           "s-1ffa24a27d45",
-          "s-5fbad8841561"
+          "s-5fbad8841561",
+          "s-667d710a5deb"
         ],
         "date": "2026-12-10",
-        "note": "Tesla’s Robotaxi account posted at 11am EST (16:00 UTC) on 10 Dec: “Cybercab is all yours, Miami. Book your ride in the Robotaxi app.” It had announced that start time overnight. Miami is the first Cybercab city outside Texas. Tesla gave no Miami Cybercab fleet size, fares or service area."
+        "note": "Tesla’s Robotaxi account posted at 11am EST (16:00 UTC) on 10 Dec: “Cybercab is all yours, Miami. Book your ride in the Robotaxi app.” It had announced that start time overnight. Miami is the first Cybercab city outside Texas. At 11:29am EST (16:29 UTC) it added: “All Cybercab rides in Miami are currently $5,” with no end date. Tesla gave no Miami Cybercab fleet size or service area."
       },
       "supervision": {
         "status": "manufacturer_no_onboard_monitor",
@@ -1452,10 +1461,11 @@
       "vehicle": "cybercab",
       "kind": "service",
       "title": "Tesla says Cybercab rides are open in Miami",
-      "summary": "Tesla’s @robotaxi account posted “Cybercab is all yours, Miami. Book your ride in the Robotaxi app” at 16:00 UTC (11am EST) on 10 Dec 2026, after posting at 04:40 UTC that rides would start at 11am EST. Miami is the third Cybercab city after Austin and Dallas, and the first outside Texas. Tesla gave no Miami fleet size, fares or Cybercab service area.",
+      "summary": "Tesla’s @robotaxi account posted “Cybercab is all yours, Miami. Book your ride in the Robotaxi app” at 16:00 UTC (11am EST) on 10 Dec 2026, after posting at 04:40 UTC that rides would start at 11am EST. Miami is the third Cybercab city after Austin and Dallas, and the first outside Texas. At 16:29 UTC it added that all Miami Cybercab rides are “currently $5”, with no end date. Tesla gave no Miami fleet size or Cybercab service area.",
       "evidence": [
         "s-1ffa24a27d45",
-        "s-5fbad8841561"
+        "s-5fbad8841561",
+        "s-667d710a5deb"
       ],
       "type": "manufacturer"
     }
