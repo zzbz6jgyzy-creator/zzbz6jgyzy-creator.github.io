@@ -34,10 +34,12 @@ window.CYBERCAB = {
   cities: [
     { name: "Austin, TX", status: "live", note: "Public paid rides in the Tesla Robotaxi app since 3 Sep 2026.", src: "https://www.cybercab.news/article/dallas-cybercab-next-oct10" },
     { name: "Dallas, TX", status: "live", note: "Public Cybercab rides opened 19 Nov 2026 (reported).", src: "https://teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas" },
-    { name: "Miami, FL", status: "next", note: "Official Cybercab launch on Thursday 10 Dec, per CBS Miami, which reported on 9 Dec that some riders had already taken Cybercab rides. Tesla’s Robotaxi account posted “12/10” on 2 Dec. Model Y Robotaxi rides already run there.", src: "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/" },
+    { name: "Miami, FL", status: "live", note: "Cybercab rides opened 10 Dec 2026 at 11am EST, per Tesla’s Robotaxi account. Model Y Robotaxi rides already run there.", src: "https://x.com/robotaxi/status/2131056484650037700" },
     { name: "Houston, TX", status: "staging", note: "Large Cybercab staging lot spotted. No public Cybercab service announced.", src: "https://www.cybercab.news/article/production-decaled-cybercabs-leave-giga-texas-oct7" }
   ],
   milestones: [
+    { date: "2026-12-10", label: "10 Dec 2026", text: "Cybercab rides open in Miami at 11am EST, Tesla’s Robotaxi account says (“Cybercab is all yours, Miami”). Miami is the first Cybercab city outside Texas. Tesla’s 11:29am post says all Miami Cybercab rides are “currently $5”, with no end date. Tesla gave no Miami fleet size or Cybercab service area.", src: "https://x.com/robotaxi/status/2131056484650037700" },
+    { date: "2026-12-07", label: "7 Dec 2026", text: "Tesla’s @robotaxi account posts a bigger Miami service area that crosses to Miami Beach. Tesla gave no square-mileage; Robotaxi Tracker measured 124.6 sq mi, up from 59.2.", src: "https://x.com/robotaxi/status/2130010287076180298" },
     { date: "2026-12-09", label: "9 Dec 2026", text: "CBS Miami reports Tesla’s official Miami Cybercab launch is Thursday 10 Dec, its third Cybercab city after Austin and Dallas, and that some riders have already taken rides.", src: "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/" },
     { date: "2026-12-03", label: "3 Dec 2026", text: "Tesla says there are over 1,000 Cybercabs in Texas and that its fleet has driven over 10 million autonomous miles. Company figures, not a count of cars in service.", src: "https://x.com/Tesla/status/2128604219531989330" },
     { date: "2026-12-03", label: "3 Dec 2026", text: "Shareholder meeting: Musk says Tesla is “gonna sell a few cybercabs this month”, with sales scaling in 2027, and that software to recover stuck cars is a week or two away.", src: "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/" },
@@ -73,6 +75,6 @@ window.CYBERCAB = {
   ],
   watch: [
     { text: "Electrek reported 5 Nov that Tesla met NHTSA’s 30 Oct Cybercab Special Order deadline and asked to keep the answers confidential. It says the public AQ26002 docket now has three Tesla filings: a one-page letter whose only readable sentence is that the entire file is confidential business information; a Question 8 placeholder with the same request; and the Cybercab First Responder Interaction Plan dated 3 Sep. NHTSA’s AQ26002 record still lists the audit as open, with no finding or recall (dot.report, last updated 9 Nov 2026 08:12:06).", src: "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/" },
-    { text: "December 2026: Tesla said on its Q3 call that Cybercabs would reach customers by the end of 2026, and Musk said on 3 Dec that Tesla would sell a few this month. Miami Cybercab launch set for 10 Dec (reported).", src: "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/" }
+    { text: "December 2026: Tesla said on its Q3 call that Cybercabs would reach customers by the end of 2026, and Musk said on 3 Dec that Tesla would sell a few this month.", src: "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/" }
   ]
 };

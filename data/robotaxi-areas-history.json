@@ -126,13 +126,22 @@
   },
   "houston": {
    "name": "Houston, TX",
-   "lastExpanded": null,
+   "lastExpanded": "2026-10-26",
    "log": [
     {
      "date": "2026-04-18",
      "areaSqMi": 25,
      "kind": "launched",
      "src": "https://robotracker.app/updates"
+    },
+    {
+     "date": "2026-10-26",
+     "areaSqMi": 254,
+     "from": 25,
+     "kind": "expanded",
+     "src": "https://notateslaapp.com/news/4903/teslas-new-houston-robotaxi-area-is-shaped-like-a-rocket",
+     "officialSrc": "https://x.com/robotaxi/status/2114713219411660978",
+     "note": "Tesla\u2019s official @robotaxi account posted \u201cHouston, we have liftoff. Bigger service area now live\u201d on 26 Oct 2026 with a new map but gave no square-mileage. Not a Tesla App measured about 254 sq mi, up from about 25. Not a Tesla number. The retained GitHub app-derived outline is still 24.9 mi\u00b2."
     }
    ],
    "status": "ramping",
@@ -141,7 +150,7 @@
   },
   "miami": {
    "name": "Miami, FL",
-   "lastExpanded": "2026-11-16",
+   "lastExpanded": "2026-12-07",
    "log": [
     {
      "date": "2026-07-03",
@@ -158,6 +167,15 @@
      "officialSrc": "https://x.com/robotaxi/status/2122234442328740005",
      "dispatch": "/dispatch/robotaxi-miami-expansion.html",
      "note": "Tesla\u2019s official @robotaxi account posted \u201cNow serving more of Miami\u201d on 16 Nov 2026 but gave no square-mileage. Independent trackers of Tesla\u2019s map measured about 59 sq mi (up from about 31): @scotsrule08 30.9 to 59.4, Robotaxi Radar about 31 to 59, AVwhere about 31 to 60. EVwire read it smaller, about 26 to 50. None of these figures is a Tesla number. The retained GitHub app-derived outline is still 30.8 mi\u00b2."
+    },
+    {
+     "date": "2026-12-07",
+     "areaSqMi": 125,
+     "from": 59,
+     "kind": "expanded",
+     "src": "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach",
+     "officialSrc": "https://x.com/robotaxi/status/2130010287076180298",
+     "note": "Tesla\u2019s official @robotaxi account posted \u201cServing more of Miami\u201d on 7 Dec 2026 with a map that crosses Biscayne Bay to Miami Beach, but gave no square-mileage. Robotaxi Tracker measured 124.6 sq mi (up from 59.2) and logged the new boundary in Tesla\u2019s app at 1:43pm ET; Not a Tesla App reported about 125 and Drive Tesla about 124. None of these figures is a Tesla number. The retained GitHub app-derived outline is still 30.8 mi\u00b2."
     }
    ],
    "status": "ramping",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "editorial": {
     "schemaVersion": 1,
-    "updated": "2026-12-10",
-    "revision": "2026-12-10.1",
+    "updated": "2026-12-11",
+    "revision": "2026-12-11.2",
     "scope": "Tesla Cybercab and Model Y Robotaxi",
     "sources": [
       {
@@ -301,6 +301,150 @@
         "type": "media",
         "publishedAt": "2026-12-09",
         "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-d99caf02a360",
+        "label": "Tesla Robotaxi on X, 7 Dec 2026: “Serving more of Miami”, with a new service-area map",
+        "url": "https://x.com/robotaxi/status/2130010287076180298",
+        "type": "manufacturer",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-d91352021ed5",
+        "label": "Robotaxi Tracker, 7 Dec 2026: Miami zone 59.2 to 124.6 sq mi, now reaching Miami Beach",
+        "url": "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach",
+        "type": "tracker",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-e5f8df013771",
+        "label": "Not a Tesla App, 7 Dec 2026: Tesla doubles its Miami Robotaxi area to about 125 sq mi, now covering Miami Beach",
+        "url": "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach",
+        "type": "media",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-9f77fecb976b",
+        "label": "Drive Tesla, 7 Dec 2026: Miami Robotaxi coverage more than doubles to about 124 sq mi, adding Miami Beach",
+        "url": "https://driveteslacanada.ca/news/tesla-robotaxi-miami-expansion/",
+        "type": "media",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-5fbad8841561",
+        "label": "Tesla Robotaxi on X, 04:40 UTC 10 Dec 2026 (11:40pm EST 9 Dec): “Miami. Cybercab rides start 11am EST tomorrow”",
+        "url": "https://x.com/robotaxi/status/2130885396573925702",
+        "type": "manufacturer",
+        "publishedAt": "2026-12-10",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-1ffa24a27d45",
+        "label": "Tesla Robotaxi on X, 16:00 UTC 10 Dec 2026 (11am EST): “Cybercab is all yours, Miami. Book your ride in the Robotaxi app”",
+        "url": "https://x.com/robotaxi/status/2131056484650037700",
+        "type": "manufacturer",
+        "publishedAt": "2026-12-10",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "id": "s-667d710a5deb",
+        "label": "Tesla Robotaxi on X, 16:29 UTC 10 Dec 2026 (11:29am EST): “All Cybercab rides in Miami are currently $5”",
+        "url": "https://x.com/robotaxi/status/2131063801030336881",
+        "type": "manufacturer",
+        "publishedAt": "2026-12-10",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-17b9e0c1fe40",
+        "label": "Not a Tesla App: Tesla launches unsupervised Robotaxi rides in Miami (rider video, no driver or monitor)",
+        "url": "https://www.notateslaapp.com/news/4394/tesla-launches-unsupervised-robotaxi-rides-in-miami",
+        "type": "media",
+        "publishedAt": "2026-07-03",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-82f9edf8472c",
+        "label": "Not a Tesla App: Robotaxi launches unsupervised rides in Orlando and Tampa",
+        "url": "https://www.notateslaapp.com/news/4470/tesla-robotaxi-launches-unsupervised-rides-in-orlando-tampa",
+        "type": "media",
+        "publishedAt": "2026-07-21",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-b0ce00169482",
+        "label": "Drive Tesla: Dallas and Houston launch, rider videos show no safety operator",
+        "url": "https://driveteslacanada.ca/news/tesla-robotaxi-expands-to-dallas-and-houston-with-fully-autonomous-rides/",
+        "type": "media",
+        "publishedAt": "2026-04-18",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-5854d77056b0",
+        "label": "Tesla Robotaxi on X, 13:05 UTC 3 Jul 2026: “Robotaxi now available in Miami”",
+        "url": "https://x.com/robotaxi/status/2073030246161367153",
+        "type": "manufacturer",
+        "publishedAt": "2026-07-03",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-fbc266365015",
+        "label": "Tesla Robotaxi on X, 13:00 UTC 21 Jul 2026: “Robotaxi now in Tampa & Orlando!”",
+        "url": "https://x.com/robotaxi/status/2079551968725303500",
+        "type": "manufacturer",
+        "publishedAt": "2026-07-21",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-747b4c0ae700",
+        "label": "Tesla Robotaxi on X, 13:38 UTC 26 Oct 2026: “Houston, we have liftoff. Bigger service area now live”",
+        "url": "https://x.com/robotaxi/status/2114713219411660978",
+        "type": "manufacturer",
+        "publishedAt": "2026-10-26",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-ea8e9ed1bdb2",
+        "label": "Not a Tesla App: Houston Robotaxi area grows from about 25 to about 254 sq mi",
+        "url": "https://notateslaapp.com/news/4903/teslas-new-houston-robotaxi-area-is-shaped-like-a-rocket",
+        "type": "media",
+        "publishedAt": "2026-10-26",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-54b34979bcad",
+        "label": "Tesla Robotaxi on X, 18:28 UTC 25 Nov 2026: “Just grew wider in Dallas”",
+        "url": "https://x.com/robotaxi/status/2125657961242726732",
+        "type": "manufacturer",
+        "publishedAt": "2026-11-25",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-d4c51e2b6b2e",
+        "label": "Sawyer Merritt on X, 25 Nov 2026: Dallas Robotaxi area about 150 sq mi, up from 82",
+        "url": "https://x.com/SawyerMerritt/status/2125656460759535686",
+        "type": "media",
+        "publishedAt": "2026-11-25",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-2b65e4266610",
+        "label": "Drive Tesla: Tesla Robotaxi LLC listed as an authorised Texas AV operator on 28 May 2026",
+        "url": "https://driveteslacanada.ca/news/tesla-robotaxi-texas-authorization-2026/",
+        "type": "media",
+        "publishedAt": "2026-05-29",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "id": "s-b046215c2f22",
+        "label": "CBS Austin: Tesla Robotaxi debuts in San Antonio across 270+ sq mi",
+        "url": "https://cbsaustin.com/news/local/tesla-robotaxi-debuts-in-san-antonio-opening-270-square-mile-service-zone-texas-cybercab-driverless-austin-south-side-loop-1604-taxi",
+        "type": "media",
+        "publishedAt": "2026-11-10",
+        "checkedAt": "2026-12-11"
       }
     ],
     "cities": [
@@ -402,7 +546,8 @@
           "status": "manufacturer_no_onboard_monitor",
           "evidence": [
             "s-c9f84c001b2c",
-            "s-ff84ae0cf870"
+            "s-ff84ae0cf870",
+            "s-b0ce00169482"
           ],
           "note": "Operator-level reports do not guarantee the configuration of every individual ride."
         },
@@ -530,7 +675,8 @@
           "status": "manufacturer_no_onboard_monitor",
           "evidence": [
             "s-c9f84c001b2c",
-            "s-ff84ae0cf870"
+            "s-ff84ae0cf870",
+            "s-b0ce00169482"
           ],
           "note": "Operator-level reports do not guarantee the configuration of every individual ride."
         },
@@ -582,20 +728,21 @@
           "note": "Tesla lists Robotaxi service in limited parts of this city. The app is the current check for bookings and availability."
         },
         "cybercab": {
-          "status": "announced",
+          "status": "available",
           "evidence": [
-            "s-c5d31e3ad7bc",
-            "s-e79da092e38a",
-            "s-8b1377b79b80"
+            "s-1ffa24a27d45",
+            "s-5fbad8841561",
+            "s-667d710a5deb"
           ],
           "date": "2026-12-10",
-          "note": "Tesla’s Robotaxi account posted “12/10” on 2 Dec, which Not a Tesla App reports as the launch date for public Cybercab rides in Miami. CBS Miami reported on 9 Dec that the official launch is Thursday 10 Dec and that some riders had already taken Cybercab rides. Tesla has not given a Miami Cybercab fleet size."
+          "note": "Tesla’s Robotaxi account posted at 11am EST (16:00 UTC) on 10 Dec: “Cybercab is all yours, Miami. Book your ride in the Robotaxi app.” It had announced that start time overnight. Miami is the first Cybercab city outside Texas. At 11:29am EST (16:29 UTC) it added: “All Cybercab rides in Miami are currently $5,” with no end date. Tesla gave no Miami Cybercab fleet size or service area."
         },
         "supervision": {
           "status": "manufacturer_no_onboard_monitor",
           "evidence": [
             "s-c9f84c001b2c",
-            "s-ff84ae0cf870"
+            "s-ff84ae0cf870",
+            "s-17b9e0c1fe40"
           ],
           "note": "Operator-level reports do not guarantee the configuration of every individual ride."
         },
@@ -658,7 +805,8 @@
           "status": "manufacturer_no_onboard_monitor",
           "evidence": [
             "s-c9f84c001b2c",
-            "s-ff84ae0cf870"
+            "s-ff84ae0cf870",
+            "s-82f9edf8472c"
           ],
           "note": "Operator-level reports do not guarantee the configuration of every individual ride."
         },
@@ -721,7 +869,8 @@
           "status": "manufacturer_no_onboard_monitor",
           "evidence": [
             "s-c9f84c001b2c",
-            "s-ff84ae0cf870"
+            "s-ff84ae0cf870",
+            "s-82f9edf8472c"
           ],
           "note": "Operator-level reports do not guarantee the configuration of every individual ride."
         },
@@ -1028,9 +1177,10 @@
         "supervision": {
           "status": "unknown",
           "evidence": [
-            "s-143126f5ffcb"
+            "s-143126f5ffcb",
+            "s-b046215c2f22"
           ],
-          "note": "Tesla's San Antonio post doesn't say whether rides have a safety monitor or driver on board (as of 9 Nov 2026)."
+          "note": "Tesla's San Antonio post doesn't say whether rides have a safety monitor or driver on board (as of 9 Nov 2026). CBS Austin reported on 10 Nov that the Model Ys run with no safety driver on board; Tesla has not said."
         },
         "hours": {
           "value": "24/7",
@@ -1078,18 +1228,18 @@
       },
       {
         "id": "tx-authorization",
-        "date": "2026-05-14",
+        "date": "2026-05-28",
         "precision": "day",
         "city": null,
         "vehicle": "all",
         "kind": "regulatory",
         "title": "Texas operator authorisation recorded",
-        "summary": "A statewide operator record is separate from a city fleet count or a vehicle being in service.",
+        "summary": "“Tesla Robotaxi, LLC” appeared as an authorised automated-vehicle operator in Texas’s credentialing system on 28 May 2026, the day the SB 2807 rules took effect, Drive Tesla reported; it then listed 42 Model Ys. A statewide operator record is separate from a city fleet count or a vehicle being in service. Corrected 11 Dec 2026: this record was previously dated 14 May, and the TxDMV page it cited now returns “Page Not Found”.",
         "evidence": [
-          "s-37faae23b50d",
+          "s-2b65e4266610",
           "s-fef316c7def7"
         ],
-        "type": "tracker"
+        "type": "media"
       },
       {
         "id": "dallas-houston-launch",
@@ -1099,9 +1249,10 @@
         "vehicle": "model_y",
         "kind": "service",
         "title": "Tesla announces Dallas and Houston Robotaxi rollout",
-        "summary": "Tesla announced the rollout on X. Current availability is listed separately by Tesla.",
+        "summary": "Tesla’s @robotaxi account posted “Robotaxi now rolling out in Dallas & Houston” on 18 Apr 2026 and did not say whether a safety monitor would ride along. Drive Tesla reported rider videos that day showing no safety operator in either front seat.",
         "evidence": [
           "s-5c0f1eaa7aec",
+          "s-b0ce00169482",
           "s-ccaaee3c9c8d"
         ],
         "type": "manufacturer",
@@ -1112,18 +1263,19 @@
       },
       {
         "id": "florida-launch",
-        "date": "2026-07-22",
+        "date": "2026-07-21",
         "precision": "day",
         "city": null,
         "vehicle": "model_y",
         "kind": "service",
-        "title": "Tampa and Orlando service reported",
-        "summary": "Publication date of local reporting, not an asserted first ride time.",
+        "title": "Tesla announces Robotaxi in Tampa and Orlando",
+        "summary": "Tesla’s @robotaxi account posted “Robotaxi now in Tampa & Orlando!” at 13:00 UTC on 21 Jul 2026. Not a Tesla App reported no driver or safety monitor in the car in either city, using Model Ys. FOX 13 put the Tampa zone around downtown, Ybor City and Tampa Heights. Corrected 11 Dec 2026: previously dated 22 Jul, the date of local reporting.",
         "evidence": [
-          "s-6b4af7121484",
-          "s-ccaaee3c9c8d"
+          "s-fbc266365015",
+          "s-82f9edf8472c",
+          "s-6b4af7121484"
         ],
-        "type": "media",
+        "type": "manufacturer",
         "cities": [
           "tampa",
           "orlando"
@@ -1379,6 +1531,84 @@
           "s-c5d31e3ad7bc",
           "s-e79da092e38a",
           "s-8b1377b79b80"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "miami-geofence-7dec",
+        "date": "2026-12-07",
+        "precision": "day",
+        "city": "miami",
+        "vehicle": "not_city_specific",
+        "kind": "service",
+        "title": "Tesla’s Miami service area reaches Miami Beach",
+        "summary": "Tesla’s official @robotaxi account posted “Serving more of Miami” at 18:43 UTC on 7 Dec 2026 with a new service-area map that crosses Biscayne Bay to Miami Beach. Tesla gave no square-mileage. Robotaxi Tracker measured the zone at 124.6 sq mi, up from 59.2, covering South Beach and Mid-Beach up to roughly 63rd Street; Not a Tesla App reported about 125 sq mi and Drive Tesla about 124. These are measurements of Tesla’s map, not Tesla numbers, and Tesla has not said Cybercabs serve the whole zone. The app remains the check for whether any given road is bookable.",
+        "evidence": [
+          "s-d99caf02a360",
+          "s-d91352021ed5",
+          "s-e5f8df013771",
+          "s-9f77fecb976b"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "miami-cab-launch-10dec",
+        "date": "2026-12-10",
+        "precision": "day",
+        "city": "miami",
+        "vehicle": "cybercab",
+        "kind": "service",
+        "title": "Tesla says Cybercab rides are open in Miami",
+        "summary": "Tesla’s @robotaxi account posted “Cybercab is all yours, Miami. Book your ride in the Robotaxi app” at 16:00 UTC (11am EST) on 10 Dec 2026, after posting at 04:40 UTC that rides would start at 11am EST. Miami is the third Cybercab city after Austin and Dallas, and the first outside Texas. At 16:29 UTC it added that all Miami Cybercab rides are “currently $5”, with no end date. Tesla gave no Miami fleet size or Cybercab service area.",
+        "evidence": [
+          "s-1ffa24a27d45",
+          "s-5fbad8841561",
+          "s-667d710a5deb"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "miami-launch-3jul",
+        "date": "2026-07-03",
+        "precision": "day",
+        "city": "miami",
+        "vehicle": "model_y",
+        "kind": "service",
+        "title": "Tesla launches Model Y Robotaxi rides in Miami",
+        "summary": "Tesla’s @robotaxi account posted “Robotaxi now available in Miami” at 13:05 UTC on 3 Jul 2026, its first city outside Texas and California. Not a Tesla App reported a rider’s video that day showing no driver or safety monitor in the Model Y.",
+        "evidence": [
+          "s-5854d77056b0",
+          "s-17b9e0c1fe40"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "houston-geofence-26oct",
+        "date": "2026-10-26",
+        "precision": "day",
+        "city": "houston",
+        "vehicle": "not_city_specific",
+        "kind": "service",
+        "title": "Tesla’s Houston service area grows about tenfold",
+        "summary": "Tesla’s @robotaxi account posted “Houston, we have liftoff. Bigger service area now live” at 13:38 UTC on 26 Oct 2026 with a new map reaching downtown and Bellaire. Tesla gave no square-mileage. Not a Tesla App measured about 254 sq mi, up from about 25; not a Tesla number. It still excludes both Houston airports. The app remains the check for whether any given road is bookable.",
+        "evidence": [
+          "s-747b4c0ae700",
+          "s-ea8e9ed1bdb2"
+        ],
+        "type": "manufacturer"
+      },
+      {
+        "id": "dallas-geofence-25nov",
+        "date": "2026-11-25",
+        "precision": "day",
+        "city": "dallas",
+        "vehicle": "not_city_specific",
+        "kind": "service",
+        "title": "Tesla posts a bigger Dallas service area",
+        "summary": "Tesla’s @robotaxi account posted “Just grew wider in Dallas. More cars, less $” at 18:28 UTC on 25 Nov 2026 with a bigger map. Tesla gave no square-mileage or fleet number. Sawyer Merritt measured about 150 sq mi, up from 82; not a Tesla number. The app remains the check for whether any given road is bookable.",
+        "evidence": [
+          "s-54b34979bcad",
+          "s-d4c51e2b6b2e"
         ],
         "type": "manufacturer"
       }
@@ -4532,13 +4762,22 @@
       },
       "houston": {
         "name": "Houston, TX",
-        "lastExpanded": null,
+        "lastExpanded": "2026-10-26",
         "log": [
           {
             "date": "2026-04-18",
             "areaSqMi": 25,
             "kind": "launched",
             "src": "https://robotracker.app/updates"
+          },
+          {
+            "date": "2026-10-26",
+            "areaSqMi": 254,
+            "from": 25,
+            "kind": "expanded",
+            "src": "https://notateslaapp.com/news/4903/teslas-new-houston-robotaxi-area-is-shaped-like-a-rocket",
+            "officialSrc": "https://x.com/robotaxi/status/2114713219411660978",
+            "note": "Tesla’s official @robotaxi account posted “Houston, we have liftoff. Bigger service area now live” on 26 Oct 2026 with a new map but gave no square-mileage. Not a Tesla App measured about 254 sq mi, up from about 25. Not a Tesla number. The retained GitHub app-derived outline is still 24.9 mi²."
           }
         ],
         "status": "ramping",
@@ -4547,7 +4786,7 @@
       },
       "miami": {
         "name": "Miami, FL",
-        "lastExpanded": "2026-11-16",
+        "lastExpanded": "2026-12-07",
         "log": [
           {
             "date": "2026-07-03",
@@ -4564,6 +4803,15 @@
             "officialSrc": "https://x.com/robotaxi/status/2122234442328740005",
             "dispatch": "/dispatch/robotaxi-miami-expansion.html",
             "note": "Tesla’s official @robotaxi account posted “Now serving more of Miami” on 16 Nov 2026 but gave no square-mileage. Independent trackers of Tesla’s map measured about 59 sq mi (up from about 31): @scotsrule08 30.9 to 59.4, Robotaxi Radar about 31 to 59, AVwhere about 31 to 60. EVwire read it smaller, about 26 to 50. None of these figures is a Tesla number. The retained GitHub app-derived outline is still 30.8 mi²."
+          },
+          {
+            "date": "2026-12-07",
+            "areaSqMi": 125,
+            "from": 59,
+            "kind": "expanded",
+            "src": "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach",
+            "officialSrc": "https://x.com/robotaxi/status/2130010287076180298",
+            "note": "Tesla’s official @robotaxi account posted “Serving more of Miami” on 7 Dec 2026 with a map that crosses Biscayne Bay to Miami Beach, but gave no square-mileage. Robotaxi Tracker measured 124.6 sq mi (up from 59.2) and logged the new boundary in Tesla’s app at 1:43pm ET; Not a Tesla App reported about 125 and Drive Tesla about 124. None of these figures is a Tesla number. The retained GitHub app-derived outline is still 30.8 mi²."
           }
         ],
         "status": "ramping",
