@@ -136,15 +136,19 @@ test("the homepage leads with the top story and a latest list, with plain labels
   }
   assert.ok(!main.includes('class="hs-hero"'), "the old hero is gone");
   assert.match(main, /<h2 id="ds-numbers-h">From the trackers<\/h2>/, "dated snapshots are not called live");
-  const order = ['class="pv-lead"', 'id="ds-latest-h"', 'id="ds-numbers-h"', 'id="newsletter"', 'id="hv-trk-h"', 'id="ds-launch-h"', 'id="hv-ch-h"', 'id="hs-wire-h"'];
+  const order = ['class="pv-lead"', 'id="ds-latest-h"', 'id="ds-numbers-h"', 'id="newsletter"', 'id="hv-trk-h"', 'id="ds-launch-h"', 'id="hs-wire-h"'];
+  assert.ok(!main.includes('id="hv-ch-h"') && !main.includes("data-intel-changed"), "the What changed block is gone (11 Dec 2026)");
   const at = order.map((s) => main.indexOf(s));
   assert.ok(at.every((i) => i > 0), "every section is present: " + order.filter((s, i) => at[i] < 0).join(", "));
   assert.deepEqual([...at].sort((a, b) => a - b), at, "sections are in the agreed order");
   const leadHref = main.match(/<a class="hv-lead" href="([^"]+)"/)[1];
   const latest = one(main, /<ol class="ds-story-list" aria-label="Latest stories"/);
   const urls = [...latest.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(urls.length, 7);
-  assert.equal(new Set([leadHref, ...urls]).size, 8, "no story repeats between the lead and the latest list");
+  assert.equal(urls.length, 6);
+  const side = one(main, /<ol class="ds-story-list hv-side-list" aria-label="More top stories"/);
+  const sideUrls = [...side.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(sideUrls.length, 2, "two photo stories sit beside the lead");
+  assert.equal(new Set([leadHref, ...sideUrls, ...urls]).size, 9, "no story repeats between the lead, the side stories and the latest grid");
   const tools = one(main, /<ol class="ds-story-list" id="ds-tools"/);
   const toolUrls = [...tools.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(toolUrls.length, 11);
@@ -152,14 +156,22 @@ test("the homepage leads with the top story and a latest list, with plain labels
 });
 
 test("the homepage keeps every hook home-v2.js, home-studio.js and the bots use", () => {
-  for (const hook of ["data-hv-lead", "data-hv-h", "data-hv-p", "data-hv-tag", "data-hv-img", "data-hv-supp", "data-hv-trk", "data-hv-cd", "data-hv-feed", 'id="newsletter"', 'id="hs-hero-email"', "data-newsletter-form", "data-live-slot"]) {
+  for (const hook of ["data-hv-lead", "data-hv-h", "data-hv-p", "data-hv-tag", "data-hv-img", "data-hv-meta", "data-hv-credit", "data-hv-today", "data-hv-trk", "data-hv-cd", "data-hv-feed", 'id="newsletter"', 'id="hs-hero-email"', "data-newsletter-form", "data-live-slot"]) {
     assert.equal((main.match(new RegExp(hook.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g")) || []).length >= 1, true, hook);
   }
-  for (const marker of ["hv:mast", "hv:lead", "hv:latest", "hv:supp", "hv:trk", "hv:event", "hv:changed", "hv:feed", "hv:band", "hv:feature", "hv:slasof"]) {
+  for (const marker of ["hv:mast", "hv:lead", "hv:side", "hv:latest", "hv:trk", "hv:event", "hv:feed", "hv:band", "hv:feature", "hv:slasof"]) {
     assert.equal((main.match(new RegExp(`<!--${marker}-->`, "g")) || []).length, 1, marker);
     assert.equal((main.match(new RegExp(`<!--/${marker}-->`, "g")) || []).length, 1, "/" + marker);
   }
-  assert.match(main, /<div class="hv-supp" data-hv-supp hidden>/, "the old supporting cards stay hidden for the script");
+  assert.ok(!main.includes("hv:supp") && !main.includes("hv:changed"), "retired regions are gone");
+  const mc = one(main, /<section class="ds-home-numbers hv-mc"/);
+  for (const id of ["starship", "cybercab", "starlink", "fsd", "software"]) {
+    assert.match(mc, new RegExp(`<article class="hv-t mc-i mc-${id}" data-mc="${id}" data-mc-sig="[^"]+">`), `mission control card: ${id}`);
+  }
+  assert.ok(!/\blive\b/i.test(mc.replace(/<[^>]+>/g, " ").replace(/livestream/gi, "")), "dated snapshots are not called live");
+  for (const label of ["Registered is not in service", "not a service test", "National recognition is not an EU committee vote", "Teslascope sample, not a rollout"]) {
+    assert.ok(mc.includes(label), `honesty label kept: ${label}`);
+  }
   const leadImg = one(main, /<div class="hv-lead-media"/).match(/<img\b[^>]*>/)[0];
   assert.ok(!/loading="lazy"/.test(leadImg) && /fetchpriority="high"/.test(leadImg), "the lead image loads first");
   const preload = between(home, "<!--hv:preload-->", "<!--/hv:preload-->");

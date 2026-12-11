@@ -35,7 +35,7 @@ class Home(unittest.TestCase):
   # Redesign switch (23 Nov 2026): the plain masthead, the lead story, the latest list and the tracker numbers come
   # before the signup, the trackers and tools, and the launch calendar.
   main=self.source.split('<main id="main"',1)[1].split('</main>',1)[0]
-  marks=['class="ds-masthead','data-hv-lead','<!--hv:latest-->','class="ds-home-numbers"','id="newsletter"','id="hv-trk-h"','class="hs-calendar"']
+  marks=['class="ds-masthead','data-hv-lead','<!--hv:latest-->','class="ds-home-numbers hv-mc"','id="newsletter"','id="hv-trk-h"','class="hs-calendar"']
   at=[main.find(m) for m in marks]
   self.assertTrue(all(i>=0 for i in at),dict(zip(marks,at)));self.assertEqual(at,sorted(at),dict(zip(marks,at)))
   self.assertEqual(re.findall(r'<h1[^>]*>(.*?)</h1>',self.source,re.S),['Tesla, SpaceX and SpaceXSI news'])
@@ -44,8 +44,11 @@ class Home(unittest.TestCase):
   main=self.source.split('<main id="main"',1)[1].split('</main>',1)[0];links=[a.get('href')for t,a in Document(main).tags if t=='a']
   for href in ['/dispatch.html','/calendar.html','/starlink.html','/starship.html','/fsd-tracker.html','/cybercab.html','/grok.html']:self.assertIn(href,links)
   latest=main.split('<!--hv:latest-->',1)[1].split('<!--/hv:latest-->',1)[0]
-  self.assertEqual(latest.count('<li'),7,'Seven latest stories after the lead')
-  lead=re.search(r'<a class="hv-lead" href="([^"]+)"',main).group(1);self.assertNotIn('href="'+lead+'"',latest,'No story repeats the lead')
+  self.assertEqual(latest.count('<li'),6,'Six latest stories after the lead and the two side stories')
+  side=main.split('<!--hv:side-->',1)[1].split('<!--/hv:side-->',1)[0];self.assertEqual(side.count('<li'),2,'Two photo stories beside the lead')
+  lead=re.search(r'<a class="hv-lead" href="([^"]+)"',main).group(1)
+  urls=[lead]+re.findall(r'<a class="ds-story[^"]*" href="([^"]+)"',side)+re.findall(r'<a class="ds-story[^"]*" href="([^"]+)"',latest)
+  self.assertEqual(len(urls),9);self.assertEqual(len(set(urls)),9,'No story repeats between the lead, side stories and the latest grid')
  def test_images_are_described_and_layout_dimensions_reserved(self):
   main=self.source.split('<main id="main"',1)[1].split('</main>',1)[0];doc=Document(main)
   for t,a in doc.tags:
@@ -63,6 +66,6 @@ class Home(unittest.TestCase):
   self.assertEqual(stamp.sub('',mast),stamp.sub('',mast_of(after)))
   self.assertEqual(after.count('data-newsletter-form'),1);self.assertNotIn('class="hs-newsletter"',after)
   self.assertIn('<!--hv:band--><!--/hv:band-->',after);self.assertRegex(after,r'core\.bundle\.[0-9a-f]+\.js" data-band data-pop data-bar>')
-  for marker in ['mast','lead','latest','supp','event','preload','band','trk','feed','changed','slasof']:self.assertIn('<!--hv:'+marker+'-->',after);self.assertIn('<!--/hv:'+marker+'-->',after)
+  for marker in ['mast','lead','side','latest','event','preload','band','trk','feed','slasof']:self.assertIn('<!--hv:'+marker+'-->',after);self.assertIn('<!--/hv:'+marker+'-->',after)
   self.assertIn('home-studio.css',after)
 if __name__=='__main__':unittest.main()

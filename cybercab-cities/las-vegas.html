@@ -115,17 +115,6 @@
         <p class="footer-disclosure footer-legal"><a href="/privacy.html">Privacy</a> · <a href="/cookies.html">Cookies</a> · <a href="/terms.html">Terms</a> · <a href="/feed.xml">RSS feed</a></p>
       </footer>
     </div>
-    <script>
-      /* Reality Map loads when it nears the screen or once the page is idle (keeps phone first paint fast). */
-      (function () {
-        var files = ["/robotaxi-reality-data.js?v=202611091122", "/cybercab-cities.js?v=202610201215", "/robotaxi-map.js?v=202610161200"], started = false;
-        function next(i) { if (i >= files.length) return; var s = document.createElement("script"); s.src = files[i]; s.onload = s.onerror = function () { next(i + 1); }; document.body.appendChild(s); }
-        function go() { if (started) return; started = true; next(0); }
-        var el = document.getElementById("reality-map");
-        if (el && "IntersectionObserver" in window) { var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: "800px 0px" }); io.observe(el); } else { go(); }
-        window.addEventListener("load", function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(go, { timeout: 3000 }); });
-      })();
-    </script>
       <!-- Cloudflare Web Analytics -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1927a50f248444ec9bdcf9f5607e7d7b"}'></script>
     <!--sd:bundles-->

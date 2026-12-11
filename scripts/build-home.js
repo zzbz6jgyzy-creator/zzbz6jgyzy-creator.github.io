@@ -15,7 +15,7 @@ const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": 
 const strip = (h) => h.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const day = (d, o) => new Intl.DateTimeFormat("en-GB", Object.assign({ day: "numeric", month: "short", timeZone: "UTC" }, o)).format(d);
 const win = {}; vm.createContext({ window: win });
-for (const f of ["starship-data.js", "fsd-europe-data.js", "cybercab-data.js"]) { try { vm.runInContext(rd(f), vm.createContext({ window: win })); } catch (e) { console.warn("skip", f, e.message); } }
+for (const f of ["starship-data.js", "fsd-europe-data.js", "cybercab-data.js", "starlink-live.js"]) { try { vm.runInContext(rd(f), vm.createContext({ window: win })); } catch (e) { console.warn("skip", f, e.message); } }
 
 // Dispatch cards
 const cards = [], seen = new Set();
@@ -26,13 +26,32 @@ for (const m of rd("dispatch.html").matchAll(/<a class="story-card[^"]*" href="(
 }
 const decode = (s) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&#39;|&rsquo;/g, "’");
 cards.forEach((c) => { c.h = decode(c.h); c.p = decode(c.p); c.tag = decode(c.tag); });
+// Photo credit for the homepage's big photos, taken from the article's own caption ("... (file photo). Photo: Name,
+// via Wikimedia Commons, CC BY 2.0, cropped by Supercharged Daily."). A file photo is labelled as one, so a big lead
+// picture is never read as the event itself.
+const creditFor = (url) => {
+  try {
+    const m = rd(String(url).replace(/^\//, "")).match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/);
+    if (!m) return "";
+    const cap = decode(strip(m[1])), c = cap.match(/^[\s\S]*\b(?:Photo|Image): (.+?)(?:, (?:cropped|edited|partly)[^.]*)?\.?$/);
+    if (!c) return "";
+    // Stop after the licence: some captions describe the scene after the credit.
+    const lic = c[1].match(/^[\s\S]*?\b(?:CC[ -]?BY(?:-SA|-ND)?(?: \d\.\d)?|CC0(?: \d\.\d)?|public domain)/i);
+    const who = (lic ? lic[0] : c[1]).replace(/, via /, " / ").replace(/,? (?:resized|cropped|edited)[^,.]*$/i, "");
+    const label = /file photo/i.test(cap) ? "File photo · " : /illustrat|not (?:spacex|tesla|the|a) /i.test(cap) ? "Illustration · " : "";
+    return label + who;
+  } catch (e) { return ""; }
+};
+// "10 Dec · By Alex R · 8 min read" under the lead headline.
+const leadMeta = (a) => [a && a.date ? day(new Date(a.date)) : "", a && a.author ? "By " + a.author : "", a && a.minutes ? a.minutes + " min read" : ""].filter(Boolean).join(" · ");
 // A small feed for home-v2.js, written from the same cards as the page, so the browser no longer downloads all of
 // dispatch.html and data/articles.json to repaint the lead, the supporting stories and the headline pairing.
 {
   let arts = [];
   try { arts = JSON.parse(rd("data/articles.json")).articles || []; } catch (e) { console.warn("home-latest: no articles.json", e.message); }
   const byUrl = new Map(arts.map((a) => [a.url, a]));
-  const extra = (a) => Object.fromEntries(["homeTitle", "homeSummary"].filter((k) => a && typeof a[k] === "string" && a[k].trim()).map((k) => [k, a[k].trim()]));
+  const extra = (a) => Object.assign(Object.fromEntries(["homeTitle", "homeSummary"].filter((k) => a && typeof a[k] === "string" && a[k].trim()).map((k) => [k, a[k].trim()])),
+    a ? { meta: leadMeta(a), credit: creditFor(a.url) } : {});
   const feed = {
     cards: cards.slice(0, 8).map((c) => ({ ...c, ...extra(byUrl.get(c.href)) })),
     pins: arts.filter((a) => a.pinned).map((a) => ({ href: a.url, pinUntil: a.pinUntil || "", img: a.image || "", tag: a.tag || "Dispatch", h: a.title || "", p: a.summary || "", ...extra(a) })),
@@ -66,54 +85,40 @@ if (/^\/assets\/.+\.(jpe?g|png)$/i.test(leadSrc)) {
     if (ws.length) sets[fmt] = ws.map((w) => `${base}-${w}w.${fmt} ${w}w`).join(", ");
   }
 }
-const SZ = "(max-width: 760px) 100vw, 640px";
+// The lead runs full-bleed on phones, full width on tablets and two thirds of the front on desktops.
+const SZ = "(min-width: 1100px) 820px, (min-width: 760px) calc(100vw - 56px), 100vw";
 const leadAlt = pinAlt || (L ? L.h : "");
 const leadImg = `${sets.avif ? `<source type="image/avif" srcset="${esc(sets.avif)}" sizes="${SZ}" />` : ""}${sets.webp ? `<source type="image/webp" srcset="${esc(sets.webp)}" sizes="${SZ}" />` : ""}<img src="${esc(leadSrc)}" alt="${esc(leadAlt)}" width="1280" height="800" loading="eager" fetchpriority="high" decoding="async" data-hv-img />`;
 
+const leadCredit = L ? creditFor(L.href) : "";
 const lead = L ? `<a class="hv-lead" href="${esc(L.href)}" data-hv-lead>
             <div class="hv-lead-media"><picture>${leadImg}</picture></div>
-            <div class="hv-lead-copy"><span class="hv-tag" data-hv-tag>${esc(L.tag)}</span><h3 data-hv-h>${esc(homeCopy("homeTitle", L.h))}</h3><p data-hv-p>${esc(homeCopy("homeSummary", L.p))}</p><span class="hv-read">Read the story →</span></div>
-          </a>` : null;
-const suppThumb = (src) => {
-  const webp = String(src).replace(/\.(jpe?g|png)$/i, "-480w.webp");
-  return `<img src="${esc(webp)}" alt="" width="112" height="70" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(src)}'" />`;
-};
-const supp = cards.slice(1, 4).map((c) => `<a class="hv-s" href="${esc(c.href)}">${c.img ? suppThumb(c.img) : ""}<div><span class="hv-tag">${esc(c.tag)}</span><h3>${esc(c.h)}</h3></div></a>`).join("");
+            <div class="hv-lead-copy"><p class="hv-kicker"><span class="hv-tag" data-hv-tag>${esc(L.tag)}</span><span class="hv-ktop">Top story</span></p><h3 data-hv-h>${esc(homeCopy("homeTitle", L.h))}</h3><p data-hv-p>${esc(homeCopy("homeSummary", L.p))}</p><p class="hv-read"><span data-hv-meta>${esc(leadMeta(homeArticle))}</span><span class="hv-go">Read the story →</span></p></div>
+          </a><p class="hv-credit" data-hv-credit${leadCredit ? "" : " hidden"}>${esc(leadCredit)}</p>` : null;
 
-// Trackers (same rules as home-v2.js)
-const trk = [], S = win.STARSHIP, F = win.FSD_EUROPE, C = win.CYBERCAB;
+// Mission control ("From the trackers"): five sourced cards rendered by home-tracker-data.js, the same code home-v2.js
+// uses to refresh them. A card whose data does not validate keeps its last good saved copy from index.html.
+const savedIndex = rd("index.html");
+const savedCard = (id) => (savedIndex.match(new RegExp('<article class="hv-t mc-i[^"]*" data-mc="' + id + '"[\\s\\S]*?</article>')) || [""])[0];
+const S = win.STARSHIP;
 let ev = null; try { ev = JSON.parse(rd("data/events.json")); } catch (e) {}
-if (S && S.next) {
-  const e = ev && ev.events && ev.events["starship-flight-" + S.next.flight];
-  const start = e && e.date ? e.date + "T00:00:00Z" : S.next.start, prec = (e && e.precision) || S.next.precision;
-  // A month-only or unknown date is not a launch date (editorial rule 4): show it only when SpaceX gave a day or a time.
-  const dated = start && (S.next.inFlight || prec === "day" || prec === "datetime");
-  trk.push({ href: "/starship.html", k: "Starship", v: "Flight " + S.next.flight, s: (dated ? (!S.next.inFlight && (prec === "day" || (e && /net/i.test(e.status))) ? "NET " : "") + day(new Date(start)) + " · " : "") + (S.next.headline || "") });
-}
-if (F && F.countries) {
-  const rec = F.countries.filter((c) => c.jurisdiction === "EU" && c.permission?.status !== "unknown" && c.permission?.date);
-  const listed = F.countries.filter((c) => c.jurisdiction === "EU" && c.availability?.status === "listed").length;
-  trk.push({ href: "/fsd-europe.html", k: "FSD Europe", v: rec.length + " EU countries recognised", s: (F.updated ? "As of " + homeTrackers.irishTime(F.updated) + " · " : "") + listed + " Tesla-listed · Finland latest, Tesla listing pending · recognition is not a committee vote" });
-}
+const shipEvent = S && S.next && ev && ev.events ? ev.events["starship-flight-" + S.next.flight] : null;
 let tx = null; try { tx = JSON.parse(rd("data/robotaxi-tx.json")); } catch (e) {}
-let savedCc = null;
-try {
-  const saved = rd("index.html").match(/<a class="hv-t" href="\/cybercab\.html">([\s\S]*?)<\/a>/);
-  const value = saved && saved[1].match(/<strong>([\s\S]*?)<\/strong>/), label = saved && saved[1].match(/<span class="hv-t-s">([\s\S]*?)<\/span>/);
-  if (value && label) savedCc = { value: decode(strip(value[1])), label: decode(strip(label[1])) };
-} catch (e) {}
-const cc = homeTrackers.cybercab(tx, savedCc || C && C.stats && C.stats.find((s) => s.live === "cybercab"));
-if (cc) trk.push({ href: "/cybercab.html", k: "Cybercab", v: cc.value, s: cc.label });
-try {
-  const sw = homeTrackers.software(JSON.parse(rd("updates-live.json")));
-  if (sw) trk.push({ href: "/updates.html", k: "Software updates", v: sw.value, s: sw.label });
-} catch (e) {}
-const trkHtml = trk.map((x) => `<a class="hv-t" href="${x.href}"><span class="hv-t-k">${esc(x.k)}</span><strong>${esc(x.v)}</strong><span class="hv-t-s">${esc(x.s)}</span></a>`).join("");
+let swLive = null; try { swLive = JSON.parse(rd("updates-live.json")); } catch (e) {}
+const tryCard = (f) => { try { return f(); } catch (e) { console.warn("tracker card skip", e.message); return ""; } };
+const trkHtml = [
+  ["starship", () => homeTrackers.starshipCard(S, shipEvent)],
+  ["cybercab", () => homeTrackers.cybercabCard(tx)],
+  ["starlink", () => homeTrackers.starlinkCard(win.STARLINK_LIVE)],
+  ["fsd", () => homeTrackers.fsdCard(win.FSD_EUROPE)],
+  ["software", () => homeTrackers.softwareCard(swLive)],
+].map(([id, f]) => tryCard(f) || savedCard(id)).join("");
 // Snapshot refreshes must update saved counts without rewriting other pages.
 if (process.argv.includes("--trackers-only")) {
   const file = path.join(R, "index.html"), before = rd("index.html");
   const marker = /<!--hv:trk-->[\s\S]*?<!--\/hv:trk-->/;
   if (!marker.test(before)) throw new Error("homepage tracker markers missing");
+  if (!trkHtml) { console.log("homepage trackers: nothing valid to write; kept as is"); process.exit(0); }
   const after = before.replace(marker, () => `<!--hv:trk-->${trkHtml}<!--/hv:trk-->`);
   if (after !== before) fs.writeFileSync(file, after);
   console.log(after === before ? "homepage trackers unchanged" : "homepage trackers updated");
@@ -243,19 +248,32 @@ const lastUpdated = (() => {
 
 // Small masthead: the site's plain title and the "last updated" line. The tagline lives once, in the footer.
 const DS = require("../ds-components.js");
-const masthead = DS.masthead({ small: true, title: "Tesla, SpaceX and SpaceXSI news", className: "ds-home-mast", extraHtml: lastUpdated });
-// "Latest": the 7 newest stories after the lead, with picture sets only where the 480w files exist on disk.
+const masthead = DS.masthead({ small: true, title: "Tesla, SpaceX and SpaceXSI news", className: "ds-home-mast",
+  // The reader's own date, filled in by home-v2.js; the line keeps its height so nothing moves when it appears.
+  kickerHtml: '<p class="hv-dateline"><span data-hv-today></span></p>', extraHtml: lastUpdated });
+// Stories after the lead: two photo stories beside it, then six in the "Latest" photo grid. Picture sets list only the
+// widths whose AVIF and WebP files exist on disk.
 const latestStories = (() => {
   try {
     return (JSON.parse(rd("data/articles.json")).articles || []).map((a) => {
-      const p = a.picture, ok = p && p.base && ["avif", "webp"].every((ext) => fs.existsSync(path.join(R, `${p.base}-480w.${ext}`.replace(/^\//, ""))));
-      const row = ok ? a : { ...a, picture: null };
+      const p = a.picture, widths = p && p.base && Array.isArray(p.widths) ? p.widths.filter((w) => ["avif", "webp"].every((ext) => fs.existsSync(path.join(R, `${p.base}-${w}w.${ext}`.replace(/^\//, ""))))) : [];
+      const row = widths.includes(480) ? { ...a, picture: { ...p, widths } } : { ...a, picture: null };
       // Homepage-only shorter headlines (articles.json homeTitle) keep the 390px first-and-a-half-screen density.
       return row.homeTitle ? { ...row, title: row.homeTitle } : row;
     });
   } catch (e) { return []; }
 })();
-const latest = DS.storyList(latestStories, { limit: 7, exclude: L ? [L.href] : [], label: "Latest stories" });
+// Credits travel with every big photo; a picture whose article gives no credit stays out of the side slots.
+for (const a of latestStories) if (a.picture && a.url) a.credit = creditFor(a.url);
+const sideStories = latestStories.filter((a) => a.url && a.title && (!L || a.url !== L.href) && (!a.picture || a.credit)).slice(0, 2);
+const sideHtml = '<ol class="ds-story-list hv-side-list" aria-label="More top stories">' + sideStories.map((a) => {
+  const credit = a.picture ? a.credit : "";
+  const meta = [DS.fmtDay(a.date), a.minutes ? a.minutes + " min read" : ""].filter(Boolean).join(" · ");
+  const media = a.picture ? '<span class="hv-side-media">' + DS.picture(a.picture, { alt: "", sizes: "(min-width:1100px) 420px, (min-width:760px) 46vw, 112px", maxWidth: 960, loading: "eager" }) + "</span>" : "";
+  return `<li><a class="ds-story hv-side${media ? "" : " ds-story--text"}" href="${esc(a.url)}" data-topic="${esc(a.topic || "")}"><span class="ds-story-text"><span class="ds-story-tag">${esc(a.tag || DS.TOPICS[a.topic] || "Dispatch")}</span><span class="ds-story-title">${esc(a.title)}</span><span class="ds-story-meta">${esc(meta)}</span></span>${media}</a>${credit ? `<p class="hv-credit">${esc(credit)}</p>` : ""}</li>`;
+}).join("") + "</ol>";
+const latest = DS.storyList(latestStories, { limit: 6, exclude: (L ? [L.href] : []).concat(sideStories.map((a) => a.url)), label: "Latest stories",
+  thumbSizes: "(min-width:1100px) 380px, (min-width:760px) 45vw, 112px", thumbMax: 960, credits: "hv-credit" });
 
 // One main signup on the homepage: the hero form. The old bottom band (a second full form) was removed on
 // 9 Nov 2026; on phones grow.js shows a slim bar (data-bar) that jumps back to the hero form instead.
@@ -267,7 +285,7 @@ const put = (name, inner) => {
   if (!re.test(html)) throw new Error("marker missing: " + name);
   html = html.replace(re, () => `<!--hv:${name}-->${inner}<!--/hv:${name}-->`);
 };
-put("lead", lead); put("preload", preload); put("mast", masthead); put("latest", latest);
+put("lead", lead); put("preload", preload); put("mast", masthead); put("side", sideHtml); put("latest", latest);
 // The band slot stays (grow.js looks for it) but is emptied on every build.
 html = html.replace(/<!--hv:band-->[\s\S]*?<!--\/hv:band-->/, "<!--hv:band--><!--/hv:band-->");
 // Featured event strip (data/event-pages/*.json with featureUntil in the future). It is rebuilt with
@@ -280,12 +298,8 @@ html = html.replace(/<!--hv:band-->[\s\S]*?<!--\/hv:band-->/, "<!--hv:band--><!-
   html = html.replace(re, () => `<!--hv:feature-->${strip}<!--/hv:feature-->`);
 }
 html = replaceEventCard(html, eventCard, "index.html");
- put("supp", supp); put("slasof", slAsOf); put("trk", trkHtml); put("feed", feed);
-try {
-  const intel = require("../intel-core.js");
-  const bundle = JSON.parse(rd("data/intelligence/bundle.json"));
-  put("changed", intel.homeSection(bundle));
-} catch (e) { console.warn("intel changed skip", e.message); }
+ put("slasof", slAsOf); put("trk", trkHtml); put("feed", feed);
+// "What changed" left the homepage on 11 Dec 2026 (it repeated the Dispatch stories); its list lives on /daily.html.
 if (html.includes('class="hv hs-home"')) html = html.replace(/↗/g, '<svg class="hs-arrow" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13"/></svg>');
 if (html !== before) { fs.writeFileSync(path.join(R, "index.html"), html); console.log("index.html updated"); } else console.log("index.html unchanged");
 
