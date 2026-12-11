@@ -238,19 +238,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:starlink-15-16@superchargeddaily.com
-DTSTAMP:20261210T193626Z
-DTSTART:20261027T072551Z
-SUMMARY:Falcon 9 Block 5 | Starlink Group 15-16
-DESCRIPTION:Completed\nLaunched 27 Oct at 07:25 UTC (07:25 Irish time) from
-  Vandenberg. Launch Library 2 recorded lift-off\; this is the flown time\,
-  not a live countdown.\nhttps://www.spacex.com/launches/
-LOCATION:Vandenberg · SLC-4E
-URL:https://superchargeddaily.com/calendar.html?event=starlink-15-16
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:starlink-15-18@superchargeddaily.com
 DTSTAMP:20261210T193626Z
 DTSTART:20261031T040434Z
