@@ -126,13 +126,22 @@
   },
   "houston": {
    "name": "Houston, TX",
-   "lastExpanded": null,
+   "lastExpanded": "2026-10-26",
    "log": [
     {
      "date": "2026-04-18",
      "areaSqMi": 25,
      "kind": "launched",
      "src": "https://robotracker.app/updates"
+    },
+    {
+     "date": "2026-10-26",
+     "areaSqMi": 254,
+     "from": 25,
+     "kind": "expanded",
+     "src": "https://notateslaapp.com/news/4903/teslas-new-houston-robotaxi-area-is-shaped-like-a-rocket",
+     "officialSrc": "https://x.com/robotaxi/status/2114713219411660978",
+     "note": "Tesla\u2019s official @robotaxi account posted \u201cHouston, we have liftoff. Bigger service area now live\u201d on 26 Oct 2026 with a new map but gave no square-mileage. Not a Tesla App measured about 254 sq mi, up from about 25. Not a Tesla number. The retained GitHub app-derived outline is still 24.9 mi\u00b2."
     }
    ],
    "status": "ramping",
