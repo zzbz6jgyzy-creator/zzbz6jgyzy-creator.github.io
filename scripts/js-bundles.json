@@ -273,7 +273,6 @@
     "index.html": {
       "bundles": [
         "core",
-        "intel",
         "home"
       ],
       "grow": [

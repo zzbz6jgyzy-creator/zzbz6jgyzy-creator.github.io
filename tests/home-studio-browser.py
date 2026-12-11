@@ -127,9 +127,9 @@ async def main():
                     assert visible_art >= min(150, art['height'] * .6), (width, mode, 'The top story image belongs on the first screen', art, visible_art)
             else:
                 lead = await page.locator('[data-hv-lead]').bounding_box()
-                latest = await page.locator('.ds-home-latest').bounding_box()
-                if width >= 1024:
-                    assert lead['x'] + lead['width'] <= latest['x'], 'Desktop: the top story and the latest list sit side by side'
+                side = await page.locator('.hv-front-side').bounding_box()
+                if width >= 1100:
+                    assert lead['x'] + lead['width'] <= side['x'], 'Desktop: the top story and the two side stories sit side by side'
             email_box = await page.locator('#newsletter input[type=email]').bounding_box()
             assert email_box['width'] >= 130, (width, 'Email field too narrow', email_box)
             button = await page.locator('#newsletter button[type=submit]').bounding_box()

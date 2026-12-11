@@ -58,8 +58,8 @@ async def check_home(page, tag):
     r = await page.evaluate("""() => {
       const box = (el) => { const b = el.getBoundingClientRect(); return { top: b.top + scrollY, bottom: b.bottom + scrollY }; };
       const lead = document.querySelector('[data-hv-h]');
-      const heads = [lead, ...document.querySelectorAll('.ds-story-list[aria-label="Latest stories"] .ds-story-title')].filter(Boolean).map(box);
-      const urls = [document.querySelector('[data-hv-lead]').getAttribute('href'), ...[...document.querySelectorAll('.ds-story-list[aria-label="Latest stories"] a')].map(a => a.getAttribute('href'))];
+      const heads = [lead, ...document.querySelectorAll('.ds-story-list:is([aria-label="More top stories"], [aria-label="Latest stories"]) .ds-story-title')].filter(Boolean).map(box);
+      const urls = [document.querySelector('[data-hv-lead]').getAttribute('href'), ...[...document.querySelectorAll('.ds-story-list:is([aria-label="More top stories"], [aria-label="Latest stories"]) a')].map(a => a.getAttribute('href'))];
       return { lead: box(lead), heads: heads.map(h => h.top), urls,
                trk: document.querySelectorAll('[data-hv-trk] .hv-t').length,
                cd: document.querySelector('[data-hv-cd]').children.length };

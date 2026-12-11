@@ -2,7 +2,17 @@
 
 The previous homepage opened with the publication name and a long lead story. Visitors had to scroll to reach an email field or understand the range of interactive tools. This redesign makes the site's purpose explicit, presents its best experiences visually and places a complete newsletter form in the first screen.
 
-## What changed and why
+## Front page and mission control (11 Dec 2026)
+
+The news-first homepage read as a plain list. It now opens like a front page, then shows the trackers as one panel.
+
+- **Front page.** The lead story is a full photo with the headline, standfirst, byline line ("10 Dec · By Alex R · 8 min read") and credit on the photo. Two more top stories sit beside it as photo cards (below it on phones, as rows with a thumbnail). `build-home.js` writes them into `hv:side`; `home-v2.js` hides a side or Latest story when the live feed promotes it to the lead, and updates the lead's byline line and credit from `data/home-latest.json` (`meta`, `credit`).
+- **Latest** is six stories after the lead and the two side stories, with no repeats: rows on phones, a 2-column photo grid from 760px and 3 columns from 1100px.
+- **Mission control** (`hv:event` + `hv:trk`, h2 still "From the trackers") holds the next-livestream card and five tracker cards rendered by `home-tracker-data.js` (shared by the builder and the browser): Starship (flight outcomes as dots, a date only when it is day- or time-precise), Cybercab (Texas registrations as a step chart, "Registered is not in service"), Starlink (McDowell's in-orbit / reentered split, "not a service test"), FSD in Europe (27 EU tiles, "National recognition is not an EU committee vote") and Tesla software (Teslascope sample share, "not a rollout"). Each card carries `data-mc-sig`; if a data file fails validation the builder keeps the saved card from `index.html` and the browser keeps the printed one. Nothing is called live.
+- **Removed:** the "What changed" block (`hv:changed`, the intel bundle and `intel.css`) and the hidden `hv:supp` cards. That saves about 13 KB gzip of JavaScript and a 134 KB `bundle.json` fetch per visit.
+- **Checks:** at 390px the lead headline is on the first screen and at least five headlines are within 1.5 screens (lead, two side stories and the first Latest rows). Lighthouse on the local server matches the old page (86, no compression locally), LCP 3.7s vs 3.8s, 135 KB lighter; axe clean at 390/1440 in both themes.
+
+## What changed and why (Nov 2026 redesign)
 
 - A concise headline and clear Tesla/SpaceX/xAI description establish what the site delivers. The existing logo, navigation, Inter/IBM Plex Mono fonts and red brand accents remain.
 - A responsive visual composition links directly to the Roadster showcase, Starship flight lab and Starlink Observatory. It uses existing optimized imagery and a lightweight, decorative SVG illustration. No autoplay film, iframe, WebGL or new external font request is introduced.

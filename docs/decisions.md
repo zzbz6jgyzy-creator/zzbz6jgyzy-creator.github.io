@@ -310,3 +310,12 @@ On 9 Nov a publish commit cut `dispatch.html` off mid-tag (118 story cards lost)
 - **Marker-filled pages were restructured once.** The homepage, Dispatch list and Starship page are hand-made shells whose builders only fill marked blocks, so their new layout was committed once and every marker moved intact. `build-home.js` gained `hv:mast` and `hv:latest`; `build-articles.py` keeps Dispatch's "Latest story" date and its first image.
 - **No static "enhanced" flags.** Calendar and production set their JavaScript flags with a tiny inline script while the page parses, which avoids layout shift, and drop them at load if the page script never started, so a no-JavaScript or failed-script visit keeps the readable static view.
 - **CSS weight.** `ds.css` adds about 3 KB (gzip) to every page until the cleanup step moves the single-page rules out of `styles.css`; the switch already cut 311 dead old-hero rules.
+
+## 2026-12-11 — Homepage as a photo front page with a Mission control panel
+
+The owner found the news-first homepage "boring": a column of headlines. We chose three of six mocked-up ideas: a photo front page (lead plus two side stories), a Mission control panel of the five trackers with small sourced charts, and dropping "What changed".
+- **Why photos and not a hero:** the 23 Nov news-first rule still holds (lead headline on the first phone screen, five headlines within 1.5 screens); a photo front page adds visual weight without a slogan hero. Credits sit on the photos.
+- **Why the trackers are drawn, not just numbers:** each card shows what the number is (a step chart for registrations, flight outcomes, an orbit split, EU tiles, a sample share) next to the label that limits it. The renderers live in `home-tracker-data.js` so the builder and the browser print the same card, and a card that fails validation keeps the last good one.
+- **Why "What changed" went:** it duplicated the tracker pages, and cost a bundle and a 134 KB JSON fetch on every visit.
+- **Later, not now:** a launch timeline, grouping Latest by beat and a newsletter band (ideas 3 to 5).
+

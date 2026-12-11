@@ -10,14 +10,10 @@ const sdJSON = (() => {
 (() => {
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const suppThumb = (src) => {
-    const webp = String(src).replace(/\.(jpe?g|png)$/i, "-480w.webp");
-    return `<img src="${esc(webp)}" alt="" width="112" height="70" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(src)}'" />`;
-  };
   const fmtDay = (d, o) => new Intl.DateTimeFormat(undefined, o || { day: "numeric", month: "short" }).format(d);
-  const t = $("[data-hv-today]"); if (t) t.textContent = fmtDay(new Date(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const t = $("[data-hv-today]"); if (t) { const now = new Date(); t.textContent = fmtDay(now, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); t.setAttribute("datetime", now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0")); }
 
-  // Lead + supporting stories: data/home-latest.json, written by build-home.js with this page from the newest Dispatch
+  // Lead story: data/home-latest.json, written by build-home.js with this page from the newest Dispatch
   // cards plus any pinned story. The page already shows them; repainting matters when a pin has expired since the last
   // build, or when this copy of the page came from the browser cache.
   sdJSON("/data/home-latest.json").then((feed) => {
@@ -36,7 +32,15 @@ const sdJSON = (() => {
     // The page is pre-rendered from the same data every ~30 minutes; only touch the DOM when the stories actually changed, so the swap never causes layout shift.
     const sameLead = el.getAttribute("href") === L.href && ($("[data-hv-h]").textContent || "").trim() === leadH && ($("[data-hv-p]").textContent || "").trim() === leadP;
     // Work out every value before touching the DOM, so a malformed card cannot leave a half-updated lead.
-    if (!sameLead) { const leadTag = String(L.tag || "Dispatch").trim(); document.querySelectorAll('[aria-label="Latest stories"] li').forEach((li) => { li.hidden = !!li.querySelector(`a[href="${CSS.escape(L.href)}"]`); }); el.href = L.href; $("[data-hv-tag]").textContent = leadTag; $("[data-hv-h]").textContent = leadH; $("[data-hv-p]").textContent = leadP; }
+    // A new lead (a pin set or expired since the build) is hidden from the side stories and the grid, so nothing repeats.
+    if (!sameLead) {
+      const leadTag = String(L.tag || "Dispatch").trim();
+      document.querySelectorAll('[aria-label="Latest stories"] li, [aria-label="More top stories"] li').forEach((li) => { li.hidden = !!li.querySelector(`a[href="${CSS.escape(L.href)}"]`); });
+      el.href = L.href; $("[data-hv-tag]").textContent = leadTag; $("[data-hv-h]").textContent = leadH; $("[data-hv-p]").textContent = leadP;
+      const meta = $("[data-hv-meta]"), credit = $("[data-hv-credit]");
+      if (meta) meta.textContent = String(L.meta || "").trim();
+      if (credit) { credit.textContent = String(L.credit || "").trim(); credit.hidden = !credit.textContent; }
+    }
     // Lead image: card image, else the article's og:image / first image, else a licensed site image from another card
     const img = $("[data-hv-img]");
     const fallback = (cards.find((c) => c.img) || {}).img || "/assets/dispatch/cybercab-austin-poster.jpg";
@@ -47,63 +51,38 @@ const sdJSON = (() => {
       const og = d.querySelector('meta[property="og:image"]'), fi = d.querySelector("main img[src], article img[src]");
       setImg((og && og.getAttribute("content")) || (fi && fi.getAttribute("src")) || fallback);
     }).catch(() => setImg(fallback));
-    const suppEl = $("[data-hv-supp]"), supp = cards.slice(1, 4);
-    const suppSame = [...suppEl.querySelectorAll("a.hv-s")].map((a) => a.getAttribute("href") + "|" + (a.querySelector("h3") || {}).textContent.trim()).join("\n") === supp.map((c) => c.href + "|" + c.h.trim()).join("\n");
-    if (!suppSame) suppEl.innerHTML = supp.map((c) =>
-      `<a class="hv-s" href="${esc(c.href)}">${c.img ? suppThumb(c.img) : ""}<div><span class="hv-tag">${esc(c.tag.trim())}</span><h3>${esc(c.h.trim())}</h3></div></a>`).join("");
   }).catch(() => {});
 
-  // Trackers strip, read from each tracker's own data file
-  const trk = [];
-  const S = window.STARSHIP, F = window.FSD_EUROPE, C = window.CYBERCAB;
-  const starship = () => {
-    if (!(S && S.next)) return null;
-    const d = new Date(S.next.start);
-    const net = !S.next.inFlight && S.next.precision === "day";
-    // A month-only or unknown date is not a launch date (editorial rule 4): show it only when SpaceX gave a day or a time.
-    const dated = S.next.start && (S.next.inFlight || net || S.next.precision === "datetime");
-    return { href: "/starship.html", k: "Starship", v: "Flight " + S.next.flight, s: (dated ? (net ? "NET " : "") + fmtDay(d, { day: "numeric", month: "short", timeZone: net ? "UTC" : undefined }) + " · " : "") + (S.next.headline || "") };
+  // Mission control cards (home-tracker-data.js renders them for the build and here). The saved cards stay until newer
+  // JSON arrives; a card is replaced only when its data signature changes, so a repeat visit never re-lays the panel.
+  const S = window.STARSHIP, HT = window.SDHomeTrackers;
+  const swap = (id, html) => {
+    const old = document.querySelector('[data-hv-trk] [data-mc="' + id + '"]');
+    if (!old || !html) return;
+    const sig = (html.match(/data-mc-sig="([^"]*)"/) || [])[1];
+    if (sig != null && old.getAttribute("data-mc-sig") === sig.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&")) return;
+    old.outerHTML = html;
   };
-  const st0 = starship(); if (st0) trk.push(st0);
-  if (F && F.countries) {
-    const rec = F.countries.filter((c) => c.jurisdiction === "EU" && c.permission?.status !== "unknown" && c.permission?.date);
-    const listed = F.countries.filter((c) => c.jurisdiction === "EU" && c.availability?.status === "listed").length;
-    trk.push({ href: "/fsd-europe.html", k: "FSD Europe", v: rec.length + " EU countries recognised", s: (F.updated ? "As of " + window.SDHomeTrackers.irishTime(F.updated) + " · " : "") + listed + " Tesla-listed · Finland latest, Tesla listing pending · recognition is not a committee vote" });
-  }
-  // Keep the pre-rendered snapshot until a newer JSON response arrives.
-  const savedCc = $("[data-hv-trk] a[href='/cybercab.html']");
-  const cc = savedCc && savedCc.querySelector("strong") && savedCc.querySelector(".hv-t-s")
-    ? { value: savedCc.querySelector("strong").textContent, label: savedCc.querySelector(".hv-t-s").textContent }
-    : C && C.stats && C.stats.find((s) => s.live === "cybercab");
-  if (cc) trk.push({ href: "/cybercab.html", k: "Cybercab", v: cc.value, s: cc.label });
-  const paint = () => { $("[data-hv-trk]").innerHTML = trk.map((x) => `<a class="hv-t" href="${x.href}"><span class="hv-t-k">${esc(x.k)}</span><strong>${esc(x.v)}</strong><span class="hv-t-s">${esc(x.s)}</span></a>`).join(""); };
-  paint();
   fetch("/data/robotaxi-tx.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).then((snapshot) => {
-    const next = window.SDHomeTrackers.cybercab(snapshot, cc);
-    if (!next) return;
-    const i = trk.findIndex((x) => x.k === "Cybercab");
-    const card = { href: "/cybercab.html", k: "Cybercab", v: next.value, s: next.label };
-    if (i >= 0) trk[i] = card; else trk.push(card);
-    paint();
+    const old = document.querySelector('[data-hv-trk] [data-mc="cybercab"]'), saved = old && (old.getAttribute("data-mc-sig") || "").split("|")[1];
+    // Only a newer check replaces the saved count (an older cached JSON never rolls the number back).
+    if (snapshot && saved && Date.parse(snapshot.checked) < Date.parse(saved)) return;
+    swap("cybercab", HT.cybercabCard(snapshot));
   }).catch(() => {});
   // Shared dates (/data/events.json) override the starship-data.js fallback
   const evReady = sdJSON("/data/events.json").catch(() => null).then((j) => {
-    const ev = j && j.events && j.events["starship-flight-" + (S && S.next ? S.next.flight : "")];
+    const ev = j && j.events && S && S.next ? j.events["starship-flight-" + S.next.flight] : null;
     if (ev && S && S.next && (ev.start || ev.date)) {
       S.next.start = ev.start || (ev.date + "T00:00:00Z");
       if (ev.end) S.next.end = ev.end;
       if (ev.precision) S.next.precision = ev.precision;
-      const i = trk.findIndex((x) => x.k === "Starship"), n = starship();
-      if (n) { if (i >= 0) trk[i] = n; else trk.unshift(n); paint(); }
     }
+    swap("starship", HT.starshipCard(S, ev));
   }).catch(() => {});
   fetch("/updates-live.json", { cache: "no-cache" }).then((r) => r.json()).then((u) => {
-    const sw = window.SDHomeTrackers.software(u);
-    if (!sw) return;
-    const i = trk.findIndex((x) => x.k === "Software updates");
-    const card = { href: "/updates.html", k: "Software updates", v: sw.value, s: sw.label };
-    if (i >= 0) trk[i] = card; else trk.push(card);
-    paint();
+    const old = document.querySelector('[data-hv-trk] [data-mc="software"]'), saved = old && (old.getAttribute("data-mc-sig") || "").split("|")[1];
+    if (saved && Date.parse(u && u.updated) < Date.parse(saved)) return;
+    swap("software", HT.softwareCard(u));
   }).catch(() => {});
 
   // Headlines feed — keep the off-site wire, add an on-site Dispatch or tracker jump
@@ -229,6 +208,5 @@ const sdJSON = (() => {
     new MutationObserver(update).observe(root, { childList: true, subtree: true });
     update();
   }
-  compact("[data-intel-changed]", "home-changes-list", "changes");
   compact("[data-hv-feed]", "home-headlines-list", "headlines");
 })();

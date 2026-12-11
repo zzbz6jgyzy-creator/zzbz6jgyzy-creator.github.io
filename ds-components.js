@@ -56,11 +56,12 @@
     );
   }
 
-  /** One story row: topic label, headline, date (or a.meta), optional thumbnail. The headline is the link text, so the thumbnail is decorative. */
+  /** One story row: topic label, headline, date (or a.meta), optional thumbnail. The headline is the link text, so the thumbnail is decorative.
+   *  o.thumbSizes / o.thumbMax widen the thumbnail's srcset where a layout shows it larger (the homepage photo grid). */
   function story(a, o) {
     o = o || {};
     const thumb = o.thumbs !== false && a.picture
-      ? '<span class="ds-story-thumb">' + picture(a.picture, { alt: "", sizes: "(min-width:768px) 128px, 72px", maxWidth: 480, loading: "lazy" }) + "</span>"
+      ? '<span class="ds-story-thumb">' + picture(a.picture, { alt: "", sizes: o.thumbSizes || "(min-width:768px) 128px, 72px", maxWidth: o.thumbMax || 480, loading: "lazy" }) + "</span>"
       : "";
     const meta = a.meta != null ? a.meta : [fmtDay(a.date), a.minutes ? a.minutes + " min read" : ""].filter(Boolean).join(" · ");
     return (
@@ -125,13 +126,13 @@
   }
 
   /**
-   * Page masthead with a bare <h1> (tests count /<h1>/). o = { kicker, title, titleId, small, dek, metaHtml (escaped),
+   * Page masthead with a bare <h1> (tests count /<h1>/). o = { kicker | kickerHtml (escaped), title, titleId, small, dek, metaHtml (escaped),
    * statsList | statsHtml, band, extraHtml, id, className }.
    */
   function masthead(o) {
     return (
       '<header class="ds-masthead' + (o.small ? " ds-masthead--small" : "") + (o.className ? " " + esc(o.className) : "") + '"' + (o.id ? ' id="' + esc(o.id) + '"' : "") + ">" +
-      (o.kicker ? '<p class="ds-kicker">' + esc(o.kicker) + "</p>" : "") +
+      (o.kickerHtml || (o.kicker ? '<p class="ds-kicker">' + esc(o.kicker) + "</p>" : "")) +
       "<h1" + (o.titleId ? ' id="' + esc(o.titleId) + '"' : "") + ">" + esc(o.title) + "</h1>" +
       (o.dek ? '<p class="ds-dek">' + esc(o.dek) + "</p>" : "") +
       (o.metaHtml ? '<p class="ds-meta">' + o.metaHtml + "</p>" : "") +
