@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-10T14:30:00+00:00",
- "launchChecked": "2026-12-10T19:36:26Z",
+ "launchChecked": "2026-12-11T10:11:16Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -371,6 +371,27 @@
    "where": "Vandenberg · SLC-4E",
    "href": "",
    "sources": [],
+   "origin": "Editorial calendar"
+  },
+  {
+   "id": "starlink-15-16",
+   "title": "Falcon 9 · Starlink Group 15-16",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-10-27T07:25:51Z",
+   "end": "",
+   "date": "2026-10-27",
+   "precision": "datetime",
+   "status": "done",
+   "note": "Launched 27 Oct at 07:25 UTC (07:25 Irish time) from Vandenberg. Launch Library 2 recorded lift-off; this is the flown time, not a live countdown.",
+   "where": "Vandenberg · SLC-4E",
+   "href": "https://www.spacex.com/launches/",
+   "sources": [
+    {
+     "href": "https://www.spacex.com/launches/",
+     "label": "spacex.com"
+    }
+   ],
    "origin": "Editorial calendar"
   },
   {
@@ -818,9 +839,9 @@
    "title": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-12-16T02:35:00Z",
+   "start": "2026-12-17T02:21:00Z",
    "end": "",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "precision": "datetime",
    "status": "TBC",
    "note": "Government/Top Secret · Low Earth Orbit",
@@ -829,8 +850,8 @@
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "windowStart": "2026-12-16T02:35:00Z",
-   "windowEnd": "2026-12-16T06:35:00Z",
+   "windowStart": "2026-12-17T02:21:00Z",
+   "windowEnd": "2026-12-17T06:21:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "To Be Confirmed"
   },
@@ -860,21 +881,21 @@
    "title": "Falcon 9 Block 5 | Starlink Group 15-19",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-12-22T00:00:00Z",
+   "start": "2026-12-22T20:16:00Z",
    "end": "",
    "date": "2026-12-22",
-   "precision": "day",
-   "status": "TBD",
+   "precision": "datetime",
+   "status": "Go",
    "note": "Communications · Low Earth Orbit",
    "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "windowStart": "2026-12-22T00:00:00Z",
-   "windowEnd": "2026-12-22T00:00:00Z",
+   "windowStart": "2026-12-22T20:16:00Z",
+   "windowEnd": "2026-12-23T00:16:00Z",
    "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "To Be Determined"
+   "providerStatus": "Go for Launch"
   },
   {
    "id": "ll2-e61d353c-db55-4a57-8184-0fab187231e6",
