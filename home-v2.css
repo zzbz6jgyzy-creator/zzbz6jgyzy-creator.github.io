@@ -427,3 +427,12 @@ html[data-theme="light"] .ds-home :is(.mc-bar i, .mc-k).orb { background: color-
 .ds-home .hs-tools .ds-section-head, .ds-home .hs-calendar .ds-section-head { margin-bottom: var(--ds-sp-3); }
 /* Legacy widget labels drawn at 8-11px are held to the 12px floor */
 html main.ds-home :is(.hs-footpaths span, .lw-when, .lw-when time, .lv-tz, .lh-next-label, .lh-cd-label, .lh-cd-time, .lh-next-links a, .hs-hero-signup .sd-btn, .hs-form-note, .hs-sample-link, .hs-author, .hs-author a, .hv-c-w, .hv-head a, .intel-chip, .intel-k, .intel-m, .intel-m time, .intel-ev, .hv-f-t, .hv-f-m, .hv-f-on) { font-size: var(--ds-fs-12) !important; }
+
+/* Keep the four launch actions within two rows on narrow phones. */
+@media (max-width: 390px) {
+  .ds-home .hv-mc-launch .lh-next-links:has(a[href="/see-the-launch.html"]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 8px;
+  }
+}

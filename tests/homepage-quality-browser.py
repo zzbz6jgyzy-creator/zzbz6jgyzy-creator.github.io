@@ -74,6 +74,8 @@ async def main():
        rect=await card.bounding_box();assert rect['height']<=250,rect
        lead=await page.locator('[data-hv-h]').bounding_box();assert lead['y']+lead['height']<844,('News first: the top story headline is on the first phone screen',lead)
       assert await card.get_by_role('link',name='All events →').get_attribute('href')=='/calendar.html'
+      if scripts and mode in ['upcoming','net','tbc']:
+       assert await card.get_by_role('link',name='Can I see the launch? →').get_attribute('href')=='/see-the-launch.html'
     if os.environ.get('QUALITY_SHOTS') and mode=='upcoming' and registry:
      shots=pathlib.Path(os.environ['QUALITY_SHOTS']);shots.mkdir(parents=True,exist_ok=True)
      await page.screenshot(path=str(shots/f'home-{width}-{theme}-{scripts}.png'))
