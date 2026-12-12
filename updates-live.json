@@ -1,15 +1,70 @@
 {
-  "updated": "2026-12-12T03:47:28Z",
+  "updated": "2026-12-12T18:59:55Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3586,
-  "latest": "2026.44.2",
+  "fleet": 3618,
+  "latest": "2026.44.25",
   "versions": [
+    {
+      "id": "2026.44.25",
+      "date": "2026-12-12",
+      "count": 6,
+      "fleet": 3618,
+      "percent": 0.2,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": null,
+      "features": [
+        {
+          "title": "Disney+",
+          "text": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park."
+        },
+        {
+          "title": "Grok Bots",
+          "text": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates."
+        },
+        {
+          "title": "Grok Text Messaging",
+          "text": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the mi\u2026"
+        },
+        {
+          "title": "HBO Max",
+          "text": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park."
+        },
+        {
+          "title": "Holiday Update",
+          "text": "Swipe up to see your new features in the 2026 Holiday Update."
+        },
+        {
+          "title": "Minor Updates",
+          "text": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your r\u2026"
+        },
+        {
+          "title": "Mobile App Game Controller",
+          "text": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary."
+        },
+        {
+          "title": "Paint Shop Decals",
+          "text": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later."
+        }
+      ],
+      "countries": [
+        "US",
+        "IT"
+      ],
+      "countryCounts": {
+        "US": 4,
+        "IT": 1
+      },
+      "pending": 28,
+      "firstSeen": "2026-12-12T17:33:12Z",
+      "lastSeen": "2026-12-12T18:34:43Z"
+    },
     {
       "id": "2026.44.2",
       "date": "2026-12-11",
       "count": 0,
-      "fleet": 3586,
+      "fleet": 3618,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -25,7 +80,7 @@
       "id": "2026.38.200",
       "date": "2026-12-08",
       "count": 0,
-      "fleet": 3586,
+      "fleet": 3618,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -40,8 +95,8 @@
     {
       "id": "2026.38.6.13",
       "date": "2026-12-07",
-      "count": 388,
-      "fleet": 3586,
+      "count": 390,
+      "fleet": 3618,
       "percent": 10.8,
       "fsd": null,
       "fsdHw3": null,
@@ -87,20 +142,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 370,
+        "US": 372,
         "CA": 14,
         "PR": 2,
         "MX": 1
       },
-      "pending": 22,
+      "pending": 20,
       "firstSeen": "2026-12-07T07:28:09Z",
-      "lastSeen": "2026-12-12T01:09:11Z"
+      "lastSeen": "2026-12-12T11:44:20Z"
     },
     {
       "id": "2026.45.3.1",
       "date": "2026-12-06",
       "count": 38,
-      "fleet": 3586,
+      "fleet": 3618,
       "percent": 1.1,
       "fsd": null,
       "fsdHw3": null,
@@ -171,7 +226,7 @@
       "id": "2026.38.6.12",
       "date": "2026-12-03",
       "count": 31,
-      "fleet": 3586,
+      "fleet": 3618,
       "percent": 0.9,
       "fsd": null,
       "fsdHw3": null,
@@ -223,9 +278,9 @@
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 662,
-      "fleet": 3586,
-      "percent": 18.5,
+      "count": 697,
+      "fleet": 3618,
+      "percent": 19.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -279,18 +334,18 @@
         "BE",
         "NO",
         "UA",
-        "CZ",
         "IT",
+        "CZ",
         "SE",
         "HU",
-        "PT",
-        "IS",
-        "IE",
-        "MY",
-        "BG",
-        "HK",
-        "SK",
         "LT",
+        "PT",
+        "IE",
+        "IS",
+        "MY",
+        "HK",
+        "BG",
+        "SK",
         "IL",
         "MX",
         "TR",
@@ -298,9 +353,9 @@
         "SG"
       ],
       "countryCounts": {
-        "US": 446,
-        "GB": 39,
-        "CA": 25,
+        "US": 476,
+        "GB": 41,
+        "CA": 27,
         "DE": 24,
         "FR": 24,
         "NL": 13,
@@ -313,33 +368,33 @@
         "BE": 5,
         "NO": 5,
         "UA": 4,
-        "CZ": 4,
         "IT": 4,
+        "CZ": 4,
         "SE": 3,
         "HU": 3,
+        "LT": 2,
         "PT": 2,
-        "IS": 2,
         "IE": 2,
+        "IS": 2,
         "MY": 1,
-        "BG": 1,
         "HK": 1,
+        "BG": 1,
         "SK": 1,
-        "LT": 1,
         "IL": 1,
         "MX": 1,
         "TR": 1,
         "CO": 1,
         "SG": 1
       },
-      "pending": 118,
+      "pending": 115,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-12T03:15:00Z"
+      "lastSeen": "2026-12-12T18:54:32Z"
     },
     {
       "id": "2026.38.6.6",
       "date": "2026-12-01",
       "count": 0,
-      "fleet": 3586,
+      "fleet": 3617,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -355,8 +410,8 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 132,
-      "fleet": 3586,
-      "percent": 3.7,
+      "fleet": 3617,
+      "percent": 3.6,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -452,7 +507,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3586,
+      "fleet": 3617,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -468,7 +523,7 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 3586,
+      "fleet": 3617,
       "percent": 0.9,
       "fsd": null,
       "fsdHw3": null,
@@ -521,8 +576,8 @@
       "id": "2026.44.1",
       "date": "2026-11-17",
       "count": 541,
-      "fleet": 3586,
-      "percent": 15.1,
+      "fleet": 3617,
+      "percent": 15.0,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -629,69 +684,10 @@
       "lastSeen": "2026-12-11T02:39:52Z"
     },
     {
-      "id": "2026.38.5.13",
-      "date": "2026-11-13",
-      "count": 678,
-      "fleet": 3586,
-      "percent": 18.9,
-      "fsd": null,
-      "fsdHw3": null,
-      "fsdHw4": "14.3.13",
-      "features": [
-        {
-          "title": "Automatic Collision Evasion",
-          "text": "Automatic Collision Evasion activates Full Self-Driving (Supervised) to try to keep your vehicle safe and then continue driving. It can engage while you are driving manually and detects that you are not sufficiently att\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3.13",
-          "text": "Full Self-Driving (Supervised) v14.3.13 includes: - Upgraded the Reinforcement Learning (RL) stage of training the FSD neural network, resulting in improvements in a wide variety of driving scenarios. - Upgraded the neu\u2026"
-        },
-        {
-          "title": "Full Self-Driving (Supervised)",
-          "text": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other v\u2026"
-        },
-        {
-          "title": "Apple Music",
-          "text": "Add songs to your Apple Music queue directly from Search results and Artist pages. Tap and hold a song, or tap the three-dot menu to play next, add to queue, save to your library, or mark as a favorite. Requires an acti\u2026"
-        },
-        {
-          "title": "Automatic Navigation",
-          "text": "Automatic Navigation now adapts to your routine. In addition to Home, Work, and upcoming calendar events, your vehicle can now suggest and route to the places you visit regularly, like a school drop-off on the way to wo\u2026"
-        },
-        {
-          "title": "Camera Preview",
-          "text": "You can now open Camera Preview at any time, even if your Tesla is not in Park. Go to Controls > Service > Camera Preview and tap on any camera view to see it individually. Tap the grid button to switch back to all came\u2026"
-        },
-        {
-          "title": "Caraoke with Scoring",
-          "text": "Caraoke now scores your singing while in Park. Earn stars and track your high scores in the My Karaoke tab. On the rear display, tap the queue button to show a QR code for passengers to scan and add songs to the queue f\u2026"
-        },
-        {
-          "title": "Custom Wraps",
-          "text": "Use the Mobile App to upload custom wrap designs from images on your phone and send directly to your Tesla. Go to Creations > Wrap > Upload. Requires Mobile App v4.59.0 or later. To access in car, go to App Launcher > T\u2026"
-        }
-      ],
-      "countries": [
-        "US",
-        "CA",
-        "PR",
-        "MX"
-      ],
-      "countryCounts": {
-        "US": 640,
-        "CA": 34,
-        "PR": 2,
-        "MX": 2
-      },
-      "pending": 9,
-      "firstSeen": "2026-11-13T23:33:09Z",
-      "lastSeen": "2026-12-11T23:03:56Z"
-    },
-    {
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 51,
-      "fleet": 3586,
+      "fleet": 3617,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -762,7 +758,7 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 3539,
+      "fleet": 3597,
       "percent": 1.2,
       "fsd": null,
       "fsdHw3": null,
@@ -817,7 +813,7 @@
       "id": "2026.38.6.1",
       "date": "2026-10-29",
       "count": 140,
-      "fleet": 3586,
+      "fleet": 3617,
       "percent": 3.9,
       "fsd": null,
       "fsdHw3": null,
@@ -872,8 +868,8 @@
       "id": "2026.38.6",
       "date": "2026-10-29",
       "count": 356,
-      "fleet": 3586,
-      "percent": 9.9,
+      "fleet": 3617,
+      "percent": 9.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -995,7 +991,7 @@
         "PH": 1,
         "MA": 1
       },
-      "pending": 10,
+      "pending": 9,
       "firstSeen": "2026-10-29T19:08:27Z",
       "lastSeen": "2026-12-11T20:43:16Z"
     }

@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-12T18:00:22.767Z",
+  "updated": "2026-12-12T19:00:01.453Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:newest-reporting",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "newest-reporting",
+      "previous": "2026.38.6.13",
+      "next": "2026.44.25",
+      "at": "2026-12-12T18:59:55.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample (3618 cars)",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Newest reporting build changed from 2026.38.6.13 to 2026.44.25.",
+      "title": "Newest reporting build",
+      "id": "changed|tesla-software:newest-reporting|2026-12-12T18:59:55.000Z|2026.44.25"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:most-common",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "most-common",
+      "previous": "2026.38.5.13@18.9",
+      "next": "2026.44.3.2@19.3",
+      "at": "2026-12-12T18:59:55.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Most common sample build changed from 2026.38.5.13@18.9 to 2026.44.3.2@19.3.",
+      "title": "Most common sample build",
+      "id": "changed|tesla-software:most-common|2026-12-12T18:59:55.000Z|2026.44.3.2@19.3"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/texas-parks-commission-orders-public-input-boca-chica-sale-spacex-no-vote-no-price.html",
