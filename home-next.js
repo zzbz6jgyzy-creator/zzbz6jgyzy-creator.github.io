@@ -28,10 +28,12 @@
     var url = /^(https:\/\/|\/calendar\.html\?event=ll2-[\w%-]+$)/.test(options.url || '') ? options.url : '/calendar.html';
     var details = url.indexOf('/calendar.html') === 0;
     var primary = '<a href="' + esc(url) + '"' + (details ? '>Mission details →' : ' target="_blank" rel="noopener">Official coverage ↗') + '</a>';
+    var viewing = /^(?:Falcon (?:9|Heavy)|Starship)\b/i.test(e.title || '') && !/\bdocking\b/i.test(e.title || '')
+      ? '<a href="/see-the-launch.html">Can I see the launch? →</a>' : '';
     return '<div class="lw lw-home-next"><span class="lh-next-label">Next livestream</span><h3 class="lw-title">' + esc(e.title) + '</h3>' +
       '<p class="lw-when"><time datetime="' + esc(e.start) + '">' + esc(options.dateText) + '</time> <span class="lv-tz">' + esc(options.chip) + '</span>' +
       live(e, options.now) + '</p>' +
-      '<nav class="lh-next-links" aria-label="Livestream links">' + primary +
+      '<nav class="lh-next-links" aria-label="Livestream links">' + primary + viewing +
       '<a href="/calendar.html">All events →</a>' + (source ? '<a href="' + esc(source) + '" target="_blank" rel="noopener">Source ↗</a>' : '') + '</nav></div>';
   }
   return { html: html, countdown: countdown, live: live };

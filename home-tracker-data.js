@@ -142,7 +142,7 @@
       if (dv > 0) delta = ' <span class="mc-delta">+' + num(dv) + " since " + shortDay(first[0]) + "</span>";
     }
     const when = cur.asOf === String(cur.checked).slice(0, 10) ? irishTime(cur.checked) : dayLabel(cur.asOf);
-    const body = '<strong class="mc-v">' + esc(cur.value) + "</strong>" + p("hv-t-s", "Cybercabs registered in Texas" + delta) + viz +
+    const body = '<strong class="mc-v">' + esc(cur.value) + "</strong>" + p("hv-t-s", "Cybercabs registered in Texas · <time datetime=\"" + esc(cur.asOf) + "\">" + esc(dayLabel(cur.asOf)) + "</time>" + delta) + viz +
       p("mc-src", esc("Registered is not in service · Texas DMV list via FSD Database, as of " + when + " · every chart point is sourced on the tracker"));
     return card("cybercab", "/cybercab.html", "Cybercab", body, cur.value + "|" + cur.checked);
   }
