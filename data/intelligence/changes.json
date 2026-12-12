@@ -1,39 +1,22 @@
 {
-  "updated": "2026-12-12T19:00:01.453Z",
+  "updated": "2026-12-12T20:58:21.068Z",
   "changes": [
     {
-      "type": "changed",
-      "factId": "tesla-software:newest-reporting",
+      "type": "appeared",
+      "factId": "tesla-software:wave:2026.44.25",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "newest-reporting",
-      "previous": "2026.38.6.13",
-      "next": "2026.44.25",
-      "at": "2026-12-12T18:59:55.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3618 cars)",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Newest reporting build changed from 2026.38.6.13 to 2026.44.25.",
-      "title": "Newest reporting build",
-      "id": "changed|tesla-software:newest-reporting|2026-12-12T18:59:55.000Z|2026.44.25"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:most-common",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.38.5.13@18.9",
-      "next": "2026.44.3.2@19.3",
+      "field": "wave:2026.44.25",
+      "previous": "0",
+      "next": "6",
       "at": "2026-12-12T18:59:55.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.38.5.13@18.9 to 2026.44.3.2@19.3.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-12T18:59:55.000Z|2026.44.3.2@19.3"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25 first appeared in the Teslascope sample with 6 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
+      "title": "2026.44.25",
+      "id": "appeared|tesla-software:wave:2026.44.25|2026-12-12T18:59:55.000Z|6"
     },
     {
       "type": "logged",
@@ -102,6 +85,23 @@
       "summary": "The Texas DMV automated-vehicle list for Tesla Robotaxi LLC has 2,295 vehicles on 12 Dec. Trackers decoding the VINs count 1,561 Cybercabs and 734 Model Ys.",
       "title": "Texas's driverless-vehicle list now has 2,295 Tesla vehicles. Trackers count 1,561 of them as Cybercabs, 68%",
       "id": "logged|dispatch:/dispatch/texas-registry-tesla-cybercabs-1561-of-2295-driverless-vehicles-pace-since-october.html|2026-12-12T17:11:09.000Z|Texas's driverless-vehicle list now has 2,295 Tesla vehicles. Trackers count 1,561 of them as Cybercabs, 68%"
+    },
+    {
+      "type": "changed",
+      "factId": "robotaxi:tx-cybercab",
+      "topic": "robotaxi",
+      "tracker": "robotaxi",
+      "field": "tx-cybercab",
+      "previous": "1224",
+      "next": "1561",
+      "at": "2026-12-12T00:00:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Texas DMV list via fsddb.com",
+      "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
+      "href": "/cybercab.html",
+      "summary": "Texas Cybercab registrations changed from 1224 to 1561.",
+      "title": "Texas Cybercab registrations",
+      "id": "changed|robotaxi:tx-cybercab|2026-12-12T00:00:00.000Z|1561"
     },
     {
       "type": "logged",
@@ -799,23 +799,6 @@
       "summary": "2026.44.1 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
       "title": "2026.44.1",
       "id": "appeared|tesla-software:wave:2026.44.1|2026-11-17T09:18:46.000Z|2"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.38.5.13",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.38.5.13",
-      "previous": "422",
-      "next": "523",
-      "at": "2026-11-17T09:18:46.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.38.5.13 moved from 422 to 523 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.38.5.13",
-      "id": "changed|tesla-software:wave:2026.38.5.13|2026-11-17T09:18:46.000Z|523"
     },
     {
       "type": "changed",
