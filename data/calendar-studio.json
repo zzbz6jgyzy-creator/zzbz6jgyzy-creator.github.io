@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-10T14:30:00+00:00",
- "launchChecked": "2026-12-11T10:11:16Z",
+ "launchChecked": "2026-12-12T03:19:16Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -801,17 +801,17 @@
    "end": "",
    "date": "2026-12-11",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Government/Top Secret · Unknown",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "windowStart": "2026-12-11T14:00:00Z",
    "windowEnd": "2026-12-11T15:20:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch"
+   "vehicle": "",
+   "providerStatus": "Launch Successful"
   },
   {
    "id": "ussf-321",
@@ -1612,6 +1612,27 @@
    "providerStatus": "To Be Determined"
   },
   {
+   "id": "starship-17",
+   "title": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2027-01-31T00:00:00Z",
+   "end": "",
+   "date": "2027-01-31",
+   "precision": "month",
+   "status": "TBD",
+   "note": "Communications · Low Earth Orbit",
+   "where": "Launch Complex 39A Starship Pad · Kennedy Space Center, FL, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "vehicle": "Starship V3",
+   "providerStatus": "To Be Determined"
+  },
+  {
    "id": "ll2-3624047e-9891-420b-820f-7db4a7570383",
    "title": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
    "group": "spacex",
@@ -1819,27 +1840,6 @@
    "windowStart": "2027-03-31T00:00:00Z",
    "windowEnd": "2027-03-31T00:00:00Z",
    "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "To Be Determined"
-  },
-  {
-   "id": "starship-17",
-   "title": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2027-03-31T00:00:00Z",
-   "end": "",
-   "date": "2027-03-31",
-   "precision": "quarter",
-   "status": "TBD",
-   "note": "Communications · Low Earth Orbit",
-   "where": "Launch Complex 39A Starship Pad · Kennedy Space Center, FL, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-   "windowStart": "2027-03-31T00:00:00Z",
-   "windowEnd": "2027-03-31T00:00:00Z",
-   "vehicle": "Starship V3",
    "providerStatus": "To Be Determined"
   },
   {

@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-11T10:11:16Z",
- "checked": "2026-12-11T10:11:16Z",
+ "updated": "2026-12-12T03:19:16Z",
+ "checked": "2026-12-12T03:19:16Z",
  "results": [
   {
    "id": "57ce0a39-d035-4f16-a418-bd6108f78199",
@@ -187,7 +187,7 @@
      "name": null
     }
    },
-   "last_updated": "2026-12-10T15:04:43Z"
+   "last_updated": "2026-12-11T15:06:24Z"
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -289,29 +289,20 @@
    "window_end": "2026-12-11T15:20:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
    "status": {
-    "name": "Go for Launch",
-    "abbrev": "Go"
+    "name": "Launch Successful",
+    "abbrev": "Success"
    },
    "net_precision": {
-    "name": "Minute",
-    "abbrev": "MIN"
+    "name": "Second",
+    "abbrev": "SEC"
    },
    "pad": {
-    "name": "Space Launch Complex 4E",
+    "name": null,
     "location": {
-     "name": "Vandenberg SFB, CA, USA"
+     "name": null
     }
    },
-   "last_updated": "2026-12-11T02:25:38Z",
-   "mission": {
-    "name": "NROL-53",
-    "type": "Government/Top Secret",
-    "orbit": {
-     "name": "Unknown",
-     "abbrev": "N/A"
-    }
-   },
-   "vehicle": "Falcon 9 Block 5"
+   "last_updated": "2026-12-12T00:00:45Z"
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -334,7 +325,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-11T07:47:19Z",
+   "last_updated": "2026-12-11T23:41:20Z",
    "mission": {
     "name": "USSF-321",
     "type": "Government/Top Secret",
@@ -1562,6 +1553,38 @@
    "vehicle": "Falcon 9 Block 5"
   },
   {
+   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "net": "2027-01-31T00:00:00Z",
+   "window_start": "2027-01-31T00:00:00Z",
+   "window_end": "2027-01-31T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Month",
+    "abbrev": "M"
+   },
+   "pad": {
+    "name": "Launch Complex 39A Starship Pad",
+    "location": {
+     "name": "Kennedy Space Center, FL, USA"
+    }
+   },
+   "last_updated": "2026-12-11T18:31:06Z",
+   "mission": {
+    "name": "Starlink Group 30-1 (Starship Flight 17)",
+    "type": "Communications",
+    "orbit": {
+     "name": "Low Earth Orbit",
+     "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Starship V3"
+  },
+  {
    "id": "3624047e-9891-420b-820f-7db4a7570383",
    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
    "net": "2027-02-28T00:00:00Z",
@@ -1880,38 +1903,6 @@
     }
    },
    "vehicle": "Falcon 9 Block 5"
-  },
-  {
-   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-   "net": "2027-03-31T00:00:00Z",
-   "window_start": "2027-03-31T00:00:00Z",
-   "window_end": "2027-03-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
-   "status": {
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "net_precision": {
-    "name": "Quarter 1",
-    "abbrev": "Q1"
-   },
-   "pad": {
-    "name": "Launch Complex 39A Starship Pad",
-    "location": {
-     "name": "Kennedy Space Center, FL, USA"
-    }
-   },
-   "last_updated": "2026-12-06T23:17:33Z",
-   "mission": {
-    "name": "Starlink Group 30-1 (Starship Flight 17)",
-    "type": "Communications",
-    "orbit": {
-     "name": "Low Earth Orbit",
-     "abbrev": "LEO"
-    }
-   },
-   "vehicle": "Starship V3"
   },
   {
    "id": "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01",

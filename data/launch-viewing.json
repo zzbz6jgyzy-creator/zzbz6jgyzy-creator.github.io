@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-11T10:11:16Z",
+ "checked": "2026-12-12T03:19:16Z",
  "editorialUpdated": "2026-12-10T14:30:00+00:00",
  "presets": [
   {
@@ -882,26 +882,18 @@
    "end": "",
    "date": "2026-12-11",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Government/Top Secret · Unknown",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "windowStart": "2026-12-11T14:00:00Z",
    "windowEnd": "2026-12-11T15:20:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch",
-   "pad": {
-    "id": "slc4e",
-    "name": "Vandenberg · SLC-4E",
-    "short": "Vandenberg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "az": 186,
-    "coast": "west"
-   }
+   "vehicle": "",
+   "providerStatus": "Launch Successful",
+   "pad": null
   },
   {
    "id": "ussf-321",
