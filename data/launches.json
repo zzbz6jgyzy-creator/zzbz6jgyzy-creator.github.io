@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-12T03:19:16Z",
- "checked": "2026-12-12T03:19:16Z",
+ "updated": "2026-12-12T19:34:12Z",
+ "checked": "2026-12-12T19:34:12Z",
  "results": [
   {
    "id": "57ce0a39-d035-4f16-a418-bd6108f78199",
@@ -325,7 +325,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-11T23:41:20Z",
+   "last_updated": "2026-12-12T12:29:22Z",
    "mission": {
     "name": "USSF-321",
     "type": "Government/Top Secret",
@@ -338,14 +338,14 @@
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "name": "Falcon 9 Block 5 | USSF-491",
    "net": "2026-12-17T02:21:00Z",
    "window_start": "2026-12-17T02:21:00Z",
    "window_end": "2026-12-17T06:21:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
    "status": {
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "net_precision": {
     "name": "Minute",
@@ -357,9 +357,9 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-10T22:32:10Z",
+   "last_updated": "2026-12-12T12:29:23Z",
    "mission": {
-    "name": "USSF-xxx (\"R-8\")",
+    "name": "USSF-491",
     "type": "Government/Top Secret",
     "orbit": {
      "name": "Low Earth Orbit",
@@ -389,7 +389,7 @@
      "name": "Cape Canaveral SFS, FL, USA"
     }
    },
-   "last_updated": "2026-12-10T14:52:24Z",
+   "last_updated": "2026-12-12T12:29:25Z",
    "mission": {
     "name": "Amazon Leo (LF-04)",
     "type": "Communications",
@@ -453,7 +453,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-11T02:27:41Z",
+   "last_updated": "2026-12-12T12:29:26Z",
    "mission": {
     "name": "Starlink Group 15-19",
     "type": "Communications",
