@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-11T17:34:12Z",
+  "updated": "2026-12-12T17:14:09Z",
   "articles": [
+    {
+      "url": "/dispatch/texas-parks-commission-orders-public-input-boca-chica-sale-spacex-no-vote-no-price.html",
+      "title": "Texas parks chairman orders public input on SpaceX's Boca Chica bid. No sale vote has been taken and no price is public",
+      "date": "2026-12-12T17:14:09Z",
+      "topic": "spacex",
+      "tag": "SpaceX / Starbase",
+      "image": "/assets/dispatch/boca-chica-starbase-sign-2021.jpg",
+      "summary": "On 11 Dec TPWD's chairman directed staff to begin public notice on SpaceX's request to buy about 1,300 acres around Boca Chica State Park. No vote on a sale; SpaceX's offer terms are still pledges.",
+      "pinned": false,
+      "imageAlt": "The Starbase facility sign and a tank farm under a cloudy sky at Boca Chica, Texas",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/boca-chica-starbase-sign-2021",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Texas parks chairman orders Boca Chica public input",
+      "homeTitle": "Texas parks chairman orders public input on SpaceX's Boca Chica bid",
+      "minutes": 7
+    },
+    {
+      "url": "/dispatch/tesla-solar-fab-buys-1345-acres-fort-bend-county-crystal-sun-1731-acre-plan-gap.html",
+      "title": "County records show Tesla bought 1,345 acres for its Texas solar factory. A county agreement described 1,731, and Tesla has not confirmed the site",
+      "date": "2026-12-12T17:13:09Z",
+      "topic": "tesla",
+      "tag": "Energy",
+      "image": "/assets/dispatch/east-blackland-solar-texas-2025.jpg",
+      "summary": "Fort Bend County records show Tesla Solar Fab LLC bought 1,345 acres for Project Crystal Sun, per the Houston Chronicle. A county agreement described 1,731 acres, and Tesla has not confirmed the site.",
+      "pinned": false,
+      "imageAlt": "Rows of solar panels on flat Texas ground behind a chain-link fence under a blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/east-blackland-solar-texas-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla bought 1,345 acres for a Texas solar factory",
+      "homeTitle": "County records show Tesla bought 1,345 acres for its Texas solar factory",
+      "minutes": 7
+    },
+    {
+      "url": "/dispatch/tesla-fsd-supervised-chile-colombia-uruguay-argentina-soon-no-date-no-cars.html",
+      "title": "Tesla says FSD (Supervised) will \"begin soon\" in Chile, Colombia, Uruguay and Argentina. It has not given a date or said which cars",
+      "date": "2026-12-12T17:12:09Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-supercharger-curauma-chile-2025.jpg",
+      "summary": "Tesla's Latin America account says FSD (Supervised) will \"begin soon\" in Chile, Colombia, Uruguay and Argentina. No date, no eligible cars, no version.",
+      "pinned": false,
+      "imageAlt": "Tesla Supercharger posts in a shopping-centre car park in Chile",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-supercharger-curauma-chile-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1280,
+          720
+        ]
+      },
+      "seoTitle": "Tesla says FSD will \"begin soon\" in four countries",
+      "homeTitle": "Tesla says FSD (Supervised) will \"begin soon\" in four South American countries. No date, no cars",
+      "minutes": 6
+    },
+    {
+      "url": "/dispatch/texas-registry-tesla-cybercabs-1561-of-2295-driverless-vehicles-pace-since-october.html",
+      "title": "Texas's driverless-vehicle list now has 2,295 Tesla vehicles. Trackers count 1,561 of them as Cybercabs, 68%",
+      "date": "2026-12-12T17:11:09Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-cybercab-showroom-2024.jpg",
+      "summary": "The Texas DMV automated-vehicle list for Tesla Robotaxi LLC has 2,295 vehicles on 12 Dec. Trackers decoding the VINs count 1,561 Cybercabs and 734 Model Ys.",
+      "pinned": false,
+      "imageAlt": "A gold two-seat Tesla Cybercab with its door raised in a showroom, seen from the side",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-cybercab-showroom-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Texas list has 2,295 Tesla vehicles, 1,561 Cybercabs",
+      "homeTitle": "Texas's driverless list now has 2,295 Tesla vehicles. Trackers count 1,561 as Cybercabs",
+      "minutes": 6
+    },
     {
       "url": "/dispatch/boca-chica-tpwd-dec-11-meeting-spacex-offer-what-is-and-is-not-decided.html",
       "title": "Texas parks officials meet on SpaceX's bid for Boca Chica State Park. The agenda asks to start public notice, not to sell",
@@ -394,7 +498,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 21 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 19 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
