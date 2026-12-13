@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-12-12T18:59:55Z",
+    "updated": "2026-12-13T07:59:57Z",
     "id": "2026.44.25",
     "firstSeen": "2026-12-12T17:33:12Z",
     "source": "https://teslascope.com/software",
-    "count": 6
+    "count": 24
   },
   "europe": {
     "updated": "2026-12-10",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-cybercab-delivery-paperwork-buyers-december-15-agreement-no-delivery-date.html",
+      "image": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026.jpg",
+      "title": "Some Cybercab buyers now see their car in the Tesla app, and one agreement is dated 15 December. Tesla has not set a delivery date",
+      "summary": "Some Cybercab buyers now see the car in the Tesla app with a message that Tesla will contact them to prepare for delivery. One agreement is dated 15 Dec. Tesla has not set a delivery date.",
+      "tag": "Robotaxi",
+      "date": "2026-12-13T17:23:00Z",
+      "thumb": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-holiday-update-2026-44-25-reaches-first-owners-intel-cars-get-grok-fsd-v15-not-in-it.html",
+      "image": "/assets/dispatch/tesla-model-3-highland-interior.jpg",
+      "title": "Tesla's Holiday Update has reached its first owners. Intel cars get Grok, and FSD v15 is not in the build",
+      "summary": "Tesla's Holiday Update began reaching owners on 12 Dec as 2026.44.25. Intel Model 3 and Y get Grok; FSD v15 is not in the customer build.",
+      "tag": "Software",
+      "date": "2026-12-13T17:20:00Z",
+      "thumb": "/assets/dispatch/tesla-model-3-highland-interior-480w.webp"
+    },
     {
       "url": "/dispatch/tesla-solar-fab-buys-1345-acres-fort-bend-county-crystal-sun-1731-acre-plan-gap.html",
       "image": "/assets/dispatch/east-blackland-solar-texas-2025.jpg",
@@ -207,25 +225,7 @@
       "tag": "FSD in Europe",
       "date": "2026-12-11T17:32:12Z",
       "thumb": "/assets/dispatch/berlaymont-building-brussels-480w.webp"
-    },
-    {
-      "url": "/dispatch/wells-fargo-starts-tesla-equal-weight-345-target-sum-of-the-parts-what-it-assumes.html",
-      "image": "/assets/dispatch/tesla-factory-fremont-2011.jpg",
-      "title": "Wells Fargo starts Tesla at Equal Weight with a $345 target. The stock was already there after five lower closes",
-      "summary": "Wells Fargo initiated Tesla at Equal Weight, $345, a sum of the parts with robotaxi at $555 billion. TSLA was $346.04 at 12:26pm ET after five lower closes.",
-      "tag": "Business",
-      "date": "2026-12-11T17:31:12Z",
-      "thumb": "/assets/dispatch/tesla-factory-fremont-2011-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-cybercab-miami-launch-5-dollar-rides-fleet-size-unconfirmed.html",
-      "image": "/assets/dispatch/brickell-downtown-miami-dec-2023.jpg",
-      "title": "Tesla opens Cybercab rides in Miami at $5 a ride, its third Cybercab city. The fleet count is still not public",
-      "summary": "Tesla opened Cybercab rides to the public in Miami at 11am ET on 10 Dec, its first Cybercab city outside Texas, with $5 launch fares. What Tesla posted, what it hasn't said about fleet size, and how Florida law treats robotaxis.",
-      "tag": "Robotaxi",
-      "date": "2026-12-10T17:24:39Z",
-      "thumb": "/assets/dispatch/brickell-downtown-miami-dec-2023-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-12T17:14:09Z"
+  "articlesUpdated": "2026-12-13T17:23:00Z"
 }
