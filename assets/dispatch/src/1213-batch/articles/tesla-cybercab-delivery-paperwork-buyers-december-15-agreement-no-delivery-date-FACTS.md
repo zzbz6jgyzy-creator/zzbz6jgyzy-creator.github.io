@@ -37,7 +37,7 @@ Re-fetched with the honest UA: Drive Tesla (Darryn John, 11 Dec 4:19pm ET), Tesl
 
 ## Update lines for existing pages (final; see cursor-prompt-1213-batch-se.md). All targets exist on origin/main c7a5fe979.
 - cybercab-orders-open: buyers' app notices + one agreement dated 15 Dec; no delivery date (Drive Tesla).
-- Miami Cybercab: ~200 Cybercabs, ~100 more being prepared (Drive Tesla, rider reports; Tesla has not confirmed). XPR's Eric quote DROPPED: Tesla North says Eric was replying to a rider about Austin wait times, not Miami.
+- Miami Cybercab: waits up to an hour, ~200 Cybercabs, ~100 more being prepared (Drive Tesla, Matt Wilson, 13 Dec 11:01am ET, https://driveteslacanada.ca/news/tesla-cybercab-miami-hour-long-wait-times/ , rider reports; Tesla has not confirmed a fleet number). XPR's Eric quote DROPPED from the Miami line: Drive Tesla itself and Tesla North (Alex Diaz, 13 Dec) both say Eric was replying to an Austin rider. Ashok Elluswamy told a Miami rider on 12 Dec "More Cabs coming every week" (Tesla North).
 - Holiday Update announced page; holiday-build page; v15.0.3 promise page (still unmet as of the merge day).
 - cursor-is-now-grok-build (and openai-models-stay-in-grok-build related): Grok 1.6T summary line.
 - super-heavy-to-florida-39a; Flight 16 (B23 rolled back 12 Dec; Ship 45 at Massey's 13 Dec; NET 20 Dec tracker-sourced); spacex-cfo (related).
