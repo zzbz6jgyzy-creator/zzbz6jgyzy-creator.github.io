@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:31:08.202Z",
+  "generatedAt": "2026-12-13T08:00:01.377Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -148,9 +148,9 @@
       "field": "newest-reporting",
       "value": "2026.44.25",
       "label": "Newest reporting build",
-      "at": "2026-12-12T18:59:55.000Z",
+      "at": "2026-12-13T07:59:57.000Z",
       "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3618 cars)",
+      "source": "Teslascope sample (3635 cars)",
       "sourceUrl": "https://teslascope.com/software",
       "href": "/updates.html",
       "summary": "A version appearing in a public sample is not the same as Tesla offering it to a given car."
@@ -174,9 +174,9 @@
       "topic": "tesla-software",
       "tracker": "software",
       "field": "most-common",
-      "value": "2026.44.3.2@19.3",
+      "value": "2026.44.3.2@20.2",
       "label": "Most common sample build",
-      "at": "2026-12-12T18:59:55.000Z",
+      "at": "2026-12-13T07:59:57.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
