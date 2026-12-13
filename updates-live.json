@@ -1,16 +1,65 @@
 {
-  "updated": "2026-12-13T07:59:57Z",
+  "updated": "2026-12-13T23:54:40Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3635,
-  "latest": "2026.44.25",
+  "fleet": 3661,
+  "latest": "2026.44.25.6",
   "versions": [
+    {
+      "id": "2026.44.25.6",
+      "date": "2026-12-13",
+      "count": 0,
+      "fleet": 3661,
+      "percent": 0.0,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": "15.1.1",
+      "features": [
+        {
+          "title": "FSD (Supervised) v15.1.1",
+          "text": "v15 upgrades every part of the end-to-end driving network. Includes: - Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and d\u2026"
+        },
+        {
+          "title": "Holiday Update",
+          "text": "Swipe up to see your new features in the 2026 Holiday Update."
+        },
+        {
+          "title": "Paint Shop Decals",
+          "text": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later."
+        },
+        {
+          "title": "Rear and Side Camera View",
+          "text": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the rear-facing camera button on the steering wheel. Tap the rear camera view to add the side cameras. To show the\u2026"
+        },
+        {
+          "title": "Speed Camera Slowdown",
+          "text": "FSD (Supervised) can now slow down when it detects a speed camera. Press the accelerator or increase your speed profile to cancel the slowdown. If you cancel twice at the same camera, your Tesla saves that location and\u2026"
+        },
+        {
+          "title": "Tesla Reality View",
+          "text": "- New real-time generative driving visualization that continuously streams a view from an arbitrary virtual camera situated above your vehicle, enabling you to see and control what FSD is planning to do. - Select betwee\u2026"
+        },
+        {
+          "title": "Toybox Sound Effects",
+          "text": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on."
+        },
+        {
+          "title": "XL Text Size",
+          "text": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English."
+        }
+      ],
+      "countries": [],
+      "countryCounts": {},
+      "pending": 3,
+      "firstSeen": "2026-12-13T23:13:22Z",
+      "lastSeen": "2026-12-13T23:13:22Z"
+    },
     {
       "id": "2026.44.25",
       "date": "2026-12-12",
-      "count": 24,
-      "fleet": 3635,
-      "percent": 0.7,
+      "count": 30,
+      "fleet": 3661,
+      "percent": 0.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -57,28 +106,30 @@
         "GB",
         "PL",
         "CH",
-        "TW"
+        "TW",
+        "SE"
       ],
       "countryCounts": {
-        "US": 13,
-        "FR": 2,
-        "DE": 2,
+        "US": 16,
+        "FR": 3,
+        "DE": 3,
         "IT": 1,
         "AT": 1,
         "GB": 1,
         "PL": 1,
         "CH": 1,
-        "TW": 1
+        "TW": 1,
+        "SE": 1
       },
-      "pending": 11,
+      "pending": 6,
       "firstSeen": "2026-12-12T17:33:12Z",
-      "lastSeen": "2026-12-13T02:26:36Z"
+      "lastSeen": "2026-12-13T20:54:46Z"
     },
     {
       "id": "2026.44.2",
       "date": "2026-12-11",
       "count": 0,
-      "fleet": 3635,
+      "fleet": 3661,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -94,7 +145,7 @@
       "id": "2026.38.200",
       "date": "2026-12-08",
       "count": 0,
-      "fleet": 3635,
+      "fleet": 3661,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -109,9 +160,9 @@
     {
       "id": "2026.38.6.13",
       "date": "2026-12-07",
-      "count": 391,
-      "fleet": 3635,
-      "percent": 10.8,
+      "count": 393,
+      "fleet": 3661,
+      "percent": 10.7,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.3",
@@ -156,25 +207,29 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 373,
+        "US": 375,
         "CA": 14,
         "PR": 2,
         "MX": 1
       },
-      "pending": 19,
+      "pending": 17,
       "firstSeen": "2026-12-07T07:28:09Z",
-      "lastSeen": "2026-12-12T20:10:45Z"
+      "lastSeen": "2026-12-13T09:52:18Z"
     },
     {
       "id": "2026.45.3.1",
       "date": "2026-12-06",
-      "count": 38,
-      "fleet": 3635,
-      "percent": 1.0,
+      "count": 48,
+      "fleet": 3661,
+      "percent": 1.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
       "features": [
+        {
+          "title": "Minor Fixes",
+          "text": "This release contains minor fixes and improvements"
+        },
         {
           "title": "Tesla Assisted Driving",
           "text": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles\u2026"
@@ -202,10 +257,6 @@
         {
           "title": "Manual Battery Preconditioning",
           "text": "You can now manually precondition your battery to reach its optimal temperature before fast charging to save time. Start preconditioning about one hour before you plan to charge. Once the optimal temperature is reached,\u2026"
-        },
-        {
-          "title": "Security Improvements",
-          "text": "This update includes important security fixes and improvements."
         }
       ],
       "countries": [
@@ -214,34 +265,36 @@
         "IT",
         "BE",
         "DK",
+        "EE",
+        "LT",
         "SK",
         "FI",
-        "EE",
         "HR",
-        "LT"
+        "SI"
       ],
       "countryCounts": {
-        "NL": 12,
-        "CZ": 7,
-        "IT": 5,
+        "NL": 16,
+        "CZ": 8,
+        "IT": 6,
         "BE": 5,
-        "DK": 4,
+        "DK": 5,
+        "EE": 2,
+        "LT": 2,
         "SK": 1,
         "FI": 1,
-        "EE": 1,
         "HR": 1,
-        "LT": 1
+        "SI": 1
       },
-      "pending": 21,
+      "pending": 12,
       "firstSeen": "2026-12-06T23:28:21Z",
-      "lastSeen": "2026-12-12T02:44:09Z"
+      "lastSeen": "2026-12-13T21:51:54Z"
     },
     {
       "id": "2026.38.6.12",
       "date": "2026-12-03",
       "count": 31,
-      "fleet": 3635,
-      "percent": 0.9,
+      "fleet": 3661,
+      "percent": 0.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.2",
@@ -292,9 +345,9 @@
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 734,
-      "fleet": 3635,
-      "percent": 20.2,
+      "count": 752,
+      "fleet": 3661,
+      "percent": 20.5,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -342,32 +395,33 @@
         "CH",
         "DK",
         "ES",
-        "AT",
         "BE",
+        "AT",
         "PL",
-        "NO",
         "TW",
+        "UA",
+        "NO",
         "CZ",
         "IT",
-        "UA",
-        "SE",
         "HU",
+        "SE",
         "IE",
+        "IS",
         "PT",
         "LT",
         "IL",
-        "IS",
+        "TR",
         "MY",
-        "HK",
         "BG",
+        "HK",
         "SK",
         "MX",
-        "TR",
         "CO",
-        "SG"
+        "SG",
+        "TH"
       ],
       "countryCounts": {
-        "US": 504,
+        "US": 519,
         "GB": 41,
         "CA": 33,
         "FR": 25,
@@ -376,39 +430,40 @@
         "CH": 11,
         "DK": 9,
         "ES": 9,
-        "AT": 6,
         "BE": 6,
+        "AT": 6,
         "PL": 6,
-        "NO": 5,
         "TW": 5,
+        "UA": 5,
+        "NO": 5,
         "CZ": 4,
         "IT": 4,
-        "UA": 4,
-        "SE": 3,
         "HU": 3,
+        "SE": 3,
         "IE": 2,
+        "IS": 2,
         "PT": 2,
         "LT": 2,
         "IL": 2,
-        "IS": 2,
+        "TR": 2,
         "MY": 1,
-        "HK": 1,
         "BG": 1,
+        "HK": 1,
         "SK": 1,
         "MX": 1,
-        "TR": 1,
         "CO": 1,
-        "SG": 1
+        "SG": 1,
+        "TH": 1
       },
-      "pending": 90,
+      "pending": 82,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-13T06:16:43Z"
+      "lastSeen": "2026-12-13T23:05:57Z"
     },
     {
       "id": "2026.38.6.6",
       "date": "2026-12-01",
       "count": 0,
-      "fleet": 3635,
+      "fleet": 3661,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -424,7 +479,7 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 132,
-      "fleet": 3635,
+      "fleet": 3661,
       "percent": 3.6,
       "fsd": null,
       "fsdHw3": null,
@@ -521,7 +576,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3635,
+      "fleet": 3661,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -537,8 +592,8 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 3635,
-      "percent": 0.9,
+      "fleet": 3661,
+      "percent": 0.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.0.1",
@@ -590,8 +645,8 @@
       "id": "2026.44.1",
       "date": "2026-11-17",
       "count": 541,
-      "fleet": 3635,
-      "percent": 14.9,
+      "fleet": 3661,
+      "percent": 14.8,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -701,7 +756,7 @@
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 51,
-      "fleet": 3635,
+      "fleet": 3661,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -772,7 +827,7 @@
       "id": "2026.39.6",
       "date": "2026-10-29",
       "count": 42,
-      "fleet": 3597,
+      "fleet": 3635,
       "percent": 1.2,
       "fsd": null,
       "fsdHw3": null,
@@ -827,8 +882,8 @@
       "id": "2026.38.6.1",
       "date": "2026-10-29",
       "count": 140,
-      "fleet": 3635,
-      "percent": 3.9,
+      "fleet": 3661,
+      "percent": 3.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -877,137 +932,6 @@
       "pending": 6,
       "firstSeen": "2026-10-29T19:53:31Z",
       "lastSeen": "2026-12-11T12:16:27Z"
-    },
-    {
-      "id": "2026.38.6",
-      "date": "2026-10-29",
-      "count": 356,
-      "fleet": 3635,
-      "percent": 9.8,
-      "fsd": null,
-      "fsdHw3": null,
-      "fsdHw4": null,
-      "features": [
-        {
-          "title": "Security Improvements",
-          "text": "This update includes important security fixes and improvements."
-        },
-        {
-          "title": "\"Hey Grok\"",
-          "text": "You can now talk to Grok, an intelligent assistant built by xAI. To launch Grok, go to App Launcher > Grok, long-press the voice button on your steering wheel, or say \"Hey Grok.\" Say \"goodbye\" to dismiss. Choose Grok's\u2026"
-        },
-        {
-          "title": "Apple Music",
-          "text": "Add songs to your Apple Music queue directly from Search results and Artist pages. Tap and hold a song, or tap the three-dot menu to play next, add to queue, save to your library, or mark as a favorite. Requires an acti\u2026"
-        },
-        {
-          "title": "Automatic Navigation",
-          "text": "Automatic Navigation now adapts to your routine. In addition to Home, Work, and upcoming calendar events, your vehicle can now suggest and route to the places you visit regularly, like a school drop-off on the way to wo\u2026"
-        },
-        {
-          "title": "Camera Preview",
-          "text": "You can now open Camera Preview at any time, even if your Tesla is not in Park. Go to Controls > Service > Camera Preview and tap on any camera view to see it individually. Tap the grid button to switch back to all came\u2026"
-        },
-        {
-          "title": "Caraoke with Scoring",
-          "text": "Caraoke now scores your singing while in Park. Earn stars and track your high scores in the My Karaoke tab. On the rear display, tap the queue button to show a QR code for passengers to scan and add songs to the queue f\u2026"
-        },
-        {
-          "title": "Custom Wraps",
-          "text": "Use the Mobile App to upload custom wrap designs from images on your phone and send directly to your Tesla. Go to Creations > Wrap > Upload. Requires Mobile App v4.59.0 or later. To access in car, go to App Launcher > T\u2026"
-        },
-        {
-          "title": "Driving Visualization",
-          "text": "Customize your Self-Driving zoom preference. Pinch the visualization or select one of the presets in Controls > Self-Driving > Visualization Camera Zoom."
-        }
-      ],
-      "countries": [
-        "US",
-        "GB",
-        "DE",
-        "FR",
-        "CA",
-        "DK",
-        "NL",
-        "CH",
-        "AT",
-        "IT",
-        "PL",
-        "ES",
-        "PT",
-        "BE",
-        "SE",
-        "CZ",
-        "NO",
-        "HU",
-        "TW",
-        "IL",
-        "UA",
-        "GR",
-        "IS",
-        "SK",
-        "IE",
-        "MY",
-        "TR",
-        "BG",
-        "AU",
-        "AE",
-        "QA",
-        "SG",
-        "HK",
-        "SI",
-        "TH",
-        "RO",
-        "CO",
-        "LT",
-        "PH",
-        "MA"
-      ],
-      "countryCounts": {
-        "US": 114,
-        "GB": 44,
-        "DE": 25,
-        "FR": 20,
-        "CA": 13,
-        "DK": 13,
-        "NL": 12,
-        "CH": 11,
-        "AT": 10,
-        "IT": 10,
-        "PL": 8,
-        "ES": 7,
-        "PT": 6,
-        "BE": 6,
-        "SE": 5,
-        "CZ": 5,
-        "NO": 5,
-        "HU": 4,
-        "TW": 4,
-        "IL": 3,
-        "UA": 3,
-        "GR": 2,
-        "IS": 2,
-        "SK": 2,
-        "IE": 2,
-        "MY": 2,
-        "TR": 2,
-        "BG": 2,
-        "AU": 2,
-        "AE": 2,
-        "QA": 1,
-        "SG": 1,
-        "HK": 1,
-        "SI": 1,
-        "TH": 1,
-        "RO": 1,
-        "CO": 1,
-        "LT": 1,
-        "PH": 1,
-        "MA": 1
-      },
-      "pending": 8,
-      "firstSeen": "2026-10-29T19:08:27Z",
-      "lastSeen": "2026-12-11T20:43:16Z"
     }
   ]
 }
