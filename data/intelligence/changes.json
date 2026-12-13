@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:58:21.068Z",
+  "updated": "2026-12-13T07:31:08.202Z",
   "changes": [
     {
       "type": "appeared",
@@ -98,9 +98,9 @@
       "evidence": "independently_corroborated",
       "source": "Texas DMV list via fsddb.com",
       "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
-      "href": "/cybercab.html",
-      "summary": "Texas Cybercab registrations changed from 1224 to 1561.",
-      "title": "Texas Cybercab registrations",
+      "href": "/cybercab.html#cc-changes",
+      "summary": "Texas Cybercab registrations moved from 1224 to 1561. A registered car isn’t necessarily in service yet.",
+      "title": "Texas Cybercab count",
       "id": "changed|robotaxi:tx-cybercab|2026-12-12T00:00:00.000Z|1561"
     },
     {
