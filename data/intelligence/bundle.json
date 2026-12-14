@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-14T14:30:46.402Z",
+  "generatedAt": "2026-12-14T17:45:28.553Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -272,38 +272,89 @@
   ],
   "changes": [
     {
-      "type": "changed",
-      "factId": "tesla-software:newest-reporting",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "newest-reporting",
-      "previous": "2026.44.25",
-      "next": "2026.44.25.6",
-      "at": "2026-12-14T14:30:42.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3699 cars)",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Newest reporting build changed from 2026.44.25 to 2026.44.25.6.",
-      "title": "Newest reporting build",
-      "id": "changed|tesla-software:newest-reporting|2026-12-14T14:30:42.000Z|2026.44.25.6"
+      "type": "logged",
+      "factId": "dispatch:/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes",
+      "at": "2026-12-14T17:17:39.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
+      "href": "/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
+      "summary": "The EU motor-vehicle committee meets 15 Dec and may vote on Tesla Assisted Driving. It needs 15 of 27 states and 65% of the EU population. France is the only announced yes.",
+      "title": "EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes",
+      "id": "logged|dispatch:/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html|2026-12-14T17:17:39.000Z|EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes"
     },
     {
-      "type": "changed",
-      "factId": "tesla-software:most-common",
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-fsd-v15-1-1-reaches-first-owners-in-holiday-update-2026-44-25-6-musk-says-more-polishing-before-wide-release.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "FSD v15.1.1 has reached its first owners in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing",
+      "at": "2026-12-14T17:16:39.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-fsd-v15-1-1-reaches-first-owners-in-holiday-update-2026-44-25-6-musk-says-more-polishing-before-wide-release.html",
+      "href": "/dispatch/tesla-fsd-v15-1-1-reaches-first-owners-in-holiday-update-2026-44-25-6-musk-says-more-polishing-before-wide-release.html",
+      "summary": "FSD (Supervised) v15.1.1 began reaching Early Access owners on AI4 cars on 13 Dec in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing. No wide-release date.",
+      "title": "FSD v15.1.1 has reached its first owners in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing",
+      "id": "logged|dispatch:/dispatch/tesla-fsd-v15-1-1-reaches-first-owners-in-holiday-update-2026-44-25-6-musk-says-more-polishing-before-wide-release.html|2026-12-14T17:16:39.000Z|FSD v15.1.1 has reached its first owners in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html",
+      "topic": "robotaxi",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are",
+      "at": "2026-12-14T17:15:39.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html",
+      "href": "/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html",
+      "summary": "Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 and 24 stalls. It has not said where they are. Tesla North reports Tesla says both sites are open.",
+      "title": "Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are",
+      "id": "logged|dispatch:/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html|2026-12-14T17:15:39.000Z|Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html",
+      "topic": "robotaxi",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "A pickup hit a Cybercab in Miami. Police blame the pickup's improper turn, but nobody has said who was inside",
+      "at": "2026-12-14T17:14:39.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html",
+      "href": "/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html",
+      "summary": "Miami police say a pickup made an improper left turn into a Cybercab on 13 Dec. No injuries. Whether anyone was inside, or whether the car was driving itself, has not been disclosed.",
+      "title": "A pickup hit a Cybercab in Miami. Police blame the pickup's improper turn, but nobody has said who was inside",
+      "id": "logged|dispatch:/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html|2026-12-14T17:14:39.000Z|A pickup hit a Cybercab in Miami. Police blame the pickup's improper turn, but nobody has said who was inside"
+    },
+    {
+      "type": "appeared",
+      "factId": "tesla-software:wave:2026.44.25.6",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.44.3.2@20.5",
-      "next": "2026.44.3.2@20.6",
+      "field": "wave:2026.44.25.6",
+      "previous": "0",
+      "next": "7",
       "at": "2026-12-14T14:30:42.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.44.3.2@20.5 to 2026.44.3.2@20.6.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-14T14:30:42.000Z|2026.44.3.2@20.6"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.6 first appeared in the Teslascope sample with 7 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
+      "title": "2026.44.25.6",
+      "id": "appeared|tesla-software:wave:2026.44.25.6|2026-12-14T14:30:42.000Z|7"
     },
     {
       "type": "logged",
@@ -474,74 +525,6 @@
       "summary": "Texas Cybercab registrations moved from 1224 to 1561. A registered car isn’t necessarily in service yet.",
       "title": "Texas Cybercab count",
       "id": "changed|robotaxi:tx-cybercab|2026-12-12T00:00:00.000Z|1561"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/boca-chica-tpwd-dec-11-meeting-spacex-offer-what-is-and-is-not-decided.html",
-      "topic": "spacex-launches",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Texas parks officials meet on SpaceX's bid for Boca Chica State Park. The agenda asks to start public notice, not to sell",
-      "at": "2026-12-11T17:34:12.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/boca-chica-tpwd-dec-11-meeting-spacex-offer-what-is-and-is-not-decided.html",
-      "href": "/dispatch/boca-chica-tpwd-dec-11-meeting-spacex-offer-what-is-and-is-not-decided.html",
-      "summary": "TPWD met 11 Dec on SpaceX's request to buy about 1,300 acres around Boca Chica State Park. The agenda asks only to begin public notice. No sale vote; the offer terms are pledges.",
-      "title": "Texas parks officials meet on SpaceX's bid for Boca Chica State Park. The agenda asks to start public notice, not to sell",
-      "id": "logged|dispatch:/dispatch/boca-chica-tpwd-dec-11-meeting-spacex-offer-what-is-and-is-not-decided.html|2026-12-11T17:34:12.000Z|Texas parks officials meet on SpaceX's bid for Boca Chica State Park. The agenda asks to start public notice, not to sell"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/southaven-spacexsi-64-foot-wall-turbine-cuts-45-to-12-mayor-pledge-state-order.html",
-      "topic": "spacex-launches",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Southaven says SpaceXSI will build a 64-foot wall and cut its temporary turbines from 45 to 12. The state order says neither",
-      "at": "2026-12-11T17:33:12.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/southaven-spacexsi-64-foot-wall-turbine-cuts-45-to-12-mayor-pledge-state-order.html",
-      "href": "/dispatch/southaven-spacexsi-64-foot-wall-turbine-cuts-45-to-12-mayor-pledge-state-order.html",
-      "summary": "Southaven's mayor says SpaceXSI will cut temporary turbines from 45 to 12 by year-end and finish a 64-foot wall by late January. Neither figure is in the state order.",
-      "title": "Southaven says SpaceXSI will build a 64-foot wall and cut its temporary turbines from 45 to 12. The state order says neither",
-      "id": "logged|dispatch:/dispatch/southaven-spacexsi-64-foot-wall-turbine-cuts-45-to-12-mayor-pledge-state-order.html|2026-12-11T17:33:12.000Z|Southaven says SpaceXSI will build a 64-foot wall and cut its temporary turbines from 45 to 12. The state order says neither"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/eu-tesla-assisted-driving-vote-december-15-caliber-survey-52-percent.html",
-      "topic": "fsd",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Europeans are split on Tesla's supervised driving ahead of a possible EU vote. Support is weakest where people already use it",
-      "at": "2026-12-11T17:32:12.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/eu-tesla-assisted-driving-vote-december-15-caliber-survey-52-percent.html",
-      "href": "/dispatch/eu-tesla-assisted-driving-vote-december-15-caliber-survey-52-percent.html",
-      "summary": "A Caliber survey for Reuters finds 52% support Tesla's driving system in six EU countries, only 42% in the Netherlands where it is already in use. An EU vote is possible on 15 Dec.",
-      "title": "Europeans are split on Tesla's supervised driving ahead of a possible EU vote. Support is weakest where people already use it",
-      "id": "logged|dispatch:/dispatch/eu-tesla-assisted-driving-vote-december-15-caliber-survey-52-percent.html|2026-12-11T17:32:12.000Z|Europeans are split on Tesla's supervised driving ahead of a possible EU vote. Support is weakest where people already use it"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/wells-fargo-starts-tesla-equal-weight-345-target-sum-of-the-parts-what-it-assumes.html",
-      "topic": "robotaxi",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Wells Fargo starts Tesla at Equal Weight with a $345 target. The stock was already there after five lower closes",
-      "at": "2026-12-11T17:31:12.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/wells-fargo-starts-tesla-equal-weight-345-target-sum-of-the-parts-what-it-assumes.html",
-      "href": "/dispatch/wells-fargo-starts-tesla-equal-weight-345-target-sum-of-the-parts-what-it-assumes.html",
-      "summary": "Wells Fargo initiated Tesla at Equal Weight, $345, a sum of the parts with robotaxi at $555 billion. TSLA was $346.04 at 12:26pm ET after five lower closes.",
-      "title": "Wells Fargo starts Tesla at Equal Weight with a $345 target. The stock was already there after five lower closes",
-      "id": "logged|dispatch:/dispatch/wells-fargo-starts-tesla-equal-weight-345-target-sum-of-the-parts-what-it-assumes.html|2026-12-11T17:31:12.000Z|Wells Fargo starts Tesla at Equal Weight with a $345 target. The stock was already there after five lower closes"
     },
     {
       "type": "changed",
@@ -1086,23 +1069,6 @@
       "summary": "McDowell snapshot: inOrbit 11,213 → 11,208; working 11,199 → 11,194; operational 9,558 → 9,642. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-11-18T02:12:58.000Z|11208"
-    },
-    {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.44.1",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.1",
-      "previous": "0",
-      "next": "2",
-      "at": "2026-11-17T09:18:46.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.1 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.44.1",
-      "id": "appeared|tesla-software:wave:2026.44.1|2026-11-17T09:18:46.000Z|2"
     },
     {
       "type": "changed",
@@ -2405,14 +2371,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-10T14:30:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2426,14 +2392,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-13T20:13:46.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2447,35 +2413,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-14T14:30:46.402Z",
+      "lastChecked": "2026-12-14T17:45:28.553Z",
       "lastVerified": "2026-12-14T14:30:42.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2484,87 +2450,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.305Z",
-      "finished": "2026-12-14T14:30:46.383Z"
+      "started": "2026-12-14T17:45:28.356Z",
+      "finished": "2026-12-14T17:45:28.538Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.383Z",
-      "finished": "2026-12-14T14:30:46.383Z"
+      "started": "2026-12-14T17:45:28.538Z",
+      "finished": "2026-12-14T17:45:28.538Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.383Z",
-      "finished": "2026-12-14T14:30:46.383Z"
+      "started": "2026-12-14T17:45:28.538Z",
+      "finished": "2026-12-14T17:45:28.539Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.383Z",
-      "finished": "2026-12-14T14:30:46.392Z"
+      "started": "2026-12-14T17:45:28.539Z",
+      "finished": "2026-12-14T17:45:28.546Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.392Z",
-      "finished": "2026-12-14T14:30:46.396Z"
+      "started": "2026-12-14T17:45:28.546Z",
+      "finished": "2026-12-14T17:45:28.548Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.396Z",
-      "finished": "2026-12-14T14:30:46.397Z"
+      "started": "2026-12-14T17:45:28.548Z",
+      "finished": "2026-12-14T17:45:28.550Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.397Z",
-      "finished": "2026-12-14T14:30:46.398Z"
+      "started": "2026-12-14T17:45:28.550Z",
+      "finished": "2026-12-14T17:45:28.550Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.398Z",
-      "finished": "2026-12-14T14:30:46.399Z"
+      "started": "2026-12-14T17:45:28.550Z",
+      "finished": "2026-12-14T17:45:28.551Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.399Z",
-      "finished": "2026-12-14T14:30:46.399Z"
+      "started": "2026-12-14T17:45:28.551Z",
+      "finished": "2026-12-14T17:45:28.551Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.399Z",
-      "finished": "2026-12-14T14:30:46.400Z"
+      "started": "2026-12-14T17:45:28.551Z",
+      "finished": "2026-12-14T17:45:28.552Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.400Z",
-      "finished": "2026-12-14T14:30:46.401Z"
+      "started": "2026-12-14T17:45:28.552Z",
+      "finished": "2026-12-14T17:45:28.553Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.401Z",
-      "finished": "2026-12-14T14:30:46.401Z"
+      "started": "2026-12-14T17:45:28.553Z",
+      "finished": "2026-12-14T17:45:28.553Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-14T14:30:46.401Z",
-      "finished": "2026-12-14T14:30:46.402Z"
+      "started": "2026-12-14T17:45:28.553Z",
+      "finished": "2026-12-14T17:45:28.553Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-14T14:30:46.402Z",
+    "generatedAt": "2026-12-14T17:45:28.553Z",
     "factCount": 19,
-    "changeCount": 123,
+    "changeCount": 121,
     "conflictCount": 2,
     "issues": [
       {
