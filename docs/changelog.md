@@ -1,3 +1,13 @@
+## 14 Dec 2026 (evening dispatch)
+
+- Dispatch (evening): four original stories in one publish, all dated 14 Dec. None of the four carries a share price.
+- EU states may vote on Tesla Assisted Driving on Tuesday 15 Dec. A yes needs 15 of 27 countries and 65% of the population; France is the only announced yes. Rechecked before merge: no vote result, postponement or Commission statement. Hero: reused live EmDee Berlaymont, 14 Sep 2019, CC BY-SA 4.0.
+- FSD (Supervised) v15.1.1 began reaching Early Access owners on AI4 cars in Holiday Update build 2026.44.25.6. Musk replied "Just a bit more polishing …" with no wide-release date. Rechecked Not a Tesla App: still Early Access only. Hero: Ethan Llamas, Tesla Model Y 2025 interior, 29 Mar 2025, CC BY-SA 4.0.
+- Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin (96 and 24 stalls). Neither post names an address or says "open"; Tesla North reports Tesla says both are open. Hero: Tony Webster, Colorado Supercharger, 15 May 2025, CC BY 4.0 (file photo, not an Austin site).
+- A pickup hit a Cybercab in Miami on 13 Dec. Police blame the pickup's improper turn; no injuries; occupancy and whether the car was driving itself not disclosed. Hero: reused live Daniel Lu (Dllu) Cybercab on I-280, 19 Sep 2026, CC BY-SA 4.0; driver already blurred on main.
+- Also records the 15 Dec vote preview on the postponement, Caliber and China/France pages and FSD Europe; China FSD subscription listing (CnEVPost); v15.1.1 Early Access on the Holiday customer-build, announcement, employee-build and v15.0.3 promise pages; Austin Robotaxi-only Superchargers on the Austin zone page; the Miami crash on the Miami launch page; Grünheide's partial application on the Giga Berlin Cybercab page; Booster 24's Gigabay move on the Kennedy offload page; and related pins on the Texas registry and Robotaxi safety-report pages. Left `/fsd.html`, `/fsd-tracker.html`, `/robotaxi.html` and `/starship.html` to the builders (generated data views). PR #351 was left alone.
+- FSD v15.0.3 December-promise countdown restamped to 17 days (31 minus 14 Dec) on the article, `data/promises.json`, Dispatch card, related cards and the holiday-update pages.
+
 ## 13 Dec 2026 (evening dispatch)
 
 - Dispatch (evening): four original stories in one publish, all dated 13 Dec. None of the four carries a share price (Sunday; Friday 11 Dec close is TSLA $349.17 if a price is ever added).
