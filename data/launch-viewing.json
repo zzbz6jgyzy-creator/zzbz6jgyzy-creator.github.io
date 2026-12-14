@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-14T00:49:48Z",
+ "checked": "2026-12-14T15:35:31Z",
  "editorialUpdated": "2026-12-10T14:30:00+00:00",
  "presets": [
   {
@@ -904,26 +904,18 @@
    "end": "",
    "date": "2026-12-14",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Government/Top Secret · Polar Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "204d06d4-dc38-4551-9f8b-129db30504c5",
    "windowStart": "2026-12-14T00:11:00Z",
    "windowEnd": "2026-12-14T04:11:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch",
-   "pad": {
-    "id": "slc4e",
-    "name": "Vandenberg · SLC-4E",
-    "short": "Vandenberg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "az": 186,
-    "coast": "west"
-   }
+   "vehicle": "",
+   "providerStatus": "Launch Successful",
+   "pad": null
   },
   {
    "id": "ussf-491",
