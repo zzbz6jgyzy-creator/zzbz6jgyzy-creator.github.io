@@ -1,33 +1,47 @@
 window.STARSHIP = {
-  updated: "2026-12-10",
+  updated: "2026-12-15",
   note:
-    "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). SpaceX has not announced a Flight 16 date. Not affiliated with SpaceX.",
+    "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Not affiliated with SpaceX.",
   next: {
-    flight: 16,
-    start: null,
-    precision: "none",
-    inFlight: false,
-    pad: "",
-    booster: "B23",
-    ship: "S43",
-    block: "",
-    headline: "No official date · 16–22 Dec windows reported",
-    tested:
-      "SpaceX has not announced a date for Flight 16, and its launches page listed no Starship flight when we checked on 10 Dec 2026. SpaceX posted on 6 Dec that Ship 43 completed a full-duration six-engine static fire. Drive Tesla Canada reports that Booster 23 reached Pad 2 on 9 Dec for its own static fire, and NASASpaceFlight reported on 4 Dec that a modification to the FAA launch licence is still needed. A reported airspace notice has daily windows from 16 to 22 Dec, 3:00 to 4:55pm CT, but doesn't name Flight 16. A hazard notice or planning date is not a launch date.",
-    objectives: [],
-    coverage: [
-      { label: "What is confirmed for Flight 16 (9 Dec)", url: "/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html" },
-      { label: "SpaceX: Ship 43 static fire (6 Dec)", url: "https://x.com/SpaceX/status/2129625872361525345" },
-      { label: "Drive Tesla Canada: 16–22 Dec hazard windows", url: "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/" },
-      { label: "NASASpaceFlight: licence change still needed (4 Dec)", url: "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/" },
-      { label: "Starlust: 16 Dec planning date", url: "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/" },
-      { label: "Flight 15 recap", url: "/dispatch/starship-flight-15-full-recap.html" },
-      { label: "Flight 15 hub", url: "/starship-flight-15.html" },
-      { label: "Ship 42 hub", url: "/ship-42.html" },
-      { label: "Starship tracker", url: "/starship.html" },
-      { label: "SpaceX launches", url: "https://www.spacex.com/launches" },
-      { label: "Calendar", url: "/calendar.html" },
+    "flight": 16,
+    "start": "2026-12-20T15:00:00-06:00",
+    "end": "2026-12-20T16:15:00-06:00",
+    "precision": "datetime",
+    "confirmed": false,
+    "inFlight": false,
+    "pad": "Starbase Pad 2",
+    "booster": "B23",
+    "ship": "S43",
+    "block": "V3",
+    "officialSource": "https://www.spacex.com/launches/starship-flight-16",
+    "headline": "20 December target · pending regulatory approval",
+    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT. SpaceX confirmed a full-duration static fire of all 33 engines on Booster 23, following Ship 43’s six-engine static fire. Separately, SpaceX confirmed that Booster 24 arrived at Kennedy Space Center in Florida; it is not the Flight 16 booster.",
+    "objectives": [
+      "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
+      "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
     ],
+    "coverage": [
+      {
+        "label": "SpaceX: Flight 16 mission and window",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      {
+        "label": "SpaceX: Booster 23 static fire",
+        "url": "https://x.com/SpaceX/status/2131794819584491979"
+      },
+      {
+        "label": "SpaceX: Ship 43 static fire",
+        "url": "https://x.com/SpaceX/status/2129625872361525345"
+      },
+      {
+        "label": "SpaceX: Booster 24 arrival at Kennedy",
+        "url": "https://x.com/SpaceX/status/2132196745656356975"
+      },
+      {
+        "label": "Can I see the launch?",
+        "url": "/see-the-launch.html?launch=starship-16"
+      }
+    ]
   },
 
   schedule: [

@@ -74,7 +74,9 @@ async def main():
      await tap(page,'#pr-reset')
      await tap(page,'[data-pr-status="Delivered"]');await count(page,7)
      await page.locator('[data-pr-status="Delivered"]').press('Home');await count(page,71)
-     await page.locator('#pr-query').fill('EU-wide');await count(page,1)
+     await page.locator('#pr-query').fill('EU-wide');await count(page,2)
+     ids=await page.locator('#pr-results [data-pr-record]').evaluate_all("(rows) => rows.map(row => row.dataset.prRecord)")
+     assert set(ids)=={FIRST,'fsd-eu-china-approval-december-2026'}
      await tap(page,'#pr-results [data-pr-save="'+FIRST+'"]')
      assert await page.locator('#pr-saved-count').inner_text()=='1'
      await page.locator('#pr-company').select_option('SpaceX');await count(page,0)
@@ -111,8 +113,10 @@ async def main():
       assert await page.locator(f'#pr-results [data-pr-record="{FIRST}"], #pr-results .pr-timeline-title[data-pr-open="{FIRST}"]').count()==1
     elif mode=='stale':
      assert await page.locator('#pr-runtime-status').inner_text()
-     await page.locator('#pr-query').fill('EU-wide');await count(page,1)
-     assert (await page.locator('#pr-results .pr-status').inner_text()).strip().lower()=='in progress'
+     await page.locator('#pr-query').fill('EU-wide');await count(page,2)
+     ids=await page.locator('#pr-results [data-pr-record]').evaluate_all("(rows) => rows.map(row => row.dataset.prRecord)")
+     assert set(ids)=={FIRST,'fsd-eu-china-approval-december-2026'}
+     assert (await page.locator(f'#pr-results [data-pr-record="{FIRST}"] .pr-status').inner_text()).strip().lower()=='in progress'
      raw_status=await page.locator('#pr-data').evaluate('(e)=>JSON.parse(e.textContent).raw.promises.find(p=>p.id==="fsd-eu-approval-q1-2027").status')
      assert raw_status=='In progress'
     elif mode=='legacy':

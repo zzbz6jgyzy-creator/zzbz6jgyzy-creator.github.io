@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-10",
+  "reviewed": "2026-12-15",
   "sources": [
     {
       "id": "q1-update",
@@ -44,8 +44,8 @@
       "kind": "primary",
       "title": "Tesla's worldwide FSD (Supervised) market list, as recorded in our global tracker",
       "url": "https://www.tesla.com/fsd/safety",
-      "date": "2026-10-26",
-      "checked": "2026-10-26"
+      "date": "2026-12-15",
+      "checked": "2026-12-15"
     },
     {
       "id": "eurostat",
@@ -328,6 +328,11 @@
     "caveat": "The ratio is our own calculation: active subscriptions divided by cumulative deliveries, which Tesla defines as all new vehicles delivered to customers plus any unsupervised Robotaxis placed into commercial operation. Older cars leave the fleet and some owners use FSD on a car they bought secondhand, so it is a proxy for take rate, not a figure Tesla reports."
   },
   "changes": [
+    {
+      "date": "2026-12-15",
+      "kind": "update",
+      "text": "Tesla’s worldwide availability list now includes 24 markets. Newly reflected here: Argentina, Chile, Colombia, Uruguay, China, Finland, Italy and Latvia. The EU committee vote is a separate step, not a rollout across all member states."
+    },
     {
       "date": "2026-12-10",
       "kind": "update",
@@ -1087,7 +1092,7 @@
     "heatDays": 8
   },
   "atlas": {
-    "asOf": "2026-11-24",
+    "asOf": "2026-12-15",
     "source": "tesla-markets",
     "countries": [
       {
@@ -1128,7 +1133,7 @@
         "region": "Asia-Pacific",
         "lon": 104,
         "lat": 35,
-        "status": "uncertain"
+        "status": "listed"
       },
       {
         "code": "KR",
@@ -1248,7 +1253,7 @@
         "region": "Europe",
         "lon": 12.6,
         "lat": 42.8,
-        "status": "not_listed"
+        "status": "listed"
       },
       {
         "code": "ES",
@@ -1280,7 +1285,7 @@
         "region": "Europe",
         "lon": 26,
         "lat": 64,
-        "status": "not_listed"
+        "status": "listed"
       },
       {
         "code": "IE",
@@ -1352,7 +1357,7 @@
         "region": "Europe",
         "lon": 24.6,
         "lat": 56.9,
-        "status": "not_listed"
+        "status": "listed"
       },
       {
         "code": "CY",
@@ -1512,12 +1517,36 @@
         "region": "Americas",
         "lon": -71,
         "lat": -33,
-        "status": "not_listed"
+        "status": "listed"
+      },
+      {
+        "code": "AR",
+        "name": "Argentina",
+        "lon": -64,
+        "lat": -35,
+        "region": "Americas",
+        "status": "listed"
+      },
+      {
+        "code": "CO",
+        "name": "Colombia",
+        "lon": -74,
+        "lat": 4.6,
+        "region": "Americas",
+        "status": "listed"
+      },
+      {
+        "code": "UY",
+        "name": "Uruguay",
+        "lon": -56,
+        "lat": -33,
+        "region": "Americas",
+        "status": "listed"
       }
     ]
   },
   "europe": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-15",
     "popSource": "eurostat",
     "popAsOf": "2025-01-01",
     "populationTotal": 450646971,
@@ -1622,7 +1651,7 @@
         "name": "Italy",
         "recognised": true,
         "permission": "recorded",
-        "listed": false,
+        "listed": true,
         "observed": false,
         "population": 58943464
       },
@@ -1658,7 +1687,7 @@
         "name": "Finland",
         "recognised": true,
         "permission": "recorded",
-        "listed": false,
+        "listed": true,
         "observed": false,
         "population": 5635971
       },
@@ -1739,7 +1768,7 @@
         "name": "Latvia",
         "recognised": true,
         "permission": "recorded",
-        "listed": false,
+        "listed": true,
         "observed": false,
         "population": 1860565
       },
@@ -1887,7 +1916,7 @@
   },
   "sourcesPinned": {
     "eurostatUpdated": "2026-09-25",
-    "teslaMarketsChecked": "2026-10-26"
+    "teslaMarketsChecked": "2026-12-15"
   },
   "claims": {
     "asOf": "2026-02-19",

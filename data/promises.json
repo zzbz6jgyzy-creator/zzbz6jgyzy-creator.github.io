@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-15",
  "promises": [
   {
    "id": "fsd-90-percent-2013",
@@ -2441,9 +2441,20 @@
    },
    "deadline": "2026-12-31",
    "status": "In progress",
-   "evidence": [],
+   "evidence": [
+    {
+     "text": "Invited buyers reported delivery-preparation notices; one purchase agreement was dated 15 December. That is not a confirmed handover appointment or evidence that Tesla delivered the car.",
+     "source": {
+      "outlet": "Drive Tesla",
+      "title": "Tesla Cybercab buyers begin receiving delivery notices and purchase documents",
+      "url": "https://driveteslacanada.ca/news/cybercab-first-deliveries/",
+      "date": "2026-12-11"
+     },
+     "date": "2026-12-11"
+    }
+   ],
    "revisions": [],
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-15",
    "note": "Sales are expected to scale in 2027. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript. Corrected on 10 Dec 2026: the title and paraphrase said “just a few”, which went further than the transcript's “gonna sell a few cybercabs this month”."
   },
   {
@@ -2484,10 +2495,20 @@
       "date": "2026-12-04"
      },
      "date": "2026-12-04"
+    },
+    {
+     "text": "EU member states backed EU-wide type approval on 15 December. The European Commission’s formal decision and Dutch authority’s EU-wide type approval still follow. The vote itself is not final approval or EU-wide activation and says nothing about Chinese regulatory clearance.",
+     "source": {
+      "outlet": "Tesla Europe",
+      "title": "EU countries voted to approve Tesla Assisted Driving",
+      "url": "https://x.com/teslaeurope/status/2132784551839637855",
+      "date": "2026-12-15"
+     },
+     "date": "2026-12-15"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-15",
    "note": "Regulators decide the timing, not Tesla. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
   },
   {
@@ -2548,10 +2569,20 @@
       "date": "2026-12-09"
      },
      "date": "2026-12-09"
+    },
+    {
+     "text": "Early customer cars have been observed on Holiday Update 2026.44.25.6 with FSD v15.1.1 and 2026.44.25.7 with v15.1.2. The limited sample does not establish a wide rollout.",
+     "source": {
+      "outlet": "Teslascope",
+      "title": "Tesla software rollout observations",
+      "url": "https://teslascope.com/software",
+      "date": "2026-12-15"
+     },
+     "date": "2026-12-15"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-15",
    "note": "Musk wrote this on X on 21 Nov 2026 at the end of a longer post, and answered \"Yeah\" when asked whether v15 would come with a holiday update. He gave no date or list of eligible cars, and \"wide release\" is not defined."
   },
   {

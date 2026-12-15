@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-11-24",
-  "revision": "2026-12-09-global-1",
+  "reviewed": "2026-12-15",
+  "revision": "2026-12-15-global-1",
   "listed": [
     "US",
     "CA",
@@ -18,7 +18,15 @@
     "SI",
     "CZ",
     "HR",
-    "SK"
+    "SK",
+    "LV",
+    "FI",
+    "IT",
+    "CN",
+    "AR",
+    "CL",
+    "CO",
+    "UY"
   ],
   "countries": [
     {
@@ -391,6 +399,27 @@
       "region": "Americas",
       "lon": -71,
       "lat": -33
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "lon": -64,
+      "lat": -35,
+      "region": "Americas"
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "lon": -74,
+      "lat": 4.6,
+      "region": "Americas"
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "lon": -56,
+      "lat": -33,
+      "region": "Americas"
     }
   ],
   "sources": [
@@ -400,7 +429,7 @@
       "url": "https://www.tesla.com/fsd/safety",
       "type": "manufacturer",
       "note": "Current market list in the availability FAQ. A market listing is not a VIN-level eligibility decision.",
-      "checked": "2026-10-26"
+      "checked": "2026-12-15"
     },
     {
       "id": "tesla-us",
@@ -529,6 +558,22 @@
       "type": "media",
       "note": "4 Dec 2026 Dispatch piece on Tesla China's page, Reuters and CarNewsChina reporting, and what Tesla has not said about regulatory approval.",
       "checked": "2026-12-09"
+    },
+    {
+      "id": "latam-tessie",
+      "label": "Tessie firmware observation: 2026.46.3.2",
+      "url": "https://stats.tessie.com/versions/2026.46.3.2",
+      "type": "tracker",
+      "checked": "2026-12-15",
+      "note": "Observed firmware and feature notes, not a population-wide rollout."
+    },
+    {
+      "id": "latam-observed",
+      "label": "TeslaNorth: early South American rollout",
+      "url": "https://teslant.com/en/news/tesla-fsd-supervised-south-america-chile-colombia-uruguay-argentina-2026-12",
+      "type": "media",
+      "checked": "2026-12-15",
+      "note": "Reported early installations in Chile and Colombia."
     }
   ],
   "versions": [
@@ -594,6 +639,25 @@
     }
   ],
   "events": [
+    {
+      "id": "latam-2026-12",
+      "date": "2026-12-13",
+      "precision": "day",
+      "type": "availability",
+      "title": "Tesla lists four South American markets",
+      "summary": "Tesla lists Argentina, Chile, Colombia and Uruguay. Tessie first recorded firmware 2026.46.3.2 on 13 December; reporting identifies early installs in Chile and Colombia. A manufacturer listing does not establish access for every car.",
+      "countries": [
+        "AR",
+        "CL",
+        "CO",
+        "UY"
+      ],
+      "sources": [
+        "tesla-world",
+        "latam-tessie",
+        "latam-observed"
+      ]
+    },
     {
       "id": "fsd-v15",
       "date": "2026-11-21",
@@ -701,7 +765,7 @@
     }
   ],
   "notes": {
-    "CN": "Historical launch reporting conflicts with the current global list, which omits China. Current scope is unresolved here; check Tesla China and your vehicle before relying on access.",
+    "CN": "Tesla lists China. Features, rollout stage and vehicle eligibility may differ; check the Tesla app for your car.",
     "KR": "Tesla lists South Korea. Imported vehicles, local builds and model years may differ; this tracker does not establish a hardware or import-origin entitlement.",
     "PR": "Puerto Rico is counted as a separate Tesla market, not as an additional sovereign country."
   }

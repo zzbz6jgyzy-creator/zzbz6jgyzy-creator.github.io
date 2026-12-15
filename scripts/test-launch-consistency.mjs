@@ -1,4 +1,5 @@
 import fs from "fs";
+import vm from "node:vm";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
@@ -48,8 +49,13 @@ const patchedBand = patched.find((e) => e.id === "f9-bandwagon5");
 if (patchedBand && Date.parse(patchedBand.start) === Date.parse(band.start)) ok("shared start overlay");
 else bad("shared start overlay", patchedBand && patchedBand.start);
 
-if (/flight: 16/.test(ship) && /inFlight: false/.test(ship) && /start: null/.test(ship)) ok("starship next is F16 unannounced");
-else bad("starship next is F16 unannounced", "Flight 16 should be next with no fabricated NET");
+const shipCatalog = { window: {} };
+vm.runInNewContext(ship, shipCatalog);
+const next = shipCatalog.window.STARSHIP.next;
+const flight16 = events.events["starship-flight-16"];
+if (next.flight === 16 && !next.inFlight && next.confirmed === false && next.start === flight16.start && next.end === flight16.end)
+  ok("Flight 16 uses the shared published window without a confirmed liftoff time");
+else bad("Flight 16 launch window", "Starship tracker and shared event window disagree");
 
 const f15live = (live.events || []).find((e) => e.id === "starship-flight-15");
 if (f15live && f15live.status === "ended" && f15live.start === "2026-11-13T16:45:00-06:00") ok("live-data F15 flown");

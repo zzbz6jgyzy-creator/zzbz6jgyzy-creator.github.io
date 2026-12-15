@@ -1,8 +1,8 @@
 // Generated from data/fsd-europe.json by scripts/build-fsd-europe.mjs. Edit the JSON source.
 window.FSD_EUROPE = {
   "schemaVersion": 1,
-  "updated": "2026-12-10",
-  "revision": "2026-12-10.1",
+  "updated": "2026-12-15",
+  "revision": "2026-12-15.1",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -29,10 +29,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -70,7 +70,8 @@ window.FSD_EUROPE = {
         "s-ddf43be4eb49",
         "s-27eff0758607",
         "s-bbznll-20261110",
-        "s-fsd-watcher-de-20261110"
+        "s-fsd-watcher-de-20261110",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -124,10 +125,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -160,7 +161,8 @@ window.FSD_EUROPE = {
         "s-954b301ed9a7",
         "s-db0bbde0b445",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -210,10 +212,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -244,7 +246,8 @@ window.FSD_EUROPE = {
         "s-c55a052f27a6",
         "s-4ec18ab8360c",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -290,10 +293,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -324,7 +327,8 @@ window.FSD_EUROPE = {
         "s-c55a052f27a6",
         "s-4c89088d4eff",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -370,10 +374,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -406,7 +410,8 @@ window.FSD_EUROPE = {
         "s-10384cf0f7d3",
         "s-809d6f317968",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -456,10 +461,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -490,7 +495,8 @@ window.FSD_EUROPE = {
         "s-c55a052f27a6",
         "s-27dbaf13ccd4",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -536,10 +542,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "reported",
@@ -574,7 +580,8 @@ window.FSD_EUROPE = {
         "s-c2bbdc3c57b4",
         "s-fdfea0826668",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -624,10 +631,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -658,7 +665,8 @@ window.FSD_EUROPE = {
         "s-c55a052f27a6",
         "s-87e4a94f8542",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -863,13 +871,13 @@ window.FSD_EUROPE = {
         "reviewedAt": "2026-11-20"
       },
       "availability": {
-        "status": "not_listed",
+        "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-23",
-        "note": "Tesla Europe said on 20 Nov that rollout begins soon, with no date. That is not a Tesla listing. This tracker's last manufacturer availability page remains inaccessible, so Italy is not independently listed here."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -906,16 +914,21 @@ window.FSD_EUROPE = {
         "s-c55a052f27a6",
         "s-a0fab7ffcd45",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
-      "stage": "recognised",
-      "rolloutLive": false,
+      "stage": "live",
+      "rolloutLive": true,
       "date": "2026-11-20",
       "pop": 59,
       "regulator": "Ministry of Transport (MIT)",
-      "note": "National recognition recorded on 20 Nov 2026: provisional approval by the Ministero delle infrastrutture e dei trasporti, announced by Salvini. Tesla Europe says rollout begins soon; no date, and Tesla listing is not independently confirmed. Driver supervision remains required. Twelfth EU country.",
+      "note": "Tesla lists customer availability; eligibility depends on the vehicle and region.",
       "sources": [
+        {
+          "label": "Tesla vehicle safety FAQ: markets listed for FSD (Supervised)",
+          "url": "https://www.tesla.com/fsd/safety"
+        },
         {
           "label": "Matteo Salvini on X, 20 Nov 2026",
           "url": "https://x.com/matteosalvinimi/status/2123739830194512067"
@@ -1195,13 +1208,13 @@ window.FSD_EUROPE = {
         "reviewedAt": "2026-11-17"
       },
       "availability": {
-        "status": "not_listed",
+        "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-23",
-        "note": "Traficom says Tesla can immediately start offering the system in Finland. That is not a Tesla listing. This tracker’s last manufacturer availability page remains 403, so Finland is not independently listed here."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -1237,16 +1250,21 @@ window.FSD_EUROPE = {
         "s-traficom-fi-20261111",
         "s-07f6e5d3dd29",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
-      "stage": "recognised",
-      "rolloutLive": false,
+      "stage": "live",
+      "rolloutLive": true,
       "date": "2026-11-10",
       "pop": 5.6,
       "regulator": "Traficom",
-      "note": "National recognition recorded on 10 Nov 2026. Traficom says Tesla can start offering the system immediately; Tesla listing is not independently confirmed. Driver supervision remains required. Commercial taxi use announced (Menevä, 100 Model Y, rides not started).",
+      "note": "Tesla lists customer availability; eligibility depends on the vehicle and region.",
       "sources": [
+        {
+          "label": "Tesla vehicle safety FAQ: markets listed for FSD (Supervised)",
+          "url": "https://www.tesla.com/fsd/safety"
+        },
         {
           "label": "Traficom, English notice, 11 Nov 2026",
           "url": "https://www.traficom.fi/en/news/teslas-driver-assistance-system-now-permitted-finnish-roads"
@@ -1795,10 +1813,10 @@ window.FSD_EUROPE = {
         "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-26",
-        "note": "Tesla’s current availability list includes this market; vehicle eligibility still applies."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -1832,7 +1850,8 @@ window.FSD_EUROPE = {
         "s-ec307461c898",
         "s-821a7fb3b2e7",
         "s-060ebaff33f8",
-        "s-dcfa56db63ec"
+        "s-dcfa56db63ec",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
       "stage": "live",
@@ -1883,14 +1902,13 @@ window.FSD_EUROPE = {
         "reviewedAt": "2026-10-28"
       },
       "availability": {
-        "status": "not_listed",
+        "status": "listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6",
-          "s-tesla-mag-20261108"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-11-10",
-        "note": "Tesla Mag, citing Tesla’s vehicle-safety-report page on 8 Nov 2026, says Tesla lists Latvia among ten deployed European markets. This tracker’s manufacturer availability page (tesla.com/nl_NL/support/tesla-assisted-driving) remains 403, so Latvia is not independently re-listed here. Tesla Europe still said rollout begins soon on 26 Oct."
+        "reviewedAt": "2026-12-15",
+        "note": "Tesla lists customer availability in this market. Vehicle eligibility still applies; this listing does not establish a first customer install date."
       },
       "observations": {
         "status": "unverified",
@@ -1933,16 +1951,21 @@ window.FSD_EUROPE = {
         "s-b143c16ac1d2",
         "s-26c6def121b8",
         "s-1ec6ca08a6fe",
-        "s-tesla-mag-20261108"
+        "s-tesla-mag-20261108",
+        "s-tesla-safety-markets-20261215"
       ],
       "status": "approved",
-      "stage": "recognised",
-      "rolloutLive": false,
+      "stage": "live",
+      "rolloutLive": true,
       "date": "2026-10-26",
       "pop": 1.9,
       "regulator": "Ministry of Transport / CSDD",
-      "note": "National recognition recorded on 26 Oct 2026. Tesla Mag reports Tesla listed Latvia as deployed on 8 Nov 2026; this tracker has not independently re-checked Tesla’s manufacturer page (403). Teslascope’s 10 Nov sample of 2026.39.6 does not include Latvia.",
+      "note": "Tesla lists customer availability; eligibility depends on the vehicle and region.",
       "sources": [
+        {
+          "label": "Tesla vehicle safety FAQ: markets listed for FSD (Supervised)",
+          "url": "https://www.tesla.com/fsd/safety"
+        },
         {
           "label": "Tesla Assisted Driving availability and conditions",
           "url": "https://www.tesla.com/nl_NL/support/tesla-assisted-driving"
@@ -2378,6 +2401,37 @@ window.FSD_EUROPE = {
     }
   ],
   "sources": [
+    {
+      "id": "s-tesla-safety-markets-20261215",
+      "url": "https://www.tesla.com/fsd/safety",
+      "label": "Tesla vehicle safety FAQ: markets listed for FSD (Supervised)",
+      "type": "manufacturer",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "s-ft-commission-20261215",
+      "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2",
+      "label": "Financial Times, 15 Dec: Commission expects formal decision in January",
+      "type": "media",
+      "checkedAt": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "s-tesla-eu-rollout-20261215",
+      "url": "https://x.com/teslaeurope/status/2132784660543390140",
+      "label": "Tesla Europe, 15 Dec: software ready; rollout to follow formal approval",
+      "type": "manufacturer",
+      "checkedAt": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "s-tesla-eu-vote-20261215",
+      "url": "https://x.com/teslaeurope/status/2132784551839637855",
+      "label": "Tesla Europe, 15 Dec: EU member states voted in favour",
+      "type": "manufacturer",
+      "checkedAt": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
     {
       "id": "s-cna-tad-postpone-20261125",
       "url": "https://www.channelnewsasia.com/business/eu-postpones-discussion-approve-teslas-self-driving-tech-6581441",
@@ -3269,9 +3323,32 @@ window.FSD_EUROPE = {
       ],
       "sourceType": "media",
       "reviewedAt": "2026-12-10"
+    },
+    {
+      "id": "event-tcmv-vote-2026-12-15",
+      "date": "2026-12-15",
+      "precision": "day",
+      "country": null,
+      "type": "committee",
+      "summary": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
+      "evidence": [
+        "s-tesla-eu-vote-20261215",
+        "s-ft-commission-20261215",
+        "s-tesla-eu-rollout-20261215"
+      ],
+      "sourceType": "manufacturer",
+      "reviewedAt": "2026-12-15"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-15",
+      "code": "",
+      "type": "committee",
+      "text": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
+      "source": "https://x.com/teslaeurope/status/2132784551839637855",
+      "evidence": "manufacturer"
+    },
     {
       "date": "2026-12-07",
       "code": "",
@@ -3571,14 +3648,14 @@ window.FSD_EUROPE = {
   ],
   "process": {
     "window": {
-      "value": "2026-12",
+      "value": "2027-01",
       "precision": "month",
       "confirmed": false,
       "evidence": [
-        "s-eae2f83674a8"
+        "s-ft-commission-20261215"
       ]
     },
-    "summary": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision. France's transport ministry said on 4 December that it will vote in favour.",
+    "summary": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
     "evidence": [
       "s-fr-ministry-20261204",
       "s-nbc-changes-202612",
@@ -3586,16 +3663,19 @@ window.FSD_EUROPE = {
       "s-cna-tad-postpone-20261125",
       "s-a15bc6e10960",
       "s-3ff445463a7c",
-      "s-eae2f83674a8"
+      "s-eae2f83674a8",
+      "s-tesla-eu-vote-20261215",
+      "s-ft-commission-20261215",
+      "s-tesla-eu-rollout-20261215"
     ],
     "reportedMeeting": {
       "date": "2026-12-15",
-      "confirmed": false,
-      "note": "The draft agenda of the 15 December 2026 TCMV meeting lists Tesla Assisted Driving with a possible vote. The European Commission says technical changes are still required (reported by Notebookcheck). On 3 December Musk said Tesla thinks it will probably get EU-wide approval this month; that is a company expectation, not a decision. France's transport ministry said on 4 December that it will vote in favour.",
+      "confirmed": true,
+      "note": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
       "evidence": [
-        "s-cna-tad-postpone-20261125",
-        "s-nbc-changes-202612",
-        "s-fr-ministry-20261204"
+        "s-tesla-eu-vote-20261215",
+        "s-ft-commission-20261215",
+        "s-tesla-eu-rollout-20261215"
       ]
     }
   },
