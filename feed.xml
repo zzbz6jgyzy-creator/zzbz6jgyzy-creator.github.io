@@ -728,6 +728,14 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-cybercab-zurich-blume-2026.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Tracker: Next Starship flight</title>
+      <link>https://superchargeddaily.com/starship.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/starship.html#changed-starship:next-flight-2026-12-15T14:45:00.000Z-16-2026-12-20-datetime</guid>
+      <pubDate>Tue, 15 Dec 2026 14:45:00 +0000</pubDate>
+      <category>starship</category>
+      <description>Next Starship flight changed from 16|2026-12-20|none to 16|2026-12-20|datetime.</description>
+    </item>
+    <item>
       <title>Tracker: 2026.44.25.7</title>
       <link>https://superchargeddaily.com/updates.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.44.25.7-2026-12-15T11:44:51.000Z-7</guid>
@@ -742,6 +750,14 @@
       <pubDate>Tue, 15 Dec 2026 11:44:51 +0000</pubDate>
       <category>software</category>
       <description>2026.44.25 moved from 31 to 170 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+    </item>
+    <item>
+      <title>Tracker: EU markets listed by Tesla</title>
+      <link>https://superchargeddaily.com/fsd-europe.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/fsd-europe.html#changed-fsd:eu-approved-2026-12-15T00:00:00.000Z-12</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>fsd</category>
+      <description>EU markets listed by Tesla changed from 9 to 12.</description>
     </item>
     <item>
       <title>Tracker: Starlink McDowell snapshot</title>
@@ -806,22 +822,6 @@
       <pubDate>Fri, 27 Nov 2026 23:00:56 +0000</pubDate>
       <category>software</category>
       <description>2026.44.3.1 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.38.6.11</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.38.6.11-2026-11-22T00:27:13.000Z-2</guid>
-      <pubDate>Sun, 22 Nov 2026 00:27:13 +0000</pubDate>
-      <category>software</category>
-      <description>2026.38.6.11 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.44.1</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.1-2026-11-21T19:51:20.000Z-347</guid>
-      <pubDate>Sat, 21 Nov 2026 19:51:20 +0000</pubDate>
-      <category>software</category>
-      <description>2026.44.1 moved from 284 to 347 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
   </channel>
 </rss>

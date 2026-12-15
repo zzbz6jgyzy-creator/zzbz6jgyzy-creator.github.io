@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:34:42.105Z",
+  "generatedAt": "2026-12-15T18:01:31.329Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -202,9 +202,9 @@
       "topic": "fsd",
       "tracker": "fsd",
       "field": "eu-approved",
-      "value": "9",
+      "value": "12",
       "label": "EU markets listed by Tesla",
-      "at": "2026-12-10T00:00:00.000Z",
+      "at": "2026-12-15T00:00:00.000Z",
       "evidence": "company_claim",
       "source": "Tesla market availability, curated in the FSD Europe tracker",
       "sourceUrl": "",
@@ -244,7 +244,7 @@
       "topic": "starship",
       "tracker": "starship",
       "field": "next-flight",
-      "value": "16|2026-12-20|none",
+      "value": "16|2026-12-20|datetime",
       "label": "Next Starship flight",
       "at": "2026-12-15T14:45:00.000Z",
       "evidence": "estimated",
@@ -274,7 +274,7 @@
       "field": "status-counts",
       "value": "Delivered:7,Delivered late:11,In progress:20,Missed:28,Revised:5",
       "label": "Promise status mix",
-      "at": "2026-12-10T00:00:00.000Z",
+      "at": "2026-12-15T00:00:00.000Z",
       "evidence": "historical",
       "source": "data/promises.json",
       "sourceUrl": "",
