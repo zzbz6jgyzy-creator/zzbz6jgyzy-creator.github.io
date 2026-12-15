@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T23:10:30.530Z",
+  "updated": "2026-12-15T07:56:38.502Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "starlink:in-orbit",
+      "topic": "starlink",
+      "tracker": "starlink",
+      "field": "in-orbit",
+      "previous": "11171",
+      "next": "11153",
+      "at": "2026-12-14T21:11:15.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Jonathan McDowell Starlink statistics",
+      "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
+      "href": "/starlink.html",
+      "summary": "Starlink in orbit changed from 11171 to 11153.",
+      "title": "Starlink in orbit",
+      "id": "changed|starlink:in-orbit|2026-12-14T21:11:15.000Z|11153"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
