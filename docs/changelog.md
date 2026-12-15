@@ -1,3 +1,13 @@
+## 15 Dec 2026 (evening dispatch)
+
+- Dispatch (evening): four original stories in one publish, all dated 15 Dec. None of the four carries a share price.
+- EU member states voted to authorise Tesla Assisted Driving. A Commission spokesperson says the Commission will adopt the decision in January (CNBC) and that no member state voted against (Reuters). Tesla says rollout begins once the Commission publishes the approval; there is no rollout date. HW4/AI4 only, per RDW. Rechecked before merge: comitology register still lists draft D120043/01; no Commission publication. Hero: reused live EmDee Berlaymont, 2019, CC BY-SA 4.0. Embed: Tesla Europe post via x-embed.css + x-embed.js, never widgets.js.
+- SpaceX is targeting Starship Flight 16 as early as Sunday 20 December, window 4:00 to 5:15pm ET (1:00 to 2:15pm PT), pending regulatory approval, and will try to catch both the booster and the ship. Backups 21–22 Dec; stand-down until 4 Jan. Rechecked SpaceX's X post and Ars Technica: date and window unchanged. Hero: reused live Steve Jurvetson Flight 5 booster approach, CC BY 2.0.
+- A federal panel centralised the Grok image lawsuits in the Western District of Arkansas as MDL 3205. The SpaceXAI companies backed the move. The order does not rule on liability. Case counts attributed (TSN / Reuters / Potts Law Firm). Rechecked: no SpaceX/xAI comment that changes the order. Hero: new Carol M. Highsmith / Library of Congress Fort Smith courthouse, 2016, public domain.
+- Syria's telecom regulator licensed Starlink nationwide, with identity checks, KYC for existing users and prices in Arabic. No launch date; Starlink has not confirmed (Al-Monitor). Rechecked Anadolu, Al-Monitor and Al Arabiya: still no launch date. Hero: reused live Tony Webster Starlink dish on a truck, 2023, CC BY 2.0.
+- Also records the vote result on the 14 Dec EU preview (marker `2026-12-15-eu-vote-result`), FSD Europe, and the TCMV postponement page; Flight 16's date on the airspace-windows page; the Grok MDL on the Virginia/Oregon suits page; and related pins on the Booster 24, Starlink India and EU postponement pages. Left `/fsd.html`, `/fsd-tracker.html`, `/robotaxi.html`, `/starship.html`, `/starlink.html` and `/grok.html` to the builders (generated data views). PR #351 was left alone.
+- FSD v15.0.3 December-promise countdown restamped to 16 days (31 minus 15 Dec) on the article, `data/promises.json`, Dispatch card, related cards and the holiday-update pages.
+
 ## 14 Dec 2026 (evening dispatch)
 
 - Dispatch (evening): four original stories in one publish, all dated 14 Dec. None of the four carries a share price.

@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-14T17:17:39Z",
+  "updated": "2026-12-15T17:15:10Z",
   "articles": [
+    {
+      "url": "/dispatch/eu-countries-approve-tesla-assisted-driving-commission-publication-next.html",
+      "title": "EU countries voted yes on Tesla Assisted Driving. The Commission says its decision comes in January, and cars wait until it is published",
+      "date": "2026-12-15T17:15:10Z",
+      "topic": "tesla",
+      "tag": "FSD in Europe",
+      "image": "/assets/dispatch/eu-commission-berlaymont.jpg",
+      "summary": "EU states backed Tesla Assisted Driving on 15 Dec; a Commission spokesperson says none voted against. The Commission says it will adopt the decision in January; rollout waits for publication and needs HW4.",
+      "pinned": false,
+      "imageAlt": "The Berlaymont building in Brussels, headquarters of the European Commission, under a blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/eu-commission-berlaymont",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "EU states approve Tesla Assisted Driving; decision due in January",
+      "homeTitle": "EU countries voted yes on Tesla Assisted Driving. The Commission decision comes in January"
+    },
+    {
+      "url": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html",
+      "title": "SpaceX sets Starship Flight 16 for Sunday 20 December and will try to catch both the booster and the ship",
+      "date": "2026-12-15T17:14:10Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-booster-tower-catch-flight-5.jpg",
+      "summary": "SpaceX targets Sun 20 Dec, 4pm ET (1pm PT), for Starship Flight 16, pending approval, and will try to catch both stages. What changed after Flight 15, and when each catch would happen.",
+      "pinned": false,
+      "imageAlt": "A Super Heavy booster descending toward the launch tower at Starbase with its engines firing",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-booster-tower-catch-flight-5",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX sets Starship Flight 16 for Sunday 20 December",
+      "homeTitle": "SpaceX sets Starship Flight 16 for Sunday 20 December"
+    },
+    {
+      "url": "/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html",
+      "title": "Federal Grok image lawsuits will be heard together in Arkansas. The SpaceXAI companies backed the move, and nothing has been decided on liability",
+      "date": "2026-12-15T17:13:10Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/isaac-c-parker-courthouse-fort-smith-2016.jpg",
+      "summary": "A federal panel sent the Grok sexual-image lawsuits to Judge Timothy Brooks in Arkansas on 14 Dec. 12 cases or 20? What the order covers, who backed it, and what it does not decide.",
+      "pinned": false,
+      "imageAlt": "The red brick Isaac C. Parker Federal Building and U.S. Courthouse in Fort Smith, Arkansas, with bare trees and a flagpole",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/isaac-c-parker-courthouse-fort-smith-2016",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Grok image lawsuits centralized in Arkansas as MDL 3205",
+      "homeTitle": "Federal Grok image lawsuits will be heard together in Arkansas"
+    },
+    {
+      "url": "/dispatch/syria-licenses-spacex-starlink-nationwide-identity-checks-arabic-prices-no-launch-date.html",
+      "title": "Syria licenses Starlink nationwide, with identity checks for every user and prices in Arabic. There is no launch date yet",
+      "date": "2026-12-15T17:12:10Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "Syria's telecom regulator licensed SpaceX's Starlink nationwide on 15 Dec. The terms: identity checks, KYC for current users, Arabic prices, emergency access. Launch date and prices are not set.",
+      "pinned": false,
+      "imageAlt": "A flat rectangular Starlink satellite dish mounted on the roof of a truck",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Syria licenses Starlink nationwide; no launch date yet",
+      "homeTitle": "Syria licenses Starlink nationwide, with identity checks and prices in Arabic"
+    },
     {
       "url": "/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
       "title": "EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes",
@@ -706,7 +806,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 17 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 16 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
