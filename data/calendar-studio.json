@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T14:30:00+00:00",
+ "updated": "2026-12-15T14:45:00+00:00",
  "launchChecked": "2026-12-15T12:38:43Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -854,6 +854,33 @@
    "windowEnd": "2026-12-19T20:35:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch"
+  },
+  {
+   "id": "starship-16",
+   "title": "Starship Flight 16",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-12-20T15:00:00-06:00",
+   "end": "2026-12-20T16:15:00-06:00",
+   "date": "2026-12-20",
+   "precision": "datetime",
+   "status": "expected",
+   "note": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC).",
+   "where": "Starbase · Orbital Launch Pad 2",
+   "href": "https://www.spacex.com/launches/starship-flight-16",
+   "sources": [
+    {
+     "href": "https://www.spacex.com/launches/starship-flight-16",
+     "label": "spacex.com"
+    },
+    {
+     "href": "https://x.com/SpaceX/status/2132551060375933140",
+     "label": "x.com"
+    }
+   ],
+   "origin": "Editorial calendar",
+   "providerId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "providerStatus": "To Be Confirmed"
   },
   {
    "id": "starlink-15-19",
@@ -2120,45 +2147,6 @@
    "href": "",
    "sources": [],
    "origin": "Editorial calendar"
-  },
-  {
-   "id": "starship-16",
-   "title": "Starship Flight 16",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "",
-   "end": "",
-   "date": "",
-   "precision": "unknown",
-   "status": "expected",
-   "note": "SpaceX has not announced a date, window or vehicles for Flight 16: its launches page lists no Starship flight (checked 10 Dec 2026). SpaceX posted on 6 Dec that Ship 43 completed a full-duration six-engine static fire; reports name Ship 43 and Booster 23 as the Flight 16 vehicles. Drive Tesla Canada reports that Booster 23 reached Pad 2 on 9 Dec for its own static fire, and that an airspace notice has daily windows from 16 to 22 Dec, 3:00 to 4:55pm CT, without naming Flight 16. An FAA planning slide is reported to list no earlier than 16 Dec. None of these is a launch date.",
-   "where": "",
-   "href": "",
-   "sources": [
-    {
-     "href": "https://www.spacex.com/launches",
-     "label": "spacex.com"
-    },
-    {
-     "href": "https://x.com/SpaceX/status/2129625872361525345",
-     "label": "x.com"
-    },
-    {
-     "href": "https://driveteslacanada.ca/news/starship-flight-16-hazard-windows/",
-     "label": "driveteslacanada.ca"
-    },
-    {
-     "href": "https://starlust.org/starship-flight-16-mega-rocket-could-launch-again-on-december-16-just-33-days-from-flight-15/",
-     "label": "starlust.org"
-    },
-    {
-     "href": "https://superchargeddaily.com/dispatch/starship-flight-16-airspace-windows-what-is-confirmed.html",
-     "label": "superchargeddaily.com"
-    }
-   ],
-   "origin": "Editorial calendar",
-   "providerId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "providerStatus": "To Be Confirmed"
   }
  ]
 }

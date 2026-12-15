@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-15T11:44:56.558Z",
+  "generatedAt": "2026-12-15T15:49:51.960Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -10,7 +10,7 @@
       "field": "event:tesla-2026-asm",
       "value": "2026-12-03T21:00:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting of Shareholders",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -24,12 +24,26 @@
       "field": "event:tesla-2026-asm-draw",
       "value": "2026-11-07T05:59:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting in-person drawing deadline",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
       "href": "https://www.votetesla.com/annual-meeting-details/",
       "summary": "Past: the deadline to enter Tesla’s random drawing for limited in-person seats at the 3 Dec 2026 Annual Meeting was Fri 6 Nov 2026, 11:59 p.m. CT. Selections are communicated the week of 16 Nov."
+    },
+    {
+      "id": "starship:event:starship-flight-16",
+      "topic": "starship",
+      "tracker": "starship",
+      "field": "event:starship-flight-16",
+      "value": "2026-12-20T21:00:00.000Z|expected",
+      "label": "Starship Flight 16",
+      "at": "2026-12-15T14:45:00.000Z",
+      "evidence": "officially_confirmed",
+      "source": "https://www.spacex.com/launches/starship-flight-16",
+      "sourceUrl": "",
+      "href": "https://www.spacex.com/launches/starship-flight-16",
+      "summary": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC)."
     },
     {
       "id": "starship:event:starship-flight-15",
@@ -38,7 +52,7 @@
       "field": "event:starship-flight-15",
       "value": "2026-11-13T22:45:00.000Z|ended",
       "label": "Starship Flight 15",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2121479482582441991",
       "sourceUrl": "",
@@ -52,7 +66,7 @@
       "field": "event:crs35-docking",
       "value": "2026-10-15T14:27:00.000Z|done",
       "label": "Dragon · CRS-35 docked with the ISS",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "independently_corroborated",
       "source": "NASA space station blog, 15 Oct 2026: docked at 10:27 a.m. EDT",
       "sourceUrl": "",
@@ -66,7 +80,7 @@
       "field": "event:tesla-roadster-demo",
       "value": "2026-10-16T00:55:00.000Z|ended",
       "label": "Tesla Roadster reveal",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
       "sourceUrl": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
@@ -80,7 +94,7 @@
       "field": "event:spacex-q3-2026-earnings",
       "value": "2026-10-20T20:30:00.000Z|ended",
       "label": "SpaceX Q3 2026 earnings call",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
       "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
@@ -94,7 +108,7 @@
       "field": "event:tesla-q3-2026-earnings",
       "value": "2026-10-21T21:30:00.000Z|ended",
       "label": "Tesla Q3 2026 earnings call",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
@@ -108,7 +122,7 @@
       "field": "event:ussf-481",
       "value": "2026-10-16T00:02:07.000Z|done",
       "label": "Falcon 9 · USSF-481",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2110883955004035154",
       "sourceUrl": "",
@@ -122,7 +136,7 @@
       "field": "event:bandwagon-5",
       "value": "2026-10-20T11:04:00.000Z|done",
       "label": "Falcon 9 · Bandwagon-5 rideshare",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.spacex.com/launches/bandwagon5",
       "sourceUrl": "",
@@ -136,7 +150,7 @@
       "field": "event:spcx-q3-lockup-release",
       "value": "2026-10-22T00:00:00.000Z|ended",
       "label": "SpaceX lock-up release · up to 1.3B shares",
-      "at": "2026-12-10T14:30:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
       "sourceUrl": "",
@@ -232,9 +246,9 @@
       "topic": "starship",
       "tracker": "starship",
       "field": "next-flight",
-      "value": "16||none",
+      "value": "16|2026-12-20|none",
       "label": "Next Starship flight",
-      "at": "2026-12-10T00:00:00.000Z",
+      "at": "2026-12-15T14:45:00.000Z",
       "evidence": "estimated",
       "source": "FAA planning slides",
       "sourceUrl": "",
@@ -272,38 +286,72 @@
   ],
   "changes": [
     {
-      "type": "changed",
-      "factId": "tesla-software:newest-reporting",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "newest-reporting",
-      "previous": "2026.44.25.6",
-      "next": "2026.44.25.7",
-      "at": "2026-12-15T11:44:51.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3722 cars)",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Newest reporting build changed from 2026.44.25.6 to 2026.44.25.7.",
-      "title": "Newest reporting build",
-      "id": "changed|tesla-software:newest-reporting|2026-12-15T11:44:51.000Z|2026.44.25.7"
+      "type": "appeared",
+      "factId": "starship:event:starship-flight-16",
+      "topic": "starship",
+      "tracker": "starship",
+      "field": "event:starship-flight-16",
+      "previous": "",
+      "next": "2026-12-20T21:00:00.000Z|expected",
+      "at": "2026-12-15T14:45:00.000Z",
+      "evidence": "officially_confirmed",
+      "source": "https://www.spacex.com/launches/starship-flight-16",
+      "sourceUrl": "",
+      "href": "https://www.spacex.com/launches/starship-flight-16",
+      "summary": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC).",
+      "title": "Starship Flight 16",
+      "id": "appeared|starship:event:starship-flight-16|2026-12-15T14:45:00.000Z|2026-12-20T21:00:00.000Z|expected"
     },
     {
       "type": "changed",
-      "factId": "tesla-software:most-common",
+      "factId": "starship:next-flight",
+      "topic": "starship",
+      "tracker": "starship",
+      "field": "next-flight",
+      "previous": "16||none",
+      "next": "16|2026-12-20|none",
+      "at": "2026-12-15T14:45:00.000Z",
+      "evidence": "estimated",
+      "source": "FAA planning slides",
+      "sourceUrl": "",
+      "href": "/starship.html",
+      "summary": "Next Starship flight changed from 16||none to 16|2026-12-20|none.",
+      "title": "Next Starship flight",
+      "id": "changed|starship:next-flight|2026-12-15T14:45:00.000Z|16|2026-12-20|none"
+    },
+    {
+      "type": "appeared",
+      "factId": "tesla-software:wave:2026.44.25.7",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.44.3.2@20.6",
-      "next": "2026.44.3.2@20.9",
+      "field": "wave:2026.44.25.7",
+      "previous": "0",
+      "next": "7",
       "at": "2026-12-15T11:44:51.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.44.3.2@20.6 to 2026.44.3.2@20.9.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-15T11:44:51.000Z|2026.44.3.2@20.9"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.7 first appeared in the Teslascope sample with 7 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
+      "title": "2026.44.25.7",
+      "id": "appeared|tesla-software:wave:2026.44.25.7|2026-12-15T11:44:51.000Z|7"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25",
+      "previous": "31",
+      "next": "170",
+      "at": "2026-12-15T11:44:51.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25 moved from 31 to 170 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25",
+      "id": "changed|tesla-software:wave:2026.44.25|2026-12-15T11:44:51.000Z|170"
     },
     {
       "type": "changed",
@@ -1069,40 +1117,6 @@
       "summary": "2026.44.1 moved from 284 to 347 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.1",
       "id": "changed|tesla-software:wave:2026.44.1|2026-11-21T19:51:20.000Z|347"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.44.1",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.1",
-      "previous": "207",
-      "next": "284",
-      "at": "2026-11-21T12:48:39.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.1 moved from 207 to 284 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.44.1",
-      "id": "changed|tesla-software:wave:2026.44.1|2026-11-21T12:48:39.000Z|284"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.44.1",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.1",
-      "previous": "92",
-      "next": "139",
-      "at": "2026-11-19T17:27:21.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.1 moved from 92 to 139 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.44.1",
-      "id": "changed|tesla-software:wave:2026.44.1|2026-11-19T17:27:21.000Z|139"
     },
     {
       "type": "changed",
@@ -2422,15 +2436,15 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
-      "lastVerified": "2026-12-10T14:30:00.000Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
+      "lastVerified": "2026-12-15T14:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
     {
@@ -2443,14 +2457,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-12-14T23:10:25.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2464,35 +2478,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-12-10T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-15T11:44:56.558Z",
+      "lastChecked": "2026-12-15T15:49:51.960Z",
       "lastVerified": "2026-12-15T11:44:51.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2501,86 +2515,86 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.531Z",
-      "finished": "2026-12-15T11:44:56.542Z"
+      "started": "2026-12-15T15:49:51.942Z",
+      "finished": "2026-12-15T15:49:51.948Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.542Z",
-      "finished": "2026-12-15T11:44:56.542Z"
+      "started": "2026-12-15T15:49:51.948Z",
+      "finished": "2026-12-15T15:49:51.948Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.542Z",
-      "finished": "2026-12-15T11:44:56.543Z"
+      "started": "2026-12-15T15:49:51.948Z",
+      "finished": "2026-12-15T15:49:51.948Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.543Z",
-      "finished": "2026-12-15T11:44:56.550Z"
+      "started": "2026-12-15T15:49:51.948Z",
+      "finished": "2026-12-15T15:49:51.954Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.550Z",
-      "finished": "2026-12-15T11:44:56.553Z"
+      "started": "2026-12-15T15:49:51.954Z",
+      "finished": "2026-12-15T15:49:51.957Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.553Z",
-      "finished": "2026-12-15T11:44:56.554Z"
+      "started": "2026-12-15T15:49:51.957Z",
+      "finished": "2026-12-15T15:49:51.957Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.554Z",
-      "finished": "2026-12-15T11:44:56.555Z"
+      "started": "2026-12-15T15:49:51.957Z",
+      "finished": "2026-12-15T15:49:51.958Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.555Z",
-      "finished": "2026-12-15T11:44:56.555Z"
+      "started": "2026-12-15T15:49:51.958Z",
+      "finished": "2026-12-15T15:49:51.958Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.555Z",
-      "finished": "2026-12-15T11:44:56.555Z"
+      "started": "2026-12-15T15:49:51.958Z",
+      "finished": "2026-12-15T15:49:51.958Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.555Z",
-      "finished": "2026-12-15T11:44:56.557Z"
+      "started": "2026-12-15T15:49:51.958Z",
+      "finished": "2026-12-15T15:49:51.959Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.557Z",
-      "finished": "2026-12-15T11:44:56.557Z"
+      "started": "2026-12-15T15:49:51.959Z",
+      "finished": "2026-12-15T15:49:51.960Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.557Z",
-      "finished": "2026-12-15T11:44:56.558Z"
+      "started": "2026-12-15T15:49:51.960Z",
+      "finished": "2026-12-15T15:49:51.960Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-15T11:44:56.558Z",
-      "finished": "2026-12-15T11:44:56.558Z"
+      "started": "2026-12-15T15:49:51.960Z",
+      "finished": "2026-12-15T15:49:51.960Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-15T11:44:56.558Z",
-    "factCount": 19,
+    "generatedAt": "2026-12-15T15:49:51.960Z",
+    "factCount": 20,
     "changeCount": 124,
     "conflictCount": 2,
     "issues": [
