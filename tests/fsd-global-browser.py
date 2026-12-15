@@ -39,7 +39,7 @@ async def main():
    assert (await contact.inner_text()).strip()=='Contact me'
    assert await contact.is_visible()
    ids=await page.locator('[id]').evaluate_all('(els)=>els.map(e=>e.id)');assert len(ids)==len(set(ids))
-   assert await page.locator('.fg-static-grid>details').count()==53
+   assert await page.locator('.fg-static-grid>details').count()==56
    if mode in ['nojs','malformed']:
     assert await page.locator('.fg-filter-tools').is_hidden()
     await tap(page,'.fg-static-directory>summary');await tap(page,'.fg-static-grid>details:first-child>summary')
@@ -60,8 +60,8 @@ async def main():
     assert ('storage is unavailable'if mode=='blocked'else'Saved.')in await page.locator('#fg-save-status').inner_text()
     if mode=='blocked':assert 'storage unavailable'in await page.locator('#fg-my-country').inner_text()
     await tap(page,'#fg-share');assert await page.locator('#fg-copy-link').input_value()=='https://superchargeddaily.com/fsd.html?country=GB#map'
-    await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('listed');assert await page.locator('#fg-list .fg-country-row').count()==16
-    await page.locator('#fg-region').select_option('Europe');assert await page.locator('#fg-list .fg-country-row').count()==9
+    await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('listed');assert await page.locator('#fg-list .fg-country-row').count()==24
+    await page.locator('#fg-region').select_option('Europe');assert await page.locator('#fg-list .fg-country-row').count()==12
     await tap(page,'#fg-reset');await page.locator('#fg-search').fill('not-a-country');assert await page.locator('#fg-list .fg-empty').count()==1
     await tap(page,'#fg-reset');await tap(page,'[data-fg-region="Asia-Pacific"]');assert '300'in await page.locator('#fg-map').get_attribute('viewBox')
     box=await page.locator('#fg-map').get_attribute('viewBox');await tap(page,'[data-fg-zoom="in"]');assert box!=await page.locator('#fg-map').get_attribute('viewBox')

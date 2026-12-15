@@ -199,7 +199,7 @@ test('Europe: tiles, meters and the step chart are consistent with the pinned re
   assert.equal((page.match(/<li class="ft-t-(both|rec|list|none)"/g)||[]).length,27);
   const recList=page.slice(page.indexOf('<ol class="ft-rec">'));assert.equal((recList.slice(0,recList.indexOf('</ol>')).match(/<li><time datetime="2026-/g)||[]).length,eu.recognitions.length);
   assert.ok(page.includes('it is not a vote of the EU\'s technical committee'));
-  assert.ok(page.includes('we do not forecast it'));
+  assert.ok(page.includes('formal decision is expected in January 2027'));
   const th=eu.thresholds;assert.ok(d.sources.find(s=>s.id===th.source).kind==='reporting','thresholds are labelled Reported, not Disclosed');
   const bad=structuredClone(d);bad.europe.recognitions.pop();assert.throws(()=>M.validate(bad));
   const bad2=structuredClone(d);bad2.europe.populationTotal=1e9;assert.throws(()=>M.validate(bad2));
