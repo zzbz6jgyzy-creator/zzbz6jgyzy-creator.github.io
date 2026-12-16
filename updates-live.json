@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T16:07:15Z",
+  "updated": "2026-12-16T23:07:26Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3786,
+  "fleet": 3800,
   "latest": "2026.44.25.7",
   "versions": [
     {
       "id": "2026.44.25.7",
       "date": "2026-12-15",
-      "count": 158,
-      "fleet": 3786,
-      "percent": 4.2,
+      "count": 228,
+      "fleet": 3800,
+      "percent": 6.0,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.2",
@@ -28,6 +28,10 @@
           "text": "v15 upgrades every part of the end-to-end driving network. Includes: - Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and d\u2026"
         },
         {
+          "title": "Grok Bots",
+          "text": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates."
+        },
+        {
           "title": "Grok Text Messaging",
           "text": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the mi\u2026"
         },
@@ -42,10 +46,6 @@
         {
           "title": "Minor Updates",
           "text": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your r\u2026"
-        },
-        {
-          "title": "Paint Shop Decals",
-          "text": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later."
         }
       ],
       "countries": [
@@ -55,20 +55,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 150,
-        "CA": 6,
+        "US": 216,
+        "CA": 9,
         "PR": 1,
         "MX": 1
       },
-      "pending": 28,
+      "pending": 106,
       "firstSeen": "2026-12-15T00:18:11Z",
-      "lastSeen": "2026-12-16T15:51:45Z"
+      "lastSeen": "2026-12-16T23:04:47Z"
     },
     {
       "id": "2026.38.300",
       "date": "2026-12-15",
       "count": 0,
-      "fleet": 3786,
+      "fleet": 3800,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -84,7 +84,7 @@
       "id": "2026.44.25.6",
       "date": "2026-12-13",
       "count": 17,
-      "fleet": 3786,
+      "fleet": 3800,
       "percent": 0.4,
       "fsd": null,
       "fsdHw3": null,
@@ -138,9 +138,9 @@
     {
       "id": "2026.44.25",
       "date": "2026-12-12",
-      "count": 301,
-      "fleet": 3786,
-      "percent": 8.0,
+      "count": 320,
+      "fleet": 3800,
+      "percent": 8.4,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -184,9 +184,9 @@
         "CA",
         "FR",
         "DE",
+        "AT",
         "DK",
         "CH",
-        "AT",
         "NL",
         "IT",
         "ES",
@@ -199,15 +199,15 @@
         "CZ"
       ],
       "countryCounts": {
-        "US": 212,
-        "GB": 14,
+        "US": 225,
+        "GB": 17,
         "CA": 13,
         "FR": 12,
         "DE": 9,
+        "AT": 6,
         "DK": 6,
         "CH": 6,
-        "AT": 4,
-        "NL": 4,
+        "NL": 5,
         "IT": 3,
         "ES": 3,
         "TW": 3,
@@ -218,15 +218,15 @@
         "HU": 1,
         "CZ": 1
       },
-      "pending": 87,
+      "pending": 68,
       "firstSeen": "2026-12-12T17:33:12Z",
-      "lastSeen": "2026-12-16T15:36:19Z"
+      "lastSeen": "2026-12-16T22:52:32Z"
     },
     {
       "id": "2026.44.2",
       "date": "2026-12-11",
       "count": 0,
-      "fleet": 3786,
+      "fleet": 3800,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -242,7 +242,7 @@
       "id": "2026.38.200",
       "date": "2026-12-08",
       "count": 0,
-      "fleet": 3786,
+      "fleet": 3800,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -258,7 +258,7 @@
       "id": "2026.38.6.13",
       "date": "2026-12-07",
       "count": 401,
-      "fleet": 3785,
+      "fleet": 3800,
       "percent": 10.6,
       "fsd": null,
       "fsdHw3": null,
@@ -309,7 +309,7 @@
         "PR": 2,
         "MX": 1
       },
-      "pending": 15,
+      "pending": 13,
       "firstSeen": "2026-12-07T07:28:09Z",
       "lastSeen": "2026-12-16T02:29:24Z"
     },
@@ -317,7 +317,7 @@
       "id": "2026.45.3.1",
       "date": "2026-12-06",
       "count": 52,
-      "fleet": 3785,
+      "fleet": 3800,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -390,7 +390,7 @@
       "id": "2026.38.6.12",
       "date": "2026-12-03",
       "count": 31,
-      "fleet": 3785,
+      "fleet": 3800,
       "percent": 0.8,
       "fsd": null,
       "fsdHw3": null,
@@ -442,8 +442,8 @@
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 811,
-      "fleet": 3785,
+      "count": 813,
+      "fleet": 3800,
       "percent": 21.4,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -492,10 +492,10 @@
         "CH",
         "DK",
         "ES",
-        "AT",
+        "NO",
         "PL",
         "BE",
-        "NO",
+        "AT",
         "UA",
         "TW",
         "CZ",
@@ -530,16 +530,16 @@
         "CH": 11,
         "DK": 11,
         "ES": 9,
-        "AT": 6,
+        "NO": 6,
         "PL": 6,
         "BE": 6,
-        "NO": 5,
+        "AT": 6,
         "UA": 5,
         "TW": 5,
         "CZ": 4,
         "IT": 4,
         "HU": 4,
-        "SE": 3,
+        "SE": 4,
         "IE": 2,
         "IS": 2,
         "PT": 2,
@@ -558,15 +558,15 @@
         "BG": 1,
         "SK": 1
       },
-      "pending": 70,
+      "pending": 69,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-16T15:35:39Z"
+      "lastSeen": "2026-12-16T22:59:48Z"
     },
     {
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 132,
-      "fleet": 3785,
+      "fleet": 3799,
       "percent": 3.5,
       "fsd": null,
       "fsdHw3": null,
@@ -663,7 +663,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3785,
+      "fleet": 3799,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -679,7 +679,7 @@
       "id": "2026.38.6.11",
       "date": "2026-11-21",
       "count": 31,
-      "fleet": 3785,
+      "fleet": 3800,
       "percent": 0.8,
       "fsd": null,
       "fsdHw3": null,
@@ -731,8 +731,8 @@
     {
       "id": "2026.44.1",
       "date": "2026-11-17",
-      "count": 541,
-      "fleet": 3785,
+      "count": 542,
+      "fleet": 3799,
       "percent": 14.3,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -804,7 +804,7 @@
         "PT"
       ],
       "countryCounts": {
-        "US": 357,
+        "US": 358,
         "GB": 32,
         "CA": 27,
         "FR": 17,
@@ -837,13 +837,13 @@
       },
       "pending": 6,
       "firstSeen": "2026-11-17T04:38:20Z",
-      "lastSeen": "2026-12-11T02:39:52Z"
+      "lastSeen": "2026-12-16T17:15:28Z"
     },
     {
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 51,
-      "fleet": 3785,
+      "fleet": 3799,
       "percent": 1.3,
       "fsd": null,
       "fsdHw3": null,
