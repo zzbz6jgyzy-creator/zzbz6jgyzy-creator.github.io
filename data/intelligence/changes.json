@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-16T16:07:21.089Z",
+  "updated": "2026-12-16T16:15:08.930Z",
   "changes": [
     {
       "type": "changed",
-      "factId": "tesla-software:most-common",
+      "factId": "tesla-software:wave:2026.44.25.7",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.44.3.2@21.1",
-      "next": "2026.44.3.2@21.4",
+      "field": "wave:2026.44.25.7",
+      "previous": "110",
+      "next": "158",
       "at": "2026-12-16T16:07:15.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.44.3.2@21.1 to 2026.44.3.2@21.4.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-16T16:07:15.000Z|2026.44.3.2@21.4"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.7 moved from 110 to 158 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.7",
+      "id": "changed|tesla-software:wave:2026.44.25.7|2026-12-16T16:07:15.000Z|158"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25",
+      "previous": "255",
+      "next": "301",
+      "at": "2026-12-16T16:07:15.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25 moved from 255 to 301 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25",
+      "id": "changed|tesla-software:wave:2026.44.25|2026-12-16T16:07:15.000Z|301"
     },
     {
       "type": "changed",
@@ -631,23 +648,6 @@
       "id": "appeared|tesla-software:wave:2026.38.6.12|2026-12-03T13:54:31.000Z|3"
     },
     {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.44.3.2",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.3.2",
-      "previous": "0",
-      "next": "17",
-      "at": "2026-12-03T13:54:31.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.3.2 first appeared in the Teslascope sample with 17 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.44.3.2",
-      "id": "appeared|tesla-software:wave:2026.44.3.2|2026-12-03T13:54:31.000Z|17"
-    },
-    {
       "type": "changed",
       "factId": "robotaxi:tx-cybercab",
       "topic": "robotaxi",
@@ -714,23 +714,6 @@
       "summary": "McDowell snapshot: inOrbit 11,195 → 11,188; working 11,181 → 11,174. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-11-28T01:05:15.000Z|11188"
-    },
-    {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.44.3.1",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.3.1",
-      "previous": "0",
-      "next": "1",
-      "at": "2026-11-27T23:00:56.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.3.1 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.44.3.1",
-      "id": "appeared|tesla-software:wave:2026.44.3.1|2026-11-27T23:00:56.000Z|1"
     },
     {
       "type": "changed",
