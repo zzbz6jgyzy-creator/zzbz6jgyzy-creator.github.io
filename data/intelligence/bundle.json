@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-16T05:16:33.513Z",
+  "generatedAt": "2026-12-16T14:52:50.242Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -287,20 +287,37 @@
   "changes": [
     {
       "type": "changed",
-      "factId": "tesla-software:most-common",
+      "factId": "tesla-software:wave:2026.44.25.7",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.44.3.2@20.9",
-      "next": "2026.44.3.2@21.1",
+      "field": "wave:2026.44.25.7",
+      "previous": "7",
+      "next": "110",
       "at": "2026-12-16T05:16:28.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.44.3.2@20.9 to 2026.44.3.2@21.1.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-16T05:16:28.000Z|2026.44.3.2@21.1"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.7 moved from 7 to 110 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.7",
+      "id": "changed|tesla-software:wave:2026.44.25.7|2026-12-16T05:16:28.000Z|110"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25",
+      "previous": "170",
+      "next": "255",
+      "at": "2026-12-16T05:16:28.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25 moved from 170 to 255 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25",
+      "id": "changed|tesla-software:wave:2026.44.25|2026-12-16T05:16:28.000Z|255"
     },
     {
       "type": "logged",
@@ -1066,40 +1083,6 @@
       "summary": "McDowell snapshot: inOrbit 11,208 → 11,203; working 11,194 → 11,189. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-11-22T01:19:19.000Z|11203"
-    },
-    {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.38.6.11",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.38.6.11",
-      "previous": "0",
-      "next": "2",
-      "at": "2026-11-22T00:27:13.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.38.6.11 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.38.6.11",
-      "id": "appeared|tesla-software:wave:2026.38.6.11|2026-11-22T00:27:13.000Z|2"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.44.1",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.1",
-      "previous": "284",
-      "next": "347",
-      "at": "2026-11-21T19:51:20.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.1 moved from 284 to 347 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.44.1",
-      "id": "changed|tesla-software:wave:2026.44.1|2026-11-21T19:51:20.000Z|347"
     },
     {
       "type": "changed",
@@ -2419,14 +2402,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-15T14:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2440,14 +2423,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-16T01:27:41.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2461,35 +2444,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastChecked": "2026-12-16T14:52:50.242Z",
       "lastVerified": "2026-12-16T05:16:28.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2498,87 +2481,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.361Z",
-      "finished": "2026-12-16T05:16:33.494Z"
+      "started": "2026-12-16T14:52:49.996Z",
+      "finished": "2026-12-16T14:52:50.226Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.494Z",
-      "finished": "2026-12-16T05:16:33.494Z"
+      "started": "2026-12-16T14:52:50.226Z",
+      "finished": "2026-12-16T14:52:50.226Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.494Z",
-      "finished": "2026-12-16T05:16:33.494Z"
+      "started": "2026-12-16T14:52:50.226Z",
+      "finished": "2026-12-16T14:52:50.226Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.494Z",
-      "finished": "2026-12-16T05:16:33.503Z"
+      "started": "2026-12-16T14:52:50.226Z",
+      "finished": "2026-12-16T14:52:50.235Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.503Z",
-      "finished": "2026-12-16T05:16:33.507Z"
+      "started": "2026-12-16T14:52:50.235Z",
+      "finished": "2026-12-16T14:52:50.238Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.507Z",
-      "finished": "2026-12-16T05:16:33.509Z"
+      "started": "2026-12-16T14:52:50.238Z",
+      "finished": "2026-12-16T14:52:50.239Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.509Z",
-      "finished": "2026-12-16T05:16:33.510Z"
+      "started": "2026-12-16T14:52:50.239Z",
+      "finished": "2026-12-16T14:52:50.239Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.510Z",
-      "finished": "2026-12-16T05:16:33.510Z"
+      "started": "2026-12-16T14:52:50.239Z",
+      "finished": "2026-12-16T14:52:50.240Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.510Z",
-      "finished": "2026-12-16T05:16:33.510Z"
+      "started": "2026-12-16T14:52:50.240Z",
+      "finished": "2026-12-16T14:52:50.240Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.510Z",
-      "finished": "2026-12-16T05:16:33.512Z"
+      "started": "2026-12-16T14:52:50.240Z",
+      "finished": "2026-12-16T14:52:50.241Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.512Z",
-      "finished": "2026-12-16T05:16:33.513Z"
+      "started": "2026-12-16T14:52:50.241Z",
+      "finished": "2026-12-16T14:52:50.241Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.513Z",
-      "finished": "2026-12-16T05:16:33.513Z"
+      "started": "2026-12-16T14:52:50.241Z",
+      "finished": "2026-12-16T14:52:50.242Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-16T05:16:33.513Z",
-      "finished": "2026-12-16T05:16:33.513Z"
+      "started": "2026-12-16T14:52:50.242Z",
+      "finished": "2026-12-16T14:52:50.242Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-16T05:16:33.513Z",
+    "generatedAt": "2026-12-16T14:52:50.242Z",
     "factCount": 20,
-    "changeCount": 123,
+    "changeCount": 122,
     "conflictCount": 2,
     "issues": [
       {
