@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:52:50.242Z",
+  "generatedAt": "2026-12-16T16:07:21.089Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -41,7 +41,7 @@
       "source": "https://www.spacex.com/launches/starship-flight-16",
       "sourceUrl": "",
       "href": "https://www.spacex.com/launches/starship-flight-16",
-      "summary": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC)."
+      "summary": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC); liftoff is not confirmed."
     },
     {
       "id": "starship:event:starship-flight-15",
@@ -162,9 +162,9 @@
       "field": "newest-reporting",
       "value": "2026.44.25.7",
       "label": "Newest reporting build",
-      "at": "2026-12-16T05:16:28.000Z",
+      "at": "2026-12-16T16:07:15.000Z",
       "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3767 cars)",
+      "source": "Teslascope sample (3786 cars)",
       "sourceUrl": "https://teslascope.com/software",
       "href": "/updates.html",
       "summary": "A version appearing in a public sample is not the same as Tesla offering it to a given car."
@@ -188,9 +188,9 @@
       "topic": "tesla-software",
       "tracker": "software",
       "field": "most-common",
-      "value": "2026.44.3.2@21.1",
+      "value": "2026.44.3.2@21.4",
       "label": "Most common sample build",
-      "at": "2026-12-16T05:16:28.000Z",
+      "at": "2026-12-16T16:07:15.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
