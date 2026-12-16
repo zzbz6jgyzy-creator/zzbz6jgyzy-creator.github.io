@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:01:31.329Z",
+  "updated": "2026-12-16T01:27:45.991Z",
   "changes": [
     {
       "type": "logged",
@@ -70,23 +70,6 @@
       "id": "logged|dispatch:/dispatch/syria-licenses-spacex-starlink-nationwide-identity-checks-arabic-prices-no-launch-date.html|2026-12-15T17:12:10.000Z|Syria licenses Starlink nationwide, with identity checks for every user and prices in Arabic. There is no launch date yet"
     },
     {
-      "type": "changed",
-      "factId": "starship:next-flight",
-      "topic": "starship",
-      "tracker": "starship",
-      "field": "next-flight",
-      "previous": "16|2026-12-20|none",
-      "next": "16|2026-12-20|datetime",
-      "at": "2026-12-15T14:45:00.000Z",
-      "evidence": "estimated",
-      "source": "FAA planning slides",
-      "sourceUrl": "",
-      "href": "/starship.html",
-      "summary": "Next Starship flight changed from 16|2026-12-20|none to 16|2026-12-20|datetime.",
-      "title": "Next Starship flight",
-      "id": "changed|starship:next-flight|2026-12-15T14:45:00.000Z|16|2026-12-20|datetime"
-    },
-    {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.44.25.7",
       "topic": "tesla-software",
@@ -119,23 +102,6 @@
       "summary": "2026.44.25 moved from 31 to 170 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25",
       "id": "changed|tesla-software:wave:2026.44.25|2026-12-15T11:44:51.000Z|170"
-    },
-    {
-      "type": "changed",
-      "factId": "fsd:eu-approved",
-      "topic": "fsd",
-      "tracker": "fsd",
-      "field": "eu-approved",
-      "previous": "9",
-      "next": "12",
-      "at": "2026-12-15T00:00:00.000Z",
-      "evidence": "company_claim",
-      "source": "Tesla market availability, curated in the FSD Europe tracker",
-      "sourceUrl": "",
-      "href": "/fsd-europe.html",
-      "summary": "EU markets listed by Tesla changed from 9 to 12.",
-      "title": "EU markets listed by Tesla",
-      "id": "changed|fsd:eu-approved|2026-12-15T00:00:00.000Z|12"
     },
     {
       "type": "changed",

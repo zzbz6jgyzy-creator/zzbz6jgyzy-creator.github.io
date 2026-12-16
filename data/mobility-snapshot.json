@@ -1692,7 +1692,7 @@
     ]
   },
   "registry": {
-    "checked": "2026-12-14T23:10:25Z",
+    "checked": "2026-12-16T01:27:41Z",
     "source": {
       "name": "Texas Robotaxi Database (FSD Database, mirrors TxDMV)",
       "url": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
@@ -2141,6 +2141,13 @@
       },
       {
         "date": "2026-12-14",
+        "cybercab": 1561,
+        "modelY": 734,
+        "other": 0,
+        "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
+      },
+      {
+        "date": "2026-12-16",
         "cybercab": 1561,
         "modelY": 734,
         "other": 0,
@@ -3011,11 +3018,19 @@
         "modelY": 734,
         "other": 0,
         "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
+      },
+      {
+        "at": "2026-12-16T01:27:41Z",
+        "date": "2026-12-16",
+        "cybercab": 1561,
+        "modelY": 734,
+        "other": 0,
+        "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc"
       }
     ]
   },
   "regional": {
-    "checked": "2026-12-14T23:10:25Z",
+    "checked": "2026-12-16T01:27:41Z",
     "aggregator": {
       "name": "Platform Aeronaut AV Tracker",
       "url": "https://avrideshare.platformaeronaut.com/tracker/tesla-robotaxi"
@@ -3024,7 +3039,7 @@
       "Texas": {
         "count": 734,
         "kind": "registered",
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-16",
         "src": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
         "note": "Model Y robotaxis on the TxDMV automated-vehicle registry (Cybercabs excluded). The registry has no city split."
       },
@@ -3949,6 +3964,21 @@
         "Texas": {
           "count": 734,
           "asOf": "2026-12-14"
+        },
+        "California": {
+          "count": 164,
+          "asOf": "2026-08-26"
+        },
+        "Florida": {
+          "count": 18,
+          "asOf": "2026-07-22"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "Texas": {
+          "count": 734,
+          "asOf": "2026-12-16"
         },
         "California": {
           "count": 164,
