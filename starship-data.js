@@ -1,5 +1,5 @@
 window.STARSHIP = {
-  updated: "2026-12-15",
+  updated: "2026-12-16",
   note:
     "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Not affiliated with SpaceX.",
   next: {
@@ -14,8 +14,9 @@ window.STARSHIP = {
     "ship": "S43",
     "block": "V3",
     "officialSource": "https://www.spacex.com/launches/starship-flight-16",
-    "headline": "20 December target · pending regulatory approval",
-    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT. SpaceX confirmed a full-duration static fire of all 33 engines on Booster 23, following Ship 43’s six-engine static fire. Separately, SpaceX confirmed that Booster 24 arrived at Kennedy Space Center in Florida; it is not the Flight 16 booster.",
+    "headline": "FAA licence updated · 20 December launch target",
+    "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
+    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. SpaceX confirmed a full-duration static fire of all 33 engines on Booster 23, following Ship 43’s six-engine static fire. Separately, SpaceX confirmed that Booster 24 arrived at Kennedy Space Center in Florida; it is not the Flight 16 booster.",
     "objectives": [
       "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
       "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
@@ -24,6 +25,10 @@ window.STARSHIP = {
       {
         "label": "SpaceX: Flight 16 mission and window",
         "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      {
+        "label": "FAA: Starship launch and reentry licence",
+        "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true"
       },
       {
         "label": "SpaceX: Booster 23 static fire",

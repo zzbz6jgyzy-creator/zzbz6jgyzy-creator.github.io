@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "reviewed": "2026-11-17",
  "phaseOrder": [
   "liftoff",
@@ -1803,14 +1803,15 @@
   "windowClose": "2026-12-20T16:15:00-06:00",
   "officialTime": null,
   "officialSource": "https://www.spacex.com/launches/starship-flight-16",
+  "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
   "confirmed": false,
   "inFlight": false,
-  "title": "20 December target · pending regulatory approval",
+  "title": "FAA licence updated · 20 December launch target",
   "booster": "B23",
   "ship": "S43",
   "pad": "Starbase Pad 2",
   "generation": "V3",
-  "summary": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2, pending regulatory approval. The 75-minute window opens at 3:00 p.m. CT. SpaceX confirmed a full-duration static fire of all 33 engines on Booster 23, following Ship 43’s six-engine static fire. Separately, SpaceX confirmed that Booster 24 arrived at Kennedy Space Center in Florida; it is not the Flight 16 booster.",
+  "summary": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. SpaceX confirmed a full-duration static fire of all 33 engines on Booster 23, following Ship 43’s six-engine static fire. Separately, SpaceX confirmed that Booster 24 arrived at Kennedy Space Center in Florida; it is not the Flight 16 booster.",
   "objectives": [
    "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
    "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
@@ -1819,6 +1820,10 @@
    {
     "label": "SpaceX: Flight 16 mission and window",
     "url": "https://www.spacex.com/launches/starship-flight-16"
+   },
+   {
+    "label": "FAA: Starship launch and reentry licence",
+    "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true"
    },
    {
     "label": "SpaceX: Booster 23 static fire",
