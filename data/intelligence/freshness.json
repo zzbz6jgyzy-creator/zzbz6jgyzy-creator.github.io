@@ -1,81 +1,81 @@
 {
-  "updated": "2026-12-16T03:42:06.840Z",
+  "updated": "2026-12-16T05:16:33.513Z",
   "trackers": [
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-12-15T14:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
     {
       "tracker": "software",
       "href": "/updates.html",
-      "lastChecked": "2026-12-15T11:44:51.000Z",
-      "lastVerified": "2026-12-15T11:44:51.000Z",
+      "lastChecked": "2026-12-16T05:16:28.000Z",
+      "lastVerified": "2026-12-16T05:16:28.000Z",
       "note": "Source: Teslascope."
     },
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-12-16T01:27:41.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
     {
       "tracker": "starlink",
       "href": "/starlink.html",
-      "lastChecked": "2026-12-15T04:42:41.000Z",
+      "lastChecked": "2026-12-16T03:18:38.000Z",
       "lastVerified": "2026-12-14T21:11:15.000Z",
       "note": "Sources: Jonathan McDowell (counts), CelesTrak (orbits)."
     },
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-16T03:42:06.840Z",
-      "lastVerified": "2026-12-15T11:44:51.000Z",
+      "lastChecked": "2026-12-16T05:16:33.513Z",
+      "lastVerified": "2026-12-16T05:16:28.000Z",
       "note": "Your car details stay in this browser."
     }
   ]
