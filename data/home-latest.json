@@ -1,6 +1,15 @@
 {
  "cards": [
   {
+   "href": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
+   "img": "/assets/dispatch/trafford-centre-exterior-archive.jpg",
+   "tag": "Charging",
+   "h": "Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre",
+   "p": "Manchester West gives drivers a second charging stop at the Trafford Centre. The new site and the existing 18-bay site together bring the centre’s total to 56.",
+   "meta": "17 Dec · By Alex R",
+   "credit": ""
+  },
+  {
    "href": "/dispatch/tesla-arcade-mobile-controller-holiday-update.html",
    "img": "/assets/dispatch/tesla-model-3-centre-screen-archive.jpg",
    "tag": "Software",
@@ -62,15 +71,6 @@
    "p": "Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.",
    "meta": "17 Dec · By Alex R",
    "credit": ""
-  },
-  {
-   "href": "/dispatch/cloudflare-starlink-speed-comparison-2026.html",
-   "img": "/assets/dispatch/starlink-terminal-beale-2026.jpg",
-   "tag": "Starlink",
-   "h": "Starlink beat local downloads in 21 of 25 countries in Cloudflare’s slowest group",
-   "p": "Cloudflare’s 2026 review shows where satellite broadband can be an upgrade and where the fastest local networks still lead.",
-   "meta": "17 Dec · By Alex R",
-   "credit": "Senior Master Sgt. Jeffrey Schultze, 195th Wing, public domain"
   }
  ],
  "pins": [
@@ -86,6 +86,12 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
+   "title": "Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre",
+   "tag": "Charging",
+   "date": "2026-12-17T21:00:00Z"
+  },
   {
    "url": "/dispatch/tesla-arcade-mobile-controller-holiday-update.html",
    "title": "Tesla shows how to use your phone as an Arcade controller",

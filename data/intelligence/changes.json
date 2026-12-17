@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-17T20:50:49.271Z",
+  "updated": "2026-12-17T21:21:02.745Z",
   "changes": [
     {
-      "type": "changed",
-      "factId": "tesla-software:newest-reporting",
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre",
+      "at": "2026-12-17T21:00:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
+      "href": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
+      "summary": "Manchester West gives drivers a second charging stop at the Trafford Centre. The new site and the existing 18-bay site together bring the centre’s total to 56.",
+      "title": "Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre",
+      "id": "logged|dispatch:/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html|2026-12-17T21:00:00.000Z|Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre"
+    },
+    {
+      "type": "appeared",
+      "factId": "tesla-software:wave:2026.44.25.1",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "newest-reporting",
-      "previous": "2026.44.25.7",
-      "next": "2026.44.25.1",
+      "field": "wave:2026.44.25.1",
+      "previous": "0",
+      "next": "3",
       "at": "2026-12-17T20:50:44.000Z",
       "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3832 cars)",
+      "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Newest reporting build changed from 2026.44.25.7 to 2026.44.25.1.",
-      "title": "Newest reporting build",
-      "id": "changed|tesla-software:newest-reporting|2026-12-17T20:50:44.000Z|2026.44.25.1"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.1 first appeared in the Teslascope sample with 3 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
+      "title": "2026.44.25.1",
+      "id": "appeared|tesla-software:wave:2026.44.25.1|2026-12-17T20:50:44.000Z|3"
     },
     {
       "type": "logged",
@@ -359,23 +376,6 @@
       "id": "logged|dispatch:/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html|2026-12-15T17:13:10.000Z|Federal Grok image lawsuits will be heard together in Arkansas. The SpaceXAI companies backed the move, and nothing has been decided on liability"
     },
     {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/syria-licenses-spacex-starlink-nationwide-identity-checks-arabic-prices-no-launch-date.html",
-      "topic": "starlink",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Syria licenses Starlink nationwide, with identity checks for every user and prices in Arabic. There is no launch date yet",
-      "at": "2026-12-15T17:12:10.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/syria-licenses-spacex-starlink-nationwide-identity-checks-arabic-prices-no-launch-date.html",
-      "href": "/dispatch/syria-licenses-spacex-starlink-nationwide-identity-checks-arabic-prices-no-launch-date.html",
-      "summary": "Syria's telecom regulator licensed SpaceX's Starlink nationwide on 15 Dec. The terms: identity checks, KYC for current users, Arabic prices, emergency access. Launch date and prices are not set.",
-      "title": "Syria licenses Starlink nationwide, with identity checks for every user and prices in Arabic. There is no launch date yet",
-      "id": "logged|dispatch:/dispatch/syria-licenses-spacex-starlink-nationwide-identity-checks-arabic-prices-no-launch-date.html|2026-12-15T17:12:10.000Z|Syria licenses Starlink nationwide, with identity checks for every user and prices in Arabic. There is no launch date yet"
-    },
-    {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.44.25.7",
       "topic": "tesla-software",
@@ -578,23 +578,6 @@
       "summary": "2026.38.6.13 moved from 44 to 92 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.38.6.13",
       "id": "changed|tesla-software:wave:2026.38.6.13|2026-12-09T01:00:51.000Z|92"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.44.3.2",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.3.2",
-      "previous": "286",
-      "next": "359",
-      "at": "2026-12-09T01:00:51.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.3.2 moved from 286 to 359 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.44.3.2",
-      "id": "changed|tesla-software:wave:2026.44.3.2|2026-12-09T01:00:51.000Z|359"
     },
     {
       "type": "changed",

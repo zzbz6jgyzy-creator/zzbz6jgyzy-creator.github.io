@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-12-17T16:42:38Z",
-    "id": "2026.44.25.7",
-    "firstSeen": "2026-12-15T00:18:11Z",
+    "updated": "2026-12-17T20:50:44Z",
+    "id": "2026.44.25.1",
+    "firstSeen": "2026-12-17T19:17:35Z",
     "source": "https://teslascope.com/software",
-    "count": 569
+    "count": 3
   },
   "europe": {
     "updated": "2026-12-15",
@@ -172,6 +172,15 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
+      "image": "/assets/dispatch/trafford-centre-exterior-archive.jpg",
+      "title": "Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre",
+      "summary": "Manchester West gives drivers a second charging stop at the Trafford Centre. The new site and the existing 18-bay site together bring the centre’s total to 56.",
+      "tag": "Charging",
+      "date": "2026-12-17T21:00:00Z",
+      "thumb": "/assets/dispatch/trafford-centre-exterior-archive.jpg"
+    },
     {
       "url": "/dispatch/tesla-arcade-mobile-controller-holiday-update.html",
       "image": "/assets/dispatch/tesla-model-3-centre-screen-archive.jpg",
@@ -216,16 +225,7 @@
       "tag": "FSD in Europe",
       "date": "2026-12-14T17:17:39Z",
       "thumb": "/assets/dispatch/eu-commission-berlaymont-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-fsd-v15-1-1-reaches-first-owners-in-holiday-update-2026-44-25-6-musk-says-more-polishing-before-wide-release.html",
-      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
-      "title": "FSD v15.1.1 has reached its first owners in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing",
-      "summary": "FSD (Supervised) v15.1.1 began reaching Early Access owners on AI4 cars on 13 Dec in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing. No wide-release date.",
-      "tag": "FSD",
-      "date": "2026-12-14T17:16:39Z",
-      "thumb": "/assets/dispatch/tesla-model-y-2025-interior-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-17T20:00:00Z"
+  "articlesUpdated": "2026-12-17T21:00:00Z"
 }
