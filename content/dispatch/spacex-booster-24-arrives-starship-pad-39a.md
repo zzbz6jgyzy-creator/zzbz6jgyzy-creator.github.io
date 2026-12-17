@@ -1,0 +1,30 @@
+---
+title: SpaceX’s first Florida Super Heavy reaches Launch Complex 39A
+summary: Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.
+topic: spacex
+tag: Starship
+date: 2026-12-17T15:00:03Z
+image: /assets/dispatch/kennedy-lc39a-starship-tower-2026.jpg
+imageAlt: The Starship launch tower at Kennedy Space Center’s Launch Complex 39A beside the older Falcon launch tower
+---
+
+The first Super Heavy booster to reach Florida arrived at Launch Complex 39A on Thursday morning, 17 December. [NASASpaceflight’s cameras](https://www.youtube.com/watch?v=a4ELHye_mP0) followed Booster 24 on its upright journey from the Roberts Road Gigabay at Kennedy Space Center. It travelled without its engines, following [its arrival by barge and offload earlier in the week](/dispatch/spacex-booster-24-offloaded-kennedy-first-florida-super-heavy-no-starship-date.html).
+
+::image
+src: /assets/dispatch/kennedy-lc39a-starship-tower-2026.jpg
+alt: The Starship launch tower at Kennedy Space Center’s Launch Complex 39A beside the older Falcon launch tower
+caption: The Starship and Falcon launch towers at 39A. Archive photo: Olga Ernst, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Launch_Complex_39A,_Kennedy_Space_Center.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped by Supercharged Daily.
+width: 1600
+height: 900
+
+## The same complex, a different pad
+
+Launch Complex 39A sent [Apollo 11](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/) to the Moon and launched [the first Space Shuttle mission](https://www.nasa.gov/mission/sts-1/). Booster 24 went to the purpose-built Starship pad and tower at that complex, beside the Falcon launch facility. The morning rollout cleared the road move; it did not itself demonstrate a completed propellant load.
+
+## What SpaceX plans to test
+
+[SpaceX says](https://x.com/SpaceX/status/2133251222199275728) it plans to use the booster for a series of tests, including the first time the new pad loads propellant into a vehicle. That would be a ground milestone. It is separate from an engine firing or a confirmed first Florida launch date.
+
+Sunday’s [Flight 16 target](/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html) is for a different vehicle at Starbase, Texas. The Florida move does not shift that mission’s launch site.
+
+::sources [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).
