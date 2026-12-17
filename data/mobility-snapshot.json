@@ -5051,12 +5051,12 @@
   },
   "checks": {
     "schemaVersion": 1,
-    "updated": "2026-12-16T17:08:25Z",
+    "updated": "2026-12-17T12:56:00Z",
     "sources": {
       "s-ccaaee3c9c8d": {
         "id": "s-ccaaee3c9c8d",
         "url": "https://www.tesla.com/support/robotaxi",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "unavailable",
         "baselineHash": "d6a72df59611a08feff1b9ece7225093c2270c75e728dac8c18120c80bcccde2",
         "observedHash": "d6a72df59611a08feff1b9ece7225093c2270c75e728dac8c18120c80bcccde2",
@@ -5067,7 +5067,7 @@
       "s-0cffd265d479": {
         "id": "s-0cffd265d479",
         "url": "https://www.tesla.com/support/robotaxi/cybercab",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "unavailable",
         "baselineHash": "6bd1acd72bec8647377ba85d8c73185649ab9dc4e90ed35b02911168d8959ffd",
         "observedHash": "6bd1acd72bec8647377ba85d8c73185649ab9dc4e90ed35b02911168d8959ffd",
@@ -5078,14 +5078,14 @@
       "s-ff84ae0cf870": {
         "id": "s-ff84ae0cf870",
         "url": "https://www.tesla.com/robotaxi",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "unavailable",
         "error": "HTTP Error 403: Forbidden"
       },
       "s-c9f84c001b2c": {
         "id": "s-c9f84c001b2c",
         "url": "https://www.tesla.com/robotaxi/safety",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "unavailable",
         "baselineHash": "d078b8bb854a5d32d737da67ed092bc3983ed83349143f25f29784ad1be18184",
         "observedHash": "d078b8bb854a5d32d737da67ed092bc3983ed83349143f25f29784ad1be18184",
@@ -5096,22 +5096,22 @@
       "s-1c8cd934cb0d": {
         "id": "s-1c8cd934cb0d",
         "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "error": null,
         "baselineHash": "aa54399a30a20b7685f9a5369cf4b601d5b2919c45f5d524eb7528b21be097af",
         "observedHash": "aa54399a30a20b7685f9a5369cf4b601d5b2919c45f5d524eb7528b21be097af",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": false
       },
       "s-b58b31837c2f": {
         "id": "s-b58b31837c2f",
         "url": "https://www.txdmv.gov/AVprogram",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "b7cb44268c1d78c7d2ca778459f6db3c131c0630f69a29a8c3d56c7f76768b13",
         "observedHash": "845a285728d07c576b27ce3ee0018ce8b04004f69cc4395996b2bace41818665",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-10-30T12:48:59Z"
@@ -5119,14 +5119,14 @@
       "s-37faae23b50d": {
         "id": "s-37faae23b50d",
         "url": "https://txmccs.txdmv.gov/automated-vehicles/operators/AV8313426653583",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "unavailable",
         "error": "Source text unavailable or a challenge page"
       },
       "s-7bb593b2c07d": {
         "id": "s-7bb593b2c07d",
         "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "unavailable",
         "baselineHash": "e99f906adb36a8836a36f23a29d2666ae52a64c2506572eaff7381d1f664196e",
         "observedHash": "e99f906adb36a8836a36f23a29d2666ae52a64c2506572eaff7381d1f664196e",
@@ -5137,22 +5137,22 @@
       "s-b3eb5460565a": {
         "id": "s-b3eb5460565a",
         "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "1958a643f17954c18db893a8711d8c0a990bff56e027dad6cf33379990cca458",
         "observedHash": "1958a643f17954c18db893a8711d8c0a990bff56e027dad6cf33379990cca458",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": false,
         "error": null
       },
       "s-6e3ef17542df": {
         "id": "s-6e3ef17542df",
         "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "a05bfd608b098eef8d7d57d55cd60019fe26ae3d1015c4c507303407f86914c9",
-        "observedHash": "0237d57a7f82b887cd206e9f6e407ea13254e35acacedfdc4e0d04eb43ee86a8",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "c5be1a93905e283a5740ddd49f4e9e2f1adf32e63bfd7a96eda67643056dcc47",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-10-27T06:48:30Z"
@@ -5160,11 +5160,11 @@
       "s-ea5d5c90d766": {
         "id": "s-ea5d5c90d766",
         "url": "https://x.com/robotaxi/status/2108981691436224816",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "cde3b47f85b51c58b7aaf9bb0ce6f7dbc29fe6e12b3c124f7ef6f3839527b4fb",
-        "observedHash": "b3384307372dd3e050cac0033605fd3f5afaaac5427a465e3bccb1384f4dd4c5",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "78cc32dfc4a37b2134b246e772919d70b5c1a57a50454bcfe1edc69324a3fa8e",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-10-27T06:48:30Z"
@@ -5172,11 +5172,11 @@
       "s-5c0f1eaa7aec": {
         "id": "s-5c0f1eaa7aec",
         "url": "https://x.com/robotaxi/status/2045564609504116771",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "627a4c13895bba930f2b5b55e7420eb138b3e3f43cfd979647dd79c63a5849fd",
-        "observedHash": "19b8a55694419218bed2fada755357a40b88939dc1caddac93335ff2ab60c427",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "85ca6f15f0edbdcb198ccb321b1d8b50c35527b92c9f614f41a4908a095643c3",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-10-27T06:48:30Z"
@@ -5184,11 +5184,11 @@
       "s-a746ebe95e33": {
         "id": "s-a746ebe95e33",
         "url": "https://x.com/robotaxi/status/2116029730793431481",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "dd20f7618602803f03386700e86131b6b6424330caa3d68865427ef3bfd44780",
         "observedHash": "0e5a7bfbb6f522a91b5716cb8eabf4d5e4af9da557768674149d3a82681ba3c7",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-11-01T13:15:48Z"
@@ -5196,11 +5196,11 @@
       "s-9063fbb6d2bb": {
         "id": "s-9063fbb6d2bb",
         "url": "https://x.com/robotaxi/status/2117128711761985656",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "1ecfa327dd21dbdb44687e92b7d397c43952bf68dcd34246acb869166399cf2e",
-        "observedHash": "46eaf0aa904320cabe242a587c58b42a56aa5afb7c911a6c232c4c68f79d9abe",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "a9311241fc86ebb7b42ffdd2d310a5c1a1c204720d392898d6b1442155851dc1",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-11-04T14:27:00Z"
@@ -5208,11 +5208,11 @@
       "s-143126f5ffcb": {
         "id": "s-143126f5ffcb",
         "url": "https://x.com/robotaxi/status/2119678179963187564",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "dc10ba3eae785a8e0711a495809b8f609bae9568556a0665f27748703b721282",
-        "observedHash": "48b8074c0c8e5f3fc1cba10b602264f05d49919fef7e85110a952a62f7e91904",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "36ef2bc7136f059a0025f22bb41590be9624ad73f7fba68d04eb8591b9d69b03",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-11-10T14:49:04Z"
@@ -5220,11 +5220,11 @@
       "s-81f24987225b": {
         "id": "s-81f24987225b",
         "url": "https://x.com/robotaxi/status/2119746828191027346",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "7d82821bffd13db68e389d4f71a0a4d8e892c290e4195e0dbc98f988a931daf6",
-        "observedHash": "64979a3fe2e40449ef2367e6b0ee56de02aeb8da777118262c79c884e0922a69",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "c8a298fb87287927ff26c00f9258992885272aa18cfece5332299b5cd5e6d8b8",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-11-10T14:49:04Z"
@@ -5232,11 +5232,11 @@
       "s-01e76b9da884": {
         "id": "s-01e76b9da884",
         "url": "https://x.com/robotaxi/status/2120736143566344324",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "b0870b5f9f0d24e1b38b68379240ab105dc27d2fbcde8ef10683394c2e8731a1",
-        "observedHash": "6ec7dd19511ce3e1f135094af067fd4b0f362a2980f83d0bd423326ed58481a4",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "9b0174a500b25506834caba0018b0e36faf61c3657cc364708e6fd09fe2ee4db",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-11-13T14:30:28Z"
@@ -5244,11 +5244,11 @@
       "s-6a7242664e86": {
         "id": "s-6a7242664e86",
         "url": "https://x.com/robotaxi/status/2122234442328740005",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "af91d75ce799dff5964b1cfd170b78490def5ae4f730b99ee44aa01837e87fee",
         "observedHash": "561d914cafc08a9320ee42485c815dda0b3cd409f15ac13a5714a3c19b8eb093",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-11-18T15:35:21Z"
@@ -5256,11 +5256,11 @@
       "s-7189efa0c7f7": {
         "id": "s-7189efa0c7f7",
         "url": "https://x.com/Tesla/status/2128604219531989330",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "d64bd64222fdf9758a53bedd176cc24c458f866388c9de39b995e16718a1460e",
-        "observedHash": "641f06ea7c9ae097c316960822b167e33efce5204721909afbdd120b0933e885",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "02c23873666479fe3692e97bd7fa1b91a9de668a127f6ffacd3beb9de05f187a",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-11T23:21:47Z"
@@ -5268,11 +5268,11 @@
       "s-0ddff3161f4f": {
         "id": "s-0ddff3161f4f",
         "url": "https://x.com/robotaxi/status/2123458263522107564",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "c854195f6f1783ec5f77a7b6e2c71818911807001aad900a746ae7ca76f585e1",
-        "observedHash": "f1b4e47de03b359c1d188a0df350d0f5c86fe9b64749a11113bb58e55eb91c71",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "a0a0db305479633652d7b1172a214fcc8cd08d63a71907963d412466666298f9",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-11T23:21:47Z"
@@ -5280,11 +5280,11 @@
       "s-c5d31e3ad7bc": {
         "id": "s-c5d31e3ad7bc",
         "url": "https://x.com/robotaxi/status/2127949844925026805",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "a9e3b4154bb3c449059f908bd0eca4405bc47495f000aaa9b6594142e19999c4",
-        "observedHash": "6ccb58276b01f898389d5562b067afeb8ea0a358040a1330cc55b2c22d74a9f2",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "be0bb98f5a9c78a4ac249e99a299d692506c71e79758c315f74dd294e945a033",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-11T23:21:47Z"
@@ -5292,11 +5292,11 @@
       "s-d99caf02a360": {
         "id": "s-d99caf02a360",
         "url": "https://x.com/robotaxi/status/2130010287076180298",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "af5c10c8860cfc803b7e1e5395e17814198be3f1de671ec04a69d1e9b74347f0",
         "observedHash": "cb51d3583524b5c25fa04eca5680126f15b4cac23ae892ef074c3e0db9adeb47",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-13T21:25:40Z"
@@ -5304,11 +5304,11 @@
       "s-5fbad8841561": {
         "id": "s-5fbad8841561",
         "url": "https://x.com/robotaxi/status/2130885396573925702",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "1a8e48c3526ec0e909b50c968fa1f1d98d3ddaee3c388a324d4dd3f6f466a9dd",
-        "observedHash": "468378b0da33b9b1c7522d7fe7db274bce0a10338364bb4646251dff4283e8ce",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "8010eba413cdb38f86bd438231fa58a4c2577bbaf7f463a13bc3d0069af34443",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-12T22:02:28Z"
@@ -5316,11 +5316,11 @@
       "s-1ffa24a27d45": {
         "id": "s-1ffa24a27d45",
         "url": "https://x.com/robotaxi/status/2131056484650037700",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "02378b0a9d23689f3db230733b00a56903c3662e24631b2b36c013ff1ed0d6fc",
-        "observedHash": "5b7f4da46a77f47c82cd20f148fe718f5561e2ac1558a79024f0e57c9cf50338",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "372b95b8d177aefa502560c26068e373e4b209b04955474a57b1835d454b11d8",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-12T22:02:28Z"
@@ -5328,11 +5328,11 @@
       "s-667d710a5deb": {
         "id": "s-667d710a5deb",
         "url": "https://x.com/robotaxi/status/2131063801030336881",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "72643337206c6ae3418e0e2524aab6e16e46dd98265d7aa50c7e7d375a11117f",
-        "observedHash": "2839a23504f43a5ebed3c50f044ce939a1823ee099606df33ae09442f36a9583",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "e7ee565aa71b85d5fb21a790e246d4d0686d04242d633564a65d4773de4f658b",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-12T22:02:28Z"
@@ -5340,22 +5340,22 @@
       "s-5854d77056b0": {
         "id": "s-5854d77056b0",
         "url": "https://x.com/robotaxi/status/2073030246161367153",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "01b534bb2fc7b1d1ac1a63b792f9c304dea2b9ed0d10d71f0d6783b8cf12b8c6",
         "observedHash": "01b534bb2fc7b1d1ac1a63b792f9c304dea2b9ed0d10d71f0d6783b8cf12b8c6",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": false,
         "error": null
       },
       "s-fbc266365015": {
         "id": "s-fbc266365015",
         "url": "https://x.com/robotaxi/status/2079551968725303500",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "632eea4f05e90bc1d2767738acfd1d679a2b3f847345e24440197f48fbf3ff17",
-        "observedHash": "25e751cfe7987f0ef0744154d837954a4aa623e498b89f8601f256a03b9888c2",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "cf8fba03ff3c4c1ec1c13d5443915a0bb671bce01fc830f560a1849929d210ce",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-12T22:02:28Z"
@@ -5363,11 +5363,11 @@
       "s-747b4c0ae700": {
         "id": "s-747b4c0ae700",
         "url": "https://x.com/robotaxi/status/2114713219411660978",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "af41537bc213d6e498b8760ba3e67d731fd5354a2c521a005a5c7fbdec7c3457",
-        "observedHash": "3a1d249eb88dafb177c90bbeaf9e9a32aa4be57e58bb3596fd2706147bd7be02",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "62a34512d7b88a092ffb00ee409732e8f58ff3df2e70a885eb53534edab47593",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-12T22:02:28Z"
@@ -5375,11 +5375,11 @@
       "s-54b34979bcad": {
         "id": "s-54b34979bcad",
         "url": "https://x.com/robotaxi/status/2125657961242726732",
-        "lastAttemptAt": "2026-12-16T17:08:25Z",
+        "lastAttemptAt": "2026-12-17T12:56:00Z",
         "state": "ok",
         "baselineHash": "4636d13de8162bfbc23951e4e4f4c70c4bfb2389ff144a22ee164d5cab27d20e",
-        "observedHash": "4a25709079d267eb362b48df1ce9fd78afa7346799243f7856c603e8a46fe752",
-        "lastSuccessAt": "2026-12-16T17:08:25Z",
+        "observedHash": "4a2ee9bd2270b7973288c9bf04ded6d21179460fb674bf9783d7f220d357b068",
+        "lastSuccessAt": "2026-12-17T12:56:00Z",
         "pendingReview": true,
         "error": null,
         "firstChangedAt": "2026-12-12T22:02:28Z"
