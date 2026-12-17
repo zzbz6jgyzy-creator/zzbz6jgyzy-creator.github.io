@@ -17,6 +17,12 @@ caption: The Starship and Falcon launch towers at 39A. Archive photo: Olga Ernst
 width: 1600
 height: 900
 
+## 17 December, 10:56 a.m. ET: Booster 24 on the launch mount
+
+[NASASpaceflight showed the tower arms lifting Booster 24](https://x.com/NASASpaceflight/status/2133587425553195128) and [confirmed it was seated on the mount by 10:56 a.m. ET](https://x.com/NASASpaceflight/status/2133592187376136210). It is the first Super Heavy built for flight to sit on Starship’s Florida launch mount. The earlier road move got it to the site; this was the first time the new tower put one on the pad.
+
+Booster 24 arrived without its engines and there was no Starship upper stage on top during the lift. The milestone does not confirm that the pad has loaded propellant, that engines have fired or that a launch date is set.
+
 ## The same complex, a different pad
 
 Launch Complex 39A sent [Apollo 11](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/) to the Moon and launched [the first Space Shuttle mission](https://www.nasa.gov/mission/sts-1/). Booster 24 went to the purpose-built Starship pad and tower at that complex, beside the Falcon launch facility. The morning rollout cleared the road move; it did not itself demonstrate a completed propellant load.
@@ -27,4 +33,4 @@ Launch Complex 39A sent [Apollo 11](https://www.nasa.gov/history/50-years-ago-ap
 
 Sunday’s [Flight 16 target](/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html) is for a different vehicle at Starbase, Texas. The Florida move does not shift that mission’s launch site.
 
-::sources [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).
+::sources [NASASpaceflight lift footage](https://x.com/NASASpaceflight/status/2133587425553195128); [NASASpaceflight confirmation on the mount](https://x.com/NASASpaceflight/status/2133592187376136210); [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).
