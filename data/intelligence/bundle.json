@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-17T14:45:25.798Z",
+  "generatedAt": "2026-12-17T15:00:25.502Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -285,6 +285,91 @@
     }
   ],
   "changes": [
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-bloomington-megacharger-18-stalls.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla triples its largest Semi charging site to 18 stalls",
+      "at": "2026-12-17T15:00:04.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
+      "href": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
+      "summary": "Tesla added 12 Megacharger stalls at the Bloomington, California, stop, giving fleets more room to charge several trucks on the same route.",
+      "title": "Tesla triples its largest Semi charging site to 18 stalls",
+      "id": "logged|dispatch:/dispatch/tesla-bloomington-megacharger-18-stalls.html|2026-12-17T15:00:04.000Z|Tesla triples its largest Semi charging site to 18 stalls"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
+      "topic": "starship",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "SpaceX’s first Florida Super Heavy reaches Launch Complex 39A",
+      "at": "2026-12-17T15:00:03.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
+      "href": "/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
+      "summary": "Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.",
+      "title": "SpaceX’s first Florida Super Heavy reaches Launch Complex 39A",
+      "id": "logged|dispatch:/dispatch/spacex-booster-24-arrives-starship-pad-39a.html|2026-12-17T15:00:03.000Z|SpaceX’s first Florida Super Heavy reaches Launch Complex 39A"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
+      "topic": "starship",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "SpaceX expects its first Starbase Louisiana permits in February",
+      "at": "2026-12-17T15:00:02.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
+      "href": "/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
+      "summary": "Gwynne Shotwell gave the company’s estimate for waterway work near Pecan Island. The state’s coastal permit record still shows the application on hold.",
+      "title": "SpaceX expects its first Starbase Louisiana permits in February",
+      "id": "logged|dispatch:/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html|2026-12-17T15:00:02.000Z|SpaceX expects its first Starbase Louisiana permits in February"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/cloudflare-starlink-speed-comparison-2026.html",
+      "topic": "starlink",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Starlink beat local downloads in 21 of 25 countries in Cloudflare’s slowest group",
+      "at": "2026-12-17T15:00:01.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/cloudflare-starlink-speed-comparison-2026.html",
+      "href": "/dispatch/cloudflare-starlink-speed-comparison-2026.html",
+      "summary": "Cloudflare’s 2026 review shows where satellite broadband can be an upgrade and where the fastest local networks still lead.",
+      "title": "Starlink beat local downloads in 21 of 25 countries in Cloudflare’s slowest group",
+      "id": "logged|dispatch:/dispatch/cloudflare-starlink-speed-comparison-2026.html|2026-12-17T15:00:01.000Z|Starlink beat local downloads in 21 of 25 countries in Cloudflare’s slowest group"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html",
+      "topic": "spacex-launches",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Falcon 9 launches USSF-491 with about two minutes left in its window",
+      "at": "2026-12-17T15:00:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html",
+      "href": "/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html",
+      "summary": "The mission lifted off from Vandenberg at 10:19 p.m. Pacific on Wednesday. Its booster returned to a droneship after its 19th flight.",
+      "title": "Falcon 9 launches USSF-491 with about two minutes left in its window",
+      "id": "logged|dispatch:/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html|2026-12-17T15:00:00.000Z|Falcon 9 launches USSF-491 with about two minutes left in its window"
+    },
     {
       "type": "changed",
       "factId": "tesla-software:wave:2026.44.25.7",
@@ -592,23 +677,6 @@
       "id": "logged|dispatch:/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html|2026-12-14T17:15:39.000Z|Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are"
     },
     {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html",
-      "topic": "robotaxi",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "A pickup hit a Cybercab in Miami. Police blame the pickup's improper turn, but nobody has said who was inside",
-      "at": "2026-12-14T17:14:39.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html",
-      "href": "/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html",
-      "summary": "Miami police say a pickup made an improper left turn into a Cybercab on 13 Dec. No injuries. Whether anyone was inside, or whether the car was driving itself, has not been disclosed.",
-      "title": "A pickup hit a Cybercab in Miami. Police blame the pickup's improper turn, but nobody has said who was inside",
-      "id": "logged|dispatch:/dispatch/tesla-cybercab-miami-crash-police-say-pickup-made-improper-turn-no-injuries-occupancy-not-disclosed.html|2026-12-14T17:14:39.000Z|A pickup hit a Cybercab in Miami. Police blame the pickup's improper turn, but nobody has said who was inside"
-    },
-    {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.44.25.6",
       "topic": "tesla-software",
@@ -624,74 +692,6 @@
       "summary": "2026.44.25.6 first appeared in the Teslascope sample with 7 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
       "title": "2026.44.25.6",
       "id": "appeared|tesla-software:wave:2026.44.25.6|2026-12-14T14:30:42.000Z|7"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-cybercab-delivery-paperwork-buyers-december-15-agreement-no-delivery-date.html",
-      "topic": "robotaxi",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Some Cybercab buyers now see their car in the Tesla app, and one agreement is dated 15 December. Tesla has not set a delivery date",
-      "at": "2026-12-13T17:23:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-cybercab-delivery-paperwork-buyers-december-15-agreement-no-delivery-date.html",
-      "href": "/dispatch/tesla-cybercab-delivery-paperwork-buyers-december-15-agreement-no-delivery-date.html",
-      "summary": "Some Cybercab buyers now see the car in the Tesla app with a message that Tesla will contact them to prepare for delivery. One agreement is dated 15 Dec. Tesla has not set a delivery date.",
-      "title": "Some Cybercab buyers now see their car in the Tesla app, and one agreement is dated 15 December. Tesla has not set a delivery date",
-      "id": "logged|dispatch:/dispatch/tesla-cybercab-delivery-paperwork-buyers-december-15-agreement-no-delivery-date.html|2026-12-13T17:23:00.000Z|Some Cybercab buyers now see their car in the Tesla app, and one agreement is dated 15 December. Tesla has not set a delivery date"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-grok-1-6t-eu-training-summary-cursor-workflow-data-no-announcement.html",
-      "topic": "grok",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "SpaceX's EU filing reveals Grok 1.6T, an unannounced model trained partly on \"anonymized Cursor workflow data\"",
-      "at": "2026-12-13T17:22:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-grok-1-6t-eu-training-summary-cursor-workflow-data-no-announcement.html",
-      "href": "/dispatch/spacex-grok-1-6t-eu-training-summary-cursor-workflow-data-no-announcement.html",
-      "summary": "SpaceX Super Intelligence filed an EU training-data summary for an unannounced Grok 1.6T. It says training data included anonymized Cursor workflow data. SpaceX has not announced the model.",
-      "title": "SpaceX's EU filing reveals Grok 1.6T, an unannounced model trained partly on \"anonymized Cursor workflow data\"",
-      "id": "logged|dispatch:/dispatch/spacex-grok-1-6t-eu-training-summary-cursor-workflow-data-no-announcement.html|2026-12-13T17:22:00.000Z|SpaceX's EU filing reveals Grok 1.6T, an unannounced model trained partly on \"anonymized Cursor workflow data\""
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-booster-24-offloaded-kennedy-first-florida-super-heavy-no-starship-date.html",
-      "topic": "starship",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "The first Super Heavy booster is in Florida. Musk says Starship launches there next month, and SpaceX has not set a date",
-      "at": "2026-12-13T17:21:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-booster-24-offloaded-kennedy-first-florida-super-heavy-no-starship-date.html",
-      "href": "/dispatch/spacex-booster-24-offloaded-kennedy-first-florida-super-heavy-no-starship-date.html",
-      "summary": "The first Super Heavy booster, which trackers call Booster 24, was offloaded at Kennedy on 13 Dec and headed for the Gigabay. Musk says first Florida launch next month; SpaceX has no date.",
-      "title": "The first Super Heavy booster is in Florida. Musk says Starship launches there next month, and SpaceX has not set a date",
-      "id": "logged|dispatch:/dispatch/spacex-booster-24-offloaded-kennedy-first-florida-super-heavy-no-starship-date.html|2026-12-13T17:21:00.000Z|The first Super Heavy booster is in Florida. Musk says Starship launches there next month, and SpaceX has not set a date"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-holiday-update-2026-44-25-reaches-first-owners-intel-cars-get-grok-fsd-v15-not-in-it.html",
-      "topic": "fsd",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla's Holiday Update has reached its first owners. Intel cars get Grok, and FSD v15 is not in the build",
-      "at": "2026-12-13T17:20:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-holiday-update-2026-44-25-reaches-first-owners-intel-cars-get-grok-fsd-v15-not-in-it.html",
-      "href": "/dispatch/tesla-holiday-update-2026-44-25-reaches-first-owners-intel-cars-get-grok-fsd-v15-not-in-it.html",
-      "summary": "Tesla's Holiday Update began reaching owners on 12 Dec as 2026.44.25. Intel Model 3 and Y get Grok; FSD v15 is not in the customer build.",
-      "title": "Tesla's Holiday Update has reached its first owners. Intel cars get Grok, and FSD v15 is not in the build",
-      "id": "logged|dispatch:/dispatch/tesla-holiday-update-2026-44-25-reaches-first-owners-intel-cars-get-grok-fsd-v15-not-in-it.html|2026-12-13T17:20:00.000Z|Tesla's Holiday Update has reached its first owners. Intel cars get Grok, and FSD v15 is not in the build"
     },
     {
       "type": "appeared",
@@ -2402,14 +2402,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-16T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-15T14:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2423,14 +2423,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-17T11:51:49.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2444,35 +2444,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-17T14:45:25.798Z",
+      "lastChecked": "2026-12-17T15:00:25.502Z",
       "lastVerified": "2026-12-17T10:11:50.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2481,85 +2481,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.777Z",
-      "finished": "2026-12-17T14:45:25.782Z"
+      "started": "2026-12-17T15:00:25.363Z",
+      "finished": "2026-12-17T15:00:25.487Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.782Z",
-      "finished": "2026-12-17T14:45:25.783Z"
+      "started": "2026-12-17T15:00:25.487Z",
+      "finished": "2026-12-17T15:00:25.487Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.783Z",
-      "finished": "2026-12-17T14:45:25.783Z"
+      "started": "2026-12-17T15:00:25.487Z",
+      "finished": "2026-12-17T15:00:25.487Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.783Z",
-      "finished": "2026-12-17T14:45:25.790Z"
+      "started": "2026-12-17T15:00:25.487Z",
+      "finished": "2026-12-17T15:00:25.495Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.790Z",
-      "finished": "2026-12-17T14:45:25.794Z"
+      "started": "2026-12-17T15:00:25.495Z",
+      "finished": "2026-12-17T15:00:25.498Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.794Z",
-      "finished": "2026-12-17T14:45:25.794Z"
+      "started": "2026-12-17T15:00:25.498Z",
+      "finished": "2026-12-17T15:00:25.499Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.794Z",
-      "finished": "2026-12-17T14:45:25.795Z"
+      "started": "2026-12-17T15:00:25.499Z",
+      "finished": "2026-12-17T15:00:25.500Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.795Z",
-      "finished": "2026-12-17T14:45:25.795Z"
+      "started": "2026-12-17T15:00:25.500Z",
+      "finished": "2026-12-17T15:00:25.500Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.795Z",
-      "finished": "2026-12-17T14:45:25.796Z"
+      "started": "2026-12-17T15:00:25.500Z",
+      "finished": "2026-12-17T15:00:25.500Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.796Z",
-      "finished": "2026-12-17T14:45:25.797Z"
+      "started": "2026-12-17T15:00:25.500Z",
+      "finished": "2026-12-17T15:00:25.501Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.797Z",
-      "finished": "2026-12-17T14:45:25.798Z"
+      "started": "2026-12-17T15:00:25.501Z",
+      "finished": "2026-12-17T15:00:25.502Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.798Z",
-      "finished": "2026-12-17T14:45:25.798Z"
+      "started": "2026-12-17T15:00:25.502Z",
+      "finished": "2026-12-17T15:00:25.502Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-17T14:45:25.798Z",
-      "finished": "2026-12-17T14:45:25.798Z"
+      "started": "2026-12-17T15:00:25.502Z",
+      "finished": "2026-12-17T15:00:25.502Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-17T14:45:25.798Z",
+    "generatedAt": "2026-12-17T15:00:25.502Z",
     "factCount": 20,
     "changeCount": 122,
     "conflictCount": 2,

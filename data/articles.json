@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-15T17:15:10Z",
+  "updated": "2026-12-17T15:00:13Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
+      "title": "Tesla triples its largest Semi charging site to 18 stalls",
+      "date": "2026-12-17T15:00:04Z",
+      "topic": "tesla",
+      "tag": "Tesla Semi",
+      "image": "/assets/dispatch/tesla-semi-rocklin-2018-korbitr.jpg",
+      "summary": "Tesla added 12 Megacharger stalls at the Bloomington, California, stop, giving fleets more room to charge several trucks on the same route.",
+      "pinned": false,
+      "imageAlt": "Two early Tesla Semi trucks, one silver and one black, in Rocklin, California",
+      "author": "Alex R"
+    },
+    {
+      "url": "/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
+      "title": "SpaceX’s first Florida Super Heavy reaches Launch Complex 39A",
+      "date": "2026-12-17T15:00:03Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/kennedy-lc39a-starship-tower-2026.jpg",
+      "summary": "Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.",
+      "pinned": false,
+      "imageAlt": "The Starship launch tower at Kennedy Space Center’s Launch Complex 39A beside the older Falcon launch tower",
+      "author": "Alex R"
+    },
+    {
+      "url": "/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
+      "title": "SpaceX expects its first Starbase Louisiana permits in February",
+      "date": "2026-12-17T15:00:02Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/gwynne-shotwell-nasa-2013.jpg",
+      "summary": "Gwynne Shotwell gave the company’s estimate for waterway work near Pecan Island. The state’s coastal permit record still shows the application on hold.",
+      "pinned": false,
+      "imageAlt": "SpaceX president Gwynne Shotwell speaking at a NASA news briefing in 2013",
+      "author": "Alex R"
+    },
+    {
+      "url": "/dispatch/cloudflare-starlink-speed-comparison-2026.html",
+      "title": "Starlink beat local downloads in 21 of 25 countries in Cloudflare’s slowest group",
+      "date": "2026-12-17T15:00:01Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-terminal-beale-2026.jpg",
+      "summary": "Cloudflare’s 2026 review shows where satellite broadband can be an upgrade and where the fastest local networks still lead.",
+      "pinned": false,
+      "imageAlt": "U.S. Air Force personnel setting up a Starlink system at Beale Air Force Base in California",
+      "author": "Alex R"
+    },
+    {
+      "url": "/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html",
+      "title": "Falcon 9 launches USSF-491 with about two minutes left in its window",
+      "date": "2026-12-17T15:00:00Z",
+      "topic": "spacex",
+      "tag": "Falcon 9",
+      "image": "/assets/dispatch/ussf-491-ignition-vandenberg-2026.jpg",
+      "summary": "The mission lifted off from Vandenberg at 10:19 p.m. Pacific on Wednesday. Its booster returned to a droneship after its 19th flight.",
+      "pinned": false,
+      "imageAlt": "Falcon 9 ignites its engines at night at Vandenberg for USSF-491",
+      "author": "Alex R"
+    },
     {
       "url": "/dispatch/eu-countries-approve-tesla-assisted-driving-commission-publication-next.html",
       "title": "EU countries voted yes on Tesla Assisted Driving. The Commission says its decision comes in January, and cars wait until it is published",

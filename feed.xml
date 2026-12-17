@@ -6,7 +6,52 @@
     <atom:link href="https://superchargeddaily.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Original Tesla, SpaceX and SpaceXSI reporting, plus tracker changes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:00:04 +0000</lastBuildDate>
+    <item>
+      <title>Tesla triples its largest Semi charging site to 18 stalls</title>
+      <link>https://superchargeddaily.com/dispatch/tesla-bloomington-megacharger-18-stalls.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-bloomington-megacharger-18-stalls.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:04 +0000</pubDate>
+      <category>Tesla Semi</category>
+      <description>Tesla added 12 Megacharger stalls at the Bloomington, California, stop, giving fleets more room to charge several trucks on the same route.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-semi-rocklin-2018-korbitr.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>SpaceX’s first Florida Super Heavy reaches Launch Complex 39A</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-booster-24-arrives-starship-pad-39a.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-booster-24-arrives-starship-pad-39a.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:03 +0000</pubDate>
+      <category>Starship</category>
+      <description>Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/kennedy-lc39a-starship-tower-2026.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>SpaceX expects its first Starbase Louisiana permits in February</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:02 +0000</pubDate>
+      <category>Starship</category>
+      <description>Gwynne Shotwell gave the company’s estimate for waterway work near Pecan Island. The state’s coastal permit record still shows the application on hold.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/gwynne-shotwell-nasa-2013.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Starlink beat local downloads in 21 of 25 countries in Cloudflare’s slowest group</title>
+      <link>https://superchargeddaily.com/dispatch/cloudflare-starlink-speed-comparison-2026.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/cloudflare-starlink-speed-comparison-2026.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:01 +0000</pubDate>
+      <category>Starlink</category>
+      <description>Cloudflare’s 2026 review shows where satellite broadband can be an upgrade and where the fastest local networks still lead.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/starlink-terminal-beale-2026.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Falcon 9 launches USSF-491 with about two minutes left in its window</title>
+      <link>https://superchargeddaily.com/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/spacex-ussf-491-falcon-9-vandenberg-launch.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Falcon 9</category>
+      <description>The mission lifted off from Vandenberg at 10:19 p.m. Pacific on Wednesday. Its booster returned to a droneship after its 19th flight.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/ussf-491-ignition-vandenberg-2026.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>EU countries voted yes on Tesla Assisted Driving. The Commission says its decision comes in January, and cars wait until it is published</title>
       <link>https://superchargeddaily.com/dispatch/eu-countries-approve-tesla-assisted-driving-commission-publication-next.html</link>
@@ -681,51 +726,6 @@
       <category>Starlink</category>
       <description>NTIA published a model &quot;zero outlay&quot; agreement on 23 Nov for a low-orbit provider that serves its BEAD locations without taking the subsidy, and NTIA's head says SpaceX has agreed to it. I read the 15-page contract: free equipment, 100/20 Mbps, ten years, and a lot less paperwork.</description>
       <enclosure url="https://superchargeddaily.com/assets/dispatch/starlink-rooftop-install-capiovi.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites as orbital data centers, the first such authorization in U.S. history</title>
-      <link>https://superchargeddaily.com/dispatch/fcc-starmind-1-million.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/fcc-starmind-1-million.html</guid>
-      <pubDate>Wed, 25 Nov 2026 17:10:00 +0000</pubDate>
-      <category>Starmind</category>
-      <description>The FCC on 25 Nov 2026 granted SpaceX authorization to deploy up to 1 million Starmind orbital compute modules, the first U.S. authorization for a constellation of data centers in space, according to an official Commission release posted by Chairman Brendan Carr. The grant authorizes deployment. It does not set a launch timetable.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/fcc-hq-former-12th-street.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>A space jellyfish is a rocket plume lit by sunlight while the ground is still dark. The best window is 30 to 60 minutes before sunrise or after sunset</title>
-      <link>https://superchargeddaily.com/dispatch/space-jellyfish-explained.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/space-jellyfish-explained.html</guid>
-      <pubDate>Wed, 25 Nov 2026 17:08:00 +0000</pubDate>
-      <category>Explainer</category>
-      <description>A space jellyfish forms when a rocket's high-altitude exhaust is still in sunlight and the observer is already in darkness. Vandenberg officials, who also call it twilight phenomenon, say it usually appears two to three minutes after a launch 30 to 60 minutes before sunrise or after sunset. USSF-380 this Saturday is a night launch, not a twilight one.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/kevin-gill-iridium4-plume.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The EU has postponed its Tesla Assisted Driving meeting to December 15. A rejection would invalidate national approvals already granted</title>
-      <link>https://superchargeddaily.com/dispatch/eu-tad-postponed-december-15.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/eu-tad-postponed-december-15.html</guid>
-      <pubDate>Wed, 25 Nov 2026 17:06:00 +0000</pubDate>
-      <category>FSD in Europe</category>
-      <description>A European Commission spokesperson told Reuters on 25 Nov 2026 that the EU meeting expected to consider bloc-wide approval of Tesla Assisted Driving has been postponed until December 15. A rejection at EU level would invalidate the national approvals already granted. No reason was given.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-nav-screen-hero.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Virginia and Oregon sue SpaceX over Grok's sexualized images. Here's what the two complaints actually claim</title>
-      <link>https://superchargeddaily.com/dispatch/grok-virginia-oregon-lawsuits.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/grok-virginia-oregon-lawsuits.html</guid>
-      <pubDate>Tue, 24 Nov 2026 17:18:00 +0000</pubDate>
-      <category>Grok</category>
-      <description>Two state attorneys general filed consumer-protection suits against SpaceX, SpaceXSI and X over Grok-generated sexual images, including of children. I read both complaints: the claims, the penalties allowed, and what X says in response.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/multnomah-courthouse-2025.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tesla's official Robotaxi page now shows more than 6 million autonomous miles. The last dated safety results still stop at 3.1 million on 18 Oct</title>
-      <link>https://superchargeddaily.com/dispatch/tesla-robotaxi-6-million-miles.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-robotaxi-6-million-miles.html</guid>
-      <pubDate>Tue, 24 Nov 2026 17:16:00 +0000</pubDate>
-      <category>Robotaxi</category>
-      <description>On 24 Nov, Tesla's live Robotaxi counter stood at more than 6.01 million autonomous miles. The official safety results still cover 22 Jan to 18 Oct, when the fleet had driven 3.1 million miles.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/tesla-cybercab-zurich-blume-2026.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Tracker: 2026.44.25.7</title>
