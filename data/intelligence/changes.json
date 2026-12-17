@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T15:00:25.502Z",
+  "updated": "2026-12-17T15:16:15.630Z",
   "changes": [
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
+      "topic": "starship",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s",
+      "at": "2026-12-17T15:07:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
+      "href": "/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
+      "summary": "The upper stage rolled back to the Starbase production site overnight. Its test results and flight assignment have not been made public.",
+      "title": "Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s",
+      "id": "logged|dispatch:/dispatch/starship-ship-45-returns-to-mega-bay-2.html|2026-12-17T15:07:00.000Z|Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-bloomington-megacharger-18-stalls.html",
@@ -374,23 +391,6 @@
       "summary": "FSD (Supervised) v15.1.1 began reaching Early Access owners on AI4 cars on 13 Dec in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing. No wide-release date.",
       "title": "FSD v15.1.1 has reached its first owners in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing",
       "id": "logged|dispatch:/dispatch/tesla-fsd-v15-1-1-reaches-first-owners-in-holiday-update-2026-44-25-6-musk-says-more-polishing-before-wide-release.html|2026-12-14T17:16:39.000Z|FSD v15.1.1 has reached its first owners in Holiday Update build 2026.44.25.6. Musk says it needs a bit more polishing"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html",
-      "topic": "robotaxi",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are",
-      "at": "2026-12-14T17:15:39.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html",
-      "href": "/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html",
-      "summary": "Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 and 24 stalls. It has not said where they are. Tesla North reports Tesla says both sites are open.",
-      "title": "Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are",
-      "id": "logged|dispatch:/dispatch/tesla-opens-two-robotaxi-only-superchargers-in-austin-96-and-24-stalls-addresses-not-named.html|2026-12-14T17:15:39.000Z|Tesla announces two private Robotaxi-only Supercharger sites in Austin with 120 stalls. It has not said where they are"
     },
     {
       "type": "appeared",

@@ -1,6 +1,15 @@
 {
  "cards": [
   {
+   "href": "/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
+   "img": "/assets/dispatch/starbase-noaa-january-2026.jpg",
+   "tag": "Starship",
+   "h": "Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s",
+   "p": "The upper stage rolled back to the Starbase production site overnight. Its test results and flight assignment have not been made public.",
+   "meta": "17 Dec · By Alex R",
+   "credit": ""
+  },
+  {
    "href": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
    "img": "/assets/dispatch/tesla-semi-rocklin-2018-korbitr.jpg",
    "tag": "Tesla Semi",
@@ -64,16 +73,6 @@
    "homeTitle": "SpaceX sets Starship Flight 16 for Sunday 20 December",
    "meta": "15 Dec · By Alex R · 6 min read",
    "credit": "File photo · Steve Jurvetson / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "href": "/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html",
-   "img": "/assets/dispatch/isaac-c-parker-courthouse-fort-smith-2016.jpg",
-   "tag": "Grok",
-   "h": "Federal Grok image lawsuits will be heard together in Arkansas. The SpaceXAI companies backed the move, and nothing has been decided on liability",
-   "p": "MDL 3205 in the Western District of Arkansas. The order is procedure only; the claims remain allegations.",
-   "homeTitle": "Federal Grok image lawsuits will be heard together in Arkansas",
-   "meta": "15 Dec · By Alex R · 7 min read",
-   "credit": "File photo · Carol M. Highsmith, Library of Congress / Wikimedia Commons, public domain"
   }
  ],
  "pins": [
@@ -89,6 +88,12 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
+   "title": "Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s",
+   "tag": "Starship",
+   "date": "2026-12-17T15:07:00Z"
+  },
   {
    "url": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
    "title": "Tesla triples its largest Semi charging site to 18 stalls",
