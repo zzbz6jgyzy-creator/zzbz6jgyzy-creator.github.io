@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-17T05:44:32Z",
+ "checked": "2026-12-17T12:54:52Z",
  "editorialUpdated": "2026-12-15T14:45:00+00:00",
  "presets": [
   {
@@ -904,26 +904,18 @@
    "end": "",
    "date": "2026-12-17",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Government/Top Secret · Low Earth Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "windowStart": "2026-12-17T02:21:00Z",
    "windowEnd": "2026-12-17T06:21:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch",
-   "pad": {
-    "id": "slc4e",
-    "name": "Vandenberg · SLC-4E",
-    "short": "Vandenberg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "az": 186,
-    "coast": "west"
-   }
+   "vehicle": "",
+   "providerStatus": "Launch Successful",
+   "pad": null
   },
   {
    "id": "starlink-15-21",
