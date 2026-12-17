@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-17T19:25:02.183Z",
+  "generatedAt": "2026-12-17T20:22:43.941Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -285,6 +285,23 @@
     }
   ],
   "changes": [
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-arcade-mobile-controller-holiday-update.html",
+      "topic": "tesla-software",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla shows how to use your phone as an Arcade controller",
+      "at": "2026-12-17T20:00:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-arcade-mobile-controller-holiday-update.html",
+      "href": "/dispatch/tesla-arcade-mobile-controller-holiday-update.html",
+      "summary": "The Holiday Update turns a phone into a gamepad while the car is parked. Owners need the right updates on both devices and AMD infotainment in the car.",
+      "title": "Tesla shows how to use your phone as an Arcade controller",
+      "id": "logged|dispatch:/dispatch/tesla-arcade-mobile-controller-holiday-update.html|2026-12-17T20:00:00.000Z|Tesla shows how to use your phone as an Arcade controller"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-matran-switzerland-supercharger-500-kw.html",
@@ -675,23 +692,6 @@
       "summary": "McDowell snapshot: inOrbit 11,171 → 11,153; working 11,156 → 11,138; operational 9,278 → 9,284. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-12-14T21:11:15.000Z|11153"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
-      "topic": "fsd",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes",
-      "at": "2026-12-14T17:17:39.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
-      "href": "/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html",
-      "summary": "The EU motor-vehicle committee meets 15 Dec and may vote on Tesla Assisted Driving. It needs 15 of 27 states and 65% of the EU population. France is the only announced yes.",
-      "title": "EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes",
-      "id": "logged|dispatch:/dispatch/eu-committee-may-vote-december-15-on-tesla-assisted-driving-needs-15-states-65-percent-france-yes-germany-open.html|2026-12-14T17:17:39.000Z|EU states may vote on Tesla Assisted Driving on Tuesday. It takes 15 of 27 countries and 65% of the population, and France is the only announced yes"
     },
     {
       "type": "appeared",
@@ -2402,14 +2402,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-16T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-15T14:45:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2423,14 +2423,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-17T11:51:49.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2444,35 +2444,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-17T19:25:02.183Z",
+      "lastChecked": "2026-12-17T20:22:43.941Z",
       "lastVerified": "2026-12-17T16:42:38.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2481,85 +2481,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.158Z",
-      "finished": "2026-12-17T19:25:02.163Z"
+      "started": "2026-12-17T20:22:43.693Z",
+      "finished": "2026-12-17T20:22:43.926Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.163Z",
-      "finished": "2026-12-17T19:25:02.164Z"
+      "started": "2026-12-17T20:22:43.926Z",
+      "finished": "2026-12-17T20:22:43.927Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.164Z",
-      "finished": "2026-12-17T19:25:02.164Z"
+      "started": "2026-12-17T20:22:43.927Z",
+      "finished": "2026-12-17T20:22:43.927Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.164Z",
-      "finished": "2026-12-17T19:25:02.173Z"
+      "started": "2026-12-17T20:22:43.927Z",
+      "finished": "2026-12-17T20:22:43.933Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.173Z",
-      "finished": "2026-12-17T19:25:02.177Z"
+      "started": "2026-12-17T20:22:43.933Z",
+      "finished": "2026-12-17T20:22:43.937Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.177Z",
-      "finished": "2026-12-17T19:25:02.178Z"
+      "started": "2026-12-17T20:22:43.937Z",
+      "finished": "2026-12-17T20:22:43.937Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.178Z",
-      "finished": "2026-12-17T19:25:02.179Z"
+      "started": "2026-12-17T20:22:43.937Z",
+      "finished": "2026-12-17T20:22:43.938Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.179Z",
-      "finished": "2026-12-17T19:25:02.179Z"
+      "started": "2026-12-17T20:22:43.938Z",
+      "finished": "2026-12-17T20:22:43.938Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.179Z",
-      "finished": "2026-12-17T19:25:02.179Z"
+      "started": "2026-12-17T20:22:43.938Z",
+      "finished": "2026-12-17T20:22:43.938Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.179Z",
-      "finished": "2026-12-17T19:25:02.181Z"
+      "started": "2026-12-17T20:22:43.938Z",
+      "finished": "2026-12-17T20:22:43.939Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.181Z",
-      "finished": "2026-12-17T19:25:02.182Z"
+      "started": "2026-12-17T20:22:43.939Z",
+      "finished": "2026-12-17T20:22:43.940Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.182Z",
-      "finished": "2026-12-17T19:25:02.183Z"
+      "started": "2026-12-17T20:22:43.940Z",
+      "finished": "2026-12-17T20:22:43.940Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-17T19:25:02.183Z",
-      "finished": "2026-12-17T19:25:02.183Z"
+      "started": "2026-12-17T20:22:43.940Z",
+      "finished": "2026-12-17T20:22:43.940Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-17T19:25:02.183Z",
+    "generatedAt": "2026-12-17T20:22:43.941Z",
     "factCount": 20,
     "changeCount": 122,
     "conflictCount": 2,
