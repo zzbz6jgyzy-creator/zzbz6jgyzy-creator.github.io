@@ -482,6 +482,18 @@
           "title": "NASA Trick · Rocket simulation equations",
           "url": "https://github.com/nasa/trick/blob/master/trick_sims/SIM_rocket/Readme.md",
           "note": "Primary NASA model: thrust, gravity, drag, changing mass and net-force acceleration. Used for the simplified force explanations."
+        },
+        {
+          "id": "flight11",
+          "title": "SpaceX · Starship’s Eleventh Flight Test",
+          "url": "https://www.spacex.com/launches/starship-flight-11",
+          "note": "Official mission report records separate planned splashdowns, not tower catches."
+        },
+        {
+          "id": "flight15",
+          "title": "SpaceX · Starship Flight 15",
+          "url": "https://www.spacex.com/launches/starship-flight-15",
+          "note": "Official mission record of the first ship catch and the booster diversion."
         }
       ],
       "related": [
@@ -494,6 +506,16 @@
           "title": "Why Starship uses hot staging",
           "url": "/explainers/hot-staging.html",
           "text": "Understand the separation that comes first."
+        },
+        {
+          "title": "Flight 15: the ship catch and booster diversion",
+          "url": "/dispatch/starship-flight-15-full-recap.html",
+          "text": "Read the mission recap with the two outcomes reported separately."
+        },
+        {
+          "title": "Flight 16: the two planned catch attempts",
+          "url": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html",
+          "text": "Read the dated mission plan; the two objectives are not completed results."
         }
       ],
       "facts": [
@@ -682,7 +704,41 @@
               "sources": [],
               "kind": "Explanation"
             }
-          ]
+          ],
+          "table": {
+            "caption": "Three completed Starship test flights, with results separated by stage",
+            "headers": [
+              "Flight",
+              "Super Heavy booster",
+              "Starship upper stage",
+              "What the flight demonstrated"
+            ],
+            "rows": [
+              [
+                "Flight 5 · 13 October 2024",
+                "Caught at the tower",
+                "Controlled splashdown in the Indian Ocean",
+                "First Super Heavy tower catch. The ship was not caught."
+              ],
+              [
+                "Flight 11 · 13 October 2025",
+                "Planned splashdown off Texas",
+                "Planned splashdown in the Indian Ocean",
+                "A controlled splashdown is recorded separately from a tower catch."
+              ],
+              [
+                "Flight 15 · 13–14 November 2026",
+                "Diverted offshore; no tower catch",
+                "Caught at the tower",
+                "First ship tower catch. It was not a double catch."
+              ]
+            ],
+            "sources": [
+              "flight5",
+              "flight11",
+              "flight15"
+            ]
+          }
         }
       ],
       "faq": [
