@@ -1,6 +1,15 @@
 {
  "cards": [
   {
+   "href": "/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
+   "img": "/assets/dispatch/tesla-model-3-south-australia-archive.jpg",
+   "tag": "FSD",
+   "h": "Tesla starts rolling out FSD v14 Lite to older Model 3 and Model Y cars in Australia and New Zealand",
+   "p": "The two markets first got supervised driving on newer AI4 cars in September 2025. Tesla now says the software is rolling out to eligible cars with the earlier AI3 computer.",
+   "meta": "17 Dec · By Alex R",
+   "credit": "Illustration · HoldenFan1104 via Wikimedia Commons, CC0"
+  },
+  {
    "href": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
    "img": "/assets/dispatch/trafford-centre-exterior-archive.jpg",
    "tag": "Charging",
@@ -62,15 +71,6 @@
    "p": "Gwynne Shotwell gave the company’s estimate for waterway work near Pecan Island. The state’s coastal permit record still shows the application on hold.",
    "meta": "17 Dec · By Alex R",
    "credit": ""
-  },
-  {
-   "href": "/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
-   "img": "/assets/dispatch/kennedy-lc39a-starship-tower-2026.jpg",
-   "tag": "Starship",
-   "h": "SpaceX’s first Florida Super Heavy reaches Launch Complex 39A",
-   "p": "Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.",
-   "meta": "17 Dec · By Alex R",
-   "credit": ""
   }
  ],
  "pins": [
@@ -86,6 +86,12 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
+   "title": "Tesla starts rolling out FSD v14 Lite to older Model 3 and Model Y cars in Australia and New Zealand",
+   "tag": "FSD",
+   "date": "2026-12-17T22:06:00Z"
+  },
   {
    "url": "/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
    "title": "Tesla opens 38 Supercharger bays at Manchester’s Trafford Centre",

@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17T21:26:50.520Z",
+  "updated": "2026-12-17T22:10:06.014Z",
   "changes": [
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla starts rolling out FSD v14 Lite to older Model 3 and Model Y cars in Australia and New Zealand",
+      "at": "2026-12-17T22:06:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
+      "href": "/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
+      "summary": "The two markets first got supervised driving on newer AI4 cars in September 2025. Tesla now says the software is rolling out to eligible cars with the earlier AI3 computer.",
+      "title": "Tesla starts rolling out FSD v14 Lite to older Model 3 and Model Y cars in Australia and New Zealand",
+      "id": "logged|dispatch:/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html|2026-12-17T22:06:00.000Z|Tesla starts rolling out FSD v14 Lite to older Model 3 and Model Y cars in Australia and New Zealand"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-manchester-west-trafford-centre-supercharger-38-stalls.html",
@@ -357,23 +374,6 @@
       "summary": "SpaceX targets Sun 20 Dec, 4pm ET (1pm PT), for Starship Flight 16, pending approval, and will try to catch both stages. What changed after Flight 15, and when each catch would happen.",
       "title": "SpaceX sets Starship Flight 16 for Sunday 20 December and will try to catch both the booster and the ship",
       "id": "logged|dispatch:/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html|2026-12-15T17:14:10.000Z|SpaceX sets Starship Flight 16 for Sunday 20 December and will try to catch both the booster and the ship"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html",
-      "topic": "grok",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Federal Grok image lawsuits will be heard together in Arkansas. The SpaceXAI companies backed the move, and nothing has been decided on liability",
-      "at": "2026-12-15T17:13:10.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html",
-      "href": "/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html",
-      "summary": "A federal panel sent the Grok sexual-image lawsuits to Judge Timothy Brooks in Arkansas on 14 Dec. 12 cases or 20? What the order covers, who backed it, and what it does not decide.",
-      "title": "Federal Grok image lawsuits will be heard together in Arkansas. The SpaceXAI companies backed the move, and nothing has been decided on liability",
-      "id": "logged|dispatch:/dispatch/grok-image-lawsuits-centralized-in-arkansas-mdl-3205-spacexai-backed-move-no-liability-ruling.html|2026-12-15T17:13:10.000Z|Federal Grok image lawsuits will be heard together in Arkansas. The SpaceXAI companies backed the move, and nothing has been decided on liability"
     },
     {
       "type": "appeared",
