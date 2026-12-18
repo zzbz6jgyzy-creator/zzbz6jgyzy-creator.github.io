@@ -18,7 +18,11 @@ test('the guide has six distinct surfaces, twelve actionable lessons and a dated
   assert.equal(d.products.length, 6);
   assert.equal(d.lessons.length, 12);
   assert.equal(d.sources.length, 18);
-  assert.equal(d.checked, '2026-12-10');
+  assert.match(d.checked, /^\d{4}-\d{2}-\d{2}$/);
+  const latestBot = d.releases.find(release => release.source === 'bot-changelog');
+  assert.equal(latestBot.date, '2026-12-16');
+  assert.equal(latestBot.type, 'Bot / v1.12.1');
+  assert.ok(d.sources.find(source => source.id === 'bot-changelog').note.includes('v1.12.1'));
   for (const level of d.levels) assert.equal(d.lessons.filter(l=>l.level===level.id).length, 3);
   for (const l of d.lessons) {
     assert.ok(l.intro.length > 100);
