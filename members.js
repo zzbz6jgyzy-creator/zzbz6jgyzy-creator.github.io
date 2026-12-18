@@ -260,7 +260,16 @@ async function boot(){
   const article=ARTICLE.test(location.pathname)&&(config.articles==='all'||Array.isArray(config.articles)&&config.articles.includes(location.pathname))?document.querySelector('main article.article'):null;
   if(!account&&!article)return;
   let root;
-  if(article){root=el('section',{class:'sdm-discussion',id:'comments','aria-labelledby':'sd-comments-title'},el('h2',{id:'sd-comments-title'},'Join the discussion'),el('p',{},'Loading the conversation…'));article.append(root);article.querySelectorAll('[data-discussion-jump]').forEach(link=>{link.hidden=false;});}
+  if(article){
+    root=el('section',{class:'sdm-discussion',id:'comments','aria-labelledby':'sd-comments-title'},el('h2',{id:'sd-comments-title'},'Join the discussion'),el('p',{},'Loading the conversation…'));
+    article.append(root);
+    article.querySelectorAll('a[href="#discussion"]').forEach(link=>{link.setAttribute('href','#comments');});
+    article.querySelectorAll('[data-discussion-jump]').forEach(link=>{link.hidden=false;});
+    // The target does not exist until the discussion mounts.
+    if(location.hash==='#discussion'||location.hash==='#comments')requestAnimationFrame(()=>{
+      if(root.isConnected&&(location.hash==='#discussion'||location.hash==='#comments'))root.scrollIntoView();
+    });
+  }
   async function initialize(){
     try{
       const {createClient}=await import('/vendor/supabase-2.118.0.js');
