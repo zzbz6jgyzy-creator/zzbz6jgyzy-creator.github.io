@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-18T19:44:05Z",
+ "checked": "2026-12-18T23:39:54Z",
  "editorialUpdated": "2026-12-18T19:08:37+00:00",
  "presets": [
   {
@@ -1048,15 +1048,15 @@
    }
   },
   {
-   "id": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799",
-   "title": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "id": "ussf-494",
+   "title": "Falcon 9 Block 5 | USSF-494",
    "group": "spacex",
    "category": "Launch",
    "start": "2026-12-28T01:48:00Z",
    "end": "",
    "date": "2026-12-28",
    "precision": "datetime",
-   "status": "TBC",
+   "status": "Go",
    "note": "Government/Top Secret · Low Earth Orbit",
    "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
    "href": "",
@@ -1066,7 +1066,7 @@
    "windowStart": "2026-12-28T01:48:00Z",
    "windowEnd": "2026-12-28T05:48:00Z",
    "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "To Be Confirmed",
+   "providerStatus": "Go for Launch",
    "pad": {
     "id": "slc4e",
     "name": "Vandenberg · SLC-4E",
