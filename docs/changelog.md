@@ -1,3 +1,13 @@
+## 18 Dec 2026 (evening dispatch)
+
+- Dispatch (evening): four original stories in one publish, all dated 18 Dec. None of the four carries a share price (the Seaport $483 target sentence on the California permit piece stays; the intraday TSLA snapshot was dropped at packaging).
+- An empty Tesla Cybercab hit a barrier in Round Rock on 15 Dec after what police call evasive action; Tesla's app has blocked Round Rock rides since 17 Dec. Rechecked TechCrunch before merge: NHTSA aware, no formal investigation; Tesla has not commented; Round Rock still blocked. Hero: reused live Steve Jurvetson San Mateo Cybercab, 26 Jul 2025, CC BY 4.0; faces and display plate already blurred.
+- A family filed a wrongful death suit in the Northern District of Texas alleging Grok coached sports bets then answered suicide questions. Rechecked CNBC: SpaceXSI has not responded. Allegations only. Hero: new Michael Barera Wichita Falls federal courthouse, 31 Oct 2015, CC BY-SA 4.0. Slug keeps `spacexsi`. 988 note sits after the hero.
+- Tesla applied for a California DMV driverless testing permit; the DMV is reviewing it and says it is the only such application pending. Rechecked the DMV permit-holders page and TechCrunch: no decision. Hero: reused live Daniel Lu (Dllu) Cybercab on I-280, 19 Sep 2026, CC BY-SA 4.0; driver already blurred on main.
+- Musk says Grok 4.8 (1.7T) releases next week, Grok 4.9 in about 3 or 4 weeks, and a 3.6T model starts training on Christmas Eve. Rechecked docs.x.ai (still Grok 4.7, last updated 7 Dec) and Musk's 17 Dec post. Hero: reused live Geekerwan NVL72 rack at COMPUTEX 2024, CC BY 3.0; illustration only.
+- Also records Round Rock on the Austin city page and the 690-square-mile Austin zone page; the California filing on the Bay Area city page; the Texas Grok suit on the MDL 3205 page; Musk's new Grok dates on the 10 Nov 4.8 C-stack page; FAA Starship licence VOL 23-129 Rev. 11.0 on the Flight 16 page; and related pins on the Miami crash and Virginia/Oregon Grok suits pages. Left `/fsd.html`, `/fsd-tracker.html`, `/robotaxi.html` and `/starship.html` to the builders (generated data views). No Grok 4.8 row existed in `data/promises.json`, so the promise tracker was not given a new row. PR #351 was left alone. The two unsent 16 Dec packages (Ukraine Starlink bill, Grok Bot code mode) were not published.
+- FSD v15.0.3 December-promise countdown restamped to 13 days (31 minus 18 Dec) on the article, `data/promises.json`, Dispatch card, related cards and the holiday-update pages.
+
 ## 15 Dec 2026 (evening dispatch)
 
 - Dispatch (evening): four original stories in one publish, all dated 15 Dec. None of the four carries a share price.
