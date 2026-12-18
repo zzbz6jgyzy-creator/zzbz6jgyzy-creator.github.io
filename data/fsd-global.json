@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewed": "2026-12-15",
-  "revision": "2026-12-15-global-1",
+  "revision": "2026-12-18-global-1",
   "listed": [
     "US",
     "CA",
@@ -574,6 +574,14 @@
       "type": "media",
       "checked": "2026-12-15",
       "note": "Reported early installations in Chile and Colombia."
+    },
+    {
+      "id": "tesla-aunz-v14-lite",
+      "label": "Tesla Australia & New Zealand: AI3 rollout announcement",
+      "url": "https://x.com/TeslaAUNZ/status/2133661009936257207",
+      "type": "manufacturer",
+      "note": "Tesla’s regional account announced the start of v14 Lite for eligible AI3 Model 3 and Model Y cars. No local firmware build or completion date was given.",
+      "checked": "2026-12-18"
     }
   ],
   "versions": [
@@ -639,6 +647,21 @@
     }
   ],
   "events": [
+    {
+      "id": "aunz-ai3-v14-lite",
+      "date": "2026-12-17",
+      "precision": "day",
+      "type": "software",
+      "title": "Tesla starts FSD v14 Lite rollout for older cars in Australia and New Zealand",
+      "summary": "Tesla says FSD (Supervised) v14 Lite is starting to roll out to eligible Model 3 and Model Y vehicles with the AI3 (Hardware 3) computer in Australia and New Zealand. The announcement did not give a local firmware build or say when every eligible car will receive it.",
+      "countries": [
+        "AU",
+        "NZ"
+      ],
+      "sources": [
+        "tesla-aunz-v14-lite"
+      ]
+    },
     {
       "id": "latam-2026-12",
       "date": "2026-12-13",
@@ -767,6 +790,8 @@
   "notes": {
     "CN": "Tesla lists China. Features, rollout stage and vehicle eligibility may differ; check the Tesla app for your car.",
     "KR": "Tesla lists South Korea. Imported vehicles, local builds and model years may differ; this tracker does not establish a hardware or import-origin entitlement.",
-    "PR": "Puerto Rico is counted as a separate Tesla market, not as an additional sovereign country."
+    "PR": "Puerto Rico is counted as a separate Tesla market, not as an additional sovereign country.",
+    "AU": "Tesla lists this market for FSD (Supervised) and announced on 17 December that v14 Lite was starting to roll out to eligible AI3 Model 3 and Model Y cars. Availability still depends on the individual car and delivered software.",
+    "NZ": "Tesla lists this market for FSD (Supervised) and announced on 17 December that v14 Lite was starting to roll out to eligible AI3 Model 3 and Model Y cars. Availability still depends on the individual car and delivered software."
   }
 }
