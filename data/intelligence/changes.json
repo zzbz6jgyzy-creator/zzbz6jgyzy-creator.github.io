@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T11:32:20.471Z",
+  "updated": "2026-12-18T11:39:26.039Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:newest-reporting",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "newest-reporting",
+      "previous": "2026.44.25.1",
+      "next": "2026.44.25.8",
+      "at": "2026-12-18T11:39:22.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample (3845 cars)",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Newest reporting build changed from 2026.44.25.1 to 2026.44.25.8.",
+      "title": "Newest reporting build",
+      "id": "changed|tesla-software:newest-reporting|2026-12-18T11:39:22.000Z|2026.44.25.8"
+    },
     {
       "type": "changed",
       "factId": "robotaxi:tx-cybercab",
@@ -13,9 +30,9 @@
       "evidence": "independently_corroborated",
       "source": "Texas DMV list via fsddb.com",
       "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
-      "href": "/cybercab.html",
-      "summary": "Texas Cybercab registrations changed from 1561 to 1613.",
-      "title": "Texas Cybercab registrations",
+      "href": "/cybercab.html#cc-changes",
+      "summary": "Texas Cybercab registrations moved from 1561 to 1613. A registered car isn’t necessarily in service yet.",
+      "title": "Texas Cybercab count",
       "id": "changed|robotaxi:tx-cybercab|2026-12-18T00:00:00.000Z|1613"
     },
     {
