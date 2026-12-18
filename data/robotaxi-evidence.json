@@ -499,6 +499,22 @@
       "type": "media",
       "publishedAt": "2026-12-18",
       "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-d68271b5c715",
+      "url": "https://data.cityoforlando.net/resource/ryhf-m453.json?permit_number=BLD2026-16883",
+      "label": "City of Orlando commercial alteration permit BLD2026-16883",
+      "type": "authority",
+      "checkedAt": "2026-12-18",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "s-aaa4847a9435",
+      "url": "https://data.cityoforlando.net/resource/ryhf-m453.json?permit_number=ELE2026-16297",
+      "label": "City of Orlando electrical permit ELE2026-16297",
+      "type": "authority",
+      "checkedAt": "2026-12-18",
+      "publishedAt": "2026-12-16"
     }
   ],
   "cities": [
@@ -1266,6 +1282,34 @@
     }
   ],
   "events": [
+    {
+      "id": "orlando-robotaxi-hub-electrical-2026-12-16",
+      "date": "2026-12-16",
+      "precision": "day",
+      "city": "orlando",
+      "vehicle": "all",
+      "kind": "regulatory",
+      "title": "Orlando issues electrical permit for planned Tesla Robotaxi hub",
+      "summary": "The City of Orlando issued an electrical permit with a $725,000 estimated project cost for a site described as the Tesla Orlando Robotaxi Hub at 7312 Kingspointe Parkway. This is a facility permit, not a Robotaxi service approval, opening date or vehicle assignment.",
+      "evidence": [
+        "s-aaa4847a9435"
+      ],
+      "type": "authority"
+    },
+    {
+      "id": "orlando-robotaxi-hub-commercial-alteration-2026-12-09",
+      "date": "2026-12-09",
+      "precision": "day",
+      "city": "orlando",
+      "vehicle": "all",
+      "kind": "regulatory",
+      "title": "Orlando issues building permit for planned Tesla Robotaxi hub",
+      "summary": "The City of Orlando issued a commercial alteration permit for about 88,000 square feet at 7312 Kingspointe Parkway, with an estimated cost of $2.84 million. The permit names the Tesla Orlando Robotaxi Hub; it does not confirm passenger service or an opening date.",
+      "evidence": [
+        "s-d68271b5c715"
+      ],
+      "type": "authority"
+    },
     {
       "id": "austin-round-rock-crash-2026-12-15",
       "date": "2026-12-15",
