@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "revision": "2026-12-11.2",
   "scope": "Tesla Cybercab and Model Y Robotaxi",
   "sources": [
@@ -443,6 +443,62 @@
       "type": "media",
       "publishedAt": "2026-11-10",
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "s-29d6ec251e88",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "label": "TechCrunch: Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "type": "media",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-2f3c59e757ff",
+      "url": "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash/amp/",
+      "label": "KXAN: Cybercab service paused in Round Rock and Pflugerville after crash",
+      "type": "media",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-3e06d749c9e1",
+      "url": "https://www.statesman.com/business/article/tesla-cybercab-crash-round-rock-22586695.php",
+      "label": "Austin American-Statesman: Tesla Cybercab crash in Round Rock",
+      "type": "media",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-66ef152a2044",
+      "url": "https://superchargeddaily.com/dispatch/tesla-cybercab-crashes-into-barrier-in-round-rock-no-one-aboard-tesla-blocks-suburb-rides.html",
+      "label": "Supercharged Daily: empty Cybercab hit a barrier in Round Rock; Tesla blocked suburb rides",
+      "type": "media",
+      "publishedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-b4e0fe09a1fa",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "label": "TechCrunch: Tesla kicks off regulatory push to bring robotaxi service to California",
+      "type": "media",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-0873513ed9d3",
+      "url": "https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/",
+      "label": "California DMV: autonomous vehicle testing permit holders",
+      "type": "authority",
+      "publishedAt": "2026-11-17",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "id": "s-85a3210ef06f",
+      "url": "https://superchargeddaily.com/dispatch/tesla-applies-for-california-driverless-testing-permit-dmv-reviewing-no-paid-rides-yet.html",
+      "label": "Supercharged Daily: Tesla applies for a California driverless testing permit",
+      "type": "media",
+      "publishedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     }
   ],
   "cities": [
@@ -1210,6 +1266,39 @@
     }
   ],
   "events": [
+    {
+      "id": "austin-round-rock-crash-2026-12-15",
+      "date": "2026-12-15",
+      "precision": "day",
+      "city": "austin",
+      "vehicle": "cybercab",
+      "kind": "service",
+      "title": "Unoccupied Cybercab hit a barrier in Round Rock",
+      "summary": "15 Dec 2026: an unoccupied Cybercab hit a barrier on westbound RM 620 in Round Rock; no injuries, no citations; police say it took evasive action to avoid a potential collision and have asked Tesla for video. From 17 Dec the Robotaxi app shows Round Rock rides as 'service blocked' (Pflugerville and Leander also reported). No Tesla statement or return date.",
+      "evidence": [
+        "s-29d6ec251e88",
+        "s-2f3c59e757ff",
+        "s-3e06d749c9e1",
+        "s-66ef152a2044"
+      ],
+      "type": "media"
+    },
+    {
+      "id": "bay-area-ca-driverless-testing-application-2026-12-16",
+      "date": "2026-12-16",
+      "precision": "day",
+      "city": "bay_area",
+      "vehicle": "all",
+      "kind": "regulatory",
+      "title": "Tesla applies for a California driverless testing permit",
+      "summary": "16 Dec 2026: Tesla applied for a California DMV driverless testing permit; the DMV says it is reviewing it and that it is the only such application pending. Tesla holds a testing-with-driver permit (Tesla Robotaxi LLC) and a CPUC charter-party carrier permit for human-driven rides. No driverless or CPUC driverless approval.",
+      "evidence": [
+        "s-b4e0fe09a1fa",
+        "s-0873513ed9d3",
+        "s-85a3210ef06f"
+      ],
+      "type": "media"
+    },
     {
       "id": "austin-cybercab-launch",
       "date": "2026-09-03",

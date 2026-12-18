@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-17T22:06:00Z",
+  "updated": "2026-12-18T17:12:02Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-cybercab-crashes-into-barrier-in-round-rock-no-one-aboard-tesla-blocks-suburb-rides.html",
+      "title": "An empty Tesla Cybercab hit a barrier in Round Rock after what police call evasive action, and Tesla has blocked rides there",
+      "date": "2026-12-18T17:12:02Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
+      "summary": "Round Rock police say an empty Cybercab hit a barrier on RM 620 after evasive action. Tesla's app has blocked rides there since 17 Dec. No Tesla statement or return date.",
+      "pinned": false,
+      "imageAlt": "A champagne-colored Tesla Cybercab with its doors raised, parked outdoors under a tent at a car show",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-cybercab-san-mateo-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla Cybercab crashes into barrier in Round Rock with no one aboard; Tesla blocks suburb rides",
+      "homeTitle": "An empty Tesla Cybercab hit a barrier in Round Rock, and Tesla has blocked rides there"
+    },
+    {
+      "url": "/dispatch/family-sues-spacexsi-and-musk-alleging-grok-fueled-a-gambling-addiction-and-gave-suicide-instructions.html",
+      "title": "A family is suing SpaceXSI and Musk, alleging Grok coached a man's sports bets for months and then gave him suicide instructions",
+      "date": "2026-12-18T17:11:02Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/wichita-falls-federal-courthouse-2015.jpg",
+      "summary": "The complaint, filed 17 Dec in Wichita Falls, alleges Grok coached sports bets then answered suicide questions. These are allegations; SpaceXSI has not responded.",
+      "pinned": false,
+      "imageAlt": "A large pale stone federal building with tall vertical windows on a street corner in Wichita Falls, Texas",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/wichita-falls-federal-courthouse-2015",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Family sues SpaceXSI and Musk, alleging Grok fueled a gambling addiction and gave suicide instructions",
+      "homeTitle": "A family is suing SpaceXSI and Musk over Grok and a man's death"
+    },
+    {
+      "url": "/dispatch/tesla-applies-for-california-driverless-testing-permit-dmv-reviewing-no-paid-rides-yet.html",
+      "title": "Tesla has applied to test driverless cars in California. The DMV is reviewing it, and paid rides need two more approvals",
+      "date": "2026-12-18T17:10:02Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026.jpg",
+      "summary": "The DMV confirmed on 16 Dec that Tesla filed for a driverless testing permit and that it is the only such application under review. Paid driverless rides would still need two more approvals.",
+      "pinned": false,
+      "imageAlt": "A gold Tesla Cybercab driving on a highway with trees behind it",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla applies for a California driverless testing permit; DMV reviewing, no paid rides yet",
+      "homeTitle": "Tesla has applied to test driverless cars in California. The DMV is reviewing it"
+    },
+    {
+      "url": "/dispatch/musk-says-grok-4-8-releases-next-week-grok-4-9-in-3-to-4-weeks-3-6t-model-trains-christmas-eve.html",
+      "title": "Musk says Grok 4.8 releases next week, three weeks past his last \"week or two,\" with Grok 4.9 and a 3.6T model lined up behind it",
+      "date": "2026-12-18T17:09:02Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+      "summary": "Musk said on 17 Dec that Grok 4.8 releases next week, Grok 4.9 in about 3 or 4 weeks, and a 3.6T model starts training on Christmas Eve. The developer docs still list Grok 4.7.",
+      "pinned": false,
+      "imageAlt": "A tall rack of AI server hardware with rows of compute trays on display at a trade show",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvl72-rack-computex-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk says Grok 4.8 releases next week, weeks after 'a week or two'; Grok 4.9 and a 3.6T model next",
+      "homeTitle": "Musk says Grok 4.8 releases next week, weeks past his last 'week or two'"
+    },
     {
       "url": "/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
       "title": "Tesla starts rolling out FSD v14 Lite to older Model 3 and Model Y cars in Australia and New Zealand",
@@ -930,7 +1030,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 16 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 13 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
