@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-15T14:45:00+00:00",
- "launchChecked": "2026-12-17T22:46:49Z",
+ "launchChecked": "2026-12-18T02:15:54Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -835,27 +835,6 @@
    "providerStatus": "Launch Successful"
   },
   {
-   "id": "starlink-15-21",
-   "title": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2026-12-19T16:35:00Z",
-   "end": "",
-   "date": "2026-12-19",
-   "precision": "datetime",
-   "status": "Go",
-   "note": "Communications · Low Earth Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "windowStart": "2026-12-19T16:35:00Z",
-   "windowEnd": "2026-12-19T20:35:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch"
-  },
-  {
    "id": "starship-16",
    "title": "Starship Flight 16",
    "group": "spacex",
@@ -884,6 +863,27 @@
    ],
    "origin": "Editorial calendar",
    "providerId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "providerStatus": "Go for Launch"
+  },
+  {
+   "id": "starlink-15-21",
+   "title": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-12-20T20:45:00Z",
+   "end": "",
+   "date": "2026-12-20",
+   "precision": "datetime",
+   "status": "Go",
+   "note": "Communications · Low Earth Orbit",
+   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "windowStart": "2026-12-20T20:45:00Z",
+   "windowEnd": "2026-12-21T00:45:00Z",
+   "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch"
   },
   {
