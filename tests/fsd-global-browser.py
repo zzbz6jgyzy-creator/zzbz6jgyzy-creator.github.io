@@ -73,7 +73,13 @@ async def main():
      await page.set_viewport_size({'width':390,'height':1000})
     await page.locator('#fg-compare-a').select_option('AU');await page.locator('#fg-compare-b').select_option('CN');assert await page.locator('#fg-comparison h3').all_inner_texts()==['Australia','China']
     if mode=='normal'and width==1440 and theme=='light':await page.locator('#compare').screenshot(path=str(OUT/'compare-desktop-light.png'))
-    await page.locator('#fg-change-country').select_option('AU');assert await page.locator('#fg-changes>li').count()==2
+    await page.locator('#fg-change-country').select_option('AU')
+    atlas=json.loads(await page.locator('#fg-data').text_content())
+    expected=[e['title'] for e in atlas['events'] if 'AU' in e['countries']]
+    items=page.locator('#fg-changes>li')
+    assert await items.count()==len(expected)
+    rows=await items.all_inner_texts()
+    assert all(any(title in row for row in rows) for title in expected)
     await page.locator('#fg-change-type').select_option('recognition');assert await page.locator('#fg-changes .fg-empty').count()==1
     await page.locator('#fg-change-country').select_option('');await page.locator('#fg-change-type').select_option('')
     if mode=='normal'and width==1440 and theme=='dark':await page.locator('#guide').screenshot(path=str(OUT/'guide-desktop-dark.png'))
