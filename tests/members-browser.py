@@ -96,7 +96,14 @@ async def main():
     await page.goto(SITE+path,wait_until='domcontentloaded',timeout=45000)
     await page.evaluate('document.documentElement.dataset.theme='+json.dumps(theme))
     if '/dispatch/' in path and enabled:
-     await page.locator('#comments').wait_for();await page.locator('#comments').scroll_into_view_if_needed()
+     await page.locator('#comments').wait_for()
+     if name=='legacy-discussion-link':
+      assert await page.get_by_role('link',name='Tell me below',exact=True).get_attribute('href')=='#comments'
+      await page.get_by_role('link',name='Tell me below',exact=True).click()
+      await page.wait_for_function("location.hash==='#comments'")
+     if name=='legacy-discussion-deep-link':
+      await page.wait_for_function("document.querySelector('#comments').getBoundingClientRect().top<innerHeight")
+     await page.locator('#comments').scroll_into_view_if_needed()
      await page.locator('#comment-1').wait_for(timeout=20000)
      assert await page.locator('#comment-1 img').count()==0
      assert not await page.evaluate('!!window.commentXss')
@@ -226,6 +233,7 @@ async def main():
     await page.screenshot(path=str(OUT/(name+'-failure.png')),full_page=True)
    await context.close()
   cases=[('anonymous-mobile',('/dispatch/tesla-ai-maps-v15.html',390),{}),('member-mobile',('/dispatch/tesla-ai-maps-v15.html',390,True),{}),('new-account-light',('/members.html',320,True),{'new':True,'theme':'light'}),('moderator-desktop',('/members.html',1440,True,True),{}),('google-pkce',('/members.html?return=%2F%2Fevil.example',390),{}),('inactive',('/members.html',390),{'enabled':False}),('nav-900',('/',900),{}),('nav-1024',('/',1024),{}),('nav-1440',('/',1440),{})]
+  cases.extend([('legacy-discussion-link',('/dispatch/anthropic-ipo-close-record.html',390),{}),('legacy-discussion-deep-link',('/dispatch/anthropic-ipo-close-record.html#discussion',390),{})])
   cases.append(('new-account-mobile',('/members.html',390,True),{'new':True}))
   cases.extend([('reply-visibility-mobile',('/dispatch/test-article.html',390,True),{'synthetic':True}),('nav-dispatch-return',('/dispatch.html',1440),{'synthetic':True,'navigation':True}),('nav-starship-return',('/starship.html#lab',390),{'synthetic':True,'navigation':True})])
   cases.extend([('personal-home-return-320',('/members.html?return=%2Fdaily.html',320,True),{}),('personal-home-return-390',('/members.html?return=%2Fdaily.html',390,True),{}),('personal-home-return-light',('/members.html?return=%2Fdaily.html',390,True),{'theme':'light'}),('personal-home-return-desktop',('/members.html?return=%2Fdaily.html',1440,True),{})])
