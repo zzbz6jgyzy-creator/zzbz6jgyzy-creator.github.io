@@ -183,6 +183,33 @@ try {
   bad("later slip + hold", err.message);
 }
 
+try {
+  const calendar = require("../calendar-studio-model.js");
+  const viewer = require("../launch-viewing-model.js");
+  const next = {
+    id: "leo-four", name: "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    net: "2026-12-19T08:53:00Z", net_precision: { abbrev: "MIN" },
+    status: { abbrev: "Go", name: "Go for Launch" },
+    pad: { name: "Space Launch Complex 40", location: { name: "Cape Canaveral" } },
+  };
+  const later = { ...next, id: "leo-five", name: "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+    net: "2027-01-31T00:00:00Z", net_precision: { abbrev: "MTH" }, status: { abbrev: "TBD" } };
+  assert.notEqual(M.launchKey(next.name), M.launchKey(later.name));
+  assert.equal(M.launchKey(next.name), M.launchKey("Falcon 9 · Amazon Leo LF-4"));
+  assert.equal(M.sameLaunch({ title: next.name, start: next.net, where: "SLC-40" },
+    { title: later.name, start: next.net, where: "SLC-40" }), false);
+  const data = calendar.normalize({}, {}, { results: [next, later] }, {}, new Date("2026-12-18T12:00:00Z"));
+  assert.deepEqual(data.events.map(({ id, start }) => [id, start]), [
+    ["ll2-leo-four", next.net], ["ll2-leo-five", later.net],
+  ]);
+  assert.match(calendar.calendar(data.events, "2026-12-18T12:00:00Z"), /SUMMARY:\[Target\] Falcon 9 Block 5 \| Amazon Leo \(LF-04\)/);
+  const dataForViewer = viewer.normalize(data, { pads: { slc40: { id: "slc40" } } });
+  assert.equal(viewer.upcoming(dataForViewer, new Date("2026-12-18T12:00:00Z"))[0].id, "ll2-leo-four");
+  ok("Amazon Leo LF-04 survives LF-05 in calendar, export and launch picker");
+} catch (err) {
+  bad("Amazon Leo mission identity and viewing", err.message);
+}
+
 if (fail.length) {
   console.log("FAILED", fail.length);
   fail.forEach((f) => console.log(" -", f));

@@ -14,6 +14,8 @@
   }
 
   function launchKey(name) {
+    const leo = leoFlightNum(name);
+    if (leo) return `amazonleolf${leo}`;
     return String(name || "")
       .toLowerCase()
       .replace(/\([^)]*\)/g, "")
@@ -51,8 +53,14 @@
     return m ? m[1] : "";
   }
 
+  function leoFlightNum(title) {
+    // The provider puts the flight number in parentheses, which launchKey otherwise strips.
+    const m = String(title || "").match(/\bamazon\s+leo\b[^|]*?\blf[\s-–]*(\d+)\b/i);
+    return m ? m[1].replace(/^0+(?=\d)/, "") : "";
+  }
+
   function missionConflict(a, b) {
-    const checks = [starlinkGroup, starshipFlight, crsNum, bandwagonNum, ussfNum];
+    const checks = [starlinkGroup, starshipFlight, crsNum, bandwagonNum, ussfNum, leoFlightNum];
     for (let i = 0; i < checks.length; i++) {
       const x = checks[i](a.title);
       const y = checks[i](b.title);
