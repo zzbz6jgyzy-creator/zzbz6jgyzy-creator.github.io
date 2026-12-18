@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "reviewed": "2026-11-17",
  "phaseOrder": [
   "liftoff",
@@ -1811,7 +1811,7 @@
   "ship": "S43",
   "pad": "Starbase Pad 2",
   "generation": "V3",
-  "summary": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. SpaceX confirmed a full-duration static fire of all 33 engines on Booster 23, following Ship 43’s six-engine static fire. Separately, SpaceX confirmed that Booster 24 arrived at Kennedy Space Center in Florida; it is not the Flight 16 booster.",
+  "summary": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. Booster 23 was lowered onto the Pad 2 launch mount on 18 December after both stages completed their static fires. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December for ground testing. SpaceX targeted the pad’s first propellant loading for 18 December; Booster 24 is not part of Flight 16.",
   "objectives": [
    "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
    "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
@@ -1826,6 +1826,10 @@
     "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true"
    },
    {
+    "label": "SpaceX: Booster 23 rollout to Starbase Pad 2",
+    "url": "https://x.com/SpaceX/status/2133995501670592889"
+   },
+   {
     "label": "SpaceX: Booster 23 static fire",
     "url": "https://x.com/SpaceX/status/2131794819584491979"
    },
@@ -1834,8 +1838,12 @@
     "url": "https://x.com/SpaceX/status/2129625872361525345"
    },
    {
-    "label": "SpaceX: Booster 24 arrival at Kennedy",
-    "url": "https://x.com/SpaceX/status/2132196745656356975"
+    "label": "SpaceX: Booster 24 on the Florida launch mount",
+    "url": "https://x.com/SpaceX/status/2133734313174729170"
+   },
+   {
+    "label": "SpaceX: First Florida propellant load target",
+    "url": "https://x.com/SpaceX/status/2133620207138586924"
    },
    {
     "label": "Can I see the launch?",
