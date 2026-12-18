@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T11:13:35.110Z",
+  "updated": "2026-12-18T11:32:20.471Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "robotaxi:tx-cybercab",
+      "topic": "robotaxi",
+      "tracker": "robotaxi",
+      "field": "tx-cybercab",
+      "previous": "1561",
+      "next": "1613",
+      "at": "2026-12-18T00:00:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Texas DMV list via fsddb.com",
+      "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
+      "href": "/cybercab.html",
+      "summary": "Texas Cybercab registrations changed from 1561 to 1613.",
+      "title": "Texas Cybercab registrations",
+      "id": "changed|robotaxi:tx-cybercab|2026-12-18T00:00:00.000Z|1613"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
