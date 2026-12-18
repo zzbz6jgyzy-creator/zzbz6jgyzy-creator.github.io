@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-10",
+  "checked": "2026-12-18",
   "sources": [
     {
       "id": "grok",
@@ -96,7 +96,7 @@
       "id": "bot-changelog",
       "title": "Grok Bot changelog",
       "url": "https://x.ai/changelog/bot",
-      "note": "Versioned feature changes; checked through v1.10.0 (9 December 2026)."
+      "note": "Versioned feature changes; checked through v1.12.1 (16 December 2026)."
     },
     {
       "id": "grok47-launch",
@@ -783,6 +783,14 @@
     }
   ],
   "releases": [
+    {
+      "id": "bot-1121",
+      "date": "2026-12-16",
+      "type": "Bot / v1.12.1",
+      "title": "Pull request cards, 3D cross-sections and fullscreen shortcuts",
+      "summary": "The official changelog lists v1.12.1, including v1.12.0, on 16 December. Pull request links in chat show the status, branches and line counts. The fullscreen 3D viewer can slice along an axis and accept a comment pin on the cut face. Desktop settings let you choose a shortcut to exit fullscreen. Team billing and Slack features depend on the account and team settings.",
+      "source": "bot-changelog"
+    },
     {
       "id": "bot-1100",
       "date": "2026-12-09",
