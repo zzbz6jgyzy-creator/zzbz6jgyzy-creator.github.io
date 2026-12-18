@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-12-18T11:39:22Z",
+    "updated": "2026-12-18T16:57:40Z",
     "id": "2026.44.25.8",
     "firstSeen": "2026-12-18T05:42:30Z",
     "source": "https://teslascope.com/software",
-    "count": 5
+    "count": 9
   },
   "europe": {
     "updated": "2026-12-15",
@@ -172,6 +172,24 @@
     "recognised": 12
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-cybercab-crashes-into-barrier-in-round-rock-no-one-aboard-tesla-blocks-suburb-rides.html",
+      "image": "/assets/dispatch/tesla-cybercab-san-mateo-2025.jpg",
+      "title": "An empty Tesla Cybercab hit a barrier in Round Rock after what police call evasive action, and Tesla has blocked rides there",
+      "summary": "Round Rock police say an empty Cybercab hit a barrier on RM 620 after evasive action. Tesla's app has blocked rides there since 17 Dec. No Tesla statement or return date.",
+      "tag": "Robotaxi",
+      "date": "2026-12-18T17:12:02Z",
+      "thumb": "/assets/dispatch/tesla-cybercab-san-mateo-2025-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-applies-for-california-driverless-testing-permit-dmv-reviewing-no-paid-rides-yet.html",
+      "image": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026.jpg",
+      "title": "Tesla has applied to test driverless cars in California. The DMV is reviewing it, and paid rides need two more approvals",
+      "summary": "The DMV confirmed on 16 Dec that Tesla filed for a driverless testing permit and that it is the only such application under review. Paid driverless rides would still need two more approvals.",
+      "tag": "Robotaxi",
+      "date": "2026-12-18T17:10:02Z",
+      "thumb": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026-480w.webp"
+    },
     {
       "url": "/dispatch/tesla-fsd-v14-lite-hw3-australia-new-zealand.html",
       "image": "/assets/dispatch/tesla-model-3-south-australia-archive.jpg",
@@ -207,25 +225,7 @@
       "tag": "Charging",
       "date": "2026-12-17T18:00:00Z",
       "thumb": "/assets/dispatch/tesla-v4-supercharger-livorno-archive-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
-      "image": "/assets/dispatch/tesla-semi-rocklin-2018-korbitr.jpg",
-      "title": "Tesla triples its largest Semi charging site to 18 stalls",
-      "summary": "Tesla added 12 Megacharger stalls at the Bloomington, California, stop, giving fleets more room to charge several trucks on the same route.",
-      "tag": "Tesla Semi",
-      "date": "2026-12-17T15:00:04Z",
-      "thumb": "/assets/dispatch/tesla-semi-rocklin-2018-korbitr-480w.webp"
-    },
-    {
-      "url": "/dispatch/eu-countries-approve-tesla-assisted-driving-commission-publication-next.html",
-      "image": "/assets/dispatch/eu-commission-berlaymont.jpg",
-      "title": "EU countries voted yes on Tesla Assisted Driving. The Commission says its decision comes in January, and cars wait until it is published",
-      "summary": "EU states backed Tesla Assisted Driving on 15 Dec; a Commission spokesperson says none voted against. The Commission says it will adopt the decision in January; rollout waits for publication and needs HW4.",
-      "tag": "FSD in Europe",
-      "date": "2026-12-15T17:15:10Z",
-      "thumb": "/assets/dispatch/eu-commission-berlaymont-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-17T22:06:00Z"
+  "articlesUpdated": "2026-12-18T17:12:02Z"
 }
