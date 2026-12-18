@@ -835,6 +835,27 @@
    "providerStatus": "Launch Successful"
   },
   {
+   "id": "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "title": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-12-19T08:53:00Z",
+   "end": "",
+   "date": "2026-12-19",
+   "precision": "datetime",
+   "status": "Go",
+   "note": "Communications · Low Earth Orbit",
+   "where": "Space Launch Complex 40 · Cape Canaveral SFS, FL, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "windowStart": "2026-12-19T08:53:00Z",
+   "windowEnd": "2026-12-19T11:18:00Z",
+   "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "Go for Launch"
+  },
+  {
    "id": "starship-16",
    "title": "Starship Flight 16",
    "group": "spacex",
