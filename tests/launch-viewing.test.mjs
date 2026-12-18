@@ -15,3 +15,11 @@ test('globe clipping, regional view and illustrative sky produce finite escaped 
 test('saved page and normalized launch source reproduce without wall-clock changes',()=>{const files=['see-the-launch.html','data/launch-viewing.json'];buildLaunchViewing();const first=files.map(p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));buildLaunchViewing();assert.deepEqual(files.map(p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8')),first);});
 
 test('empty launch schedules retain the accessible app shell without stale geometry',()=>{const html=V.render({...data,launches:[]},world);assert.match(html,/No dated upcoming launch/);for(const id of ['lv-launch','lv-compass-card','lv-readiness','lv-map','lv-sky-visual'])assert.ok(html.includes('id="'+id+'"'));assert.doesNotMatch(html,/NaN|Infinity/);assert.equal((html.match(/<h1/g)||[]).length,1);});
+
+test('a linked Flight 16 remains selectable through the published window',()=>{
+ const flight={...launch,id:'starship-16',category:'Launch',precision:'datetime',status:'expected',windowStart:'',windowEnd:'',start:'2026-12-20T15:00:00-06:00',end:'2026-12-20T16:15:00-06:00'};
+ const feed={...data,launches:[flight]};
+ assert.deepEqual(M.upcoming(feed,new Date('2026-12-20T20:59:59Z')),[flight]);
+ assert.deepEqual(M.upcoming(feed,new Date('2026-12-20T21:45:00Z')),[flight]);
+ assert.deepEqual(M.upcoming(feed,new Date('2026-12-20T22:15:00Z')),[]);
+});

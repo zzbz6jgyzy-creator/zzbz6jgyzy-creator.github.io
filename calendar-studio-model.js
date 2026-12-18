@@ -123,9 +123,16 @@
   function terminal(e) {
     return /^(done|ended|success|failure|failed|partial|partial failure|cancelled)$/i.test(e.status);
   }
+  function windowOpen(e, now = /* @__PURE__ */ new Date()) {
+    if (!e || e.category !== "Launch" || e.precision !== "datetime" || terminal(e)) return false;
+    const start = Date.parse(e.windowStart || e.start);
+    const end = Date.parse(e.windowEnd || e.end);
+    const t = +new Date(now);
+    return Number.isFinite(start) && Number.isFinite(end) && end > start && t >= start && t < end;
+  }
   function upcoming(e, now = /* @__PURE__ */ new Date(), z = "UTC") {
     if (/in.?flight|^live$/i.test(e.status) && dated(e) && !terminal(e)) return true;
-    return dated(e) && !terminal(e) && (e.precision === "day" ? dayKey(e, z) >= today(now, z) : Date.parse(e.start) >= +new Date(now));
+    return windowOpen(e, now) || dated(e) && !terminal(e) && (e.precision === "day" ? dayKey(e, z) >= today(now, z) : Date.parse(e.start) >= +new Date(now));
   }
   function label(e, now = /* @__PURE__ */ new Date(), z = "UTC") {
     if (/success/i.test(e.status)) return "Launch successful";
@@ -137,6 +144,7 @@
     if (!dated(e)) return "Planning · date unconfirmed";
     if (!upcoming(e, now, z)) return "Target passed · awaiting update";
     if (/hold/i.test(e.status)) return "On hold";
+    if (windowOpen(e, now)) return "Launch window open · liftoff not confirmed";
     if (e.precision === "day") return /net/i.test(e.status) ? "NET date · time unconfirmed" : "Date only · time unconfirmed";
     if (/tbc|tbd|expected|net/i.test(e.status)) return "Provisional target";
     return "Scheduled target";
@@ -195,5 +203,5 @@
       return out;
     }).join("\r\n") + "\r\n";
   }
-  return { GROUPS, esc, url, identity, launchStatus, normalize, zone, dayKey, today, dated, terminal, upcoming, label, time, dateLabel, shiftDay, monthDays, filter, exportRows, preferences, calendar };
+  return { GROUPS, esc, url, identity, launchStatus, normalize, zone, dayKey, today, dated, terminal, windowOpen, upcoming, label, time, dateLabel, shiftDay, monthDays, filter, exportRows, preferences, calendar };
 });

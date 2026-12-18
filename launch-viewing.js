@@ -43,11 +43,22 @@
     const shared = M.location({ lat: params.get("lat"), lon: params.get("lon"), name: params.get("place") || "Shared approximate location" });
     if (shared) state.place = shared;
   }
-  if (params.get("launch")) state.launchId = params.get("launch");
+  let linkedLaunch = params.get("launch"), refreshing = true;
   const hash = location.hash.replace("#lv-", "");
   if (["sky", "launches", "guide", "method"].includes(hash)) state.view = hash;
   if (hash === "compass-card") state.view = "sky";
-  const rows = () => M.upcoming(data), selected = () => rows().find((e) => e.id === state.launchId) || rows().find((e) => e.pad) || rows()[0];
+  const rows = () => M.upcoming(data), selected = () => linkedLaunch
+    ? rows().find((e) => e.id === linkedLaunch)
+    : rows().find((e) => e.id === state.launchId) || rows().find((e) => e.pad) || rows()[0];
+  function chooseLaunch(id) {
+    if (linkedLaunch && linkedLaunch !== id) {
+      linkedLaunch = id;
+      const target = new URL(location.href);
+      target.searchParams.set("launch", id);
+      history.replaceState(null, "", target);
+    }
+    state.launchId = id;
+  }
   function observer() {
     if (state.place) return state.place;
     const e = selected();
@@ -78,20 +89,21 @@
     if (!bar && !readiness && !clock) return;
     const e = selected(), p = observer(), now = Date.now(), age = now - Date.parse(data.checked);
     const stale = sourceFailed || !Number.isFinite(age) || age > 3 * 36e5;
+    const windowOpen = M.windowOpen(e, now);
     const timed = !!e && e.precision === "datetime" && Number.isFinite(Date.parse(e.start));
     const held = !!e && /hold/i.test(e.status || "");
     const provisional = !!e && /net|tbc|tbd/i.test(e.status || "");
     const write = (el, text) => { if (el && el.textContent !== text) el.textContent = text; };
-    const metaKey = JSON.stringify([e?.id,e?.title,e?.start,e?.precision,e?.status,p?.name,p?.region,p?.country,p?.zone,state.place?.lat,state.place?.lon,data.checked,stale]);
+    const metaKey = JSON.stringify([e?.id,e?.title,e?.start,e?.precision,e?.status,windowOpen,p?.name,p?.region,p?.country,p?.zone,state.place?.lat,state.place?.lon,data.checked,stale]);
     if (bar && missionMetaKey !== metaKey) {
       missionMetaKey = metaKey;
       write(bar.querySelector("[data-mission-title]"), e?.title || "Choose your next launch");
       write(bar.querySelector("[data-mission-context]"), (state.place ? M.cityLabel(p) : "Example · " + (p?.name || "No observing spot")) + (e ? " · " + M.when(e, p?.zone || "UTC") : " · No dated upcoming target"));
-      write(bar.querySelector("[data-mission-source]"), stale ? "Cached schedule · recheck the launch source" : held ? "Launch on hold · recheck the source" : e ? (provisional ? "Provisional target · schedule can change" : "Published target · schedule can change") : "Check the Calendar for new targets");
+      write(bar.querySelector("[data-mission-source]"), stale ? "Cached schedule · recheck the launch source" : held ? "Launch on hold · recheck the source" : windowOpen ? "Published window open · liftoff not confirmed" : e ? (provisional ? "Provisional target · schedule can change" : "Published target · schedule can change") : "Check the Calendar for new targets");
       bar.dataset.example = String(!state.place);
       bar.dataset.stale = String(stale);
     }
-    let countdown = !e ? "No timed target" : held ? "On hold" : !timed ? "Time unconfirmed" : stale ? "Recheck source" : "Target time passed";
+    let countdown = !e ? "No timed target" : held ? "On hold" : !timed ? "Time unconfirmed" : stale ? "Recheck source" : windowOpen ? "Launch window open" : "Target time passed";
     const remaining = timed ? Date.parse(e.start) - now : 0;
     if (timed && !held && !stale && remaining > 0) {
       const seconds = Math.floor(remaining / 1000), days = Math.floor(seconds / 86400), hours = Math.floor(seconds % 86400 / 3600), minutes = Math.floor(seconds % 3600 / 60);
@@ -149,8 +161,8 @@
   function controls() {
     const e = selected();
     if (e) state.launchId = e.id;
-    $("lv-launch").innerHTML = rows().map((e2) => '<option value="' + M.esc(e2.id) + '">' + M.esc(M.shortTitle(e2)) + "</option>").join("");
-    $("lv-launch").value = state.launchId;
+    $("lv-launch").innerHTML = (linkedLaunch && !e ? '<option value="" disabled>Choose an upcoming launch</option>' : "") + rows().map((e2) => '<option value="' + M.esc(e2.id) + '">' + M.esc(M.shortTitle(e2)) + "</option>").join("");
+    $("lv-launch").value = e?.id || "";
     for (const key of ["units", "horizon", "altitude", "downrange"]) $("lv-" + key).value = state[key];
   }
   function showView(view, scroll = false) {
@@ -206,13 +218,16 @@
       resetWeather();
       stopCompass();
       clearField();
-      $("lv-map").innerHTML = '<div class="lv-empty"><h3>No upcoming launch geometry.</h3><p>Check the Calendar for new targets.</p></div>';
+      const unavailable = linkedLaunch && (refreshing ? "Checking the linked launch…" : sourceFailed ? "The linked launch could not be verified." : "This launch is no longer listed as upcoming.");
+      const next = '<p><a href="#lv-launches" data-view="launches">Browse upcoming launches</a> or check the <a href="/calendar.html">Calendar</a>.</p>';
+      $("lv-map").innerHTML = unavailable ? '<div class="lv-empty"><h3>' + unavailable + '</h3>' + next + '</div>' : '<div class="lv-empty"><h3>No upcoming launch geometry.</h3><p>Check the Calendar for new targets.</p></div>';
       for (const id of ["lv-metrics", "lv-sky-visual", "lv-compass", "lv-field-compass"]) $(id).innerHTML = "";
       $("lv-direction-text").textContent = "No target selected";
-      $("lv-launch-info").textContent = "No dated upcoming launch target.";
+      $("lv-launch-info").textContent = unavailable || "No dated upcoming launch target.";
       $("lv-source-content").innerHTML = '<p><a href="/calendar.html">Check the launch calendar →</a></p>';
-      $("lv-brief").innerHTML = "<h2>No dated upcoming launches in the cache.</h2><p>Check the Calendar for planning targets and source updates.</p>";
-      $("lv-launch-list").innerHTML = "<p>No dated upcoming targets.</p>";
+      $("lv-brief").innerHTML = unavailable ? "<h2>" + unavailable + "</h2>" + next : "<h2>No dated upcoming launches in the cache.</h2><p>Check the Calendar for planning targets and source updates.</p>";
+      if (linkedLaunch) launchList();
+      else $("lv-launch-list").innerHTML = "<p>No dated upcoming targets.</p>";
       for (const id of ["lv-field-open", "lv-compass-expand", "lv-copy-brief", "lv-share-open"]) $(id).disabled = true;
       weatherPanel(); fresh(); persist();
       missionPaint();
@@ -378,7 +393,7 @@
     }
     if (b.dataset.pick) {
       ev.preventDefault();
-      state.launchId = b.dataset.pick;
+      chooseLaunch(b.dataset.pick);
       resetWeather();
       controls();
       draw();
@@ -390,7 +405,7 @@
     }
   });
   $("lv-launch").addEventListener("change", (ev) => {
-    state.launchId = ev.target.value;
+    chooseLaunch(ev.target.value);
     resetWeather();
     draw();
   });
@@ -647,12 +662,14 @@
     if (!validSnapshot(next) || Date.parse(next.checked) < Date.parse(data.checked)) throw Error("Invalid or older snapshot");
     const previous = selected();
     data = next;
+    refreshing = false;
     if (previous?.start !== selected()?.start || previous?.id !== selected()?.id) resetWeather();
     controls();
     draw();
   }).catch(() => {
     sourceFailed = true;
-    fresh();
-    missionPaint();
+    refreshing = false;
+    if (linkedLaunch && !selected()) { controls(); draw(); }
+    else { fresh(); missionPaint(); }
   });
 })();
