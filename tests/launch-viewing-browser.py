@@ -27,6 +27,12 @@ async def main():
      if mode=='malformed':return await r.fulfill(body='{"version":1,"launches":[]}',content_type='application/json')
      if mode=='older':return await r.fulfill(body=json.dumps({**DATA,'checked':'2020-01-01T00:00Z'}),content_type='application/json')
      if mode=='invalid-checked':return await r.fulfill(body=json.dumps({**DATA,'checked':'not-a-date'}),content_type='application/json')
+     if mode=='new-deep-link':
+      await refresh_gate.wait()
+      changed=copy.deepcopy(DATA);changed['checked']='2026-10-24T16:34:00Z'
+      launch=copy.deepcopy(next(e for e in changed['launches'] if e['id']=='starlink-15-16'))
+      launch.update(id='newly-listed-test',title='Newly listed test launch');changed['launches'].append(launch)
+      return await r.fulfill(body=json.dumps(changed),content_type='application/json')
      if mode in ['elapsed-refresh','unknown-pad-refresh']:
       await refresh_gate.wait()
       changed=copy.deepcopy(DATA);changed['checked']='2026-10-24T16:34:00Z'
@@ -104,6 +110,28 @@ async def main():
   assert await q.locator('[data-map=region]').get_attribute('aria-pressed')=='true'
   await expect(q.locator('#lv-location-status')).to_contain_text('Shared approximate location');await expect(q.locator('#lv-location-status')).to_contain_text('34.42°');assert 'lat='not in q.url
   assert not errors and not other_errors,(errors,other_errors);await other.close();await c.close();cases.append('shared scenario round trip')
+  # Unknown deep links must not display instruments for a different mission.
+  c,page,errors,_=await context(query='?launch=not-listed')
+  await expect(page.locator('#lv-launch-info')).to_contain_text('no longer listed as upcoming')
+  await expect(page.locator('#lv-launch')).to_have_value('')
+  assert await page.locator('#lv-share-open').is_disabled()
+  await page.locator('#lv-brief a[data-view=launches]').click()
+  await expect(page.locator('[data-pick="starlink-15-16"]')).to_be_visible()
+  await page.locator('[data-pick="starlink-15-16"]').click()
+  await expect(page.locator('#lv-launch')).to_have_value('starlink-15-16')
+  assert parse_qs(urlparse(page.url).query)['launch']==['starlink-15-16']
+  assert not errors,errors;await c.close();cases.append('unlisted mission link')
+  # A mission added after the embedded snapshot must be selected on refresh.
+  gate=asyncio.Event();c,page,errors,_=await context(mode='new-deep-link',query='?launch=newly-listed-test',refresh_gate=gate)
+  await expect(page.locator('#lv-launch-info')).to_contain_text('Checking the linked launch')
+  await expect(page.locator('#lv-launch')).to_have_value('')
+  gate.set()
+  await expect(page.locator('#lv-launch')).to_have_value('newly-listed-test')
+  await expect(page.locator('#lv-launch-info')).to_contain_text('Newly listed test launch')
+  assert not errors,errors;await c.close();cases.append('newly listed mission link')
+  c,page,errors,_=await context(mode='source-failed',query='?launch=not-listed')
+  await expect(page.locator('#lv-launch-info')).to_contain_text('could not be verified')
+  assert not errors,errors;await c.close();cases.append('mission link with failed refresh')
   # A refresh must not leave the previous target's instruments on screen.
   for mode in ['elapsed-refresh','unknown-pad-refresh']:
    gate=asyncio.Event();c,page,errors,_=await context(mode=mode,refresh_gate=gate)
