@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T17:35:15.954Z",
+  "updated": "2026-12-18T19:11:48.798Z",
   "changes": [
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:crew-13-port-relocation",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:crew-13-port-relocation",
+      "previous": "",
+      "next": "2026-12-21T11:20:00.000Z|expected",
+      "at": "2026-12-18T19:08:37.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "sourceUrl": "",
+      "href": "https://plus.nasa.gov/scheduled-video/nasas-spacex-crew-13-dragon-spacecraft-port-relocation/",
+      "summary": "NASA+ coverage starts at 6:00 a.m. ET. Crew Dragon Grace is scheduled to undock from Harmony’s forward port at 6:20 a.m. ET and redock at the space-facing port at about 7:00 a.m. ET. This is an orbital relocation, not a launch from Earth.",
+      "title": "Crew-13 Dragon redocking at the ISS",
+      "id": "appeared|spacex-launches:event:crew-13-port-relocation|2026-12-18T19:08:37.000Z|2026-12-21T11:20:00.000Z|expected"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-cybercab-crashes-into-barrier-in-round-rock-no-one-aboard-tesla-blocks-suburb-rides.html",

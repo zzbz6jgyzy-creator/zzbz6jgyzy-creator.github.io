@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-18T17:35:15.954Z",
+  "generatedAt": "2026-12-18T19:11:48.798Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -10,7 +10,7 @@
       "field": "event:tesla-2026-asm",
       "value": "2026-12-03T21:00:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting of Shareholders",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -24,7 +24,7 @@
       "field": "event:tesla-2026-asm-draw",
       "value": "2026-11-07T05:59:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting in-person drawing deadline",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -38,7 +38,7 @@
       "field": "event:starship-flight-16",
       "value": "2026-12-20T21:00:00.000Z|expected",
       "label": "Starship Flight 16",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.spacex.com/launches/starship-flight-16",
       "sourceUrl": "",
@@ -52,12 +52,26 @@
       "field": "event:starship-flight-15",
       "value": "2026-11-13T22:45:00.000Z|ended",
       "label": "Starship Flight 15",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2121479482582441991",
       "sourceUrl": "",
       "href": "https://www.spacex.com/launches/starship-flight-15",
       "summary": "Flight 15 lifted off from Pad 2 at about 4:47 p.m. CT (22:47 UTC) on 13 Nov 2026 (Space.com live coverage of SpaceX's webcast). Super Heavy diverted to an offshore splashdown in the Gulf (SpaceX). Ship 42 reached orbit, deployed all 26 Starlink V3 satellites, and at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov SpaceX said Mechazilla caught Starship at Starbase. Booster 22 was not caught. Checked 17 Nov 2026."
+    },
+    {
+      "id": "spacex-launches:event:crew-13-port-relocation",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:crew-13-port-relocation",
+      "value": "2026-12-21T11:20:00.000Z|expected",
+      "label": "Crew-13 Dragon redocking at the ISS",
+      "at": "2026-12-18T19:08:37.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "sourceUrl": "",
+      "href": "https://plus.nasa.gov/scheduled-video/nasas-spacex-crew-13-dragon-spacecraft-port-relocation/",
+      "summary": "NASA+ coverage starts at 6:00 a.m. ET. Crew Dragon Grace is scheduled to undock from Harmony’s forward port at 6:20 a.m. ET and redock at the space-facing port at about 7:00 a.m. ET. This is an orbital relocation, not a launch from Earth."
     },
     {
       "id": "spacex-launches:event:crs35-docking",
@@ -66,7 +80,7 @@
       "field": "event:crs35-docking",
       "value": "2026-10-15T14:27:00.000Z|done",
       "label": "Dragon · CRS-35 docked with the ISS",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "independently_corroborated",
       "source": "NASA space station blog, 15 Oct 2026: docked at 10:27 a.m. EDT",
       "sourceUrl": "",
@@ -80,7 +94,7 @@
       "field": "event:tesla-roadster-demo",
       "value": "2026-10-16T00:55:00.000Z|ended",
       "label": "Tesla Roadster reveal",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
       "sourceUrl": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
@@ -94,7 +108,7 @@
       "field": "event:spacex-q3-2026-earnings",
       "value": "2026-10-20T20:30:00.000Z|ended",
       "label": "SpaceX Q3 2026 earnings call",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
       "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
@@ -108,7 +122,7 @@
       "field": "event:tesla-q3-2026-earnings",
       "value": "2026-10-21T21:30:00.000Z|ended",
       "label": "Tesla Q3 2026 earnings call",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
@@ -122,7 +136,7 @@
       "field": "event:ussf-481",
       "value": "2026-10-16T00:02:07.000Z|done",
       "label": "Falcon 9 · USSF-481",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2110883955004035154",
       "sourceUrl": "",
@@ -136,7 +150,7 @@
       "field": "event:bandwagon-5",
       "value": "2026-10-20T11:04:00.000Z|done",
       "label": "Falcon 9 · Bandwagon-5 rideshare",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.spacex.com/launches/bandwagon5",
       "sourceUrl": "",
@@ -150,7 +164,7 @@
       "field": "event:spcx-q3-lockup-release",
       "value": "2026-10-22T00:00:00.000Z|ended",
       "label": "SpaceX lock-up release · up to 1.3B shares",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
       "sourceUrl": "",
@@ -248,7 +262,7 @@
       "field": "next-flight",
       "value": "16|2026-12-20|datetime",
       "label": "Next Starship flight",
-      "at": "2026-12-15T14:45:00.000Z",
+      "at": "2026-12-18T19:08:37.000Z",
       "evidence": "estimated",
       "source": "FAA planning slides",
       "sourceUrl": "",
@@ -285,6 +299,23 @@
     }
   ],
   "changes": [
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:crew-13-port-relocation",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:crew-13-port-relocation",
+      "previous": "",
+      "next": "2026-12-21T11:20:00.000Z|expected",
+      "at": "2026-12-18T19:08:37.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "sourceUrl": "",
+      "href": "https://plus.nasa.gov/scheduled-video/nasas-spacex-crew-13-dragon-spacecraft-port-relocation/",
+      "summary": "NASA+ coverage starts at 6:00 a.m. ET. Crew Dragon Grace is scheduled to undock from Harmony’s forward port at 6:20 a.m. ET and redock at the space-facing port at about 7:00 a.m. ET. This is an orbital relocation, not a launch from Earth.",
+      "title": "Crew-13 Dragon redocking at the ISS",
+      "id": "appeared|spacex-launches:event:crew-13-port-relocation|2026-12-18T19:08:37.000Z|2026-12-21T11:20:00.000Z|expected"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-cybercab-crashes-into-barrier-in-round-rock-no-one-aboard-tesla-blocks-suburb-rides.html",
@@ -2419,15 +2450,15 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-12-16T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
-      "lastVerified": "2026-12-15T14:45:00.000Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
+      "lastVerified": "2026-12-18T19:08:37.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
     {
@@ -2440,14 +2471,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-12-18T11:32:17.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2461,35 +2492,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-18T17:35:15.954Z",
+      "lastChecked": "2026-12-18T19:11:48.798Z",
       "lastVerified": "2026-12-18T16:57:40.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2498,87 +2529,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.764Z",
-      "finished": "2026-12-18T17:35:15.938Z"
+      "started": "2026-12-18T19:11:48.768Z",
+      "finished": "2026-12-18T19:11:48.776Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.938Z",
-      "finished": "2026-12-18T17:35:15.938Z"
+      "started": "2026-12-18T19:11:48.776Z",
+      "finished": "2026-12-18T19:11:48.776Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.938Z",
-      "finished": "2026-12-18T17:35:15.938Z"
+      "started": "2026-12-18T19:11:48.776Z",
+      "finished": "2026-12-18T19:11:48.776Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.938Z",
-      "finished": "2026-12-18T17:35:15.946Z"
+      "started": "2026-12-18T19:11:48.776Z",
+      "finished": "2026-12-18T19:11:48.787Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.946Z",
-      "finished": "2026-12-18T17:35:15.950Z"
+      "started": "2026-12-18T19:11:48.787Z",
+      "finished": "2026-12-18T19:11:48.793Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.950Z",
-      "finished": "2026-12-18T17:35:15.951Z"
+      "started": "2026-12-18T19:11:48.793Z",
+      "finished": "2026-12-18T19:11:48.794Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.951Z",
-      "finished": "2026-12-18T17:35:15.951Z"
+      "started": "2026-12-18T19:11:48.794Z",
+      "finished": "2026-12-18T19:11:48.795Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.951Z",
-      "finished": "2026-12-18T17:35:15.952Z"
+      "started": "2026-12-18T19:11:48.795Z",
+      "finished": "2026-12-18T19:11:48.795Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.952Z",
-      "finished": "2026-12-18T17:35:15.952Z"
+      "started": "2026-12-18T19:11:48.795Z",
+      "finished": "2026-12-18T19:11:48.795Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.952Z",
-      "finished": "2026-12-18T17:35:15.953Z"
+      "started": "2026-12-18T19:11:48.795Z",
+      "finished": "2026-12-18T19:11:48.796Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.953Z",
-      "finished": "2026-12-18T17:35:15.954Z"
+      "started": "2026-12-18T19:11:48.796Z",
+      "finished": "2026-12-18T19:11:48.798Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.954Z",
-      "finished": "2026-12-18T17:35:15.954Z"
+      "started": "2026-12-18T19:11:48.798Z",
+      "finished": "2026-12-18T19:11:48.798Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-18T17:35:15.954Z",
-      "finished": "2026-12-18T17:35:15.954Z"
+      "started": "2026-12-18T19:11:48.798Z",
+      "finished": "2026-12-18T19:11:48.798Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-18T17:35:15.954Z",
-    "factCount": 20,
-    "changeCount": 123,
+    "generatedAt": "2026-12-18T19:11:48.798Z",
+    "factCount": 21,
+    "changeCount": 124,
     "conflictCount": 2,
     "issues": [
       {
