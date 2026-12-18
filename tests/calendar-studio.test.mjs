@@ -49,3 +49,17 @@ test('Flight 16 carries its published editorial window into the calendar export'
   assert.match(ics, /UID:starship-16@superchargeddaily\.com/);
   assert.match(ics, /STATUS:TENTATIVE/);
 });
+
+test('only an explicit nonterminal launch window stays upcoming until its close',()=>{
+ const launch={...event,category:'Launch',precision:'datetime',status:'expected',start:'2026-12-20T15:00:00-06:00',end:'2026-12-20T16:15:00-06:00'};
+ const before='2026-12-20T20:59:59Z',at='2026-12-20T21:00:00Z',inside='2026-12-20T21:45:00Z',close='2026-12-20T22:15:00Z';
+ assert.equal(M.windowOpen(launch,before),false);assert.equal(M.upcoming(launch,before),true);
+ assert.equal(M.windowOpen(launch,at),true);assert.equal(M.upcoming(launch,inside),true);assert.match(M.label(launch,inside),/window open.*liftoff not confirmed/);
+ assert.equal(M.upcoming(launch,close),false);
+ const provider={...launch,origin:'Launch Library 2',end:'',windowStart:'2026-12-20T21:00:00Z',windowEnd:'2026-12-20T22:15:00Z'};
+ assert.equal(M.upcoming(provider,inside),true);assert.equal(M.upcoming(provider,close),false);
+ for(const e of [{...launch,end:''},{...launch,end:launch.start},{...launch,end:'unknown'},{...launch,category:'Crew operations'},{...launch,status:'cancelled'},{...provider,status:'success'}]){
+  assert.equal(M.windowOpen(e,inside),false);assert.equal(M.upcoming(e,inside),false);
+ }
+ assert.equal(M.label({...launch,status:'hold'},inside),'On hold');
+});

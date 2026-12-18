@@ -89,20 +89,21 @@
     if (!bar && !readiness && !clock) return;
     const e = selected(), p = observer(), now = Date.now(), age = now - Date.parse(data.checked);
     const stale = sourceFailed || !Number.isFinite(age) || age > 3 * 36e5;
+    const windowOpen = M.windowOpen(e, now);
     const timed = !!e && e.precision === "datetime" && Number.isFinite(Date.parse(e.start));
     const held = !!e && /hold/i.test(e.status || "");
     const provisional = !!e && /net|tbc|tbd/i.test(e.status || "");
     const write = (el, text) => { if (el && el.textContent !== text) el.textContent = text; };
-    const metaKey = JSON.stringify([e?.id,e?.title,e?.start,e?.precision,e?.status,p?.name,p?.region,p?.country,p?.zone,state.place?.lat,state.place?.lon,data.checked,stale]);
+    const metaKey = JSON.stringify([e?.id,e?.title,e?.start,e?.precision,e?.status,windowOpen,p?.name,p?.region,p?.country,p?.zone,state.place?.lat,state.place?.lon,data.checked,stale]);
     if (bar && missionMetaKey !== metaKey) {
       missionMetaKey = metaKey;
       write(bar.querySelector("[data-mission-title]"), e?.title || "Choose your next launch");
       write(bar.querySelector("[data-mission-context]"), (state.place ? M.cityLabel(p) : "Example · " + (p?.name || "No observing spot")) + (e ? " · " + M.when(e, p?.zone || "UTC") : " · No dated upcoming target"));
-      write(bar.querySelector("[data-mission-source]"), stale ? "Cached schedule · recheck the launch source" : held ? "Launch on hold · recheck the source" : e ? (provisional ? "Provisional target · schedule can change" : "Published target · schedule can change") : "Check the Calendar for new targets");
+      write(bar.querySelector("[data-mission-source]"), stale ? "Cached schedule · recheck the launch source" : held ? "Launch on hold · recheck the source" : windowOpen ? "Published window open · liftoff not confirmed" : e ? (provisional ? "Provisional target · schedule can change" : "Published target · schedule can change") : "Check the Calendar for new targets");
       bar.dataset.example = String(!state.place);
       bar.dataset.stale = String(stale);
     }
-    let countdown = !e ? "No timed target" : held ? "On hold" : !timed ? "Time unconfirmed" : stale ? "Recheck source" : "Target time passed";
+    let countdown = !e ? "No timed target" : held ? "On hold" : !timed ? "Time unconfirmed" : stale ? "Recheck source" : windowOpen ? "Launch window open" : "Target time passed";
     const remaining = timed ? Date.parse(e.start) - now : 0;
     if (timed && !held && !stale && remaining > 0) {
       const seconds = Math.floor(remaining / 1000), days = Math.floor(seconds / 86400), hours = Math.floor(seconds % 86400 / 3600), minutes = Math.floor(seconds % 3600 / 60);
