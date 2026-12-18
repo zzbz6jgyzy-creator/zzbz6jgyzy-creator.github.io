@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-18T02:15:54Z",
- "checked": "2026-12-18T02:15:54Z",
+ "updated": "2026-12-18T08:15:53Z",
+ "checked": "2026-12-18T08:15:53Z",
  "results": [
   {
    "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
@@ -2243,6 +2243,38 @@
     "orbit": {
      "name": "Low Earth Orbit",
      "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
+   "name": "Falcon 9 Block 5 | USSF-149",
+   "net": "2027-06-30T00:00:00Z",
+   "window_start": "2027-06-30T00:00:00Z",
+   "window_end": "2027-06-30T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Fiscal Year",
+    "abbrev": "FY"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": {
+     "name": "Cape Canaveral SFS, FL, USA"
+    }
+   },
+   "last_updated": "2025-10-04T03:08:35Z",
+   "mission": {
+    "name": "USSF-149",
+    "type": "Government/Top Secret",
+    "orbit": {
+     "name": "Unknown",
+     "abbrev": "N/A"
     }
    },
    "vehicle": "Falcon 9 Block 5"
