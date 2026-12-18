@@ -147,7 +147,7 @@
     return new Intl.DateTimeFormat("en-GB", { timeZone: zone(z), hour: "2-digit", minute: "2-digit", timeZoneName: "short" }).format(new Date(e.start));
   }
   function dateLabel(e, z = "UTC") {
-    if (!valid(e.start)) return "No date announced";
+    if (e.precision === "unknown" || !valid(e.start)) return "No date announced";
     const d = new Date(e.start), p = e.precision;
     if (p === "year") return d.getUTCFullYear() + " · year target";
     if (p === "half") return (d.getUTCMonth() < 6 ? "First" : "Second") + " half of " + d.getUTCFullYear() + " · half-year target";
