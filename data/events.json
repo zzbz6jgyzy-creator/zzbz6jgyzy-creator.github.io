@@ -1,6 +1,6 @@
 {
   "_about": "Single source of truth for key upcoming-event dates. Read by starship.js, calendar.js and live.js (homepage/Starship live card). Edit dates HERE only. MAJOR EVENTS: set \"major\": true on Roadster-reveal-level events (product reveals, Starship flights, major Tesla/SpaceX/xAI events). The homepage shows a big countdown for any major event starting within 7 days, until 30 min before start (then the Live now card takes over). Use either date(+precision/tz) or start/end ISO; entries with only start/end are not touched by live.js. Every entry needs a real source URL.",
-  "updated": "2026-12-15T14:45:00+00:00",
+  "updated": "2026-12-18T19:08:37+00:00",
   "events": {
     "tesla-2026-asm": {
       "title": "Tesla 2026 Annual Meeting of Shareholders",
@@ -72,6 +72,21 @@
         "Next Spaceflight Ship 42 test log, including the 27 Oct six-engine static fire (https://www.nextspaceflight.com/starship/hardware/80/)"
       ],
       "major": true
+    },
+    "crew-13-port-relocation": {
+      "title": "Crew-13 Dragon redocking at the ISS",
+      "group": "spacex",
+      "start": "2026-12-21T06:20:00-05:00",
+      "end": "2026-12-21T07:00:00-05:00",
+      "precision": "datetime",
+      "status": "expected",
+      "where": "International Space Station · Harmony module",
+      "href": "https://plus.nasa.gov/scheduled-video/nasas-spacex-crew-13-dragon-spacecraft-port-relocation/",
+      "summary": "NASA+ coverage starts at 6:00 a.m. ET. Crew Dragon Grace is scheduled to undock from Harmony’s forward port at 6:20 a.m. ET and redock at the space-facing port at about 7:00 a.m. ET. This is an orbital relocation, not a launch from Earth.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+        "https://plus.nasa.gov/scheduled-video/nasas-spacex-crew-13-dragon-spacecraft-port-relocation/"
+      ]
     },
     "crs35-docking": {
       "title": "Dragon · CRS-35 docked with the ISS",
