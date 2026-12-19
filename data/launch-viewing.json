@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-19T10:44:22Z",
+ "checked": "2026-12-19T15:53:17Z",
  "editorialUpdated": "2026-12-18T19:08:37+00:00",
  "presets": [
   {
@@ -926,26 +926,18 @@
    "end": "",
    "date": "2026-12-19",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Communications · Low Earth Orbit",
-   "where": "Space Launch Complex 40 · Cape Canaveral SFS, FL, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "windowStart": "2026-12-19T08:54:00Z",
    "windowEnd": "2026-12-19T11:18:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch",
-   "pad": {
-    "id": "slc40",
-    "name": "Cape Canaveral · SLC-40",
-    "short": "Cape",
-    "lat": 28.5619,
-    "lon": -80.5774,
-    "az": 48,
-    "coast": "east"
-   }
+   "vehicle": "",
+   "providerStatus": "Success",
+   "pad": null
   },
   {
    "id": "starship-16",

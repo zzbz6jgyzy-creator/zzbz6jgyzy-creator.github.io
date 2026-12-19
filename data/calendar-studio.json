@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-18T19:08:37+00:00",
- "launchChecked": "2026-12-19T10:44:22Z",
+ "launchChecked": "2026-12-19T15:53:17Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -843,17 +843,17 @@
    "end": "",
    "date": "2026-12-19",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Communications · Low Earth Orbit",
-   "where": "Space Launch Complex 40 · Cape Canaveral SFS, FL, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "windowStart": "2026-12-19T08:54:00Z",
    "windowEnd": "2026-12-19T11:18:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch"
+   "vehicle": "",
+   "providerStatus": "Success"
   },
   {
    "id": "starship-16",
