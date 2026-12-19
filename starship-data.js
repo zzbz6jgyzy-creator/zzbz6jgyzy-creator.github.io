@@ -16,7 +16,7 @@ window.STARSHIP = {
     "officialSource": "https://www.spacex.com/launches/starship-flight-16",
     "headline": "FAA licence updated · 20 December launch target",
     "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
-    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. Booster 23 was lowered onto the Pad 2 launch mount on 18 December after both stages completed their static fires. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December for ground testing. SpaceX targeted the pad’s first propellant loading for 18 December; Booster 24 is not part of Flight 16.",
+    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. Booster 23 was lowered onto the Pad 2 launch mount on 18 December after both stages completed their static fires. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December for ground testing. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. Booster 24 is not part of Flight 16.",
     "objectives": [
       "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
       "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
@@ -47,8 +47,8 @@ window.STARSHIP = {
         "url": "https://x.com/SpaceX/status/2133734313174729170"
       },
       {
-        "label": "SpaceX: First Florida propellant load target",
-        "url": "https://x.com/SpaceX/status/2133620207138586924"
+        "label": "Ars Technica: 39A’s first partial propellant load",
+        "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
       },
       {
         "label": "Can I see the launch?",
