@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-19T16:20:55.382Z",
+  "generatedAt": "2026-12-19T17:26:40.723Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -300,6 +300,74 @@
   ],
   "changes": [
     {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/judge-tentatively-upholds-california-dmv-finding-that-tesla-autopilot-and-fsd-names-misled-buyers.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Judge tentatively upholds California finding that Tesla's \"Autopilot\" and \"Full Self-Driving\" names misled buyers",
+      "at": "2026-12-19T17:07:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/judge-tentatively-upholds-california-dmv-finding-that-tesla-autopilot-and-fsd-names-misled-buyers.html",
+      "href": "/dispatch/judge-tentatively-upholds-california-dmv-finding-that-tesla-autopilot-and-fsd-names-misled-buyers.html",
+      "summary": "A Los Angeles judge tentatively denied Tesla's bid to erase the California DMV finding that Autopilot and Full Self-Driving names misled buyers. The ruling is not final and changes nothing in the cars.",
+      "title": "Judge tentatively upholds California finding that Tesla's \"Autopilot\" and \"Full Self-Driving\" names misled buyers",
+      "id": "logged|dispatch:/dispatch/judge-tentatively-upholds-california-dmv-finding-that-tesla-autopilot-and-fsd-names-misled-buyers.html|2026-12-19T17:07:00.000Z|Judge tentatively upholds California finding that Tesla's \"Autopilot\" and \"Full Self-Driving\" names misled buyers"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/starship-flight-16-fully-stacked-for-sunday-as-first-florida-super-heavy-takes-on-propellant.html",
+      "topic": "starship",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Starship Flight 16 is fully stacked for Sunday as the first Florida Super Heavy takes on propellant",
+      "at": "2026-12-19T17:06:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/starship-flight-16-fully-stacked-for-sunday-as-first-florida-super-heavy-takes-on-propellant.html",
+      "href": "/dispatch/starship-flight-16-fully-stacked-for-sunday-as-first-florida-super-heavy-takes-on-propellant.html",
+      "summary": "Ship 43 went onto Booster 23 at Starbase Pad 2 for a Sunday 4:00pm ET (1:00pm PT) attempt. In Florida, Booster 24 became the first Starship vehicle loaded with propellant at LC-39A.",
+      "title": "Starship Flight 16 is fully stacked for Sunday as the first Florida Super Heavy takes on propellant",
+      "id": "logged|dispatch:/dispatch/starship-flight-16-fully-stacked-for-sunday-as-first-florida-super-heavy-takes-on-propellant.html|2026-12-19T17:06:00.000Z|Starship Flight 16 is fully stacked for Sunday as the first Florida Super Heavy takes on propellant"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/spacex-launches-24-amazon-leo-satellites-on-30th-flight-booster-five-weeks-after-vulcan-lost-40.html",
+      "topic": "spacex-launches",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "SpaceX launches 24 Amazon Leo satellites on a booster's 30th flight, five weeks after Vulcan lost 40",
+      "at": "2026-12-19T17:05:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/spacex-launches-24-amazon-leo-satellites-on-30th-flight-booster-five-weeks-after-vulcan-lost-40.html",
+      "href": "/dispatch/spacex-launches-24-amazon-leo-satellites-on-30th-flight-booster-five-weeks-after-vulcan-lost-40.html",
+      "summary": "A Falcon 9 lifted off from Cape Canaveral at 6:18am ET (3:18am PT) with Amazon's LF-04 mission. All 24 satellites deployed. The booster's 30th flight, five weeks after Vulcan lost 40.",
+      "title": "SpaceX launches 24 Amazon Leo satellites on a booster's 30th flight, five weeks after Vulcan lost 40",
+      "id": "logged|dispatch:/dispatch/spacex-launches-24-amazon-leo-satellites-on-30th-flight-booster-five-weeks-after-vulcan-lost-40.html|2026-12-19T17:05:00.000Z|SpaceX launches 24 Amazon Leo satellites on a booster's 30th flight, five weeks after Vulcan lost 40"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/nebraska-and-minnesota-turn-down-free-starlink-bead-deal-spacex-says-states-can-still-opt-in.html",
+      "topic": "starlink",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Nebraska and Minnesota turn down 'free' Starlink under BEAD, and SpaceX says states can still opt in",
+      "at": "2026-12-19T17:04:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/nebraska-and-minnesota-turn-down-free-starlink-bead-deal-spacex-says-states-can-still-opt-in.html",
+      "href": "/dispatch/nebraska-and-minnesota-turn-down-free-starlink-bead-deal-spacex-says-states-can-still-opt-in.html",
+      "summary": "Nebraska and Minnesota plan to reject the zero-outlay BEAD deal and rebid those areas. SpaceX says Starlink will connect households without subsidies wherever states opt in.",
+      "title": "Nebraska and Minnesota turn down 'free' Starlink under BEAD, and SpaceX says states can still opt in",
+      "id": "logged|dispatch:/dispatch/nebraska-and-minnesota-turn-down-free-starlink-bead-deal-spacex-says-states-can-still-opt-in.html|2026-12-19T17:04:00.000Z|Nebraska and Minnesota turn down 'free' Starlink under BEAD, and SpaceX says states can still opt in"
+    },
+    {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.44.26",
       "topic": "tesla-software",
@@ -553,74 +621,6 @@
       "summary": "2026.44.25.7 moved from 519 to 569 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.7",
       "id": "changed|tesla-software:wave:2026.44.25.7|2026-12-17T16:42:38.000Z|569"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
-      "topic": "starship",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s",
-      "at": "2026-12-17T15:07:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
-      "href": "/dispatch/starship-ship-45-returns-to-mega-bay-2.html",
-      "summary": "The upper stage rolled back to the Starbase production site overnight. Its test results and flight assignment have not been made public.",
-      "title": "Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s",
-      "id": "logged|dispatch:/dispatch/starship-ship-45-returns-to-mega-bay-2.html|2026-12-17T15:07:00.000Z|Starship Ship 45 returns to Mega Bay 2 after testing at Massey’s"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-bloomington-megacharger-18-stalls.html",
-      "topic": "tesla",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla triples its largest Semi charging site to 18 stalls",
-      "at": "2026-12-17T15:00:04.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
-      "href": "/dispatch/tesla-bloomington-megacharger-18-stalls.html",
-      "summary": "Tesla added 12 Megacharger stalls at the Bloomington, California, stop, giving fleets more room to charge several trucks on the same route.",
-      "title": "Tesla triples its largest Semi charging site to 18 stalls",
-      "id": "logged|dispatch:/dispatch/tesla-bloomington-megacharger-18-stalls.html|2026-12-17T15:00:04.000Z|Tesla triples its largest Semi charging site to 18 stalls"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
-      "topic": "starship",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "SpaceX’s first Florida Super Heavy reaches Launch Complex 39A",
-      "at": "2026-12-17T15:00:03.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
-      "href": "/dispatch/spacex-booster-24-arrives-starship-pad-39a.html",
-      "summary": "Booster 24 reached Kennedy Space Center’s Starship pad on 17 December and was partially filled during 39A’s first Starship propellant-loading test the next day.",
-      "title": "SpaceX’s first Florida Super Heavy reaches Launch Complex 39A",
-      "id": "logged|dispatch:/dispatch/spacex-booster-24-arrives-starship-pad-39a.html|2026-12-17T15:00:03.000Z|SpaceX’s first Florida Super Heavy reaches Launch Complex 39A"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
-      "topic": "starship",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "SpaceX expects its first Starbase Louisiana permits in February",
-      "at": "2026-12-17T15:00:02.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
-      "href": "/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html",
-      "summary": "Gwynne Shotwell gave the company’s estimate for waterway work near Pecan Island. The state’s coastal permit record still shows the application on hold.",
-      "title": "SpaceX expects its first Starbase Louisiana permits in February",
-      "id": "logged|dispatch:/dispatch/spacex-starbase-louisiana-first-permits-february-2027.html|2026-12-17T15:00:02.000Z|SpaceX expects its first Starbase Louisiana permits in February"
     },
     {
       "type": "changed",
@@ -2450,14 +2450,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
-      "lastVerified": "2026-12-18T00:00:00.000Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
+      "lastVerified": "2026-12-19T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-12-18T19:08:37.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2471,14 +2471,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-12-19T10:57:00.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2492,35 +2492,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-19T16:20:55.382Z",
+      "lastChecked": "2026-12-19T17:26:40.723Z",
       "lastVerified": "2026-12-19T15:57:23.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2529,85 +2529,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.269Z",
-      "finished": "2026-12-19T16:20:55.365Z"
+      "started": "2026-12-19T17:26:40.693Z",
+      "finished": "2026-12-19T17:26:40.707Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.365Z",
-      "finished": "2026-12-19T16:20:55.365Z"
+      "started": "2026-12-19T17:26:40.707Z",
+      "finished": "2026-12-19T17:26:40.707Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.365Z",
-      "finished": "2026-12-19T16:20:55.365Z"
+      "started": "2026-12-19T17:26:40.707Z",
+      "finished": "2026-12-19T17:26:40.707Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.365Z",
-      "finished": "2026-12-19T16:20:55.374Z"
+      "started": "2026-12-19T17:26:40.707Z",
+      "finished": "2026-12-19T17:26:40.716Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.374Z",
-      "finished": "2026-12-19T16:20:55.377Z"
+      "started": "2026-12-19T17:26:40.716Z",
+      "finished": "2026-12-19T17:26:40.719Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.377Z",
-      "finished": "2026-12-19T16:20:55.377Z"
+      "started": "2026-12-19T17:26:40.719Z",
+      "finished": "2026-12-19T17:26:40.720Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.377Z",
-      "finished": "2026-12-19T16:20:55.378Z"
+      "started": "2026-12-19T17:26:40.720Z",
+      "finished": "2026-12-19T17:26:40.721Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.378Z",
-      "finished": "2026-12-19T16:20:55.378Z"
+      "started": "2026-12-19T17:26:40.721Z",
+      "finished": "2026-12-19T17:26:40.721Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.378Z",
-      "finished": "2026-12-19T16:20:55.378Z"
+      "started": "2026-12-19T17:26:40.721Z",
+      "finished": "2026-12-19T17:26:40.721Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.378Z",
-      "finished": "2026-12-19T16:20:55.380Z"
+      "started": "2026-12-19T17:26:40.721Z",
+      "finished": "2026-12-19T17:26:40.722Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.380Z",
-      "finished": "2026-12-19T16:20:55.381Z"
+      "started": "2026-12-19T17:26:40.722Z",
+      "finished": "2026-12-19T17:26:40.723Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.381Z",
-      "finished": "2026-12-19T16:20:55.381Z"
+      "started": "2026-12-19T17:26:40.723Z",
+      "finished": "2026-12-19T17:26:40.723Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-19T16:20:55.381Z",
-      "finished": "2026-12-19T16:20:55.381Z"
+      "started": "2026-12-19T17:26:40.723Z",
+      "finished": "2026-12-19T17:26:40.723Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-19T16:20:55.382Z",
+    "generatedAt": "2026-12-19T17:26:40.723Z",
     "factCount": 21,
     "changeCount": 124,
     "conflictCount": 2,
