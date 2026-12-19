@@ -1,6 +1,6 @@
 ---
 title: SpaceX’s first Florida Super Heavy reaches Launch Complex 39A
-summary: Booster 24 travelled upright to the new Starship pad at Kennedy Space Center. SpaceX plans to use it for the pad’s first propellant-loading operation.
+summary: Booster 24 reached Kennedy Space Center’s Starship pad on 17 December and was partially filled during 39A’s first Starship propellant-loading test the next day.
 topic: spacex
 tag: Starship
 date: 2026-12-17T15:00:03Z
@@ -21,7 +21,7 @@ height: 900
 
 [NASASpaceflight showed the tower arms lifting Booster 24](https://x.com/NASASpaceflight/status/2133587425553195128) and [confirmed it was seated on the mount by 10:56 a.m. ET](https://x.com/NASASpaceflight/status/2133592187376136210). It is the first Super Heavy built for flight to sit on Starship’s Florida launch mount. The earlier road move got it to the site; this was the first time the new tower put one on the pad.
 
-Booster 24 arrived without its engines and there was no Starship upper stage on top during the lift. The milestone does not confirm that the pad has loaded propellant, that engines have fired or that a launch date is set.
+Booster 24 arrived without its engines and there was no Starship upper stage on top during the lift. At that point, SpaceX had not yet loaded propellant or announced a launch date.
 
 ## The same complex, a different pad
 
@@ -31,6 +31,10 @@ Launch Complex 39A sent [Apollo 11](https://www.nasa.gov/history/50-years-ago-ap
 
 [SpaceX said Thursday](https://x.com/SpaceX/status/2133620207138586924) that the booster would undergo initial checks that day, with the first propellant-loading operation targeted for Friday, 18 December. The company did not give a start time. That would be the first time the new Starship pad at 39A loaded propellant into a vehicle. It would be a ground test, not an engine firing or a confirmed launch date.
 
+## 18 December: First propellant loaded at 39A
+
+SpaceX partially filled Booster 24 at 39A on Friday morning, then drained the tanks. [NASASpaceflight followed the test live](https://www.youtube.com/watch?v=HK1onbPc5Uw) and [Ars Technica reported the partial load](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/). It was the first time the Starship pad at 39A loaded propellant into a vehicle. No engines fired, and this was not a full countdown rehearsal with both stages stacked.
+
 Sunday’s [Flight 16 target](/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html) is for a different vehicle at Starbase, Texas. The Florida move does not shift that mission’s launch site.
 
-::sources [NASASpaceflight lift footage](https://x.com/NASASpaceflight/status/2133587425553195128); [NASASpaceflight confirmation on the mount](https://x.com/NASASpaceflight/status/2133592187376136210); [SpaceX’s 18 December propellant-loading target](https://x.com/SpaceX/status/2133620207138586924); [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).
+::sources [Ars Technica’s partial-load report](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/); [NASASpaceflight’s tanking-test coverage](https://www.youtube.com/watch?v=HK1onbPc5Uw); [NASASpaceflight lift footage](https://x.com/NASASpaceflight/status/2133587425553195128); [NASASpaceflight confirmation on the mount](https://x.com/NASASpaceflight/status/2133592187376136210); [SpaceX’s 18 December propellant-loading target](https://x.com/SpaceX/status/2133620207138586924); [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).
