@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-18T19:08:37+00:00",
- "launchChecked": "2026-12-19T15:53:17Z",
+ "launchChecked": "2026-12-19T19:49:07Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -853,7 +853,7 @@
    "windowStart": "2026-12-19T08:54:00Z",
    "windowEnd": "2026-12-19T11:18:00Z",
    "vehicle": "",
-   "providerStatus": "Success"
+   "providerStatus": "Launch Successful"
   },
   {
    "id": "starship-16",
@@ -1468,11 +1468,32 @@
    "precision": "month",
    "status": "TBD",
    "note": "Communications · Low Earth Orbit",
-   "where": "Unknown Pad · Cape Canaveral SFS, FL, USA",
+   "where": "Space Launch Complex 40 · Cape Canaveral SFS, FL, USA",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "To Be Determined"
+  },
+  {
+   "id": "ll2-602dd99f-c8da-43cb-b984-424ce57a50de",
+   "title": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2027-01-31T00:00:00Z",
+   "end": "",
+   "date": "2027-01-31",
+   "precision": "month",
+   "status": "TBD",
+   "note": "Communications · Low Earth Orbit",
+   "where": "Space Launch Complex 40 · Cape Canaveral SFS, FL, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "602dd99f-c8da-43cb-b984-424ce57a50de",
    "windowStart": "2027-01-31T00:00:00Z",
    "windowEnd": "2027-01-31T00:00:00Z",
    "vehicle": "Falcon 9 Block 5",
