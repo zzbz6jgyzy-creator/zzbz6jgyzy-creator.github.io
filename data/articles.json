@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-18T17:12:02Z",
+  "updated": "2026-12-19T17:07:00Z",
   "articles": [
+    {
+      "url": "/dispatch/judge-tentatively-upholds-california-dmv-finding-that-tesla-autopilot-and-fsd-names-misled-buyers.html",
+      "title": "Judge tentatively upholds California finding that Tesla's \"Autopilot\" and \"Full Self-Driving\" names misled buyers",
+      "date": "2026-12-19T17:07:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
+      "summary": "A Los Angeles judge tentatively denied Tesla's bid to erase the California DMV finding that Autopilot and Full Self-Driving names misled buyers. The ruling is not final and changes nothing in the cars.",
+      "pinned": false,
+      "imageAlt": "The minimalist interior of a Tesla Model Y with its central touchscreen",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-2025-interior",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Judge tentatively upholds California DMV finding that Tesla Autopilot and FSD names misled buyers",
+      "homeTitle": "Judge tentatively upholds California DMV finding on Tesla's Autopilot and FSD names"
+    },
+    {
+      "url": "/dispatch/starship-flight-16-fully-stacked-for-sunday-as-first-florida-super-heavy-takes-on-propellant.html",
+      "title": "Starship Flight 16 is fully stacked for Sunday as the first Florida Super Heavy takes on propellant",
+      "date": "2026-12-19T17:06:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-booster-tower-catch-flight-5.jpg",
+      "summary": "Ship 43 went onto Booster 23 at Starbase Pad 2 for a Sunday 4:00pm ET (1:00pm PT) attempt. In Florida, Booster 24 became the first Starship vehicle loaded with propellant at LC-39A.",
+      "pinned": false,
+      "imageAlt": "A Super Heavy booster descending toward the Starbase launch tower on a plume of engine exhaust",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-booster-tower-catch-flight-5",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Starship Flight 16 fully stacked for Sunday as the first Florida Super Heavy takes on propellant",
+      "homeTitle": "Starship Flight 16 is stacked for Sunday as Florida's first Super Heavy takes propellant"
+    },
+    {
+      "url": "/dispatch/spacex-launches-24-amazon-leo-satellites-on-30th-flight-booster-five-weeks-after-vulcan-lost-40.html",
+      "title": "SpaceX launches 24 Amazon Leo satellites on a booster's 30th flight, five weeks after Vulcan lost 40",
+      "date": "2026-12-19T17:05:00Z",
+      "topic": "spacex",
+      "tag": "Launches",
+      "image": "/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg",
+      "summary": "A Falcon 9 lifted off from Cape Canaveral at 6:18am ET (3:18am PT) with Amazon's LF-04 mission. All 24 satellites deployed. The booster's 30th flight, five weeks after Vulcan lost 40.",
+      "pinned": false,
+      "imageAlt": "A Falcon 9 rocket climbs through a deep blue sky trailing an orange flame, with thin cloud behind it",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/falcon-9-oneweb-17-launch-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX launches 24 Amazon Leo satellites on a 30th-flight booster, five weeks after Vulcan lost 40",
+      "homeTitle": "SpaceX launches 24 Amazon Leo satellites on a booster's 30th flight"
+    },
+    {
+      "url": "/dispatch/nebraska-and-minnesota-turn-down-free-starlink-bead-deal-spacex-says-states-can-still-opt-in.html",
+      "title": "Nebraska and Minnesota turn down 'free' Starlink under BEAD, and SpaceX says states can still opt in",
+      "date": "2026-12-19T17:04:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "Nebraska and Minnesota plan to reject the zero-outlay BEAD deal and rebid those areas. SpaceX says Starlink will connect households without subsidies wherever states opt in.",
+      "pinned": false,
+      "imageAlt": "A flat rectangular Starlink satellite dish mounted on the roof of a pickup truck",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Nebraska and Minnesota turn down 'free' Starlink BEAD deal; SpaceX says states can still opt in",
+      "homeTitle": "Nebraska and Minnesota turn down 'free' Starlink under BEAD"
+    },
     {
       "url": "/dispatch/tesla-cybercab-crashes-into-barrier-in-round-rock-no-one-aboard-tesla-blocks-suburb-rides.html",
       "title": "An empty Tesla Cybercab hit a barrier in Round Rock after what police call evasive action, and Tesla has blocked rides there",
@@ -1034,7 +1134,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 13 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 12 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
