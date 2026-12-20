@@ -31,7 +31,7 @@ test('Launch Library 2 launches never link readers to the LL2 feed or API; edito
 test('LL2 launches without sources say the countdown is live from the launch schedule; editorial watchlist copy stays for others',()=>{const base={id:'x',title:'Falcon 9 | Test',group:'spacex',category:'Launch',start:'2027-01-01T00:00:00Z',date:'2027-01-01',precision:'datetime',status:'Go',note:'',where:'',href:'',sources:[]};const ll2=V.detail({...base,origin:'Launch Library 2'},'UTC',now),ed=V.detail({...base,origin:'Editorial calendar'},'UTC',now);assert.match(ll2,/Live countdown from the launch schedule/);assert.doesNotMatch(ll2,/Editorial watchlist/);assert.match(ed,/Editorial watchlist; no direct source link is recorded/);});
 test('LL2 Success and In Flight become done; editorial times win over In Flight',()=>{const launches={results:[{id:'a',name:'Falcon 9 | Starlink Group 15-16',net:'2026-10-27T07:25:51Z',net_precision:{abbrev:'SEC'},status:{abbrev:'In Flight',name:'Launch in Flight'},url:'https://ll.thespacedevs.com/x',pad:{}}]};const after=new Date('2026-10-27T08:00:00Z');const flown=M.normalize({curated:[],watching:[]},{events:{}},launches,{},after);assert.equal(flown.events[0].status,'done');assert.equal(flown.events[0].providerStatus,'Success');assert.equal(M.label(flown.events[0]),'Completed');assert.doesNotMatch(V.detail(flown.events[0],'UTC',after),/Launch in Flight/);const editorial=M.normalize({curated:[{id:'ll-starlink-15-16',title:'Falcon 9 · Starlink Group 15-16',start:'2026-10-27T07:25:51Z',status:'done',precision:'datetime',note:'Editorial flown time.'}],watching:[]},{events:{}},launches,{},after);assert.equal(editorial.events[0].note,'Editorial flown time.');assert.equal(editorial.events[0].status,'done');assert.equal(editorial.events[0].providerStatus,'Success');assert.doesNotMatch(V.detail(editorial.events[0],'UTC',after),/Launch in Flight/);const early=M.normalize({curated:[],watching:[]},{events:{}},launches,{},new Date('2026-10-27T07:00:00Z'));assert.equal(early.events[0].providerStatus,'Launch in Flight');});
 test('shareholder meeting is a Tesla Meeting, now ended',()=>{const manual=JSON.parse(fs.readFileSync(new URL('../data/events.json',import.meta.url)));const result=M.normalize({curated:[],watching:[]},manual,{results:[]},{});const meeting=result.events.find(e=>e.id==='tesla-2026-asm');assert.ok(meeting);assert.equal(meeting.group,'tesla');assert.equal(meeting.category,'Meeting');assert.equal(meeting.status,'ended');assert.equal(Date.parse(meeting.start), Date.parse('2026-12-03T21:00:00Z'));});
-test('Flight 16 carries its published editorial window into the calendar export', () => {
+test('Flight 16 preserves its historical window and exports a scrub as cancelled', () => {
   const manual = JSON.parse(fs.readFileSync(new URL('../data/events.json', import.meta.url)));
   const source = manual.events['starship-flight-16'];
   const result = M.normalize({ curated: [], watching: [] }, manual, { results: [] }, {});
@@ -47,7 +47,13 @@ test('Flight 16 carries its published editorial window into the calendar export'
   assert.ok(flight.sources.some(s => s.href === 'https://www.spacex.com/launches/starship-flight-16'));
   const ics = M.calendar([flight], '2026-12-15T00:00:00Z');
   assert.match(ics, /UID:starship-16@superchargeddaily\.com/);
-  assert.match(ics, /STATUS:TENTATIVE/);
+  if (source.status === 'cancelled') {
+    assert.match(ics, /STATUS:CANCELLED/);
+    assert.ok(!M.upcoming(flight, Date.parse(flight.start) + 60_000));
+  } else {
+    assert.match(ics, /STATUS:TENTATIVE/);
+  }
+  assert.match(M.calendar([{...flight,status:'expected'}]), /STATUS:TENTATIVE/);
 });
 
 test('only an explicit nonterminal launch window stays upcoming until its close',()=>{

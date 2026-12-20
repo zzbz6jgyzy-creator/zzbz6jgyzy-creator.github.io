@@ -53,7 +53,9 @@ const shipCatalog = { window: {} };
 vm.runInNewContext(ship, shipCatalog);
 const next = shipCatalog.window.STARSHIP.next;
 const flight16 = events.events["starship-flight-16"];
-if (next.flight === 16 && !next.inFlight && next.confirmed === false && next.start === flight16.start && next.end === flight16.end)
+if (flight16.status === "cancelled" && next.flight === 16 && !next.inFlight && next.confirmed === false && !next.start && !next.end)
+  ok("Flight 16 preserves the scrubbed calendar slot without advertising it as the next tracker window");
+else if (flight16.status !== "cancelled" && next.flight === 16 && !next.inFlight && next.confirmed === false && next.start === flight16.start && next.end === flight16.end)
   ok("Flight 16 uses the shared published window without a confirmed liftoff time");
 else bad("Flight 16 launch window", "Starship tracker and shared event window disagree");
 
