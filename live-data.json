@@ -259,6 +259,24 @@
       "imageCredit": "Photo: U.S. Space Force/Senior Airman Samuel Becker, public domain",
       "description": "Falcon 9 launched the Bandwagon-5 rideshare with 32 payloads from SLC-40 at Cape Canaveral at 7:04 a.m. ET on Tue 20 Oct, a day late for recovery weather. It carried SpaceX's second Starfall reentry demo. The 19th-flight booster landed on the A Shortfall of Gravitas droneship.",
       "descSource": "https://www.spacex.com/launches/bandwagon5"
+    },
+    {
+      "id": "starship-flight-16-webcast",
+      "title": "Starship Flight 16",
+      "page": "starship",
+      "start": "2026-12-20T21:10:00Z",
+      "end": "2026-12-20T22:15:00Z",
+      "status": "scheduled",
+      "provider": "x",
+      "embedId": "",
+      "postUrl": "https://x.com/SpaceX/status/2134740220591677848",
+      "fallbackUrl": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+      "fallbackLabel": "Watch the official SpaceX webcast",
+      "source": "https://x.com/SpaceX/status/2134740220591677848",
+      "description": "SpaceX is targeting 3:10 p.m. CT (21:10 UTC). This is a target, not a confirmed liftoff. SpaceX says coverage starts about 40 minutes before liftoff.",
+      "descSource": "https://www.spacex.com/launches/starship-flight-16/",
+      "featured": true,
+      "articleUrl": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html"
     }
   ]
 }
