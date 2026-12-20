@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:29:43.591Z",
+  "updated": "2026-12-20T21:57:15.041Z",
   "changes": [
     {
       "type": "logged",
@@ -102,40 +102,6 @@
       "summary": "Texas Cybercab registrations moved from 1613 to 1712. A registered car isn’t necessarily in service yet.",
       "title": "Texas Cybercab count",
       "id": "changed|robotaxi:tx-cybercab|2026-12-19T00:00:00.000Z|1712"
-    },
-    {
-      "type": "changed",
-      "factId": "starship:event:starship-flight-16",
-      "topic": "starship",
-      "tracker": "starship",
-      "field": "event:starship-flight-16",
-      "previous": "2026-12-20T21:00:00.000Z|expected",
-      "next": "2026-12-20T21:00:00.000Z|cancelled",
-      "at": "2026-12-18T19:08:37.000Z",
-      "evidence": "officially_confirmed",
-      "source": "https://x.com/SpaceX/status/2134754168870969669",
-      "sourceUrl": "",
-      "href": "https://www.spacex.com/launches/starship-flight-16",
-      "summary": "Starship Flight 16 changed from 2026-12-20T21:00:00.000Z|expected to 2026-12-20T21:00:00.000Z|cancelled.",
-      "title": "Starship Flight 16",
-      "id": "changed|starship:event:starship-flight-16|2026-12-18T19:08:37.000Z|2026-12-20T21:00:00.000Z|cancelled"
-    },
-    {
-      "type": "changed",
-      "factId": "starship:next-flight",
-      "topic": "starship",
-      "tracker": "starship",
-      "field": "next-flight",
-      "previous": "16|2026-12-20|datetime",
-      "next": "16|2026-12-20|unknown",
-      "at": "2026-12-18T19:08:37.000Z",
-      "evidence": "estimated",
-      "source": "FAA planning slides",
-      "sourceUrl": "",
-      "href": "/starship.html",
-      "summary": "Next Starship flight changed from 16|2026-12-20|datetime to 16|2026-12-20|unknown.",
-      "title": "Next Starship flight",
-      "id": "changed|starship:next-flight|2026-12-18T19:08:37.000Z|16|2026-12-20|unknown"
     },
     {
       "type": "logged",
