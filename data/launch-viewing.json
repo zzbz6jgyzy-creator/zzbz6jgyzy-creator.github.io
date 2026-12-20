@@ -948,11 +948,15 @@
    "end": "2026-12-20T16:15:00-06:00",
    "date": "2026-12-20",
    "precision": "datetime",
-   "status": "expected",
-   "note": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC); liftoff is not confirmed.",
+   "status": "cancelled",
+   "note": "SpaceX stood down from Sunday’s Flight 16 attempt because of a ground-side issue. No liftoff. Monday 21 and Tuesday 22 December were published backups; the next attempt is not confirmed.",
    "where": "Starbase · Orbital Launch Pad 2",
    "href": "https://www.spacex.com/launches/starship-flight-16",
    "sources": [
+    {
+     "href": "https://x.com/SpaceX/status/2134754168870969669",
+     "label": "x.com"
+    },
     {
      "href": "https://www.spacex.com/launches/starship-flight-16",
      "label": "spacex.com"
@@ -970,7 +974,7 @@
    "providerId": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "providerStatus": "Go for Launch",
    "coverage": {
-    "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+    "url": "https://www.spacex.com/launches/starship-flight-16/",
     "article": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html",
     "status": "scheduled"
    },

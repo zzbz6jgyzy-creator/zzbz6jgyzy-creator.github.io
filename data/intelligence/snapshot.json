@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:39:31.300Z",
+  "generatedAt": "2026-12-20T21:29:43.591Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -34,14 +34,14 @@
       "topic": "starship",
       "tracker": "starship",
       "field": "event:starship-flight-16",
-      "value": "2026-12-20T21:00:00.000Z|expected",
+      "value": "2026-12-20T21:00:00.000Z|cancelled",
       "label": "Starship Flight 16",
       "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
-      "source": "https://www.spacex.com/launches/starship-flight-16",
+      "source": "https://x.com/SpaceX/status/2134754168870969669",
       "sourceUrl": "",
       "href": "https://www.spacex.com/launches/starship-flight-16",
-      "summary": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC); liftoff is not confirmed."
+      "summary": "SpaceX stood down from Sunday’s Flight 16 attempt because of a ground-side issue. No liftoff. Monday 21 and Tuesday 22 December were published backups; the next attempt is not confirmed."
     },
     {
       "id": "starship:event:starship-flight-15",
@@ -258,7 +258,7 @@
       "topic": "starship",
       "tracker": "starship",
       "field": "next-flight",
-      "value": "16|2026-12-20|datetime",
+      "value": "16|2026-12-20|unknown",
       "label": "Next Starship flight",
       "at": "2026-12-18T19:08:37.000Z",
       "evidence": "estimated",

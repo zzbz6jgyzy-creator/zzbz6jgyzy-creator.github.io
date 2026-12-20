@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-20T20:39:31.300Z",
+  "generatedAt": "2026-12-20T21:29:43.591Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -36,14 +36,14 @@
       "topic": "starship",
       "tracker": "starship",
       "field": "event:starship-flight-16",
-      "value": "2026-12-20T21:00:00.000Z|expected",
+      "value": "2026-12-20T21:00:00.000Z|cancelled",
       "label": "Starship Flight 16",
       "at": "2026-12-18T19:08:37.000Z",
       "evidence": "officially_confirmed",
-      "source": "https://www.spacex.com/launches/starship-flight-16",
+      "source": "https://x.com/SpaceX/status/2134754168870969669",
       "sourceUrl": "",
       "href": "https://www.spacex.com/launches/starship-flight-16",
-      "summary": "SpaceX is targeting Starship Flight 16 as early as Sunday, 20 December, from Starbase Pad 2. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT (21:00 UTC); liftoff is not confirmed."
+      "summary": "SpaceX stood down from Sunday’s Flight 16 attempt because of a ground-side issue. No liftoff. Monday 21 and Tuesday 22 December were published backups; the next attempt is not confirmed."
     },
     {
       "id": "starship:event:starship-flight-15",
@@ -260,7 +260,7 @@
       "topic": "starship",
       "tracker": "starship",
       "field": "next-flight",
-      "value": "16|2026-12-20|datetime",
+      "value": "16|2026-12-20|unknown",
       "label": "Next Starship flight",
       "at": "2026-12-18T19:08:37.000Z",
       "evidence": "estimated",
@@ -400,6 +400,40 @@
       "summary": "Texas Cybercab registrations moved from 1613 to 1712. A registered car isn’t necessarily in service yet.",
       "title": "Texas Cybercab count",
       "id": "changed|robotaxi:tx-cybercab|2026-12-19T00:00:00.000Z|1712"
+    },
+    {
+      "type": "changed",
+      "factId": "starship:event:starship-flight-16",
+      "topic": "starship",
+      "tracker": "starship",
+      "field": "event:starship-flight-16",
+      "previous": "2026-12-20T21:00:00.000Z|expected",
+      "next": "2026-12-20T21:00:00.000Z|cancelled",
+      "at": "2026-12-18T19:08:37.000Z",
+      "evidence": "officially_confirmed",
+      "source": "https://x.com/SpaceX/status/2134754168870969669",
+      "sourceUrl": "",
+      "href": "https://www.spacex.com/launches/starship-flight-16",
+      "summary": "Starship Flight 16 changed from 2026-12-20T21:00:00.000Z|expected to 2026-12-20T21:00:00.000Z|cancelled.",
+      "title": "Starship Flight 16",
+      "id": "changed|starship:event:starship-flight-16|2026-12-18T19:08:37.000Z|2026-12-20T21:00:00.000Z|cancelled"
+    },
+    {
+      "type": "changed",
+      "factId": "starship:next-flight",
+      "topic": "starship",
+      "tracker": "starship",
+      "field": "next-flight",
+      "previous": "16|2026-12-20|datetime",
+      "next": "16|2026-12-20|unknown",
+      "at": "2026-12-18T19:08:37.000Z",
+      "evidence": "estimated",
+      "source": "FAA planning slides",
+      "sourceUrl": "",
+      "href": "/starship.html",
+      "summary": "Next Starship flight changed from 16|2026-12-20|datetime to 16|2026-12-20|unknown.",
+      "title": "Next Starship flight",
+      "id": "changed|starship:next-flight|2026-12-18T19:08:37.000Z|16|2026-12-20|unknown"
     },
     {
       "type": "logged",
@@ -2456,7 +2490,7 @@
         },
         {
           "source": "live-data.json",
-          "value": "2026-12-20T21:10:00.000Z"
+          "value": "2026-12-21T06:00:00.000Z"
         }
       ],
       "resolution": "keep_canonical_events_json",
@@ -2468,14 +2502,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-20T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-18T19:08:37.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2489,14 +2523,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-20T20:39:27.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2510,35 +2544,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-15T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-20T20:39:31.300Z",
+      "lastChecked": "2026-12-20T21:29:43.591Z",
       "lastVerified": "2026-12-20T19:24:46.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2547,87 +2581,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.270Z",
-      "finished": "2026-12-20T20:39:31.279Z"
+      "started": "2026-12-20T21:29:43.574Z",
+      "finished": "2026-12-20T21:29:43.578Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.279Z",
-      "finished": "2026-12-20T20:39:31.279Z"
+      "started": "2026-12-20T21:29:43.578Z",
+      "finished": "2026-12-20T21:29:43.578Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.279Z",
-      "finished": "2026-12-20T20:39:31.279Z"
+      "started": "2026-12-20T21:29:43.578Z",
+      "finished": "2026-12-20T21:29:43.578Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.279Z",
-      "finished": "2026-12-20T20:39:31.291Z"
+      "started": "2026-12-20T21:29:43.578Z",
+      "finished": "2026-12-20T21:29:43.585Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.291Z",
-      "finished": "2026-12-20T20:39:31.294Z"
+      "started": "2026-12-20T21:29:43.585Z",
+      "finished": "2026-12-20T21:29:43.587Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.294Z",
-      "finished": "2026-12-20T20:39:31.295Z"
+      "started": "2026-12-20T21:29:43.587Z",
+      "finished": "2026-12-20T21:29:43.587Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.295Z",
-      "finished": "2026-12-20T20:39:31.296Z"
+      "started": "2026-12-20T21:29:43.587Z",
+      "finished": "2026-12-20T21:29:43.588Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.296Z",
-      "finished": "2026-12-20T20:39:31.296Z"
+      "started": "2026-12-20T21:29:43.588Z",
+      "finished": "2026-12-20T21:29:43.588Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.296Z",
-      "finished": "2026-12-20T20:39:31.296Z"
+      "started": "2026-12-20T21:29:43.588Z",
+      "finished": "2026-12-20T21:29:43.588Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.296Z",
-      "finished": "2026-12-20T20:39:31.298Z"
+      "started": "2026-12-20T21:29:43.588Z",
+      "finished": "2026-12-20T21:29:43.589Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.298Z",
-      "finished": "2026-12-20T20:39:31.299Z"
+      "started": "2026-12-20T21:29:43.589Z",
+      "finished": "2026-12-20T21:29:43.590Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.299Z",
-      "finished": "2026-12-20T20:39:31.299Z"
+      "started": "2026-12-20T21:29:43.590Z",
+      "finished": "2026-12-20T21:29:43.590Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-20T20:39:31.299Z",
-      "finished": "2026-12-20T20:39:31.299Z"
+      "started": "2026-12-20T21:29:43.590Z",
+      "finished": "2026-12-20T21:29:43.590Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-20T20:39:31.300Z",
+    "generatedAt": "2026-12-20T21:29:43.591Z",
     "factCount": 21,
-    "changeCount": 124,
+    "changeCount": 126,
     "conflictCount": 3,
     "issues": [
       {
