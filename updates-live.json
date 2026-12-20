@@ -1,16 +1,75 @@
 {
-  "updated": "2026-12-20T19:24:46Z",
+  "updated": "2026-12-20T22:54:19Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
   "fleet": 3821,
-  "latest": "2026.44.26",
+  "latest": "2026.44.25.2",
   "versions": [
+    {
+      "id": "2026.44.25.2",
+      "date": "2026-12-20",
+      "count": 10,
+      "fleet": 3821,
+      "percent": 0.3,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": null,
+      "features": [
+        {
+          "title": "Disney+",
+          "text": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers."
+        },
+        {
+          "title": "Grok Bots",
+          "text": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates."
+        },
+        {
+          "title": "Grok Text Messaging",
+          "text": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the mi\u2026"
+        },
+        {
+          "title": "HBO Max",
+          "text": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers."
+        },
+        {
+          "title": "Holiday Update",
+          "text": "Swipe up to see your new features in the 2026 Holiday Update."
+        },
+        {
+          "title": "Minor Updates",
+          "text": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your r\u2026"
+        },
+        {
+          "title": "Mobile App Game Controller",
+          "text": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary."
+        },
+        {
+          "title": "Paint Shop Decals",
+          "text": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later."
+        }
+      ],
+      "countries": [
+        "US",
+        "CA",
+        "FR",
+        "DE"
+      ],
+      "countryCounts": {
+        "US": 6,
+        "CA": 2,
+        "FR": 1,
+        "DE": 1
+      },
+      "pending": 12,
+      "firstSeen": "2026-12-20T19:58:25Z",
+      "lastSeen": "2026-12-20T21:54:58Z"
+    },
     {
       "id": "2026.44.26",
       "date": "2026-12-18",
-      "count": 24,
+      "count": 26,
       "fleet": 3821,
-      "percent": 0.6,
+      "percent": 0.7,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -53,17 +112,17 @@
         "NZ"
       ],
       "countryCounts": {
-        "AU": 22,
+        "AU": 24,
         "NZ": 2
       },
-      "pending": 6,
+      "pending": 3,
       "firstSeen": "2026-12-18T23:45:35Z",
-      "lastSeen": "2026-12-20T18:55:13Z"
+      "lastSeen": "2026-12-20T21:37:46Z"
     },
     {
       "id": "2026.44.25.8",
       "date": "2026-12-18",
-      "count": 132,
+      "count": 134,
       "fleet": 3821,
       "percent": 3.5,
       "fsd": null,
@@ -108,19 +167,19 @@
         "CA"
       ],
       "countryCounts": {
-        "US": 130,
+        "US": 132,
         "CA": 2
       },
-      "pending": 23,
+      "pending": 20,
       "firstSeen": "2026-12-18T05:42:30Z",
-      "lastSeen": "2026-12-20T18:25:23Z"
+      "lastSeen": "2026-12-20T21:37:56Z"
     },
     {
       "id": "2026.44.25.1",
       "date": "2026-12-17",
-      "count": 143,
+      "count": 144,
       "fleet": 3821,
-      "percent": 3.7,
+      "percent": 3.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -162,8 +221,8 @@
         "US",
         "GB",
         "DE",
-        "CH",
         "FR",
+        "CH",
         "CA",
         "NL",
         "ES",
@@ -188,8 +247,8 @@
         "US": 58,
         "GB": 17,
         "DE": 11,
+        "FR": 8,
         "CH": 8,
-        "FR": 7,
         "CA": 6,
         "NL": 5,
         "ES": 4,
@@ -210,9 +269,9 @@
         "SK": 1,
         "BG": 1
       },
-      "pending": 26,
+      "pending": 24,
       "firstSeen": "2026-12-17T19:17:35Z",
-      "lastSeen": "2026-12-20T19:06:59Z"
+      "lastSeen": "2026-12-20T22:03:15Z"
     },
     {
       "id": "2026.44.25.7",
@@ -269,7 +328,7 @@
         "PR": 2,
         "MX": 2
       },
-      "pending": 38,
+      "pending": 37,
       "firstSeen": "2026-12-15T00:18:11Z",
       "lastSeen": "2026-12-20T17:10:23Z"
     },
@@ -559,7 +618,7 @@
     {
       "id": "2026.44.3.2",
       "date": "2026-12-02",
-      "count": 839,
+      "count": 841,
       "fleet": 3821,
       "percent": 22.0,
       "fsd": null,
@@ -639,7 +698,7 @@
         "BG"
       ],
       "countryCounts": {
-        "US": 578,
+        "US": 579,
         "GB": 43,
         "CA": 40,
         "FR": 26,
@@ -648,7 +707,7 @@
         "CH": 11,
         "DK": 11,
         "ES": 9,
-        "AT": 7,
+        "AT": 8,
         "BE": 7,
         "NO": 6,
         "PL": 6,
@@ -677,9 +736,9 @@
         "MY": 1,
         "BG": 1
       },
-      "pending": 51,
+      "pending": 49,
       "firstSeen": "2026-12-02T19:28:21Z",
-      "lastSeen": "2026-12-20T14:36:53Z"
+      "lastSeen": "2026-12-20T20:40:47Z"
     },
     {
       "id": "2026.44.3.1",
@@ -777,22 +836,6 @@
       "pending": 0,
       "firstSeen": "2026-11-27T06:53:42Z",
       "lastSeen": "2026-12-07T20:47:23Z"
-    },
-    {
-      "id": "2026.38.100",
-      "date": "2026-11-23",
-      "count": 0,
-      "fleet": 3821,
-      "percent": 0.0,
-      "fsd": null,
-      "fsdHw3": null,
-      "fsdHw4": null,
-      "features": [],
-      "countries": [],
-      "countryCounts": {},
-      "pending": 0,
-      "firstSeen": "2026-11-23T12:28:53Z",
-      "lastSeen": "2026-11-23T12:28:54Z"
     },
     {
       "id": "2026.44.1",
