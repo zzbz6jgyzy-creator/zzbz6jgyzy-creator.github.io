@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-20T19:24:52.092Z",
+  "generatedAt": "2026-12-20T20:32:43.351Z",
   "factCount": 21,
   "changeCount": 124,
-  "conflictCount": 2,
+  "conflictCount": 3,
   "issues": [
     {
       "level": "warn",
       "code": "conflicts",
-      "text": "2 conflicting launch clocks kept, not overwritten."
+      "text": "3 conflicting launch clocks kept, not overwritten."
     }
   ]
 }
