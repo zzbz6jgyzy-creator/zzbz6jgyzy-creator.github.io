@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-20T01:52:58Z",
- "checked": "2026-12-20T01:52:58Z",
+ "updated": "2026-12-20T08:00:46Z",
+ "checked": "2026-12-20T08:00:46Z",
  "results": [
   {
    "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
@@ -353,7 +353,7 @@
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-20T20:45:00Z",
+   "net": "2026-12-20T20:59:29Z",
    "window_start": "2026-12-20T20:45:00Z",
    "window_end": "2026-12-21T00:45:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
@@ -362,8 +362,8 @@
     "abbrev": "Go"
    },
    "net_precision": {
-    "name": "Minute",
-    "abbrev": "MIN"
+    "name": "Second",
+    "abbrev": "SEC"
    },
    "pad": {
     "name": "Space Launch Complex 4E",
@@ -371,7 +371,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-19T23:18:32Z",
+   "last_updated": "2026-12-20T02:21:35Z",
    "mission": {
     "name": "Starlink Group 15-21",
     "type": "Communications",
