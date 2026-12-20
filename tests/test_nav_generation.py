@@ -13,6 +13,8 @@ class Elements(HTMLParser):
   if tag=='a':self.links.append(a.get('href',''))
   if tag=='details':self.details.append(a)
 
+FLIGHT_GUIDE = '/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html'
+
 class NavigationGeneration(unittest.TestCase):
  def build(self):
   return NAV.transform('<html><head><link href="/nav-pill.css?v=old" rel="stylesheet"></head><body><div class="pn-wrap"><nav class="pn" data-start-collapsed data-test="keep" aria-label="Primary"></nav></div><aside></aside><main><h1>Unchanged article</h1><p>Body &amp; sources.</p></main></body></html>')
@@ -27,11 +29,15 @@ class NavigationGeneration(unittest.TestCase):
   built=self.build();p=Elements();p.feed(built)
   self.assertEqual(len(p.ids),len(set(p.ids)))
   self.assertEqual(len(p.details),12)  # six menus, desktop and phone
-  for href in ['/members.html','/updates.html','/fsd-tracker.html','/fsd-europe.html','/cybercab.html','/roadster.html','/daily.html','/see-the-launch.html','/search.html','/guides/tesla-buying-guide.html','/starship-flight-15.html','/ship-42.html']:
+  for href in ['/members.html','/updates.html','/fsd-tracker.html','/fsd-europe.html','/cybercab.html','/roadster.html','/daily.html','/see-the-launch.html','/search.html','/guides/tesla-buying-guide.html',FLIGHT_GUIDE,'/ship-42.html']:
    self.assertIn(href,p.links)
   spacex=built[built.index('id="pn-spacex"'):built.index('id="pn-trackers"')]
   self.assertIn('/starship.html',spacex)  # the menu's feature card; the tracker list is under Trackers
-  self.assertLess(spacex.index('/starship-flight-15.html'),spacex.index('/ship-42.html'))
+  self.assertLess(spacex.index(FLIGHT_GUIDE),spacex.index('/ship-42.html'))
+  self.assertNotIn('/starship-flight-15.html',spacex)
+  mobile=built[built.index('class="ns-mobile-categories"'):]
+  self.assertLess(mobile.index(FLIGHT_GUIDE),mobile.index('/ship-42.html'))
+  self.assertTrue((ROOT / FLIGHT_GUIDE.lstrip('/')).is_file())
   self.assertNotIn('role="menu"',built)
   self.assertNotIn(' inert',built)
   self.assertIn('action="/search.html" method="get"',built)
