@@ -1,6 +1,6 @@
 ---
 title: SpaceX’s first Florida Super Heavy reaches Launch Complex 39A
-summary: Booster 24 reached Kennedy Space Center’s Starship pad on 17 December and was partially filled during 39A’s first Starship propellant-loading test the next day.
+summary: Booster 24 left Florida’s Starship pad for the Gigabay after 39A’s first propellant-loading test. SpaceX plans an engine firing on the ground in January.
 topic: spacex
 tag: Starship
 date: 2026-12-17T15:00:03Z
@@ -35,6 +35,12 @@ Launch Complex 39A sent [Apollo 11](https://www.nasa.gov/history/50-years-ago-ap
 
 SpaceX partially filled Booster 24 at 39A on Friday morning, then drained the tanks. [NASASpaceflight followed the test live](https://www.youtube.com/watch?v=HK1onbPc5Uw) and [Ars Technica reported the partial load](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/). It was the first time the Starship pad at 39A loaded propellant into a vehicle. No engines fired, and this was not a full countdown rehearsal with both stages stacked.
 
-Sunday’s [Flight 16 target](/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html) is for a different vehicle at Starbase, Texas. The Florida move does not shift that mission’s launch site.
+## 20 December: Booster 24 heads back to the Florida Gigabay
 
-::sources [Ars Technica’s partial-load report](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/); [NASASpaceflight’s tanking-test coverage](https://www.youtube.com/watch?v=HK1onbPc5Uw); [NASASpaceflight lift footage](https://x.com/NASASpaceflight/status/2133587425553195128); [NASASpaceflight confirmation on the mount](https://x.com/NASASpaceflight/status/2133592187376136210); [SpaceX’s 18 December propellant-loading target](https://x.com/SpaceX/status/2133620207138586924); [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).
+[SpaceX confirmed the first propellant load](https://x.com/SpaceX/status/2134459230656864631) and said Booster 24 would return to the Gigabay for engine installation. [NASASpaceflight’s cameras showed the booster on the road back to the Gigabay](https://www.youtube.com/watch?v=Jm8wRjD3xVA) on 20 December. Arrival and engine installation weren’t confirmed at the time of this update.
+
+SpaceX is planning a static fire in January. That’s an engine firing on the ground, not a launch, and the company hasn’t given a specific date for it.
+
+The [Flight 16 target](/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html) is for a different vehicle at Starbase, Texas. The Florida move does not shift that mission’s launch site.
+
+::sources [SpaceX confirmation and January test plan](https://x.com/SpaceX/status/2134459230656864631); [NASASpaceflight’s Florida coverage](https://www.youtube.com/watch?v=Jm8wRjD3xVA); [Ars Technica’s partial-load report](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/); [NASASpaceflight’s tanking-test coverage](https://www.youtube.com/watch?v=HK1onbPc5Uw); [NASASpaceflight lift footage](https://x.com/NASASpaceflight/status/2133587425553195128); [NASASpaceflight confirmation on the mount](https://x.com/NASASpaceflight/status/2133592187376136210); [SpaceX’s 18 December propellant-loading target](https://x.com/SpaceX/status/2133620207138586924); [SpaceX test plan](https://x.com/SpaceX/status/2133251222199275728); [NASASpaceflight rollout replay](https://www.youtube.com/watch?v=a4ELHye_mP0); [Starship Desk’s 39A record](https://starshipdesk.com/s/lc39a/); [NASA Apollo 11 history](https://www.nasa.gov/history/50-years-ago-apollo-11-launches-into-history/); [NASA STS-1 mission](https://www.nasa.gov/mission/sts-1/).

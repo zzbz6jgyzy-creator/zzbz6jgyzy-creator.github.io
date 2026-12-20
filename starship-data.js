@@ -1,5 +1,5 @@
 window.STARSHIP = {
-  updated: "2026-12-19",
+  updated: "2026-12-20",
   note:
     "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Not affiliated with SpaceX.",
   next: {
@@ -16,7 +16,7 @@ window.STARSHIP = {
     "officialSource": "https://www.spacex.com/launches/starship-flight-16",
     "headline": "Ship 43 stacked · 20 December launch target",
     "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
-    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. Ship 43 was stacked on Booster 23 at Pad 2 on 19 December. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. Booster 24 is not part of Flight 16.",
+    "tested": "SpaceX is targeting Starship Flight 16 as early as 20 December from Starbase Pad 2. Ship 43 was stacked on Booster 23 at Pad 2 on 19 December. The FAA has updated the launch and reentry licence. The 75-minute window opens at 3:00 p.m. CT. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. On 20 December, Booster 24 was seen heading back to the Florida Gigabay for engine installation ahead of a planned January static fire, not a launch. Booster 24 is not part of Flight 16.",
     "objectives": [
       "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
       "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
@@ -47,8 +47,12 @@ window.STARSHIP = {
         "url": "https://x.com/SpaceX/status/2133734313174729170"
       },
       {
-        "label": "Ars Technica: 39A’s first partial propellant load",
-        "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+        "label": "SpaceX: First Florida propellant load and January static-fire plan",
+        "url": "https://x.com/SpaceX/status/2134459230656864631"
+      },
+      {
+        "label": "NASASpaceflight: Booster 24 heads back to the Florida Gigabay",
+        "url": "https://www.youtube.com/watch?v=Jm8wRjD3xVA"
       },
       {
         "label": "Can I see the launch?",
