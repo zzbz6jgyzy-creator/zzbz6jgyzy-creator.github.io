@@ -1,20 +1,28 @@
 {
-  "updated": "2026-12-20T02:00:04Z",
+  "updated": "2026-12-20T08:24:09Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3795,
+  "fleet": 3810,
   "latest": "2026.44.26",
   "versions": [
     {
       "id": "2026.44.26",
       "date": "2026-12-18",
-      "count": 2,
-      "fleet": 3795,
-      "percent": 0.1,
+      "count": 10,
+      "fleet": 3810,
+      "percent": 0.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
       "features": [
+        {
+          "title": "Arrival Options",
+          "text": "- You can now select an arrival option such as Carpark, Indoor Carpark, Street, Driveway, and Pull Over for Robotaxi-style drop offs. - Your preferences for arrival options and preferred parking positions are persisted\u2026"
+        },
+        {
+          "title": "Brake Confirm",
+          "text": "Brake Confirm for the Start Self-Driving button is now defaulted off. When disabled, Start Self-Driving will not require you to press and release the brake to confirm engagement. You can enable Brake Confirm in Self-Dri\u2026"
+        },
         {
           "title": "Disney+",
           "text": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park."
@@ -22,6 +30,10 @@
         {
           "title": "FSD (Supervised) Down Under",
           "text": "Under your supervision, FSD (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and ob\u2026"
+        },
+        {
+          "title": "FSD (Supervised) v14.3.13 Down Under",
+          "text": "Full Self-Driving (Supervised) v14.3.13 includes: - Upgraded the Reinforcement Learning (RL) stage of training the FSD neural network, resulting in improvements in a wide variety of driving scenarios. - Upgraded the neu\u2026"
         },
         {
           "title": "Grok Bots",
@@ -34,36 +46,26 @@
         {
           "title": "Holiday Update",
           "text": "Swipe up to see your new features in the 2026 Holiday Update."
-        },
-        {
-          "title": "Minor Updates",
-          "text": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your r\u2026"
-        },
-        {
-          "title": "Mobile App Game Controller",
-          "text": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary."
-        },
-        {
-          "title": "Paint Shop Decals",
-          "text": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later."
         }
       ],
       "countries": [
-        "AU"
+        "AU",
+        "NZ"
       ],
       "countryCounts": {
-        "AU": 2
+        "AU": 8,
+        "NZ": 2
       },
-      "pending": 0,
+      "pending": 4,
       "firstSeen": "2026-12-18T23:45:35Z",
-      "lastSeen": "2026-12-19T08:55:05Z"
+      "lastSeen": "2026-12-20T07:14:43Z"
     },
     {
       "id": "2026.44.25.8",
       "date": "2026-12-18",
-      "count": 94,
-      "fleet": 3795,
-      "percent": 2.5,
+      "count": 111,
+      "fleet": 3810,
+      "percent": 2.9,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.3",
@@ -106,18 +108,18 @@
         "CA"
       ],
       "countryCounts": {
-        "US": 92,
+        "US": 109,
         "CA": 2
       },
-      "pending": 21,
+      "pending": 40,
       "firstSeen": "2026-12-18T05:42:30Z",
-      "lastSeen": "2026-12-20T01:44:49Z"
+      "lastSeen": "2026-12-20T08:06:43Z"
     },
     {
       "id": "2026.44.25.1",
       "date": "2026-12-17",
-      "count": 136,
-      "fleet": 3795,
+      "count": 138,
+      "fleet": 3810,
       "percent": 3.6,
       "fsd": null,
       "fsdHw3": null,
@@ -183,11 +185,11 @@
         "BG"
       ],
       "countryCounts": {
-        "US": 54,
+        "US": 55,
         "GB": 17,
         "DE": 11,
         "CH": 8,
-        "FR": 5,
+        "FR": 6,
         "CA": 5,
         "NL": 5,
         "ES": 4,
@@ -210,14 +212,14 @@
       },
       "pending": 32,
       "firstSeen": "2026-12-17T19:17:35Z",
-      "lastSeen": "2026-12-19T21:48:57Z"
+      "lastSeen": "2026-12-20T08:04:42Z"
     },
     {
       "id": "2026.44.25.7",
       "date": "2026-12-15",
-      "count": 755,
-      "fleet": 3795,
-      "percent": 19.9,
+      "count": 756,
+      "fleet": 3810,
+      "percent": 19.8,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.2",
@@ -262,20 +264,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 718,
+        "US": 719,
         "CA": 31,
         "PR": 2,
         "MX": 2
       },
-      "pending": 44,
+      "pending": 43,
       "firstSeen": "2026-12-15T00:18:11Z",
-      "lastSeen": "2026-12-20T00:49:11Z"
+      "lastSeen": "2026-12-20T03:20:12Z"
     },
     {
       "id": "2026.38.300",
       "date": "2026-12-15",
       "count": 0,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -291,7 +293,7 @@
       "id": "2026.44.25.6",
       "date": "2026-12-13",
       "count": 17,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 0.4,
       "fsd": null,
       "fsdHw3": null,
@@ -345,8 +347,8 @@
     {
       "id": "2026.44.25",
       "date": "2026-12-12",
-      "count": 498,
-      "fleet": 3795,
+      "count": 499,
+      "fleet": 3810,
       "percent": 13.1,
       "fsd": null,
       "fsdHw3": null,
@@ -416,7 +418,7 @@
         "SG"
       ],
       "countryCounts": {
-        "US": 317,
+        "US": 318,
         "GB": 29,
         "CA": 23,
         "FR": 22,
@@ -445,15 +447,15 @@
         "IE": 1,
         "SG": 1
       },
-      "pending": 31,
+      "pending": 29,
       "firstSeen": "2026-12-12T17:33:12Z",
-      "lastSeen": "2026-12-20T01:10:24Z"
+      "lastSeen": "2026-12-20T07:58:42Z"
     },
     {
       "id": "2026.44.2",
       "date": "2026-12-11",
       "count": 0,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -469,7 +471,7 @@
       "id": "2026.38.200",
       "date": "2026-12-08",
       "count": 0,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -485,7 +487,7 @@
       "id": "2026.45.3.1",
       "date": "2026-12-06",
       "count": 53,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -558,8 +560,8 @@
       "id": "2026.44.3.2",
       "date": "2026-12-02",
       "count": 837,
-      "fleet": 3795,
-      "percent": 22.1,
+      "fleet": 3810,
+      "percent": 22.0,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -683,7 +685,7 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 132,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 3.5,
       "fsd": null,
       "fsdHw3": null,
@@ -780,7 +782,7 @@
       "id": "2026.38.100",
       "date": "2026-11-23",
       "count": 0,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -796,8 +798,8 @@
       "id": "2026.44.1",
       "date": "2026-11-17",
       "count": 542,
-      "fleet": 3795,
-      "percent": 14.3,
+      "fleet": 3810,
+      "percent": 14.2,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -907,7 +909,7 @@
       "id": "2026.39.100",
       "date": "2026-11-11",
       "count": 51,
-      "fleet": 3795,
+      "fleet": 3810,
       "percent": 1.3,
       "fsd": null,
       "fsdHw3": null,
