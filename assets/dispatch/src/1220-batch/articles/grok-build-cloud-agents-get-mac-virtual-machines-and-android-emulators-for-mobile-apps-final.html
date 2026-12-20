@@ -1,0 +1,47 @@
+<!-- slug: grok-build-cloud-agents-get-mac-virtual-machines-and-android-emulators-for-mobile-apps | section: Grok > Grok Build (topic xai) | date: 20 Dec 2026 | byline: Alex R -->
+<!-- Path: /dispatch/grok-build-cloud-agents-get-mac-virtual-machines-and-android-emulators-for-mobile-apps.html -->
+<!-- <title>: Grok Build cloud agents get Mac VMs and Android emulators for mobile apps | Supercharged Daily -->
+<!-- meta description: Grok Build Cloud Agents now run on macOS virtual machines in beta with Xcode and the iOS Simulator, and Linux agents can run the Android emulator. What ships and what is unclear. -->
+<!-- Media: hero/card = /workspace/autopub/grok-build-cloud-agents-get-mac-virtual-machines-and-android-emulators-for-mobile-apps/macbook-pro-16-2021.jpg (1600x900) -> /assets/dispatch/macbook-pro-16-2021.jpg. REUSE of live asset. Premeditated, CC BY-SA 4.0 via Wikimedia Commons. -->
+<!-- Related (both ways): /dispatch/cursor-is-now-grok-build.html, /dispatch/grok-build-open-apps.html -->
+<!-- TIME-SENSITIVE: Checked 12:15pm ET (9:15am PT) Sun 20 Dec 2026. Not urgent; if pricing for macOS agents is published, stop and ask. -->
+<article class="article">
+  <p class="eyebrow">Grok · Grok Build · 20 Dec 2026</p>
+  <h1>Grok Build's cloud agents now get Mac virtual machines and Android emulators</h1>
+  <p class="standfirst"><strong>SpaceXAI's coding product can now hand iOS work to agents on macOS virtual machines, in beta, and Android work to Linux agents running a hardware-accelerated emulator. Pricing for the Mac machines has not been published.</strong></p>
+  <p class="meta"><span>From <a href="/author.html">Alex R</a></span><span>Grok Build · News &amp; analysis</span></p>
+  <p class="sd-disclosure">The editor holds Tesla and SpaceX shares. Supercharged Daily is independent and not affiliated with Tesla or SpaceX. Nothing here is financial advice.</p>
+  <figure class="sd-hero">
+    <img src="/assets/dispatch/macbook-pro-16-2021.jpg" alt="A silver 16-inch MacBook Pro laptop, open, on a plain background" width="1600" height="900" style="width:100%;height:auto;" fetchpriority="high" decoding="async">
+    <figcaption><small>A 16-inch MacBook Pro (2021), used as a generic image. This is not a screenshot of Grok Build. Photo: <a href="https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg">Premeditated</a>, via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></figcaption>
+  </figure>
+
+  <p>Grok Build's cloud agents can now build iPhone and Android apps on their own. SpaceXAI <a href="https://grok.com/news/grok-build-adds-mac-vms">announced</a> on Thursday 17 December that Cloud Agents get macOS virtual machines, in beta, and that Linux agents can now run the Android emulator. Both work from the same prompt, so one request can send agents to build and test an app on several platforms at once.</p>
+  <p>We are covering this a few days late because the details sit in the documentation, and they matter more than the headline. Here is what actually ships.</p>
+
+  <h2>What each machine gets</h2>
+  <div class="sd-table-wrap" tabindex="0"><table class="sd-table">
+    <thead><tr><th></th><th>macOS Cloud Agents</th><th>Linux Cloud Agents (new)</th></tr></thead>
+    <tbody>
+      <tr><td>Main use</td><td>iOS, iPadOS, watchOS and Mac apps</td><td>Android apps, plus other tools that need their own VM</td></tr>
+      <tr><td>What is new</td><td>Each agent gets its own macOS virtual machine</td><td>Nested virtualization, so the Android emulator runs with hardware acceleration</td></tr>
+      <tr><td>Preinstalled</td><td>macOS 26 Tahoe on Apple silicon; Xcode 27.2 (default) and 26.6; iOS simulators</td><td>Android emulator support; also QEMU, Firecracker and Kata Containers</td></tr>
+      <tr><td>Apple account needed?</td><td>No, for Simulator runs (no signing)</td><td>—</td></tr>
+      <tr><td>Status</td><td>Beta; behaviour, pricing and limits may change</td><td>Available "starting today" (17 Dec), mobile development in beta</td></tr>
+      <tr><td>Not yet supported</td><td>Forks; snapshots, Dockerfiles and custom images; Docker</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sd-table-note">Sources: <a href="https://grok.com/news/grok-build-adds-mac-vms">Grok Build announcement, 17 Dec 2026</a> and <a href="https://docs.grok.com/build/agents-window/cloud-agent/macos">macOS Cloud Agents documentation</a>.</p>
+  <p>On macOS, each agent builds the app, tests changes in the iOS Simulator and returns screenshots and screen recordings with its pull request. The <a href="https://docs.grok.com/build/agents-window/cloud-agent/macos">documentation</a> says the machines run macOS 26 Tahoe on Apple silicon, with Homebrew, Node.js, Python, Ruby with CocoaPods, Go, Rust and Java installed. Simulator runs need no Apple account or signing, which removes one of the more annoying steps in automating iOS work.</p>
+  <p>On Linux, the change is nested virtualization. That lets an agent run a full Android emulator with hardware acceleration, reproduce a bug using computer use and check its fix before it opens a pull request.</p>
+
+  <h2>One prompt, several machines</h2>
+  <p>The pitch is coordination. A Grok Build Project's coordinator agent can split work across macOS, Linux and Windows cloud agents, and the company's example is an "express checkout" feature built for iOS, Android and Windows in parallel. Work can also start from a phone, a Slack thread, a Linear issue or a GitHub issue by mentioning @Build.</p>
+  <p>The practical limits are in the docs. When a macOS agent goes to sleep it keeps its files but loses running processes, so dev servers have to be restarted. Setup scripts run in bash 3.2, the old version Apple still ships, and the command-line tools are the BSD versions, so Linux scripts may need small edits. Agents cannot download Xcode from Apple themselves, because that needs an Apple ID, but an environment can pin one of the versions Grok Build offers.</p>
+
+  <h2>What is not settled</h2>
+  <p>SpaceXAI has not published pricing for macOS machines. The docs say you need "a plan that includes Cloud Agents" and that behaviour, pricing and limits may change during the beta. Given the weekend's arguments over Grok Bot usage limits, how macOS time counts against a plan will be the number developers watch for.</p>
+
+  <p class="signoff">— <a href="/author.html">Alex R</a></p>
+  <p class="credits"><small>Sources: Grok Build announcement "Grok Build adds Mac VMs and Android emulator support" (17 Dec 2026); SpaceXAI Docs, macOS Cloud Agents. Image: "MacBook Pro 16 (M1 Pro, 2021)" by Premeditated, via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped.</small></p>
+</article>

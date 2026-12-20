@@ -1,0 +1,13 @@
+# FACTS: grok-build-cloud-agents-get-mac-virtual-machines-and-android-emulators-for-mobile-apps
+## Confirmed (primary)
+- grok.com/news, "Grok Build News 17 Dec 2026": Cloud Agents on macOS (beta) get own VMs, iOS end to end, Xcode and iOS Simulator preinstalled, Simulator runs need no Apple account or signing; screenshots and recordings in PRs; iPadOS and watchOS too; Linux Cloud Agents get nested virtualization -> Android emulator with full hardware acceleration, "Starting today"; also QEMU, Firecracker microVMs, Kata Containers; coordinator agent spreads work across macOS, Linux, Windows; "Build express checkout across iOS, Android, and Windows" example; start from phone, Slack, Linear or GitHub issue by mentioning @Build; "Mobile development in Grok Build is available to all users today, in beta." https://grok.com/news/grok-build-adds-mac-vms
+- Docs: "macOS Cloud Agents are in beta. Behavior, pricing, and limits may change."; need "a plan that includes Cloud Agents"; macOS 26 Tahoe on Apple silicon; Xcode 27.2 default and 26.6; watchOS/tvOS/visionOS runtimes not preinstalled; Homebrew, Node.js (pnpm, Yarn), Python (uv), Ruby (CocoaPods), Go, Rust, Java, mise, Git LFS; bash 3.2; BSD tools with g-prefixed GNU tools; sleep keeps files not memory; scripts can't download Xcode (needs Apple ID); pin via environment.json; not yet: forks, snapshots/Dockerfiles/custom images; Docker row truncated in our read ("Docker and ne...") — we say Docker not yet supported; verify or cut. https://docs.grok.com/build/agents-window/cloud-agent/macos
+## Caveats
+- X news summary claimed M4 Pro, 12 cores, 20 GB RAM: NOT found in docs we read; omitted.
+- Announcement 17 Dec, outside the 24h window; included because not yet on the site (checked sitemap 20 Dec).
+- watchOS: announcement says watchOS apps can ship; docs say watchOS runtime not preinstalled. Table lists watchOS under main use per announcement.
+
+## Fact-check 20 Dec 2026 (packaging pass, 12:15pm ET (9:15am PT) Sun 20 Dec 2026)
+- Verified Grok Build announcement (`grok.com/news/grok-build-adds-mac-vms`, 17 Dec 2026, HTTP 200) and macOS Cloud Agents docs (`docs.grok.com/build/agents-window/cloud-agent/macos`, HTTP 200): macOS 26 Tahoe on Apple silicon, Xcode 27.2 default & 26.6, iOS Simulator without Apple ID/signing, nested virtualization on Linux for Android emulator, sleep ends processes, forks/snapshots/Dockerfiles/custom images not yet supported, beta pricing/limits unpublished.
+- Edits: changed topic from `grok` to `xai`; restamped TIME-SENSITIVE.
+- Hero: REUSE live `/assets/dispatch/macbook-pro-16-2021.jpg` (`File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg`, Premeditated, CC BY-SA 4.0, Commons API verified 20 Dec 2026).
