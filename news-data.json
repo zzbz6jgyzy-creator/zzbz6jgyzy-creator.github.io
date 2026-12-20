@@ -1,17 +1,157 @@
 {
-  "updated": "2026-12-20T18:48:19Z",
+  "updated": "2026-12-20T22:17:35Z",
   "items": [
     {
-      "id": "ec0535a53eba",
+      "id": "27c278dbff72",
       "topic": "spacex",
-      "title": "SpaceX's Trump Account Stock Giveaway Could Leave Thousands of Newborns Behind",
-      "source": "The Fulcrum",
-      "url": "https://thefulcrum.us/money-politics/spacex-trump-accounts-stock-donations-newborns-financial-equity",
-      "published": "2026-12-20T18:28:10Z",
+      "title": "Fuel leak halts launch countdown for SpaceX’s supersized Starship",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship",
+      "published": "2026-12-20T21:54:25Z",
       "snippet": "",
-      "kind": "speculation",
-      "flag": "speculation",
-      "score": 1
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "a4b68b4ebbd7",
+      "topic": "spacex",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "source": "Space",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "published": "2026-12-20T21:29:41Z",
+      "snippet": "",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "223e769eb735",
+      "topic": "spacex",
+      "title": "SpaceX Scrubs Starship’s Latest Launch",
+      "source": "Barron's",
+      "url": "https://www.barrons.com/articles/follow-starship-launch-spacex-musk-b326743a",
+      "published": "2026-12-20T21:28:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.cZVBep6XeUWpcWJdgPlyCQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "1d46e48a6300",
+      "topic": "spacex",
+      "title": "SpaceX scrubs Sunday attempt for 1 more Texas Starship launch before Florida debut",
+      "source": "Orlando Sentinel",
+      "url": "https://www.orlandosentinel.com/2026/12/20/spacex-set-for-1-more-texas-starship-launch-before-florida-debut/",
+      "published": "2026-12-20T21:26:59Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.UzK8d203yLTo3SDhEnEm_w&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "b068aabdcdc6",
+      "topic": "spacex",
+      "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+      "published": "2026-12-20T21:23:07Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.KOzTSoWBQpREe0zzuX5YnQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 16
+    },
+    {
+      "id": "6be983b2d0bc",
+      "topic": "spacex",
+      "title": "SpaceX scrubs Starship Flight 16",
+      "source": "ValleyCentral.com",
+      "url": "https://www.valleycentral.com/spacex/spacex-reschedules-starship-flight-16/",
+      "published": "2026-12-20T21:03:03Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.uR3qNun7EacSRDcT55_Vig&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "4d4119eb3c2c",
+      "topic": "spacex",
+      "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/",
+      "published": "2026-12-20T21:00:02Z",
+      "snippet": "",
+      "kind": "general",
+      "score": -2
+    },
+    {
+      "id": "7859862723ce",
+      "topic": "spacex",
+      "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak (SPCX)",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak",
+      "published": "2026-12-20T20:55:40Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.hsQcRhAYCL0EV7iqnay7gQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 8
+    },
+    {
+      "id": "add85c5f5cd7",
+      "topic": "spacex",
+      "title": "SpaceX prepares for 16th launch of Starship at Boca Chica",
+      "source": "KRGV",
+      "url": "https://www.krgv.com/news/spacex-prepares-for-16th-launch-of-starship-at-boca-chica/",
+      "published": "2026-12-20T20:34:39Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.hiV9y3w-BHDHvnVuN0fX9w&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "871118f282a4",
+      "topic": "spacex",
+      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "published": "2026-12-20T20:24:42Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ORMS.c41de5204dab8d513f2490e70273e75d&pid=News&w=640",
+      "kind": "launch",
+      "score": 15
+    },
+    {
+      "id": "2e704506f5be",
+      "topic": "tesla",
+      "title": "Update 2026.44.26 (FSD 14.3 Lite & 14.3.13) - Release Notes",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
+      "published": "2026-12-20T19:34:40Z",
+      "snippet": "",
+      "kind": "software",
+      "score": 21
+    },
+    {
+      "id": "8b4ff01bea3f",
+      "topic": "tesla",
+      "title": "Bicyclist Stops Tesla Cybercab From Driving On Crowded Beachwalk: 'It Almost Hit A Young Mom With A Baby In A Stroller'",
+      "source": "Jalopnik",
+      "url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/",
+      "published": "2026-12-20T19:25:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.3oP2zagiQXnlfMARQ3UWQg&pid=News&w=640",
+      "kind": "milestone",
+      "score": 11
+    },
+    {
+      "id": "80ef58e63514",
+      "topic": "tesla",
+      "title": "Tesla gets $40M grant for semiconductor research, fabrication learning facility",
+      "source": "KXAN Austin",
+      "url": "https://www.kxan.com/technology/tesla-gets-40m-grant-for-semiconductor-research-fabrication-learning-facility/",
+      "published": "2026-12-20T18:47:58Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.RuSrxYj2PALP2O11gQcXIA&pid=News&w=640",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "ee86ab91c419",
@@ -21,32 +161,9 @@
       "url": "https://www.ndtvprofit.com/technology/ex-xai-engineer-sues-musk-s-firm-and-spacex-claims-grok-safety-warnings-got-him-fired-12491500",
       "published": "2026-12-20T17:14:27Z",
       "snippet": "",
+      "image": "https://www.bing.com/th?id=ORMS.10d05581fe1439bbe2e4c5542f56cdc0&pid=News&w=640",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "1d46e48a6300",
-      "topic": "spacex",
-      "title": "SpaceX set for 1 more Texas Starship launch before Florida debut",
-      "source": "Orlando Sentinel",
-      "url": "https://www.orlandosentinel.com/2026/12/20/spacex-set-for-1-more-texas-starship-launch-before-florida-debut/",
-      "published": "2026-12-20T17:12:52Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.KXdloGEIsQp5r4aFSJAEHQ&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
-      "id": "31564627318f",
-      "topic": "spacex",
-      "title": "SpaceX eyes January for first Starship launch from Florida",
-      "source": "KGW",
-      "url": "https://www.kgw.com/article/news/nation-world/florida-cape-canaveral-space-force-spacex-starship-launch-plan/507-cc3fdfac-44fc-4df1-90c3-e28091e24c89",
-      "published": "2026-12-20T17:09:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.RexI4RtJSXJuG7Cw2bopKg&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
     },
     {
       "id": "6f070ad228dd",
@@ -60,17 +177,6 @@
       "score": 4
     },
     {
-      "id": "2e704506f5be",
-      "topic": "tesla",
-      "title": "Update 2026.44.26 (FSD 14.3 Lite & 14.3.13) - Release Notes",
-      "source": "Not a Tesla App",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
-      "published": "2026-12-20T16:33:27Z",
-      "snippet": "",
-      "kind": "software",
-      "score": 21
-    },
-    {
       "id": "482fab773b45",
       "topic": "tesla",
       "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
@@ -78,32 +184,20 @@
       "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
       "published": "2026-12-20T16:30:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.rwGAk2BAEVsvLMYzfLZZQw&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.arqk0pHZiybAHA_f4_h4aw&pid=News&w=640",
       "kind": "milestone",
       "score": 21
     },
     {
       "id": "b26b77a0988d",
       "topic": "spacex",
-      "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
+      "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
       "source": "Space",
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
       "published": "2026-12-20T16:10:44Z",
       "snippet": "",
       "kind": "launch",
       "score": 12
-    },
-    {
-      "id": "713ffce2c01d",
-      "topic": "spacex",
-      "title": "SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool",
-      "source": "The Information",
-      "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
-      "published": "2026-12-20T16:00:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.hWhx6AvMLoH-ZrdnpoyypQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
     },
     {
       "id": "754ecd5dd360",
@@ -113,7 +207,6 @@
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
       "published": "2026-12-20T15:54:39Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.6mYRHo4c6PV6bZqpxRA0iw&pid=News&w=640",
       "kind": "launch",
       "score": 12
     },
@@ -153,18 +246,6 @@
       "score": 4
     },
     {
-      "id": "a78e00e25d1a",
-      "topic": "spacex",
-      "title": "SpaceX CEO Elon Musk's post on Starship's Flight 16 launch date sparks confusion; here's what he said",
-      "source": "Starlust.org",
-      "url": "https://starlust.org/is-starship-flight-16-launching-on-december-20-or-21-spacex-ceo-elon-musks-post-sparks-confusion/",
-      "published": "2026-12-20T14:26:48Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.6mYRHo4c6PV6bZqpxRA0iw&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
       "id": "82bd34379e83",
       "topic": "spacex",
       "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
@@ -175,18 +256,6 @@
       "image": "https://www.bing.com/th?id=ONUT.4NXGddDTHP3PsyJPacPGMw&pid=News&w=640",
       "kind": "launch",
       "score": 12
-    },
-    {
-      "id": "e73d470adb7a",
-      "topic": "spacex",
-      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/20/moats-lame-musk-trillion-spacex-ipo-puts-warren-buffett-favorite-idea-to-test/",
-      "published": "2026-12-20T14:18:02Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.0k2-0Rz1uiqXF9HYZQ9VWw&pid=News&w=640",
-      "kind": "general",
-      "score": -2
     },
     {
       "id": "5f7dc4ff89d9",
@@ -200,47 +269,6 @@
       "score": 4
     },
     {
-      "id": "0f9aea2618de",
-      "topic": "spacex",
-      "title": "Elon Musk Explains Why SpaceX Chose $3 Steel Over $135 Carbon Fiber",
-      "source": "Men's Journal",
-      "url": "https://www.mensjournal.com/news/elon-musk-explains-why-spacex-chose-3-steel-over-135-carbon-fiber",
-      "published": "2026-12-20T14:08:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.EyGITfNe2tW4lrgFCm6sSQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "80f59ac924ab",
-      "topic": "tesla",
-      "title": "I Don't Trust This Tesla Rally (Technical Analysis) (TSLA)",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979277-i-dont-trust-this-tesla-rally-technical-analysis",
-      "published": "2026-12-20T14:05:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.d7ox_65sDEw1TW9mJvx4pA&pid=News&w=640",
-      "kind": "general",
-      "score": 0,
-      "related": [
-        {
-          "source": "Seeking Alpha",
-          "url": "https://seekingalpha.com/article/4979277-i-dont-trust-this-tesla-rally-technical-analysis"
-        }
-      ]
-    },
-    {
-      "id": "ef3439a0d30e",
-      "topic": "spacex",
-      "title": "5-star analyst puts SpaceX stock investors on 2027 alert",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/investing/stocks/5-star-analyst-puts-spacex-stock-investors-2027-alert",
-      "published": "2026-12-20T13:41:08Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "bc28ebb90fcd",
       "topic": "spacex",
       "title": "SpaceX Starship Flight 16: When To Watch Today’s Historic Double Catch",
@@ -248,7 +276,6 @@
       "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/20/spacex-starship-flight-16-when-to-watch-todays-historic-double-catch/",
       "published": "2026-12-20T13:08:40Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.8qJpYBI2nali9029_4dfyg&pid=News&w=640",
       "kind": "launch",
       "score": 12
     },
@@ -272,15 +299,8 @@
       "url": "https://mx.ibtimes.com/chatgpt-gemini-claude-grok-comparison-7447",
       "published": "2026-12-20T12:33:46Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.KiTBxLv-QcYRfgH_6VZFGw&pid=News&w=640",
       "kind": "general",
-      "score": 4,
-      "related": [
-        {
-          "source": "International Business Times AU",
-          "url": "https://www.ibtimes.com.au/chatgpt-gemini-claude-grok-ai-chatbot-comparison-1881178"
-        }
-      ]
+      "score": 4
     },
     {
       "id": "1063d8f86169",
@@ -288,23 +308,11 @@
       "title": "Democrats target SpaceX in final days of Congress",
       "source": "Axios",
       "url": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield",
-      "published": "2026-12-20T12:24:41Z",
+      "published": "2026-12-20T12:25:22Z",
       "snippet": "",
       "image": "https://www.bing.com/th?id=ONUT.ss2A2-jjHCM05I41i7FIkQ&pid=News&w=640",
       "kind": "general",
       "score": 7
-    },
-    {
-      "id": "a9bd5d4c6c6f",
-      "topic": "spacex",
-      "title": "SpaceX: I Was Bullish, But I Underestimated The Opportunity (SPCX)",
-      "source": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979273-spacex-i-was-bullish-but-i-underestimated-the-opportunity",
-      "published": "2026-12-20T12:17:03Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.V4yLqWn2Mh1J5tXu55mPwA&pid=News&w=640",
-      "kind": "general",
-      "score": 0
     },
     {
       "id": "fdb1ae7b1218",
@@ -316,6 +324,29 @@
       "snippet": "",
       "kind": "milestone",
       "score": 11
+    },
+    {
+      "id": "be6f7b4c85e8",
+      "topic": "spacex",
+      "title": "WATCH LIVE: SpaceX launches Starlink V3 satellites from Texas",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/video/6409963136112",
+      "published": "2026-12-20T11:45:00Z",
+      "snippet": "SpaceX launches 24 Starlink V3 satellites from Starbase, TX to expand network capacity and speeds. Each satellite adds 1 terabit of capacity, equal to about 10 Starlink V2 Mini launches on Falcon 9.",
+      "image": "https://www.bing.com/th?id=ONUT.DcXAXvqSzvOcAJ33jUxUUQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "3fdd23846039",
+      "topic": "tesla",
+      "title": "Tesla Says Goodbye To Model S And X With Limited Signature Series",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/793074/tesla-signature-series-model-s/",
+      "published": "2026-12-20T11:38:34Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "4f0c0c5f894e",
@@ -340,6 +371,17 @@
       "score": 4
     },
     {
+      "id": "179ee821a442",
+      "topic": "tesla",
+      "title": "Woman Gets Her Brand-New Tesla Delivered. Then She Realizes It’s Damaged",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/811077/tesla-paint-weld-damage/",
+      "published": "2026-12-20T11:17:06Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
       "id": "63ece17020f6",
       "topic": "grok",
       "title": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits",
@@ -349,18 +391,6 @@
       "snippet": "",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "5ec1b212e010",
-      "topic": "spacex",
-      "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/",
-      "published": "2026-12-20T10:05:01Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.URQkolWkFohWm8DqavJcXA&pid=News&w=640",
-      "kind": "general",
-      "score": -2
     },
     {
       "id": "d27e648baa56",
@@ -375,50 +405,37 @@
       "score": 4
     },
     {
-      "id": "c17b6c65d6bc",
+      "id": "05de493bf90d",
       "topic": "tesla",
-      "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
+      "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
+      "published": "2026-12-20T09:26:49Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "2cccce482572",
+      "topic": "tesla",
+      "title": "Florida Woman Leaves Chipotle, Sees Tesla Being Towed. The Company Charges $185 To Get It Back—After They ‘Completely Ruined’ It",
       "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/818341/tesla-roadster-spacex-starbase/",
-      "published": "2026-12-20T09:37:24Z",
+      "url": "https://www.motor1.com/news/813089/tesla-damaged-towing/",
+      "published": "2026-12-20T09:11:37Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "c8df4335e46b",
+      "topic": "tesla",
+      "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/812152/tesla-roadster-backflip-suction-2g/",
+      "published": "2026-12-20T08:36:18Z",
       "snippet": "",
       "kind": "milestone",
       "score": 11
-    },
-    {
-      "id": "f8c49a13140e",
-      "topic": "tesla",
-      "title": "First recorded Tesla Cybertruck crash analyzed",
-      "source": "The Electric Viking on MSN",
-      "url": "https://www.msn.com/en-us/news/other/first-recorded-tesla-cybertruck-crash-analyzed/vi-AA2jZS7H",
-      "published": "2026-12-20T09:12:24Z",
-      "snippet": "The first recorded accident involving a Tesla Cybertruck has provided valuable insights into the vehicle structural durability during a real world collision. A Toyota Corolla crossed double yellow ...",
-      "image": "https://www.bing.com/th?id=ONUT.28gmkUq0-7np9a_rxYlY_w&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "08dc9023b01a",
-      "topic": "spacex",
-      "title": "SpaceX's 16th starship flight targets historic dual-stage catch",
-      "source": "The News International",
-      "url": "https://www.thenews.com.pk/latest/1428451-spacexs-16th-starship-flight-targets-historic-dual-stage-catch",
-      "published": "2026-12-20T09:12:00Z",
-      "snippet": "SpaceX is currently gearing up to launch the 16th test flight of its Starship rocket, aiming to achieve the first successful recovery of both rocket stages using launch tower arms during a ...",
-      "image": "https://www.bing.com/th?id=ONUT.CgIkzAHHGDAy8Np_kz8Cmg&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
-      "id": "0fe94c3d89be",
-      "topic": "tesla",
-      "title": "Woman Goes To McDonald’s Drive-Thru. Then Her Tesla Starts To Update Right Then And There: ‘Shouldn’t This Be Common Sense?’",
-      "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/813420/tesla-update-mcdonalds-drive-thru/",
-      "published": "2026-12-20T08:51:08Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
     },
     {
       "id": "e688ef371252",
@@ -426,7 +443,7 @@
       "title": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok Chatbot Conversations",
       "source": "NewsBreak: Local News & Alerts",
       "url": "https://www.newsbreak.com/dmr-news-321522575/5081297621856-spacexai-faces-wrongful-death-lawsuit-over-grok-chatbot-conversations",
-      "published": "2026-12-20T08:24:22Z",
+      "published": "2026-12-20T08:21:32Z",
       "snippet": "",
       "kind": "general",
       "score": 4
@@ -441,17 +458,6 @@
       "snippet": "",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "4a649d3005e1",
-      "topic": "tesla",
-      "title": "Tesla’s Robotaxi Just Put Starlink Inside Its Roof",
-      "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/804605/tesla-cybercab-debuts-factory-style/",
-      "published": "2026-12-20T08:05:36Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
     },
     {
       "id": "27c9e75d7cda",
@@ -488,132 +494,38 @@
       "score": 4
     },
     {
-      "id": "4ab4be36e549",
+      "id": "ab8b05f1c036",
       "topic": "tesla",
-      "title": "Tesla FSD 14 claims put under review by Dylan Loomis",
-      "source": "Electrified on MSN",
-      "url": "https://www.msn.com/en-us/news/other/tesla-fsd-14-claims-put-under-review-by-dylan-loomis/vi-AA2fYHzv",
-      "published": "2026-12-20T07:07:18Z",
-      "snippet": "Dylan Loomis reviews a Not a Tesla App article about Tesla's upcoming FSD 14 and questions whether its claims are actually new. He also looks at Tesla job postings tied to Optimus production, possible ...",
-      "image": "https://www.bing.com/th?id=ONUT.mBcOWb1ou1aFVlVE0sTyaQ&pid=News&w=640",
-      "kind": "software",
-      "score": 11
-    },
-    {
-      "id": "4c2ba4963cd6",
-      "topic": "tesla",
-      "title": "I Tried Mercedes' Answer To Tesla FSD. Here's How It Went",
+      "title": "‘It Feels Like It Can Do Another 250,000 Miles’: High-Mileage Tesla Model 3 Needed Only One Minor Part Replacement",
       "source": "InsideEVs",
-      "url": "https://insideevs.com/reviews/815471/mercedes-drive-assist-pro-review/",
-      "published": "2026-12-20T06:53:25Z",
+      "url": "https://insideevs.com/news/807916/250000-miles-tesla-model-3-costs-maintenance-owner-review/",
+      "published": "2026-12-20T07:11:48Z",
       "snippet": "",
-      "kind": "software",
-      "score": 11
-    },
-    {
-      "id": "d9c9aab3775a",
-      "topic": "spacex",
-      "title": "Starlink could expand internet access and competition in Syria",
-      "source": "Syrian Arab News Agency",
-      "url": "https://sana.sy/en/economic/2370082/",
-      "published": "2026-12-20T06:21:00Z",
-      "snippet": "Starlink could help extend internet access to underserved areas in Syria and encourage competition among providers, but its impact ...",
-      "image": "https://www.bing.com/th?id=ONUT.CDY5HlFHSrcnjl_MHmP2oQ&pid=News&w=640",
-      "kind": "speculation",
-      "flag": "speculation",
-      "score": 1
-    },
-    {
-      "id": "129bb4e47666",
-      "topic": "tesla",
-      "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-week-135142088.html",
-      "published": "2026-12-20T05:51:00Z",
-      "snippet": "Tesla ( TSLA:NASDAQ) stock gained 13% in the week to Dec. 18 as its self-driving software won ground in Europe and South America. The Nasdaq rose about 5.5%, so Tesla more than doubled a strong tech ...",
-      "image": "https://www.bing.com/th?id=ONUT.HNK6mjJrIneBpWg_eWyAsw&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
     {
-      "id": "972800fa0664",
+      "id": "85b459037e46",
+      "topic": "tesla",
+      "title": "I Don't Trust This Tesla Rally (Technical Analysis)",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4979277-i-dont-trust-this-tesla-rally-technical-analysis",
+      "published": "2026-12-20T06:05:00Z",
+      "snippet": "The bear case on Tesla: a rally of more than 12% this week lacks momentum, leaving a larger correction possible despite Friday's breakout above $387.",
+      "image": "https://www.bing.com/th?id=ONUT.d7ox_65sDEw1TW9mJvx4pA&pid=News&w=640",
+      "kind": "general",
+      "score": 0
+    },
+    {
+      "id": "266b57ae0d46",
       "topic": "spacex",
-      "title": "TD Cowen analyst Gautam Khanna keeps SpaceX at Buy with $224 target, questions 2027 launch goal",
-      "source": "TheStreet on MSN",
-      "url": "https://www.msn.com/en-us/news/money/td-cowen-analyst-gautam-khanna-keeps-spacex-at-buy-with-224-target-questions-2027-launch-goal/ar-AA2jZq2D",
-      "published": "2026-12-20T05:41:08Z",
-      "snippet": "5-star TD Cowen analyst Gautam Khanna kept a Buy rating and $224 target on SpaceX while questioning its 2027 daily launch goal.",
-      "image": "https://www.bing.com/th?id=ONUT.6VuY6EbiQo9Ip88Fo_Xv5w&pid=News&w=640",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "source": "Space",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "published": "2026-12-20T05:02:43Z",
+      "snippet": "",
       "kind": "launch",
       "score": 12
-    },
-    {
-      "id": "bf7ae3aa1883",
-      "topic": "grok",
-      "title": "Robinhood lets ChatGPT and Grok trade for users, says 250,000 opened AI accounts",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/robinhood-chatgpt-grok-ai-trading/",
-      "published": "2026-12-20T05:36:35Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "9f2966a596f1",
-      "topic": "spacex",
-      "title": "SpaceX Conducts 16th Starship Flight Test",
-      "source": "C-SPAN",
-      "url": "https://www.c-span.org/event/public-affairs-event/spacex-conducts-16th-starship-flight-test/450591",
-      "published": "2026-12-20T05:00:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.6mYRHo4c6PV6bZqpxRA0iw&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
-      "id": "22ba888507b6",
-      "topic": "tesla",
-      "title": "SpaceX and Tesla called off their merger. Is it over for good?",
-      "source": "The Dallas Morning News",
-      "url": "https://www.dallasnews.com/the-texas-lawbook/article/spacex-tesla-ended-merger-talks-deal-still-22590082.php",
-      "published": "2026-12-20T03:59:00Z",
-      "snippet": "SpaceX and Tesla have ended merger talks over pricing, but their close business ties and shared AI projects could keep the possibility of a future deal alive.",
-      "image": "https://www.bing.com/th?id=ONUT.yBbliaK10q0ZHfqg87AxEQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "f7623d79c460",
-      "topic": "tesla",
-      "title": "Tesla Supercharging Prices Have Jumped 15% In A Year",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/811797/tesla-supercharging-prices-increase-2026/",
-      "published": "2026-12-20T03:56:00Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "6b2dfb0ceb3f",
-      "topic": "tesla",
-      "title": "The Tesla Model Y's Structural Battery Was Nearly Impossible To Repair. The Cybercab Fixes That",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/813446/tesla-cybercab-battery-pack-modules-model-y-structural/",
-      "published": "2026-12-20T03:53:09Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "70c30d100fb3",
-      "topic": "tesla",
-      "title": "The Tesla Roadster Reinvents Pop-Up Headlights. Sort Of",
-      "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/812660/tesla-roadster-pop-up-headlights/",
-      "published": "2026-12-20T03:04:29Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
     },
     {
       "id": "6747b7527d22",
@@ -626,18 +538,6 @@
       "image": "https://www.bing.com/th?id=ONUT.on-s9nsKSI-dcNYvaahIhw&pid=News&w=640",
       "kind": "software",
       "score": 11
-    },
-    {
-      "id": "4b8d823907c2",
-      "topic": "spacex",
-      "title": "SpaceX aims anew for Starship double catch",
-      "source": "The Manila Times",
-      "url": "https://www.manilatimes.net/2026/12/21/business/foreign-business/spacex-aims-anew-for-starship-double-catch/2495003",
-      "published": "2026-12-20T02:00:00Z",
-      "snippet": "SpaceX is gearing up for its next test flight on Sunday (Monday in Manila), when it will try once more to catch both stages of its next-generation Starship rocket.",
-      "image": "https://www.bing.com/th?id=ONUT.JBG0WN9fBmjrQHJQKOslug&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
     },
     {
       "id": "44bdbc02d7d1",
@@ -653,18 +553,6 @@
       "score": 1
     },
     {
-      "id": "1aee107ed335",
-      "topic": "spacex",
-      "title": "Incoming Starship Flight 16 to Attempt First-Ever Full Recovery of the Booster and Second Stage",
-      "source": "autoevolution",
-      "url": "https://www.autoevolution.com/news/incoming-starship-flight-16-to-attempt-first-ever-full-recovery-of-the-booster-and-second-stage-280163.html",
-      "published": "2026-12-20T01:20:00Z",
-      "snippet": "Space company SpaceX is getting ready to launch the 16th Starship test flight, will once again try a double catch of the booster and spacecraft.",
-      "image": "https://www.bing.com/th?id=ONUT.Z70J7OGu0bVzPBvSkci6yw&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
       "id": "d30bb59b2d58",
       "topic": "tesla",
       "title": "Tesla Cybercab Crash In Texas Brings Self-Driving Car Safety Into Question Once Again",
@@ -675,6 +563,17 @@
       "image": "https://www.bing.com/th?id=ONUT.0E3EEaIh6o1dWeEBsChzxQ&pid=News&w=640",
       "kind": "milestone",
       "score": 11
+    },
+    {
+      "id": "a21ed8e72e22",
+      "topic": "grok",
+      "title": "Musk: Grok must break even or train on user data",
+      "source": "Breakingthenews.net",
+      "url": "https://breakingthenews.net/Article/Musk:-Grok-must-break-even-or-train-on-user-data/67813215",
+      "published": "2026-12-20T01:06:00Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "19a0ad5d66a3",
@@ -708,6 +607,7 @@
       "url": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
       "published": "2026-12-19T23:32:02Z",
       "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.BdxBcLQuQXT_HCKnjsJ3AQ&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -748,6 +648,18 @@
       "score": 4
     },
     {
+      "id": "b636cf97415a",
+      "topic": "tesla",
+      "title": "Tesla Cybertruck owner reveals why he switched from his Ford F-150 for his business as he labels it the better work truck",
+      "source": "Supercar Blondie on MSN",
+      "url": "https://www.msn.com/en-us/news/other/tesla-cybertruck-owner-reveals-why-he-switched-from-his-ford-f-150-for-his-business-as-he-labels-it-the-better-work-truck/ar-AA2jWMKX",
+      "published": "2026-12-19T16:05:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.hBM2klmpP1-V8KaKOr8jlA&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
       "id": "63f088d28515",
       "topic": "tesla",
       "title": "How big is Tesla's supercharger network (and can any EV use it)?",
@@ -756,31 +668,6 @@
       "published": "2026-12-19T15:30:00Z",
       "snippet": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
       "image": "https://www.bing.com/th?id=ONUT.oSKrTi0rUerZxSUC8UrBCg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "7df370ea11ba",
-      "topic": "spacex",
-      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/",
-      "published": "2026-12-19T13:14:00Z",
-      "snippet": "The quote in question comes from SpaceX's third-quarter results, when Musk was discussing the growth of some of its AI products. He believes that by the end of 2027, SpaceX's annual recurring revenue will reach between $",
-      "image": "https://www.bing.com/th?id=ONUT.6gewdjTLbgKGvUhU3WPQRA&pid=News&w=640",
-      "kind": "speculation",
-      "flag": "speculation",
-      "score": -5
-    },
-    {
-      "id": "5d4bc99a2825",
-      "topic": "spacex",
-      "title": "Musk: Starlink “Gigabit Connectivity Will Also Be in Commercial Airliners.” That’s a Growth Line for SpaceX",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/musk-starlink-gigabit-connectivity-commercial-175121198.html",
-      "published": "2026-12-19T09:51:00Z",
-      "snippet": "Key TakeawaysStarlink put a 1 Gbps Wi-Fi kit for business jets on sale on Dec. 18, and Elon Musk said the same gigabit service is coming to commercial airliners.",
-      "image": "https://www.bing.com/th?id=ONUT.vm3qRM0QCCWpKuvjMMAgYQ&pid=News&w=640",
       "kind": "general",
       "score": 4
     }
