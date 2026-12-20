@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-18T19:08:37+00:00",
- "launchChecked": "2026-12-20T14:28:27Z",
+ "launchChecked": "2026-12-20T19:17:37Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -887,27 +887,6 @@
    "providerStatus": "Go for Launch"
   },
   {
-   "id": "starlink-15-21",
-   "title": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2026-12-20T20:59:29Z",
-   "end": "",
-   "date": "2026-12-20",
-   "precision": "datetime",
-   "status": "Go",
-   "note": "Communications · Low Earth Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "windowStart": "2026-12-20T20:45:00Z",
-   "windowEnd": "2026-12-21T00:45:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch"
-  },
-  {
    "id": "crew-13-port-relocation",
    "title": "Crew-13 Dragon redocking at the ISS",
    "group": "spacex",
@@ -933,8 +912,8 @@
    "origin": "Editorial calendar"
   },
   {
-   "id": "starlink-15-19",
-   "title": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "id": "starlink-15-21",
+   "title": "Falcon 9 Block 5 | Starlink Group 15-21",
    "group": "spacex",
    "category": "Launch",
    "start": "2026-12-23T20:02:00Z",
@@ -947,7 +926,7 @@
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
-   "providerId": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "providerId": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "windowStart": "2026-12-23T20:02:00Z",
    "windowEnd": "2026-12-24T00:02:00Z",
    "vehicle": "Falcon 9 Block 5",
@@ -971,6 +950,27 @@
    "providerId": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "windowStart": "2026-12-28T01:48:00Z",
    "windowEnd": "2026-12-28T05:48:00Z",
+   "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "Go for Launch"
+  },
+  {
+   "id": "starlink-15-19",
+   "title": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2026-12-30T18:21:00Z",
+   "end": "",
+   "date": "2026-12-30",
+   "precision": "datetime",
+   "status": "Go",
+   "note": "Communications · Low Earth Orbit",
+   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "windowStart": "2026-12-30T18:21:00Z",
+   "windowEnd": "2026-12-30T22:21:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch"
   },
