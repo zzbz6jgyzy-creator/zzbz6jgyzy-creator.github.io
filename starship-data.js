@@ -4,9 +4,9 @@ window.STARSHIP = {
     "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Not affiliated with SpaceX.",
   next: {
     "flight": 16,
-    "start": "",
-    "end": "",
-    "precision": "unknown",
+    "start": "2026-12-21T15:00:00-06:00",
+    "end": "2026-12-21T16:15:00-06:00",
+    "precision": "datetime",
     "confirmed": false,
     "inFlight": false,
     "pad": "Starbase Pad 2",
@@ -14,14 +14,18 @@ window.STARSHIP = {
     "ship": "S43",
     "block": "V3",
     "officialSource": "https://www.spacex.com/launches/starship-flight-16",
-    "headline": "Sunday attempt scrubbed · next time TBC",
+    "headline": "Monday 21 December window · liftoff time TBC",
     "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
-    "tested": "SpaceX scrubbed the 20 December attempt because of a ground-side issue; there was no liftoff. Monday 21 and Tuesday 22 December were published as backups, but SpaceX has not confirmed the next attempt. Ship 43 was stacked on Booster 23 at Starbase Pad 2 on 19 December. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. On 20 December, Booster 24 was seen heading back to the Florida Gigabay for engine installation ahead of a planned January static fire, not a launch. Booster 24 is not part of Flight 16.",
+    "tested": "SpaceX is targeting Monday, 21 December, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC). The Sunday attempt was scrubbed after a significant leak in the ground-side propellant system. An exact liftoff time has not been confirmed. Ship 43 was stacked on Booster 23 at Starbase Pad 2 on 19 December. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. On 20 December, Booster 24 was seen heading back to the Florida Gigabay for engine installation ahead of a planned January static fire, not a launch. Booster 24 is not part of Flight 16.",
     "objectives": [
       "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
       "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
     ],
     "coverage": [
+      {
+        "label": "SpaceX: Monday target and explanation of Sunday’s scrub",
+        "url": "https://x.com/SpaceX/status/2134762953823904135"
+      },
       {
         "label": "SpaceX: Sunday attempt scrubbed",
         "url": "https://x.com/SpaceX/status/2134754168870969669"
