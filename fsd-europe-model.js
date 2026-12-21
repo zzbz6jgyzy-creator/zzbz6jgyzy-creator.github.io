@@ -6,7 +6,7 @@
   const url = value => { try { const u = new URL(value, 'https://superchargeddaily.com'); return u.protocol === 'https:' ? u.href : null; } catch { return null; } };
   const day = value => date(value) ? new Date(value+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}) : 'Date not established';
   const month = value => /^\d{4}-(0[1-9]|1[0-2])$/.test(value || '') ? new Date(value+'-15T12:00:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'}) : 'No verified date';
-  const labels = {recorded:'Recognition recorded',reported:'Recognition reported',unknown:'Permission not established',listed:'Listed by Tesla',not_listed:'Not on the checked Tesla list',unverified:'Not independently verified'};
+  const labels = {recorded:'Recognition recorded',reported:'Recognition reported',unknown:'Permission not established',listed:'Listed by Tesla',rolling_out:'Rollout started (Tesla)',not_listed:'Not on the checked Tesla list',unverified:'Not independently verified'};
   const sourceTypes = new Set(['authority','manufacturer','media','tracker','owner']);
   function validate(data) {
     if(data?.schemaVersion!==1 || !date(data.updated) || typeof data.revision!=='string' || !Array.isArray(data.countries) || !Array.isArray(data.sources) || !Array.isArray(data.events)) throw Error('Invalid Europe dataset');
@@ -15,11 +15,11 @@
     const evidence = refs => Array.isArray(refs) && refs.every(id=>sources.has(id));
     for(const c of data.countries){
       if(!/^[A-Z]{2}$/.test(c.code)||codes.has(c.code)||!c.name||!/^[a-z]+(?:-[a-z]+)*$/.test(c.slug)||!['EU','UK','EEA','Swiss'].includes(c.jurisdiction))throw Error('Invalid country');codes.add(c.code);
-      if(!['recorded','reported','unknown'].includes(c.permission?.status)||!['listed','not_listed','unknown'].includes(c.availability?.status)||!['reported','verified','unverified'].includes(c.observations?.status))throw Error('Invalid independent country status');
+      if(!['recorded','reported','unknown'].includes(c.permission?.status)||!['listed','rolling_out','not_listed','unknown'].includes(c.availability?.status)||!['reported','verified','unverified'].includes(c.observations?.status))throw Error('Invalid independent country status');
       for(const claim of [c.permission,c.availability,c.observations,c.conditions,c.context])if(!claim||!evidence(claim.evidence)||claim.date&&!date(claim.date)||claim.reviewedAt&&!date(claim.reviewedAt))throw Error('Invalid claim evidence/date');
       if(c.permission.status==='recorded'&&!c.permission.evidence.some(id=>sources.get(id).type==='authority'))throw Error('Recorded recognition needs an authority source');
       if(c.permission.status==='reported'&&!c.permission.evidence.length)throw Error('Reported recognition needs evidence');
-      if(c.availability.status==='listed'&&!c.availability.evidence.some(id=>sources.get(id).type==='manufacturer'))throw Error('Availability needs manufacturer evidence');
+      if(['listed','rolling_out'].includes(c.availability.status)&&!c.availability.evidence.some(id=>sources.get(id).type==='manufacturer'))throw Error('Availability needs manufacturer evidence');
       if(c.observations.status!=='unverified'&&!c.observations.evidence.length)throw Error('Observation needs evidence');
       if(!evidence(c.sourceIds))throw Error('Invalid country source references');
     }
@@ -36,7 +36,7 @@
   function permissionAt(data,c,at){if(!date(at))return c.permission.status;const records=data.events.filter(e=>e.country===c.code&&e.type==='recognition'&&e.date<=at).sort((a,b)=>b.date.localeCompare(a.date));return records.length&&c.permission.date&&c.permission.date<=at?c.permission.status:'unknown';}
   const milestones = data => [...new Set(data.events.filter(e=>e.type==='recognition'&&e.country).map(e=>e.date))].sort();
   const sources = (data,ids) => [...new Set(ids)].map(id=>data.sources.find(s=>s.id===id)).filter(Boolean);
-  const colour = status => status==='recorded'?'teal':status==='listed'?'blue':status==='reported'?'amber':'grey';
+  const colour = status => status==='recorded'?'teal':['listed','rolling_out'].includes(status)?'blue':status==='reported'?'amber':'grey';
   function snapshot(data,codes){return {schemaVersion:1,asOf:data.updated,countries:codes.map(code=>country(data,code)).filter(Boolean).map(c=>({code:c.code,name:c.name,jurisdiction:c.jurisdiction,permission:c.permission,availability:c.availability,observations:c.observations,conditions:c.conditions,sources:sources(data,c.sourceIds)})),note:data.note};}
   root.SDFE={esc,date,url,day,month,labels,validate,country,sorted,listed,events,filtered,permissionAt,milestones,sources,colour,snapshot};
 })(typeof window==='undefined'?globalThis:window);

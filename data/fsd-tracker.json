@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-21",
   "sources": [
     {
       "id": "q1-update",
@@ -199,6 +199,15 @@
       "url": "https://superchargeddaily.com/dispatch/tesla-assisted-driving-china-france-vote.html",
       "date": "2026-12-04",
       "checked": "2026-12-10"
+    },
+    {
+      "id": "tesla-swiss-20261221",
+      "outlet": "Tesla Europe",
+      "kind": "primary",
+      "title": "Tesla Assisted Driving rolling out to Swiss owners",
+      "url": "https://x.com/teslaeurope/status/2134954543490425252",
+      "date": "2026-12-21",
+      "checked": "2026-12-21"
     }
   ],
   "kpis": [
@@ -328,6 +337,11 @@
     "caveat": "The ratio is our own calculation: active subscriptions divided by cumulative deliveries, which Tesla defines as all new vehicles delivered to customers plus any unsupervised Robotaxis placed into commercial operation. Older cars leave the fleet and some owners use FSD on a car they bought secondhand, so it is a proxy for take rate, not a figure Tesla reports."
   },
   "changes": [
+    {
+      "date": "2026-12-21",
+      "kind": "update",
+      "text": "Tesla Europe says Tesla Assisted Driving began rolling out to Swiss owners on 21 December. The announcement does not specify supported hardware, a software build, or when all eligible cars will receive it. Switzerland is outside the EU; this is separate from the 15 December EU vote."
+    },
     {
       "date": "2026-12-15",
       "kind": "update",
@@ -1405,7 +1419,7 @@
         "region": "Europe",
         "lon": 8.2,
         "lat": 46.8,
-        "status": "not_listed"
+        "status": "rolling_out"
       },
       {
         "code": "IS",

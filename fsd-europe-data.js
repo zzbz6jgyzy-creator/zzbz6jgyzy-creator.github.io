@@ -1,8 +1,8 @@
 // Generated from data/fsd-europe.json by scripts/build-fsd-europe.mjs. Edit the JSON source.
 window.FSD_EUROPE = {
   "schemaVersion": 1,
-  "updated": "2026-12-15",
-  "revision": "2026-12-15.1",
+  "updated": "2026-12-21",
+  "revision": "europe-2026-12-21-swiss-rollout",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -2319,13 +2319,13 @@ window.FSD_EUROPE = {
         "reviewedAt": null
       },
       "availability": {
-        "status": "not_listed",
-        "date": null,
+        "status": "rolling_out",
+        "date": "2026-12-21",
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-swiss-rollout-20261221"
         ],
-        "reviewedAt": "2026-10-23",
-        "note": "Absent from the checked Tesla market list; local jurisdiction and vehicle conditions remain separate."
+        "reviewedAt": "2026-12-21",
+        "note": "Tesla Europe confirmed a staged Swiss rollout on 21 December. The announcement did not give a build, hardware list or completion date."
       },
       "observations": {
         "status": "unverified",
@@ -2337,20 +2337,23 @@ window.FSD_EUROPE = {
         "hardware": null,
         "software": null,
         "model": null,
-        "note": "This is a separate jurisdiction. EU recognition and committee voting rules must not be applied automatically.",
+        "note": "Check Tesla’s app and touchscreen for eligibility. Tesla says local laws apply; active supervision remains required.",
         "evidence": [
+          "s-tesla-swiss-rollout-20261221",
           "s-64b57246c893"
         ]
       },
       "context": {
-        "summary": "Separate national route; check the dated authority sources.",
+        "summary": "A separate Swiss rollout, not an outcome of the EU vote.",
         "evidence": [
+          "s-tesla-swiss-rollout-20261221",
           "s-64b57246c893"
         ],
-        "reviewedAt": null,
-        "note": "An old statement or demonstration does not establish current retail permission."
+        "reviewedAt": "2026-12-21",
+        "note": "Tesla’s announcement confirms rollout, but is not the Swiss regulator’s decision or a statement of its exact legal terms."
       },
       "sourceIds": [
+        "s-tesla-swiss-rollout-20261221",
         "s-64b57246c893",
         "s-c55a052f27a6"
       ]
@@ -2401,6 +2404,14 @@ window.FSD_EUROPE = {
     }
   ],
   "sources": [
+    {
+      "id": "s-tesla-swiss-rollout-20261221",
+      "url": "https://x.com/teslaeurope/status/2134954543490425252",
+      "label": "Tesla Europe, 21 Dec: Tesla Assisted Driving rolling out to Swiss owners",
+      "type": "manufacturer",
+      "publishedAt": "2026-12-21",
+      "checkedAt": "2026-12-21"
+    },
     {
       "id": "s-tesla-safety-markets-20261215",
       "url": "https://www.tesla.com/fsd/safety",
@@ -2891,6 +2902,19 @@ window.FSD_EUROPE = {
   ],
   "events": [
     {
+      "id": "event-swiss-rollout-20261221",
+      "date": "2026-12-21",
+      "precision": "day",
+      "country": "CH",
+      "type": "availability",
+      "summary": "Tesla Europe says Tesla Assisted Driving began rolling out to Swiss owners on 21 December. The announcement does not specify supported hardware, a software build, or when all eligible cars will receive it. Switzerland is outside the EU; this is separate from the 15 December EU vote.",
+      "evidence": [
+        "s-tesla-swiss-rollout-20261221"
+      ],
+      "sourceType": "manufacturer",
+      "reviewedAt": "2026-12-21"
+    },
+    {
       "id": "event-25",
       "date": "2026-11-10",
       "precision": "day",
@@ -3341,6 +3365,14 @@ window.FSD_EUROPE = {
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-21",
+      "code": "CH",
+      "type": "availability",
+      "text": "Tesla Europe says Tesla Assisted Driving began rolling out to Swiss owners on 21 December. The announcement does not specify supported hardware, a software build, or when all eligible cars will receive it. Switzerland is outside the EU; this is separate from the 15 December EU vote.",
+      "source": "https://x.com/teslaeurope/status/2134954543490425252",
+      "evidence": "manufacturer"
+    },
     {
       "date": "2026-12-15",
       "code": "",

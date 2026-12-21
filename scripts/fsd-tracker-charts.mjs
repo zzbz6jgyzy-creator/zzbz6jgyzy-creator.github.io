@@ -83,12 +83,12 @@ export function dailyTable(sw){
 }
 
 // ---------- Atlas and Europe ----------
-const STATUS={listed:'Tesla-listed',uncertain:'Scope unresolved',not_listed:'Not on checked list'};
+const STATUS={listed:'Tesla-listed',rolling_out:'Rollout started (Tesla)',uncertain:'Scope unresolved',not_listed:'Not on checked list'};
 const proj=(lon,lat)=>[(lon+180)*1000/360,(90-lat)*500/180];
 // Build-time world map: public-domain Natural Earth land with each tracked market coloured by status. No script needed.
 export function atlasMap(atlas,geo,europe=false){
   const byCode=new Map(atlas.countries.map(c=>[c.code,c]));
-  const paths=atlas.countries.filter(c=>geo.countries[c.code]).map(c=>`<path d="${geo.countries[c.code]}" class="ft-m-${c.status}"><title>${e(c.name)}: ${STATUS[c.status]}</title></path>`).join('');
+  const paths=atlas.countries.filter(c=>geo.countries[c.code]).map(c=>`<path d="${geo.countries[c.code]}" class="ft-m-${c.status==='rolling_out'?'uncertain':c.status}"><title>${e(c.name)}: ${STATUS[c.status]}</title></path>`).join('');
   const vb=europe?'462 50 152 106':'0 20 1000 400';
   const off={NL:[-4,-3],BE:[-2,4.5],SI:[-4.5,-3.5],HR:[3.5,4.5],DK:[0,-3],CZ:[0,-1]};
   const labels=europe?atlas.countries.filter(c=>c.status==='listed'&&c.region==='Europe').map(c=>{const [x,y]=proj(c.lon,c.lat),[dx,dy]=off[c.code]||[0,0];return `<text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" class="ft-m-lab" text-anchor="middle">${e(c.code)}</text>`;}).join(''):'';
