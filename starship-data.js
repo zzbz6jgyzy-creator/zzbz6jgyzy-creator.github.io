@@ -1,5 +1,5 @@
 window.STARSHIP = {
-  updated: "2026-12-20",
+  updated: "2026-12-21",
   note:
     "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Not affiliated with SpaceX.",
   next: {
@@ -8,20 +8,32 @@ window.STARSHIP = {
     "end": "2026-12-21T16:15:00-06:00",
     "precision": "datetime",
     "confirmed": false,
-    "inFlight": false,
+    "inFlight": true,
     "pad": "Starbase Pad 2",
     "booster": "B23",
     "ship": "S43",
     "block": "V3",
     "officialSource": "https://www.spacex.com/launches/starship-flight-16",
-    "headline": "Monday 21 December window · liftoff time TBC",
+    "headline": "Booster 23 caught · Ship 43 in flight",
     "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
-    "tested": "SpaceX is targeting Monday, 21 December, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC). The Sunday attempt was scrubbed after a significant leak in the ground-side propellant system. An exact liftoff time has not been confirmed. Ship 43 was stacked on Booster 23 at Starbase Pad 2 on 19 December. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. On 20 December, Booster 24 was seen heading back to the Florida Gigabay for engine installation ahead of a planned January static fire, not a launch. Booster 24 is not part of Flight 16.",
+    "tested": "Starship Flight 16 lifted off from Starbase Pad 2 at about 3:14 p.m. CT (21:14 UTC) on 21 December. SpaceX confirmed the tower caught Booster 23, the first catch of a third-generation Super Heavy. Ship 43 remains in flight. Payload deployment and the ship’s own catch are separate milestones.",
     "objectives": [
       "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
       "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
     ],
     "coverage": [
+      {
+        "label": "SpaceX: Flight 16 liftoff",
+        "url": "https://x.com/SpaceX/status/2135121847352004900"
+      },
+      {
+        "label": "SpaceX: Booster 23 caught",
+        "url": "https://x.com/SpaceX/status/2135123539711697034"
+      },
+      {
+        "label": "SpaceX: Official Flight 16 webcast",
+        "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+      },
       {
         "label": "SpaceX: Monday target and explanation of Sunday’s scrub",
         "url": "https://x.com/SpaceX/status/2134762953823904135"
@@ -70,6 +82,7 @@ window.STARSHIP = {
   },
 
   schedule: [
+    { date: "2026-12-21", mission: 16, confirmed: true, change: "SpaceX confirmed the tower caught Booster 23 after launch from Starbase Pad 2. Ship 43 remains in flight.", source: { outlet: "SpaceX on X", url: "https://x.com/SpaceX/status/2135123539711697034" } },
     {
       date: "2026-11-14",
       mission: 15,

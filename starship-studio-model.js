@@ -32,6 +32,7 @@
  function scheduleState(next,now=Date.now()){
   if(next.confirmed===true&&next.precision==='second'&&next.officialTime&&Number.isFinite(Date.parse(next.officialTime))&&safeURL(next.officialSource)&&/^https:\/\/(?:www\.)?spacex\.com\//.test(next.officialSource)){const diff=Date.parse(next.officialTime)-now;return diff>0?{kind:'countdown',target:next.officialTime,seconds:Math.floor(diff/1000),label:'SpaceX target launch time'}:{kind:'elapsed',label:'Published target time has passed; verify launch status'};}
   const open=windowOpen(next),close=windowClose(next),parts=open&&ctParts(open);
+  if(next.inFlight&&next.number===16)return{kind:'in-flight',label:next.title,reference:day(next.referenceDate)?next.referenceDate:null,open,close};
   if(open&&close&&now>=Date.parse(close)){
     if(next.inFlight)return{kind:'in-flight',label:'Ship 42 caught at Starbase',reference:day(next.referenceDate)?next.referenceDate:null,open,close};
     return{kind:'elapsed',label:'Published window has closed; verify launch status',reference:day(next.referenceDate)?next.referenceDate:null,open,close};
