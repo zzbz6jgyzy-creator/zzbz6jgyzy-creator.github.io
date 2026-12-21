@@ -6,7 +6,34 @@
     <atom:link href="https://superchargeddaily.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Original Tesla, SpaceX and SpaceXSI reporting, plus tracker changes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:07:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:20:00 +0000</lastBuildDate>
+    <item>
+      <title>Texas offers Tesla a $40 million chip grant for an $8 billion research fab at Giga Texas</title>
+      <link>https://superchargeddaily.com/dispatch/texas-gives-tesla-40-million-chip-grant-for-8-billion-research-fab-at-giga-texas.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/texas-gives-tesla-40-million-chip-grant-for-8-billion-research-fab-at-giga-texas.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:20:00 +0000</pubDate>
+      <category>Chips</category>
+      <description>Texas offered Tesla a $40 million semiconductor grant for a 2 million sq ft research fab at Giga Texas worth $8 billion. How it compares with Samsung and SpaceX.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/gigafactory-texas-building-1-2022.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Musk sets the Grok Bot rule: pay at least break-even, or let Grok train on your data</title>
+      <link>https://superchargeddaily.com/dispatch/musk-sets-grok-bot-rule-users-pay-at-least-break-even-or-let-grok-train-on-their-data.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/musk-sets-grok-bot-rule-users-pay-at-least-break-even-or-let-grok-train-on-their-data.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:19:00 +0000</pubDate>
+      <category>Grok Bot</category>
+      <description>Musk says Grok Bot usage limits follow one rule: revenue must at least break even or users must allow training. What opting in appears to do, and what is still unclear.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/balticservers-data-center.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Grok Build's cloud agents now get Mac virtual machines and Android emulators</title>
+      <link>https://superchargeddaily.com/dispatch/grok-build-cloud-agents-get-mac-virtual-machines-and-android-emulators-for-mobile-apps.html</link>
+      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/grok-build-cloud-agents-get-mac-virtual-machines-and-android-emulators-for-mobile-apps.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:18:00 +0000</pubDate>
+      <category>Grok Build</category>
+      <description>Grok Build Cloud Agents now run on macOS virtual machines in beta with Xcode and the iOS Simulator, and Linux agents can run the Android emulator. What ships and what is unclear.</description>
+      <enclosure url="https://superchargeddaily.com/assets/dispatch/macbook-pro-16-2021.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Judge tentatively upholds California finding that Tesla's &quot;Autopilot&quot; and &quot;Full Self-Driving&quot; names misled buyers</title>
       <link>https://superchargeddaily.com/dispatch/judge-tentatively-upholds-california-dmv-finding-that-tesla-autopilot-and-fsd-names-misled-buyers.html</link>
@@ -449,7 +476,7 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 12 days are left</title>
+      <title>FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 10 days are left</title>
       <link>https://superchargeddaily.com/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html</link>
       <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html</guid>
       <pubDate>Tue, 08 Dec 2026 17:34:04 +0000</pubDate>
@@ -701,31 +728,12 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/ng25-liftoff.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Tesla's 2026.44.3.1 lets you warm the battery for fast charging by hand, from the car or the app. How it works and what Tesla hasn't said</title>
-      <link>https://superchargeddaily.com/dispatch/tesla-manual-battery-preconditioning.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-manual-battery-preconditioning.html</guid>
-      <pubDate>Sun, 29 Nov 2026 17:12:00 +0000</pubDate>
-      <category>Software</category>
-      <description>Tesla software update 2026.44.3.1, released 26 Nov, adds manual battery preconditioning for DC fast charging on every Model S, 3, X, Y and Cybertruck. Start about an hour before charging; the battery then holds its temperature for 30 minutes. How it compares with the automatic version, what else is in the update, and the open questions.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/supercharger-inyokern-2026.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Canada's China-EV quota is a third used, yet Tesla's Shanghai Model 3 is paused. What Ottawa's own monthly data shows</title>
-      <link>https://superchargeddaily.com/dispatch/tesla-canada-china-quota-model-3-pause.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-canada-china-quota-model-3-pause.html</guid>
-      <pubDate>Sun, 29 Nov 2026 17:10:00 +0000</pubDate>
-      <category>Sales &amp; markets</category>
-      <description>Canada's quota for China-built EVs is 49,000 vehicles at a 6.1% tariff, and Global Affairs Canada's 27 Nov report shows 16,306 used and 32,694 left. Tesla still paused orders for its Shanghai-built Model 3 Premium in October, saying its import quota was exhausted. The month-by-month numbers, the 90% claim and what nobody has published.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/giga-shanghai-aerial-2023.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Norway's fund votes against Musk's $158 billion pay line but backs Robyn Denholm, splitting from ISS and Glass Lewis</title>
-      <link>https://superchargeddaily.com/dispatch/tesla-annual-meeting-norway-denholm-vote.html</link>
-      <guid isPermaLink="true">https://superchargeddaily.com/dispatch/tesla-annual-meeting-norway-denholm-vote.html</guid>
-      <pubDate>Sat, 28 Nov 2026 17:28:00 +0000</pubDate>
-      <category>Shareholders</category>
-      <description>Norges Bank Investment Management, which owns about 1% of Tesla, will vote against the advisory vote on 2025 executive pay at Tesla's 3 Dec annual meeting, where Musk's reported pay is $158.4 billion, and will back Musk, chair Robyn Denholm and JB Straubel — the opposite of ISS and Glass Lewis on Denholm.</description>
-      <enclosure url="https://superchargeddaily.com/assets/dispatch/gigafactory-texas-building-1-2022.jpg" type="image/jpeg" />
+      <title>Tracker: Most common sample build</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:most-common-2026-12-21T09:16:10.000Z-2026.44.3.2-22.1</guid>
+      <pubDate>Mon, 21 Dec 2026 09:16:10 +0000</pubDate>
+      <category>software</category>
+      <description>Most common sample build changed from 2026.44.3.2@22 to 2026.44.3.2@22.1.</description>
     </item>
     <item>
       <title>Tracker: 2026.44.25.2</title>
@@ -814,14 +822,6 @@
       <pubDate>Thu, 10 Dec 2026 04:18:00 +0000</pubDate>
       <category>software</category>
       <description>2026.38.6.13 moved from 314 to 358 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
-    </item>
-    <item>
-      <title>Tracker: Flight 15 change</title>
-      <link>https://superchargeddaily.com/starship.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starship.html#logged-starship:schedule-2026-11-14T00:00:00.000Z-SpaceX:-Mechazilla-catches-Sta</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <category>starship</category>
-      <description>SpaceX: Mechazilla catches Starship! Congratulations to the entire SpaceX team on this incredible achievement! First ship return-to-launch-site catch at Starbase, 4:21 p.m. ET (1:21 p.m. PT). Booster 22 was not caught (Gulf splashdown, 13 Nov).</description>
     </item>
   </channel>
 </rss>

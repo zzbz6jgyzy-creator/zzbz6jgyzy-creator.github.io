@@ -1,3 +1,9 @@
+## 21 Dec 2026
+
+- Published three 20 Dec dispatch stories directly to `main` (Starship Flight 16 held back after Sunday scrub): Texas $40M TSIF chip grant offer for Tesla's $8B Giga Texas research fab (lead), Musk's Grok Bot break-even-or-train rule (with licensed BalticServers data-centre photo), and Grok Build Cloud Agents macOS VMs and Android emulators.
+- Added 20 Dec update lines on `terafab-top-20-gdp-math`, `grok-bot-higher-tiers-negative-margin`, and `grok-build-open-apps`.
+- Updated FSD v15.0.3 December countdown from 12 days left to 10 days left (31 − 21 = 10).
+
 ## 19 Dec 2026 (evening dispatch)
 
 - Dispatch (evening): four original stories in one publish, all dated 19 Dec. Article 1 uses Friday 18 Dec's TSLA close ($393.33 vs Thursday $376.03). Articles 2–4 carry no share price.
