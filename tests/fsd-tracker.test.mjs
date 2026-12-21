@@ -213,3 +213,4 @@ test('map is a build-time SVG that shares its geometry, and the page stays light
   assert.ok(Buffer.byteLength(page)<280*1024,'page HTML under 280 KB');
   assert.ok(!/<script[^>]*src="[^"]*(leaflet|mapbox|d3|topojson)/i.test(page.replace(/\/assets\/js\/[\w-]+\.bundle\.[0-9a-f]+\.js/g,'')),'no map library (our own hashed bundles removed first)');
 });
+test('Swiss rollout is shown without changing the last checked worldwide list',()=>{assert.equal(d.atlas.countries.find(c=>c.code==='CH').status,'rolling_out');assert.equal(d.atlas.countries.filter(c=>c.status==='listed').length,24);assert.match(fs.readFileSync('fsd-tracker.html','utf8'),/Tesla Europe confirms rollout started in Switzerland/);});
