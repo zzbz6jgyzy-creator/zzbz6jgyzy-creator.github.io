@@ -55,6 +55,8 @@ const next = shipCatalog.window.STARSHIP.next;
 const flight16 = events.events["starship-flight-16"];
 if (flight16.status === "cancelled" && next.flight === 16 && !next.inFlight && next.confirmed === false && !next.start && !next.end)
   ok("Flight 16 preserves the scrubbed calendar slot without advertising it as the next tracker window");
+else if (flight16.status === "in-flight" && next.flight === 16 && next.inFlight && next.start === flight16.start && next.end === flight16.end && flight16.sources.includes("https://x.com/SpaceX/status/2135121847352004900"))
+  ok("Flight 16 retains its published launch window while showing sourced in-flight status");
 else if (flight16.status !== "cancelled" && next.flight === 16 && !next.inFlight && next.confirmed === false && next.start === flight16.start && next.end === flight16.end)
   ok("Flight 16 uses the shared published window without a confirmed liftoff time");
 else bad("Flight 16 launch window", "Starship tracker and shared event window disagree");

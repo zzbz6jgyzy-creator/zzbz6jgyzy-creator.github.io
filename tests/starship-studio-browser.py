@@ -75,6 +75,17 @@ async def main():
     if mode=='storage-blocked':
      await page.locator('.ss-flight>summary').click();await page.locator('#ss-save-flight').click();assert 'visit only'in await page.locator('#ss-flight-status').inner_text()
    assert not errors,(mode,errors);assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),mode;await c.close()
-  c,page,errors,_=await context(timezone='Pacific/Kiritimati');await page.locator('.ss-nav [data-view=next]').click();assert PLAN_DATE in await page.locator('.ss-planning-date').inner_text(),PLAN_DATE;clock=(await page.locator('#ss-clock-label').inner_text()).lower();assert (any(state in clock for state in ('window opens','window is open','window has closed')) if DATA['next'].get('windowOpen') else 'awaiting a confirmed launch time' in clock),clock;assert 'caught' not in clock;await c.close();print('PASS: failed/older/malformed sources, blocked storage, malformed preferences, readable no/blocked-JS page, calendar-date timezone and tentative next-flight window',flush=True)
+  c,page,errors,_=await context(timezone='Pacific/Kiritimati')
+  await page.locator('.ss-nav [data-view=next]').click()
+  assert PLAN_DATE in await page.locator('.ss-planning-date').inner_text(),PLAN_DATE
+  clock=(await page.locator('#ss-clock-label').inner_text()).lower()
+  if DATA['next'].get('inFlight') and DATA['next'].get('number') == 16:
+   assert DATA['next']['title'].lower() in clock,clock
+   assert 'booster 23 caught' in clock and 'ship 43 in flight' in clock,clock
+  else:
+   assert (any(state in clock for state in ('window opens','window is open','window has closed')) if DATA['next'].get('windowOpen') else 'awaiting a confirmed launch time' in clock),clock
+   assert 'caught' not in clock
+  await c.close()
+  print('PASS: fallbacks and timezone preserve either the planning window or verified Flight 16 status',flush=True)
   await browser.close()
 asyncio.run(main())
