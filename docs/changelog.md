@@ -1,5 +1,6 @@
 ## 21 Dec 2026
 
+- Published 21 Dec evening dispatch (4 stories): Starship Flight 16 Sunday ground-leak scrub and Monday 4:00pm ET retry (lead), Musk and SpaceX shares landing in kids' Trump Accounts (with independent Falcon 9 hero and live 12:09pm ET SPCX quote), South Korea KATRI technical review of Tesla FSD for China-built cars, and SpaceX refiring flown Ship 42 Raptors at McGregor.
 - Published three 20 Dec dispatch stories directly to `main` (Starship Flight 16 held back after Sunday scrub): Texas $40M TSIF chip grant offer for Tesla's $8B Giga Texas research fab (lead), Musk's Grok Bot break-even-or-train rule (with licensed BalticServers data-centre photo), and Grok Build Cloud Agents macOS VMs and Android emulators.
 - Added 20 Dec update lines on `terafab-top-20-gdp-math`, `grok-bot-higher-tiers-negative-margin`, and `grok-build-open-apps`.
 - Updated FSD v15.0.3 December countdown from 12 days left to 10 days left (31 − 21 = 10).
