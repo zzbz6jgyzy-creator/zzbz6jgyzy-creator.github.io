@@ -752,12 +752,12 @@
       <description>2026.44.25.8 moved from 222 to 362 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
-      <title>Tracker: Starlink in orbit</title>
+      <title>Tracker: Starlink McDowell snapshot</title>
       <link>https://superchargeddaily.com/starlink.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-21T12:03:12.000Z-11141</guid>
       <pubDate>Mon, 21 Dec 2026 12:03:12 +0000</pubDate>
       <category>starlink</category>
-      <description>Starlink in orbit changed from 11153 to 11141.</description>
+      <description>McDowell snapshot: inOrbit 11,153 → 11,141; working 11,138 → 11,122; operational 9,284 → 9,758. This is a published table snapshot, not a live operator feed.</description>
     </item>
     <item>
       <title>Tracker: 2026.44.26</title>
@@ -800,14 +800,6 @@
       <description>2026.44.25 moved from 333 to 379 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
-      <title>Tracker: Starlink McDowell snapshot</title>
-      <link>https://superchargeddaily.com/starlink.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-14T21:11:15.000Z-11153</guid>
-      <pubDate>Mon, 14 Dec 2026 21:11:15 +0000</pubDate>
-      <category>starlink</category>
-      <description>McDowell snapshot: inOrbit 11,171 → 11,153; working 11,156 → 11,138; operational 9,278 → 9,284. This is a published table snapshot, not a live operator feed.</description>
-    </item>
-    <item>
       <title>Tracker: Flight 15 change</title>
       <link>https://superchargeddaily.com/starship.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/starship.html#logged-starship:schedule-2026-11-14T00:00:00.000Z-SpaceX:-Mechazilla-catches-Sta</guid>
@@ -822,6 +814,14 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
       <category>fsd</category>
       <description>Tesla Europe: &quot;Now approved in Latvia. Rollout begins soon.&quot; No date given.</description>
+    </item>
+    <item>
+      <title>Tracker: availability</title>
+      <link>https://superchargeddaily.com/fsd-europe.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/fsd-europe.html#logged-fsd:availability-2026-10-23T00:00:00.000Z-Tesla-s-current-support-page-li</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <category>fsd</category>
+      <description>Tesla’s current support page lists nine European markets. The country list and vehicle eligibility conditions are tracked separately from legal recognition and individual installations.</description>
     </item>
   </channel>
 </rss>
