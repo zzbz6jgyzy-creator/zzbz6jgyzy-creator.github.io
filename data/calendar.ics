@@ -510,7 +510,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:starship-16@superchargeddaily.com
 DTSTAMP:20261221T150117Z
-DTSTART:20261221T211400Z
+DTSTART:20261221T210000Z
+DTEND:20261221T221500Z
 SUMMARY:[Target] Starship Flight 16
 DESCRIPTION:In progress · source reported\nStarship Flight 16 lifted off f
  rom Starbase Pad 2 at about 3:14 p.m. CT (21:14 UTC) on 21 December. Space

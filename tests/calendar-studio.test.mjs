@@ -41,8 +41,15 @@ test('Flight 16 preserves its historical window and exports a scrub as cancelled
   assert.equal(flight.precision, 'datetime');
   assert.ok(M.dated(flight));
   assert.equal(flight.start, source.start);
-  assert.equal(flight.end, source.end);
-  assert.ok(Date.parse(flight.end) > Date.parse(flight.start));
+  assert.equal(flight.end, source.end || '');
+  if (/in.?flight/i.test(flight.status)) {
+    assert.match(M.label(flight), /In progress/);
+    assert.ok(!M.windowOpen(flight, Date.parse(flight.end) + 60_000));
+    assert.ok(M.upcoming(flight, Date.parse(flight.start) + 60_000));
+    assert.match(flight.note, /lifted off.*caught Booster 23/i);
+  } else {
+    assert.ok(Date.parse(flight.end) > Date.parse(flight.start));
+  }
   assert.match(flight.where, /Starbase.*Pad 2/i);
   assert.ok(flight.sources.some(s => s.href === 'https://www.spacex.com/launches/starship-flight-16'));
   const ics = M.calendar([flight], '2026-12-15T00:00:00Z');
@@ -54,6 +61,7 @@ test('Flight 16 preserves its historical window and exports a scrub as cancelled
     assert.match(ics, /STATUS:TENTATIVE/);
   }
   assert.match(M.calendar([{...flight,status:'expected'}]), /STATUS:TENTATIVE/);
+  assert.match(M.calendar([{...flight,status:'cancelled'}]), /STATUS:CANCELLED/);
 });
 
 test('only an explicit nonterminal launch window stays upcoming until its close',()=>{
