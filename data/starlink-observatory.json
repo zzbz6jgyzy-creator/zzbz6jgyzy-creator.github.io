@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "countsAt": "2026-12-21T12:03:12Z",
+ "countsAt": "2026-12-21T21:40:08Z",
  "source": "https://planet4589.org/space/con/star/stats.html",
  "totals": {
   "launched": 13122,
@@ -14,8 +14,8 @@
   "dead": 18,
   "graveyard": 0,
   "working": 11122,
-  "retiring": 908,
-  "outOfConstellation": 293,
+  "retiring": 911,
+  "outOfConstellation": 290,
   "anomalous": 0,
   "reserve": 34,
   "special": 0,
@@ -72,8 +72,8 @@
    "dead": 6,
    "graveyard": 0,
    "working": 2523,
-   "retiring": 420,
-   "outOfConstellation": 135,
+   "retiring": 423,
+   "outOfConstellation": 132,
    "anomalous": 0,
    "reserve": 14,
    "special": 0,
@@ -21893,6 +21893,13 @@
   },
   {
    "updated": "2026-12-21T12:03:12Z",
+   "inOrbit": 11141,
+   "working": 11122,
+   "operational": 9758,
+   "launched": 13122
+  },
+  {
+   "updated": "2026-12-21T21:40:08Z",
    "inOrbit": 11141,
    "working": 11122,
    "operational": 9758,
