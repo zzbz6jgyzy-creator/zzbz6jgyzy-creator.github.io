@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-22T19:14:59Z",
- "checked": "2026-12-22T19:14:59Z",
+ "updated": "2026-12-22T23:50:05Z",
+ "checked": "2026-12-22T23:50:05Z",
  "results": [
   {
    "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
@@ -49,7 +49,7 @@
      "name": null
     }
    },
-   "last_updated": "2026-11-22T05:34:51Z"
+   "last_updated": "2026-12-22T20:05:54Z"
   },
   {
    "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
@@ -328,12 +328,35 @@
    "last_updated": "2026-12-19T17:06:24Z"
   },
   {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-21T21:13:57Z",
+   "window_start": "2026-12-21T21:00:00Z",
+   "window_end": "2026-12-21T22:15:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+   "status": {
+    "name": "Launch Successful",
+    "abbrev": "Success"
+   },
+   "net_precision": {
+    "name": "Second",
+    "abbrev": "SEC"
+   },
+   "pad": {
+    "name": null,
+    "location": {
+     "name": null
+    }
+   },
+   "last_updated": "2026-12-22T19:51:54Z"
+  },
+  {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-23T20:02:00Z",
    "window_start": "2026-12-23T20:02:00Z",
    "window_end": "2026-12-24T00:02:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
    "status": {
     "name": "Go for Launch",
     "abbrev": "Go"
@@ -1101,7 +1124,7 @@
    "net": "2027-01-03T08:50:00Z",
    "window_start": "2027-01-03T08:50:00Z",
    "window_end": "2027-01-03T12:50:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json",
    "status": {
     "name": "To Be Confirmed",
     "abbrev": "TBC"
@@ -1229,7 +1252,7 @@
    "net": "2027-01-31T00:00:00Z",
    "window_start": "2027-01-31T00:00:00Z",
    "window_end": "2027-01-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1357,7 +1380,7 @@
    "net": "2027-02-28T00:00:00Z",
    "window_start": "2027-02-28T00:00:00Z",
    "window_end": "2027-02-28T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1421,7 +1444,7 @@
    "net": "2027-02-28T00:00:00Z",
    "window_start": "2027-02-28T00:00:00Z",
    "window_end": "2027-02-28T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1549,7 +1572,7 @@
    "net": "2027-03-31T00:00:00Z",
    "window_start": "2027-03-31T00:00:00Z",
    "window_end": "2027-03-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1677,7 +1700,7 @@
    "net": "2027-03-31T00:00:00Z",
    "window_start": "2027-03-31T00:00:00Z",
    "window_end": "2027-03-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1773,7 +1796,7 @@
    "net": "2027-05-31T00:00:00Z",
    "window_start": "2027-05-31T00:00:00Z",
    "window_end": "2027-05-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1805,7 +1828,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1837,7 +1860,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1869,7 +1892,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1901,7 +1924,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1933,7 +1956,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1965,7 +1988,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1997,7 +2020,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2029,7 +2052,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/f3763818-4d71-403d-a10d-aa549c859b5d/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/f3763818-4d71-403d-a10d-aa549c859b5d/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2061,7 +2084,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2125,7 +2148,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2157,7 +2180,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2189,7 +2212,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2253,7 +2276,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
