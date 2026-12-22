@@ -33,6 +33,15 @@ test('status totals describe claims, not distinct product deliveries',()=>{
   assert.ok(new Set(completed.map(p=>p.outcome_date)).size<completed.length,'multiple claim records share a recorded outcome date');
 });
 
+test('later regional and Starship milestones preserve original claim scope and outcomes',()=>{
+  for(const id of ['fsd-eu-china-approval-december-2026','fsd-eu-approval-q1-2027']){
+    const p=record(id);assert.equal(p.status,'In progress');assert.equal(p.last_verified,'2026-12-22');
+    assert.ok(p.evidence.some(x=>x.source.url==='https://x.com/teslaeurope/status/2135389932977836314'));
+  }
+  const flight=record('starship-flight15-next-month');assert.equal(flight.status,'Missed');
+  assert.ok(flight.evidence.some(x=>x.source.url==='https://x.com/SpaceX/status/2135462210201907359'));
+});
+
 test('normalization leaves raw quotes, classifications and presentation metadata unchanged',()=>{
   const before=JSON.stringify(raw),presentation=JSON.stringify(guide);
   M.normalize(raw,guide);
@@ -180,7 +189,7 @@ test('graphics count actual claims and only draw outcomes present in the saved s
 
 test('renderers escape hostile text and preserve honest empty-evidence and missing-title fallbacks',()=>{
   const V=require('../promise-studio-view.js'),p=structuredClone(record('fsd-eu-approval-q1-2027'));
-  p.title='<img src=x onerror="bad">';p.note='<script>bad()</script>';
+  p.title='<img src=x onerror="bad">';p.note='<script>bad()</script>';p.evidence=[];
   const html=V.card(p,d,[],{static:true});
   assert.ok(html.includes('&lt;img src=x onerror=&quot;bad&quot;&gt;'));assert.ok(html.includes('&lt;script&gt;bad()&lt;/script&gt;'));
   assert.doesNotMatch(html,/<img src=x|<script>bad/);

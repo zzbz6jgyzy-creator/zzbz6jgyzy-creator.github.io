@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "promises": [
   {
    "id": "fsd-90-percent-2013",
@@ -2314,10 +2314,20 @@
       "date": "2026-11-14"
      },
      "date": "2026-11-14"
+    },
+    {
+     "text": "The next mission, Flight 16, recovered Booster 23 on 21 December and Ship 43 on 22 December at Starbase. SpaceX confirmed the first recovery of both stages of an orbital launch vehicle on its launch pad. This is a later milestone, not a successful double recovery on Flight 15 or within its November target.",
+     "source": {
+      "outlet": "SpaceX",
+      "title": "First full recovery of an orbital launch vehicle at its launch pad",
+      "url": "https://x.com/SpaceX/status/2135462210201907359",
+      "date": "2026-12-22"
+     },
+     "date": "2026-12-22"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-12-04",
+   "last_verified": "2026-12-22",
    "note": "Flight 15 flew in the stated month (13 Nov 2026) and the ship was caught on 14 Nov. Super Heavy aborted its return and diverted to the Gulf, so the catch of both stages did not happen. Scored Missed on the dual catch; the timing part was met."
   },
   {
@@ -2395,9 +2405,40 @@
    },
    "deadline": "2027-03-31",
    "status": "In progress",
-   "evidence": [],
+   "evidence": [
+    {
+     "text": "Tesla announced that the staged customer rollout had started in Switzerland on 21 December. Switzerland is not an EU member state.",
+     "source": {
+      "outlet": "Tesla Europe",
+      "title": "Tesla Assisted Driving rollout starts in Switzerland",
+      "url": "https://x.com/teslaeurope/status/2134954543490425252",
+      "date": "2026-12-21"
+     },
+     "date": "2026-12-21"
+    },
+    {
+     "text": "On 21 December, Tesla announced assisted-driving rollout in Switzerland, and on 22 December it announced rollout in Germany. These are national releases, not a single EU-wide activation or evidence of Chinese regulatory approval.",
+     "source": {
+      "outlet": "Tesla Europe",
+      "title": "Tesla Assisted Driving rollout starts in Germany",
+      "url": "https://x.com/teslaeurope/status/2135389932977836314",
+      "date": "2026-12-22"
+     },
+     "date": "2026-12-22"
+    },
+    {
+     "text": "Germany's Federal Ministry of Transport confirmed on 22 December that Germany accepted the Dutch provisional type approval nationally under Article 39(5) of Regulation (EU) 2018/858. The Commission's formal EU-wide decision and Dutch authority's amendment remain separate.",
+     "source": {
+      "outlet": "German Federal Ministry of Transport",
+      "title": "Tesla Assisted Driving approved in Germany: 22 December update",
+      "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+      "date": "2026-12-22"
+     },
+     "date": "2026-12-22"
+    }
+   ],
    "revisions": [],
-   "last_verified": "2026-11-04",
+   "last_verified": "2026-12-22",
    "note": "Said in Musk's opening remarks on the Q3 2026 call (21 Oct 2026). He added that approval is \"not a timeframe we control\". Q1 is read as Q1 2027."
   },
   {
@@ -2505,10 +2546,40 @@
       "date": "2026-12-15"
      },
      "date": "2026-12-15"
+    },
+    {
+     "text": "Tesla announced that the staged customer rollout had started in Switzerland on 21 December. Switzerland is not an EU member state.",
+     "source": {
+      "outlet": "Tesla Europe",
+      "title": "Tesla Assisted Driving rollout starts in Switzerland",
+      "url": "https://x.com/teslaeurope/status/2134954543490425252",
+      "date": "2026-12-21"
+     },
+     "date": "2026-12-21"
+    },
+    {
+     "text": "On 21 December, Tesla announced assisted-driving rollout in Switzerland, and on 22 December it announced rollout in Germany. These are national releases, not a single EU-wide activation or evidence of Chinese regulatory approval.",
+     "source": {
+      "outlet": "Tesla Europe",
+      "title": "Tesla Assisted Driving rollout starts in Germany",
+      "url": "https://x.com/teslaeurope/status/2135389932977836314",
+      "date": "2026-12-22"
+     },
+     "date": "2026-12-22"
+    },
+    {
+     "text": "Germany's Federal Ministry of Transport confirmed on 22 December that Germany accepted the Dutch provisional type approval nationally under Article 39(5) of Regulation (EU) 2018/858. The Commission's formal EU-wide decision and Dutch authority's amendment remain separate.",
+     "source": {
+      "outlet": "German Federal Ministry of Transport",
+      "title": "Tesla Assisted Driving approved in Germany: 22 December update",
+      "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+      "date": "2026-12-22"
+     },
+     "date": "2026-12-22"
     }
    ],
    "revisions": [],
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-22",
    "note": "Regulators decide the timing, not Tesla. From the 3 Dec 2026 shareholder meeting, as printed in a third-party transcript."
   },
   {

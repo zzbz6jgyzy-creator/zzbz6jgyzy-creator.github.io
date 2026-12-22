@@ -55,7 +55,7 @@ async def main():
    if mode in ['nojs','malformed']:
     assert await page.locator('.gx-product-tabs').is_hidden()
     assert await page.locator('.gx-product-panel:visible').count()==6
-    assert await page.locator('.gx-model-card').count()==3
+    assert await page.locator('.gx-model-card').count()==4
     await tap(page,'#lesson-source-check>summary')
     assert await page.locator('#lesson-source-check').get_attribute('open')is not None
     assert await page.locator('#lesson-source-check .gx-example').is_visible()

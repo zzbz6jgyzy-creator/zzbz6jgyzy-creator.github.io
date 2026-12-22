@@ -17,12 +17,14 @@ const clone = x => structuredClone(x);
 test('the guide has six distinct surfaces, twelve actionable lessons and a dated official source trail', () => {
   assert.equal(d.products.length, 6);
   assert.equal(d.lessons.length, 12);
-  assert.equal(d.sources.length, 18);
+  assert.equal(d.sources.length, 19);
   assert.match(d.checked, /^\d{4}-\d{2}-\d{2}$/);
   const latestBot = d.releases.find(release => release.source === 'bot-changelog');
-  assert.equal(latestBot.date, '2026-12-16');
-  assert.equal(latestBot.type, 'Bot / v1.12.1');
-  assert.ok(d.sources.find(source => source.id === 'bot-changelog').note.includes('v1.12.1'));
+  assert.equal(latestBot.date, '2026-12-20');
+  assert.equal(latestBot.type, 'Bot / v1.14.0');
+  assert.ok(d.sources.find(source => source.id === 'bot-changelog').note.includes('1.14.0'));
+  assert.ok(d.releases.some(r=>r.type==='Bot / v1.13.1' && r.date==='2026-12-18'));
+  assert.ok(d.releases.some(r=>r.type==='Bot / v1.12.1' && r.date==='2026-12-16'));
   for (const level of d.levels) assert.equal(d.lessons.filter(l=>l.level===level.id).length, 3);
   for (const l of d.lessons) {
     assert.ok(l.intro.length > 100);
@@ -55,6 +57,9 @@ test('model comparisons keep context, modality and separate prices instead of in
   assert.equal(flagship.context,500000);assert.equal(long.context,1000000);
   assert.equal(flagship.input,2);assert.equal(flagship.output,6);
   assert.equal(long.input,1.25);assert.equal(long.output,2.5);
+  const older=d.models.find(m=>m.id==='grok-4.5');
+  assert.equal(older.context,500000);assert.equal(older.cached,.30);assert.equal(older.long_cached,.60);
+  assert.equal(older.threshold,200000);assert.equal(older.long_output,12);
   const view=V.model(flagship,d);
   assert.match(view,/500,000 tokens/);
   assert.match(view,/short-context/);
