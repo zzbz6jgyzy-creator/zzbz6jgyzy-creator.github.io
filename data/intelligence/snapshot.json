@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:16:04.820Z",
+  "generatedAt": "2026-12-22T20:32:44.969Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -288,7 +288,7 @@
       "field": "status-counts",
       "value": "Delivered:7,Delivered late:11,In progress:20,Missed:28,Revised:5",
       "label": "Promise status mix",
-      "at": "2026-12-15T00:00:00.000Z",
+      "at": "2026-12-22T00:00:00.000Z",
       "evidence": "historical",
       "source": "data/promises.json",
       "sourceUrl": "",
