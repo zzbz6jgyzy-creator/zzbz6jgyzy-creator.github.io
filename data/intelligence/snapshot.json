@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:00:54.112Z",
+  "generatedAt": "2026-12-22T08:01:49.542Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -176,9 +176,9 @@
       "field": "newest-reporting",
       "value": "2026.44.100",
       "label": "Newest reporting build",
-      "at": "2026-12-22T01:36:37.000Z",
+      "at": "2026-12-22T08:01:43.000Z",
       "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample (3840 cars)",
+      "source": "Teslascope sample (3844 cars)",
       "sourceUrl": "https://teslascope.com/software",
       "href": "/updates.html",
       "summary": "A version appearing in a public sample is not the same as Tesla offering it to a given car."
@@ -204,7 +204,7 @@
       "field": "most-common",
       "value": "2026.44.3.2@22",
       "label": "Most common sample build",
-      "at": "2026-12-22T01:36:37.000Z",
+      "at": "2026-12-22T08:01:43.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
@@ -232,7 +232,7 @@
       "field": "in-orbit",
       "value": "11141",
       "label": "Starlink in orbit",
-      "at": "2026-12-21T12:03:12.000Z",
+      "at": "2026-12-21T21:40:08.000Z",
       "evidence": "independently_corroborated",
       "source": "Jonathan McDowell Starlink statistics",
       "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
