@@ -1,3 +1,9 @@
+## 22 Dec 2026
+
+- Published 22 Dec evening dispatch (4 stories): Starship Flight 16 V3 booster catch, 24 Starlink V3 deployment & Ship 43 catch watch (lead); Tesla Assisted Driving launch in Germany under Article 39(5); SpaceX IR confirmation of 9.2M children / 18.4M shares in Trump Accounts; and AT&T/T-Mobile/Verizon JV agreement in principle with AST SpaceMobile (verified Mon 21 Dec closes & Tue 12:05pm ET prices).
+- Added 22 Dec update lines on `starship-flight-16-scrubbed-by-ground-propellant-leak-spacex-tries-again-monday-4pm-et`, `eu-countries-approve-tesla-assisted-driving-commission-publication-next`, and `musk-and-spacex-shares-land-in-kids-trump-accounts-two-per-child-monthly-top-ups-promised`.
+- Updated FSD v15.0.3 December countdown from 10 days left to 9 days left (31 − 22 = 9).
+
 ## 21 Dec 2026
 
 - Published 21 Dec evening dispatch (4 stories): Starship Flight 16 Sunday ground-leak scrub and Monday 4:00pm ET retry (lead), Musk and SpaceX shares landing in kids' Trump Accounts (with independent Falcon 9 hero and live 12:09pm ET SPCX quote), South Korea KATRI technical review of Tesla FSD for China-built cars, and SpaceX refiring flown Ship 42 Raptors at McGregor.
