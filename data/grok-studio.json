@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-18",
+  "checked": "2026-12-22",
   "sources": [
     {
       "id": "grok",
@@ -25,6 +25,12 @@
       "title": "Grok 4.6 model reference",
       "url": "https://docs.x.ai/developers/models/grok-4.6",
       "note": "Context, modalities, tools and reasoning for the earlier general-purpose model."
+    },
+    {
+      "id": "grok45",
+      "title": "Grok 4.5 model reference",
+      "url": "https://docs.x.ai/developers/models/grok-4.5",
+      "note": "Context, modalities, tool support and base token rates."
     },
     {
       "id": "grok43",
@@ -96,7 +102,7 @@
       "id": "bot-changelog",
       "title": "Grok Bot changelog",
       "url": "https://x.ai/changelog/bot",
-      "note": "Versioned feature changes; checked through v1.12.1 (16 December 2026)."
+      "note": "Official changelog reviewed through the 20 December 2026 entry (Desktop 1.14.0+)."
     },
     {
       "id": "grok47-launch",
@@ -277,6 +283,25 @@
       "tools": "Function calling + structured outputs",
       "summary": "An earlier model listed in the current pricing table. Equal token rates do not imply equal task performance.",
       "source": "grok46"
+    },
+    {
+      "id": "grok-4.5",
+      "name": "Grok 4.5",
+      "label": "Earlier coding reference",
+      "context": 500000,
+      "input": 2,
+      "cached": 0.3,
+      "output": 6,
+      "long_input": 4,
+      "long_cached": 0.6,
+      "long_output": 12,
+      "threshold": 200000,
+      "input_modes": "Text + images",
+      "output_modes": "Text",
+      "reasoning": "Configurable",
+      "tools": "Function calling + structured outputs",
+      "summary": "An earlier listed coding model with the same standard input and output rates as Grok 4.7, but lower cached-input rates.",
+      "source": "grok45"
     },
     {
       "id": "grok-4.3",
@@ -783,6 +808,22 @@
     }
   ],
   "releases": [
+    {
+      "id": "bot-1140",
+      "date": "2026-12-20",
+      "type": "Bot / v1.14.0",
+      "title": "Personal Slack Bots, task handoff and Point and Chat",
+      "summary": "The official 20 December changelog lists Desktop 1.14.0+ features: tag your Bot in a Slack thread or message it directly, and it can use relevant work from your other Bots or route tasks to the appropriate Bot. Slack voice and attachment handling improved. Point and Chat stays above other apps after sending, and the composer can find apps you have not connected. These capabilities depend on the app version and account or team settings.",
+      "source": "bot-changelog"
+    },
+    {
+      "id": "bot-1131",
+      "date": "2026-12-18",
+      "type": "Bot / v1.13.1",
+      "title": "Read aloud, persistent skill files and Teams channel routines",
+      "summary": "The 18 December changelog lists Desktop 1.13.1+ Read aloud and selection chips for Point and Chat. Bots can keep supplied background information and save files with skills. A Microsoft Teams channel routine can receive posts without a Bot mention once approved by a team owner or admin. Some changes apply to earlier versions or require team controls.",
+      "source": "bot-changelog"
+    },
     {
       "id": "bot-1121",
       "date": "2026-12-16",
