@@ -1,75 +1,71 @@
 window.STARSHIP = {
-  updated: "2026-12-20",
+  updated: "2026-12-22",
   note:
-    "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 15: Mechazilla caught Ship 42 at Starbase at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov; Booster 22 was not caught (Gulf splashdown). Not affiliated with SpaceX.",
+    "Based on SpaceX flight pages, SpaceX posts on X and public launch records. Outcomes are our assessment of the whole flight, not SpaceX’s official verdict. Flight 16: Booster 23 and Ship 43 caught at Starbase on 21 and 22 Dec; the first full recovery of an orbital launch vehicle. Not affiliated with SpaceX.",
   next: {
-    "flight": 16,
-    "start": "2026-12-21T15:00:00-06:00",
-    "end": "2026-12-21T16:15:00-06:00",
-    "precision": "datetime",
+    "flight": 17,
+    "start": "",
+    "end": "",
+    "precision": "unknown",
     "confirmed": false,
     "inFlight": false,
-    "pad": "Starbase Pad 2",
-    "booster": "B23",
-    "ship": "S43",
-    "block": "V3",
-    "officialSource": "https://www.spacex.com/launches/starship-flight-16",
-    "headline": "Monday 21 December window · liftoff time TBC",
-    "licenceSource": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
-    "tested": "SpaceX is targeting Monday, 21 December, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC). The Sunday attempt was scrubbed after a significant leak in the ground-side propellant system. An exact liftoff time has not been confirmed. Ship 43 was stacked on Booster 23 at Starbase Pad 2 on 19 December. In Florida, Booster 24 was separately mounted at Kennedy’s Launch Complex 39A on 17 December. On 18 December, SpaceX partially loaded Booster 24 and drained its tanks in the Florida Starship pad’s first propellant-loading test. No engines fired. On 20 December, Booster 24 was seen heading back to the Florida Gigabay for engine installation ahead of a planned January static fire, not a launch. Booster 24 is not part of Flight 16.",
-    "objectives": [
-      "Deploy 24 Starlink V3 satellites, including three carrying cameras to inspect the ship’s heat shield.",
-      "Attempt to catch both Super Heavy and Starship at the launch tower during the same mission."
-    ],
+    "pad": "Not announced",
+    "booster": "Not announced",
+    "ship": "Not announced",
+    "block": "Not announced",
+    "officialSource": null,
+    "headline": "Flight 17 · date not announced",
+    "licenceSource": null,
+    "tested": "Flight 16 completed its first double catch on 22 December. SpaceX has not published an official Flight 17 date or confirmed vehicle assignment. Booster 24 is a separate Florida vehicle: the company announced a January static-fire plan after the first pad propellant test, not a launch date.",
+    "objectives": [],
     "coverage": [
       {
-        "label": "SpaceX: Monday target and explanation of Sunday’s scrub",
-        "url": "https://x.com/SpaceX/status/2134762953823904135"
+        "label": "Flight 16: confirmed double catch and mission recap",
+        "url": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html"
       },
       {
-        "label": "SpaceX: Sunday attempt scrubbed",
-        "url": "https://x.com/SpaceX/status/2134754168870969669"
+        "label": "SpaceX: both Flight 16 stages recovered",
+        "url": "https://x.com/SpaceX/status/2135462210201907359"
       },
       {
-        "label": "SpaceX: Flight 16 mission and window",
-        "url": "https://www.spacex.com/launches/starship-flight-16"
-      },
-      {
-        "label": "FAA: Starship launch and reentry licence",
-        "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true"
-      },
-      {
-        "label": "SpaceX: Booster 23 rollout to Starbase Pad 2",
-        "url": "https://x.com/SpaceX/status/2133995501670592889"
-      },
-      {
-        "label": "SpaceX: Booster 23 static fire",
-        "url": "https://x.com/SpaceX/status/2131794819584491979"
-      },
-      {
-        "label": "SpaceX: Ship 43 static fire",
-        "url": "https://x.com/SpaceX/status/2129625872361525345"
-      },
-      {
-        "label": "SpaceX: Booster 24 on the Florida launch mount",
-        "url": "https://x.com/SpaceX/status/2133734313174729170"
-      },
-      {
-        "label": "SpaceX: First Florida propellant load and January static-fire plan",
+        "label": "SpaceX: Florida propellant load and January static-fire plan",
         "url": "https://x.com/SpaceX/status/2134459230656864631"
-      },
-      {
-        "label": "NASASpaceflight: Booster 24 heads back to the Florida Gigabay",
-        "url": "https://www.youtube.com/watch?v=Jm8wRjD3xVA"
-      },
-      {
-        "label": "Can I see the launch?",
-        "url": "/see-the-launch.html?launch=starship-16"
       }
     ]
   },
 
   schedule: [
+    {
+      "date": "2026-12-22",
+      "mission": 16,
+      "confirmed": true,
+      "change": "SpaceX confirmed Ship 43 caught at Starbase at 19:46 UTC; at 19:47 UTC it confirmed full recovery of the orbital launch vehicle.",
+      "source": {
+        "outlet": "SpaceX on X",
+        "url": "https://x.com/SpaceX/status/2135462210201907359"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "mission": 16,
+      "confirmed": true,
+      "change": "All 24 Starlink V3 satellites deployed; Ship 43 entered its long coast.",
+      "source": {
+        "outlet": "SpaceX on X",
+        "url": "https://x.com/SpaceX/status/2135140756843069584"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "mission": 16,
+      "confirmed": true,
+      "change": "Mechazilla caught Booster 23, a first for a V3 Super Heavy.",
+      "source": {
+        "outlet": "SpaceX on X",
+        "url": "https://x.com/SpaceX/status/2135123539711697034"
+      }
+    },
+
     {
       date: "2026-11-14",
       mission: 15,
@@ -272,6 +268,18 @@ window.STARSHIP = {
     },
   ],
   flights: [
+    {
+      "flight": 16,
+      "date": "2026-12-21",
+      "pad": "OLP-2",
+      "booster": "B23",
+      "ship": "S43",
+      "block": "Block 3",
+      "outcome": "worked",
+      "boosterRecovery": "caught",
+      "headline": "First dual-stage tower recovery",
+      "tested": "Flight 16 lifted off from Starbase Pad 2 at about 3:14 p.m. CT (21:14 UTC) on 21 December. Booster 23 became the first V3 booster caught. Ship 43 entered orbit and deployed all 24 Starlink V3 satellites. At 1:46 p.m. CT (19:46 UTC) on 22 December, SpaceX confirmed the ship catch. Both stages recovered at their launch pad, a first for an orbital launch vehicle. Reflight of both stages is a separate milestone."
+    },
     {
       flight: 15,
       date: "2026-11-13",

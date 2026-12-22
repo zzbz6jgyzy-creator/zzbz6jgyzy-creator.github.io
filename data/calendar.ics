@@ -498,21 +498,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:starship-16@superchargeddaily.com
 DTSTAMP:20261222T191459Z
-DTSTART:20261221T210000Z
-DTEND:20261221T221500Z
-SUMMARY:[Target] Starship Flight 16
-DESCRIPTION:Target passed · awaiting update\nSpaceX targets Monday\, 21 De
- cember\, from Starbase Pad 2 in a 75-minute window opening at 3:00 p.m. CT
-  (21:00 UTC). Sunday was scrubbed after a significant leak in the ground-s
- ide propellant system. This is the window\, not a confirmed liftoff time.\
- nhttps://x.com/SpaceX/status/2134762953823904135\nhttps://x.com/SpaceX/sta
- tus/2134754168870969669\nhttps://www.spacex.com/launches/starship-flight-1
- 6\nhttps://x.com/SpaceX/status/2132551060375933140\nhttps://drs.faa.gov/br
- owse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened
- =true
+DTSTART:20261221T211356Z
+DTEND:20261222T194600Z
+SUMMARY:Starship Flight 16
+DESCRIPTION:Completed\nFlight 16 lifted off from Starbase Pad 2 at about 3:
+ 14 p.m. CT (21:14 UTC) on 21 Dec after Sunday’s scrub. Booster 23 was ca
+ ught\; all 24 Starlink V3 satellites deployed. Ship 43 was caught at about
+  1:46 p.m. CT (19:46 UTC) on 22 Dec. Both stages recovered at their launch
+  pad\, a historic first. Calendar end is the approximate ship catch\, not 
+ a webcast end time.\nhttps://x.com/SpaceX/status/2135121847352004900\nhttp
+ s://x.com/SpaceX/status/2135123539711697034\nhttps://x.com/SpaceX/status/2
+ 135140756843069584\nhttps://x.com/SpaceX/status/2135462114399494413\nhttps
+ ://x.com/SpaceX/status/2135462210201907359\nhttps://www.spacex.com/launche
+ s/starship-flight-16
 LOCATION:Starbase · Orbital Launch Pad 2
 URL:https://superchargeddaily.com/calendar.html?event=starship-16
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T19:08:37+00:00",
+ "updated": "2026-12-22T19:59:00+00:00",
  "launchChecked": "2026-12-22T19:14:59Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -859,34 +859,38 @@
    "title": "Starship Flight 16",
    "group": "spacex",
    "category": "Launch",
-   "start": "2026-12-21T15:00:00-06:00",
-   "end": "2026-12-21T16:15:00-06:00",
+   "start": "2026-12-21T15:13:56-06:00",
+   "end": "2026-12-22T13:46:00-06:00",
    "date": "2026-12-21",
    "precision": "datetime",
-   "status": "expected",
-   "note": "SpaceX targets Monday, 21 December, from Starbase Pad 2 in a 75-minute window opening at 3:00 p.m. CT (21:00 UTC). Sunday was scrubbed after a significant leak in the ground-side propellant system. This is the window, not a confirmed liftoff time.",
+   "status": "ended",
+   "note": "Flight 16 lifted off from Starbase Pad 2 at about 3:14 p.m. CT (21:14 UTC) on 21 Dec after Sunday’s scrub. Booster 23 was caught; all 24 Starlink V3 satellites deployed. Ship 43 was caught at about 1:46 p.m. CT (19:46 UTC) on 22 Dec. Both stages recovered at their launch pad, a historic first. Calendar end is the approximate ship catch, not a webcast end time.",
    "where": "Starbase · Orbital Launch Pad 2",
    "href": "https://www.spacex.com/launches/starship-flight-16",
    "sources": [
     {
-     "href": "https://x.com/SpaceX/status/2134762953823904135",
+     "href": "https://x.com/SpaceX/status/2135121847352004900",
      "label": "x.com"
     },
     {
-     "href": "https://x.com/SpaceX/status/2134754168870969669",
+     "href": "https://x.com/SpaceX/status/2135123539711697034",
+     "label": "x.com"
+    },
+    {
+     "href": "https://x.com/SpaceX/status/2135140756843069584",
+     "label": "x.com"
+    },
+    {
+     "href": "https://x.com/SpaceX/status/2135462114399494413",
+     "label": "x.com"
+    },
+    {
+     "href": "https://x.com/SpaceX/status/2135462210201907359",
      "label": "x.com"
     },
     {
      "href": "https://www.spacex.com/launches/starship-flight-16",
      "label": "spacex.com"
-    },
-    {
-     "href": "https://x.com/SpaceX/status/2132551060375933140",
-     "label": "x.com"
-    },
-    {
-     "href": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true",
-     "label": "drs.faa.gov"
     }
    ],
    "origin": "Editorial calendar",
