@@ -43,7 +43,8 @@ const dayLabel=t=>new Date(t+'T12:00:00Z').toLocaleDateString('en-GB',{day:'nume
 // Dashed outline and an "approx" chip elsewhere mark every value as approximate.
 export function milesArea(points,c=false){ // heatDays unused here
   const W=c?420:720,H=c?340:380,L=c?42:52,R=c?16:24,T=28,B=52,pw=W-L-R,ph=H-T-B,max=Math.max(4,Math.ceil(Math.max(...points.map(p=>p.total))*1.02/4)*4),n=points.length;
-  const x=i=>L+pw*i/(n-1),y=v=>T+ph-ph*v/max;
+  // Round rendered coordinates to a tenth of a viewBox unit; input numbers and accessible text remain unchanged.
+  const r1=v=>Math.round(v*10)/10,x=i=>r1(L+pw*i/(n-1)),y=v=>r1(T+ph-ph*v/max);
   let s=`<svg class="ft-chart${c?' ft-c':''}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="ft-m-t${c?'c':''} ft-m-d${c?'c':''}" focusable="false"><title id="ft-m-t${c?'c':''}">Cumulative miles driven with FSD (Supervised), approximate</title><desc id="ft-m-d${c?'c':''}">The total rises from almost nothing in ${e(points[0].label)} to about ${Math.round(points.at(-1).total)} billion miles in ${e(points.at(-1).label)}, measured from Tesla's own chart.</desc>`;
   for(let i=0;i<=4;i++){const v=max*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="ft-grid"/><text x="${L-10}" y="${y(v)+4}" class="ft-ax" text-anchor="end">${v}B</text>`;}
   const top=points.map((p,i)=>`${x(i)},${y(p.total)}`),mid=points.map((p,i)=>`${x(i)},${y(p.v11)}`),base=`${x(n-1)},${y(0)} ${x(0)},${y(0)}`;
@@ -87,14 +88,16 @@ const STATUS={listed:'Tesla-listed',rolling_out:'Rollout started (Tesla)',uncert
 const proj=(lon,lat)=>[(lon+180)*1000/360,(90-lat)*500/180];
 // Build-time world map: public-domain Natural Earth land with each tracked market coloured by status. No script needed.
 export function atlasMap(atlas,geo,europe=false){
+  // SVG paths use decimal tenths; removing redundant .0 preserves every coordinate exactly.
+  const compactPath=p=>p.replace(/\.0(?=[\sA-Za-z]|$)/g,'');
   const byCode=new Map(atlas.countries.map(c=>[c.code,c]));
-  const paths=atlas.countries.filter(c=>geo.countries[c.code]).map(c=>`<path d="${geo.countries[c.code]}" class="ft-m-${c.status==='rolling_out'?'uncertain':c.status}"><title>${e(c.name)}: ${STATUS[c.status]}</title></path>`).join('');
+  const paths=atlas.countries.filter(c=>geo.countries[c.code]).map(c=>`<path d="${compactPath(geo.countries[c.code])}" class="ft-m-${c.status==='rolling_out'?'uncertain':c.status}"><title>${e(c.name)}: ${STATUS[c.status]}</title></path>`).join('');
   const vb=europe?'462 50 152 106':'0 20 1000 400';
   const off={NL:[-4,-3],BE:[-2,4.5],SI:[-4.5,-3.5],HR:[3.5,4.5],DK:[0,-3],CZ:[0,-1]};
   const labels=europe?atlas.countries.filter(c=>c.status==='listed'&&c.region==='Europe').map(c=>{const [x,y]=proj(c.lon,c.lat),[dx,dy]=off[c.code]||[0,0];return `<text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" class="ft-m-lab" text-anchor="middle">${e(c.code)}</text>`;}).join(''):'';
   const dots=europe?'':atlas.countries.filter(c=>c.status==='listed'&&c.code==='PR').map(c=>{const [x,y]=proj(c.lon,c.lat);return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.2" class="ft-m-dot"/>`;}).join('');
   const id=europe?'e':'w';
-  return `<svg class="ft-chart ft-map${europe?' ft-map-eu':''}" viewBox="${vb}" role="img" aria-labelledby="ft-mp-t${id} ft-mp-d${id}" focusable="false"><title id="ft-mp-t${id}">${europe?'Europe':'World'} map of Tesla-listed FSD markets</title><desc id="ft-mp-d${id}">${europe?`${atlas.countries.filter(c=>c.status==='listed'&&c.region==='Europe').length} European markets are on Tesla's list: ${atlas.countries.filter(c=>c.status==='listed'&&c.region==='Europe').map(c=>c.name).join(', ')}.`:`${atlas.countries.filter(c=>c.status==='listed').length} markets are on Tesla's list: ${atlas.countries.filter(c=>c.status==='listed').map(c=>c.name).join(', ')}.`} Colour marks listing status only; the region list below names them too.</desc><rect x="-100" y="-100" width="1300" height="800" class="ft-m-sea"/>${europe?'':`<defs><g id="ft-geo"><path d="${geo.land}" class="ft-m-land" fill-rule="evenodd"/>${paths}</g></defs>`}<use href="#ft-geo"/>${dots}${labels}</svg>`;
+  return `<svg class="ft-chart ft-map${europe?' ft-map-eu':''}" viewBox="${vb}" role="img" aria-labelledby="ft-mp-t${id} ft-mp-d${id}" focusable="false"><title id="ft-mp-t${id}">${europe?'Europe':'World'} map of Tesla-listed FSD markets</title><desc id="ft-mp-d${id}">${europe?`${atlas.countries.filter(c=>c.status==='listed'&&c.region==='Europe').length} European markets are on Tesla's list: ${atlas.countries.filter(c=>c.status==='listed'&&c.region==='Europe').map(c=>c.name).join(', ')}.`:`${atlas.countries.filter(c=>c.status==='listed').length} markets are on Tesla's list: ${atlas.countries.filter(c=>c.status==='listed').map(c=>c.name).join(', ')}.`} Colour marks listing status only; the region list below names them too.</desc><rect x="-100" y="-100" width="1300" height="800" class="ft-m-sea"/>${europe?'':`<defs><g id="ft-geo"><path d="${compactPath(geo.land)}" class="ft-m-land" fill-rule="evenodd"/>${paths}</g></defs>`}<use href="#ft-geo"/>${dots}${labels}</svg>`;
 }
 export function regionBars(atlas){
   const regions=['Americas','Europe','Asia-Pacific','Middle East & Africa'];
