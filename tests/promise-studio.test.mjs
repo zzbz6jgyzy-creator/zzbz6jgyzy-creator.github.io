@@ -189,7 +189,7 @@ test('graphics count actual claims and only draw outcomes present in the saved s
 
 test('renderers escape hostile text and preserve honest empty-evidence and missing-title fallbacks',()=>{
   const V=require('../promise-studio-view.js'),p=structuredClone(record('fsd-eu-approval-q1-2027'));
-  p.title='<img src=x onerror="bad">';p.note='<script>bad()</script>';
+  p.title='<img src=x onerror="bad">';p.note='<script>bad()</script>';p.evidence=[];
   const html=V.card(p,d,[],{static:true});
   assert.ok(html.includes('&lt;img src=x onerror=&quot;bad&quot;&gt;'));assert.ok(html.includes('&lt;script&gt;bad()&lt;/script&gt;'));
   assert.doesNotMatch(html,/<img src=x|<script>bad/);
