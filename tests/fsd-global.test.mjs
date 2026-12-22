@@ -39,3 +39,5 @@ test('footer contact mailto is wrapped so Cloudflare Email Obfuscation stays off
   assert.equal([...foot.matchAll(/mailto:superchargeddaily@gmail.com/g)].length,1);
 });
 test('the Swiss rollout appears separately from the checked worldwide list',()=>{const c=M.byCode(d,'CH');assert.equal(c.availability.status,'rolling_out');assert.equal(c.availability.checked,'2026-12-21');assert.equal(c.permission.status,'unknown');assert.match(M.carAdvice(c,'ai4'),/rollout has started/);assert.equal(M.stats(d).listed,24);});
+
+test('German rollout and national recognition are distinct from the dated global listing',()=>{const c=M.byCode(d,'DE');assert.equal(c.availability.status,'rolling_out');assert.equal(c.availability.checked,'2026-12-22');assert.equal(c.permission.status,'recorded');assert.equal(M.stats(d).listed,24);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');});

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-21",
-  "revision": "europe-2026-12-21-swiss-rollout",
+  "updated": "2026-12-22",
+  "revision": "europe-2026-12-22-german-recognition-rollout",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -700,19 +700,21 @@
       "jurisdiction": "EU",
       "authority": "KBA / BMV",
       "permission": {
-        "status": "unknown",
-        "date": null,
-        "evidence": [],
-        "reviewedAt": null
+        "status": "recorded",
+        "date": "2026-12-22",
+        "evidence": [
+          "s-bmv-germany-recognition-20261222"
+        ],
+        "reviewedAt": "2026-12-22"
       },
       "availability": {
-        "status": "not_listed",
-        "date": null,
+        "status": "rolling_out",
+        "date": "2026-12-22",
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-germany-rollout-20261222"
         ],
-        "reviewedAt": "2026-10-23",
-        "note": "This country is absent from the checked Tesla availability list. This is not a finding about every possible permit or demonstration."
+        "reviewedAt": "2026-12-22",
+        "note": "Tesla Europe announced rollout to German owners on 22 December. This is a staged rollout; the last checked worldwide Tesla market list was dated 15 December, and individual vehicle eligibility and software delivery remain separate."
       },
       "observations": {
         "status": "unverified",
@@ -724,35 +726,49 @@
         "hardware": null,
         "software": null,
         "model": null,
-        "note": "Consult Tesla’s current vehicle eligibility guidance and the Tesla app. A market listing does not establish eligibility for a particular car.",
+        "note": "The German federal transport ministry says the approved driver assistance requires active supervision; the adjustable speed tolerance is capped at 10%, activation must be confirmed before each drive, and the legal speed limit still applies. Tesla's app and delivered software determine vehicle eligibility. The rollout announcement does not give a complete VIN list or completion date.",
         "evidence": [
+          "s-bmv-germany-recognition-20261222",
+          "s-tesla-germany-rollout-20261222",
           "s-c55a052f27a6"
         ]
       },
       "context": {
-        "summary": "Supports EU-wide approval",
+        "summary": "German national recognition effective 22 December; staged rollout announced.",
         "evidence": [
+          "s-bmv-germany-recognition-20261222",
+          "s-tesla-germany-rollout-20261222",
           "s-b6a3633d96a3",
           "s-ceb8f4f6d674",
           "s-ddf43be4eb49"
         ],
-        "reviewedAt": null,
-        "note": "Imported editorial context; follow the linked dated sources. It is not a recorded committee vote."
+        "reviewedAt": "2026-12-22",
+        "note": "Germany accepts the provisional Dutch RDW type approval for Tesla Assisted Driving under Article 39(5) of Regulation (EU) 2018/858, effective 22 December. Tesla Europe announced that German rollout had started the same day. This is a national recognition, not the final EU-wide implementing decision or a confirmation that every eligible car has received the software."
       },
       "sourceIds": [
+        "s-bmv-germany-recognition-20261222",
+        "s-tesla-germany-rollout-20261222",
         "s-c55a052f27a6",
         "s-b6a3633d96a3",
         "s-ceb8f4f6d674",
         "s-ddf43be4eb49"
       ],
-      "status": "watch",
-      "stage": "watch",
-      "rolloutLive": false,
-      "date": null,
+      "status": "approved",
+      "stage": "live",
+      "rolloutLive": true,
+      "date": "2026-12-22",
       "pop": 83.4,
       "regulator": "KBA / BMV",
-      "note": "Tesla does not list customer availability for this market in the checked source. A national permission decision is not established here.",
+      "note": "Tesla Europe announced rollout to German owners on 22 December. This is a staged rollout; the last checked worldwide Tesla market list was dated 15 December, and individual vehicle eligibility and software delivery remain separate.",
       "sources": [
+        {
+          "label": "German Federal Ministry of Transport: national recognition effective 22 December",
+          "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+        },
+        {
+          "label": "Tesla Europe: Germany rollout starts",
+          "url": "https://x.com/teslaeurope/status/2135389932977836314"
+        },
         {
           "label": "Tesla Assisted Driving availability and conditions",
           "url": "https://www.tesla.com/nl_NL/support/tesla-assisted-driving"
@@ -2404,6 +2420,22 @@
   ],
   "sources": [
     {
+      "id": "s-bmv-germany-recognition-20261222",
+      "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+      "label": "German Federal Ministry of Transport, 22 Dec: Germany accepts the Dutch provisional type approval",
+      "type": "authority",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "s-tesla-germany-rollout-20261222",
+      "url": "https://x.com/teslaeurope/status/2135389932977836314",
+      "label": "Tesla Europe, 22 Dec: German customer rollout starts",
+      "type": "manufacturer",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-22"
+    },
+    {
       "id": "s-tesla-swiss-rollout-20261221",
       "url": "https://x.com/teslaeurope/status/2134954543490425252",
       "label": "Tesla Europe, 21 Dec: Tesla Assisted Driving rolling out to Swiss owners",
@@ -2901,6 +2933,32 @@
   ],
   "events": [
     {
+      "id": "event-germany-rollout-20261222",
+      "date": "2026-12-22",
+      "precision": "day",
+      "country": "DE",
+      "type": "availability",
+      "summary": "Tesla Europe announced rollout to German owners on 22 December. This is a staged rollout; the last checked worldwide Tesla market list was dated 15 December, and individual vehicle eligibility and software delivery remain separate.",
+      "evidence": [
+        "s-tesla-germany-rollout-20261222"
+      ],
+      "sourceType": "manufacturer",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "id": "event-germany-recognition-20261222",
+      "date": "2026-12-22",
+      "precision": "day",
+      "country": "DE",
+      "type": "recognition",
+      "summary": "Germany's federal transport ministry confirms national acceptance of the Dutch provisional approval under Article 39(5), effective 22 December. This is a separate national decision from the EU committee vote.",
+      "evidence": [
+        "s-bmv-germany-recognition-20261222"
+      ],
+      "sourceType": "authority",
+      "reviewedAt": "2026-12-22"
+    },
+    {
       "id": "event-swiss-rollout-20261221",
       "date": "2026-12-21",
       "precision": "day",
@@ -3365,6 +3423,22 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-22",
+      "code": "DE",
+      "type": "availability",
+      "text": "Tesla Europe announced rollout to German owners on 22 December. This is a staged rollout; the last checked worldwide Tesla market list was dated 15 December, and individual vehicle eligibility and software delivery remain separate.",
+      "source": "https://x.com/teslaeurope/status/2135389932977836314",
+      "evidence": "manufacturer"
+    },
+    {
+      "date": "2026-12-22",
+      "code": "DE",
+      "type": "recognition",
+      "text": "Germany's federal transport ministry confirms national acceptance of the Dutch provisional approval under Article 39(5), effective 22 December. This is a separate national decision from the EU committee vote.",
+      "source": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+      "evidence": "authority"
+    },
+    {
       "date": "2026-12-21",
       "code": "CH",
       "type": "availability",
@@ -3711,9 +3785,9 @@
     }
   },
   "recognitionShare": {
-    "pct": 28.6,
-    "label": "About 28.6% of the EU population as of Eurostat 1 Jan 2026",
-    "asOf": "2026-11-20",
-    "basis": "Eurostat tps00001, 1 Jan 2026; author's arithmetic from the 12 recognising countries"
+    "pct": 47.2,
+    "label": "About 47.2% of EU population (Eurostat, 1 Jan 2025)",
+    "asOf": "2026-12-22",
+    "basis": "Eurostat demo_pjan, 1 Jan 2025, using the same pinned population data as FSD by the numbers; editorial arithmetic from the 13 recognising states, not committee votes"
   }
 }
