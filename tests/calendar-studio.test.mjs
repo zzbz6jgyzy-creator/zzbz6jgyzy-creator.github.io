@@ -74,3 +74,11 @@ test('only an explicit nonterminal launch window stays upcoming until its close'
  }
  assert.equal(M.label({...launch,status:'hold'},inside),'On hold');
 });
+
+test('Crew-13 relocation is recorded as completed docking using actual NASA times',()=>{
+ const crew=data.events.find(x=>x.id==='crew-13-port-relocation');
+ assert.equal(crew.category,'Docking');assert.equal(crew.status,'done');assert.ok(M.terminal(crew));
+ assert.equal(crew.start,'2026-12-21T06:20:00-05:00');assert.equal(crew.end,'2026-12-21T07:08:00-05:00');
+ assert.equal(Date.parse(crew.end)-Date.parse(crew.start),48*60*1000);assert.match(crew.note,/48-minute orbital relocation/);
+ assert.match(M.calendar([crew]),/STATUS:CONFIRMED/);
+});

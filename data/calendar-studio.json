@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T19:59:00+00:00",
+ "updated": "2026-12-22T20:20:00+00:00",
  "launchChecked": "2026-12-22T19:14:59Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -835,14 +835,22 @@
    "group": "spacex",
    "category": "Docking",
    "start": "2026-12-21T06:20:00-05:00",
-   "end": "2026-12-21T07:00:00-05:00",
+   "end": "2026-12-21T07:08:00-05:00",
    "date": "2026-12-21",
    "precision": "datetime",
-   "status": "expected",
-   "note": "NASA+ coverage starts at 6:00 a.m. ET. Crew Dragon Grace is scheduled to undock from Harmony’s forward port at 6:20 a.m. ET and redock at the space-facing port at about 7:00 a.m. ET. This is an orbital relocation, not a launch from Earth.",
+   "status": "done",
+   "note": "NASA confirmed Crew Dragon Grace undocked from Harmony’s forward port at 6:20 a.m. ET and redocked at the space-facing port at 7:08 a.m. ET on 21 December, completing a 48-minute orbital relocation, not a launch from Earth. The sixth crewed Dragon relocation opens the forward port for the future Starliner-1 engineering mission.",
    "where": "International Space Station · Harmony module",
    "href": "https://plus.nasa.gov/scheduled-video/nasas-spacex-crew-13-dragon-spacecraft-port-relocation/",
    "sources": [
+    {
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
+     "label": "nasa.gov"
+    },
     {
      "href": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
      "label": "nasa.gov"
