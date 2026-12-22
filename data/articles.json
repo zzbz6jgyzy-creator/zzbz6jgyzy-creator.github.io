@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-21T17:10:00Z",
+  "updated": "2026-12-22T17:10:00Z",
   "articles": [
+    {
+      "url": "/dispatch/starship-flight-16-catches-v3-booster-deploys-24-starlink-v3-ship-43-catch-watch.html",
+      "title": "Starship Flight 16 catches its first V3 booster and deploys 24 Starlink V3 satellites as Ship 43 lines up for a tower catch",
+      "date": "2026-12-22T17:10:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-booster-tower-catch-flight-5.jpg",
+      "summary": "Super Heavy Booster 23 landed in the Starbase tower arms on 21 Dec and Ship 43 deployed 24 Starlink V3 satellites. Ship 43 passed the mid-Chile checkpoint for a 22 Dec catch attempt.",
+      "pinned": false,
+      "imageAlt": "Super Heavy booster descending into the Starbase launch tower arms during Flight 5",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-booster-tower-catch-flight-5",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Starship Flight 16 catches V3 booster, deploys 24 Starlink V3 satellites; Ship 43 catch next",
+      "homeTitle": "Starship Flight 16 catches V3 booster, deploys 24 Starlink V3s; Ship 43 catch next",
+      "minutes": 4
+    },
+    {
+      "url": "/dispatch/tesla-launches-assisted-driving-in-germany-ahead-of-eu-wide-rollout.html",
+      "title": "Tesla starts rolling out Tesla Assisted Driving in Germany ahead of EU-wide publication",
+      "date": "2026-12-22T17:09:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
+      "summary": "Germany's transport ministry approved Tesla Assisted Driving from 22 Dec via national recognition of Dutch RDW type approval, and Tesla began customer rollout immediately.",
+      "pinned": false,
+      "imageAlt": "Interior cabin and center touchscreen of a 2025 Tesla Model Y",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-2025-interior",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla launches Tesla Assisted Driving in Germany ahead of EU-wide rollout",
+      "homeTitle": "Tesla starts rolling out Tesla Assisted Driving in Germany",
+      "minutes": 4
+    },
+    {
+      "url": "/dispatch/spacex-confirms-9-2-million-children-hold-18-4-million-shares-in-trump-accounts.html",
+      "title": "SpaceX confirms 9.2 million American children now hold 18.4 million SpaceX shares in Trump Accounts",
+      "date": "2026-12-22T17:08:00Z",
+      "topic": "spacex",
+      "tag": "SpaceX",
+      "image": "/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg",
+      "summary": "SpaceX's official 21 Dec investor release confirms 9.2 million claimed Trump Accounts received two shares each (18.4M shares total, ~$2.72B as of 12:05pm ET Tue 22 Dec). Families have until Dec 2028 to claim.",
+      "pinned": false,
+      "imageAlt": "SpaceX Falcon 9 rocket lifting off from Cape Canaveral",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/falcon-9-oneweb-17-launch-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX confirms 9.2 million children hold 18.4 million SpaceX shares in Trump Accounts",
+      "homeTitle": "SpaceX confirms 9.2M children hold 18.4M shares in Trump Accounts",
+      "minutes": 3
+    },
+    {
+      "url": "/dispatch/att-tmobile-verizon-jv-picks-ast-spacemobile-as-first-satellite-partner-what-it-means-for-starlink.html",
+      "title": "AT&T, T-Mobile and Verizon's joint venture picks AST SpaceMobile as its first satellite partner: what it means for Starlink",
+      "date": "2026-12-22T17:07:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "The US wireless carriers' dead-zone joint venture agreed in principle to make AST SpaceMobile its first direct-to-device satellite partner, while keeping T-Mobile's existing Starlink deal intact.",
+      "pinned": false,
+      "imageAlt": "Starlink user terminal mounted on a truck roof",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "AT&T, T-Mobile and Verizon JV picks AST SpaceMobile as first satellite partner; Starlink impact",
+      "homeTitle": "AT&T, T-Mobile and Verizon JV picks AST SpaceMobile as first satellite partner",
+      "minutes": 4
+    },
     {
       "url": "/dispatch/starship-flight-16-scrubbed-by-ground-propellant-leak-spacex-tries-again-monday-4pm-et.html",
       "title": "Starship Flight 16 scrubbed by a ground propellant leak; SpaceX tries again Monday at 4:00pm ET",
@@ -1320,7 +1424,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 10 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 9 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

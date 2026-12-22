@@ -1,5 +1,5 @@
 window.STARSHIP_LAB = {
-  updated: "2026-11-17",
+  updated: "2026-12-22",
   note:
     "Lab notes are our read of SpaceX flight pages and the public record. Video is official SpaceX only — recaps, a pre-flight film, or clips already on this site. Recap chips jump inside the highlight edit, not T+ mission time. Flights without a SpaceX recap link the mission page and @SpaceX.",
   phaseOrder: [
@@ -27,6 +27,88 @@ window.STARSHIP_LAB = {
     ship: "Ship recovery",
   },
   flights: {
+    16: {
+      "objectives": [
+        "Deploy all 24 Starlink V3 satellites — complete.",
+        "Catch Booster 23 at Starbase — complete.",
+        "Catch Ship 43 at Starbase — complete."
+      ],
+      "hardware": [
+        "Block 3",
+        "B23",
+        "S43",
+        "OLP-2",
+        "24 Starlink V3",
+        "Both stages caught"
+      ],
+      "anomalies": [
+        "The Sunday launch attempt was scrubbed because of a ground-side propellant leak. Monday liftoff proceeded; both catches and payload deployment confirmed. Reflight is not yet demonstrated for both recovered vehicles."
+      ],
+      "phases": [
+        {
+          "id": "liftoff",
+          "tPlus": "T+0",
+          "result": "ok",
+          "note": "Lifted off from Pad 2 at about 21:14 UTC on 21 Dec."
+        },
+        {
+          "id": "staging",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed stage separation."
+        },
+        {
+          "id": "boostback",
+          "tPlus": "",
+          "result": "ok",
+          "note": "Super Heavy returned to Starbase."
+        },
+        {
+          "id": "booster",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed Booster 23 caught at 21:21 UTC on 21 Dec; first V3 catch."
+        },
+        {
+          "id": "ascent",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed Ship 43 completed ascent."
+        },
+        {
+          "id": "onorbit",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed Ship 43 reached orbit at 21:41 UTC."
+        },
+        {
+          "id": "payload",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed all 24 Starlink V3 satellites deployed at 22:30 UTC."
+        },
+        {
+          "id": "relight",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed deorbit burn complete at 18:50 UTC on 22 Dec."
+        },
+        {
+          "id": "reentry",
+          "tPlus": "",
+          "result": "ok",
+          "note": "SpaceX confirmed atmospheric reentry at 19:26 UTC on 22 Dec."
+        },
+        {
+          "id": "ship",
+          "tPlus": "~T+22:32",
+          "result": "ok",
+          "note": "SpaceX confirmed Ship 43 caught by the tower at 19:46 UTC on 22 Dec; first dual-stage recovery on one orbital mission."
+        }
+      ],
+      "spacex": "https://x.com/SpaceX/status/2135462114399494413",
+      "xq": "from:SpaceX Flight 16"
+    },
     15: {
       objectives: [
         "Catch Ship 42 on the Pad 2 tower — complete, per SpaceX at 4:21 p.m. ET (1:21 p.m. PT) on 14 Nov",

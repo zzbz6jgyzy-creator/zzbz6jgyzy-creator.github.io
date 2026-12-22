@@ -262,21 +262,22 @@
     },
     {
       "id": "starship-flight-16-webcast",
-      "title": "Starship Flight 16 · 3:10 p.m. CT liftoff target",
+      "title": "Starship Flight 16 · Both stages recovered",
       "page": "spacex",
       "start": "2026-12-21T14:27:00-06:00",
-      "end": "2026-12-22T00:00:00-06:00",
-      "status": "live",
+      "end": "2026-12-22T13:56:00-06:00",
+      "status": "ended",
       "provider": "link",
       "embedId": "",
       "postUrl": "",
       "fallbackUrl": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
-      "fallbackLabel": "Watch the official SpaceX webcast",
+      "fallbackLabel": "Official SpaceX webcast",
       "source": "https://x.com/SpaceX/status/2135109818964717922",
-      "description": "SpaceX’s official webcast for Monday’s Starship Flight 16 attempt is live. SpaceX gave the go for propellant loading and is targeting liftoff at 3:10 p.m. CT (21:10 UTC). This is a target, not a confirmed launch.",
-      "descSource": "https://x.com/SpaceX/status/2135106194687570190",
-      "featured": true,
-      "articleUrl": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html"
+      "description": "Flight 16 completed its historic double catch: Booster 23 recovered on 21 December, Ship 43 recovered on 22 December around 1:46 p.m. CT (19:46 UTC), and all 24 Starlink V3 satellites deployed. Coverage no longer marked live when checked at 1:56 p.m. CT; exact webcast end time not confirmed.",
+      "descSource": "https://x.com/SpaceX/status/2135462210201907359",
+      "featured": false,
+      "articleUrl": "/dispatch/spacex-sets-starship-flight-16-for-december-20-first-try-to-catch-both-booster-and-ship.html",
+      "replayUrl": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
     }
   ]
 }
