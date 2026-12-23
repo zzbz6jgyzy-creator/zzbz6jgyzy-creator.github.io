@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-23T12:35:47.874Z",
+  "updated": "2026-12-23T14:36:35.939Z",
   "changes": [
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:iss-us-eva-102",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:iss-us-eva-102",
+      "previous": "",
+      "next": "2026-12-24T12:30:00.000Z|scheduled",
+      "at": "2026-12-23T14:25:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "sourceUrl": "",
+      "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/",
+      "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk are scheduled to leave the Quest airlock at 12:30 UTC (7:30 a.m. EST) on 24 December. NASA+ coverage begins at 11:00 UTC (6:00 a.m. EST). They will prepare the failed external cooling-loop pump and its spare for replacement. Kutryk arrived aboard SpaceX Crew-13. Loop A is operating normally and the crew is safe; this is an in-orbit repair, not a launch.",
+      "title": "ISS U.S. Spacewalk 102 · cooling-system repair",
+      "id": "appeared|spacex-launches:event:iss-us-eva-102|2026-12-23T14:25:00.000Z|2026-12-24T12:30:00.000Z|scheduled"
+    },
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:iss-us-eva-103",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:iss-us-eva-103",
+      "previous": "",
+      "next": "2026-12-26T00:00:00.000Z|expected",
+      "at": "2026-12-23T14:25:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "sourceUrl": "",
+      "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
+      "summary": "NASA plans to remove the faulty pump and install the spare on 26 December. The EVA start time and crew assignments have not been confirmed. NASA+ currently lists its coverage at 10:30 UTC (5:30 a.m. EST), not the spacewalk start. A third spacewalk on 29 December is possible if further cleanup is required.",
+      "title": "ISS U.S. Spacewalk 103 · pump replacement",
+      "id": "appeared|spacex-launches:event:iss-us-eva-103|2026-12-23T14:25:00.000Z|2026-12-26T00:00:00.000Z|expected"
+    },
     {
       "type": "changed",
       "factId": "starlink:in-orbit",
@@ -47,9 +81,9 @@
       "evidence": "independently_corroborated",
       "source": "Texas DMV list via fsddb.com",
       "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
-      "href": "/cybercab.html",
-      "summary": "Texas Cybercab registrations changed from 1712 to 2128.",
-      "title": "Texas Cybercab registrations",
+      "href": "/cybercab.html#cc-changes",
+      "summary": "Texas Cybercab registrations moved from 1712 to 2128. A registered car isn’t necessarily in service yet.",
+      "title": "Texas Cybercab count",
       "id": "changed|robotaxi:tx-cybercab|2026-12-23T00:00:00.000Z|2128"
     },
     {
