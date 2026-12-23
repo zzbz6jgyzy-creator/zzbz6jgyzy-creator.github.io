@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T15:45:13.270Z",
+  "updated": "2026-12-23T15:52:39.276Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:newest-reporting",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "newest-reporting",
+      "previous": "2026.44.25.3",
+      "next": "2026.44.25.12",
+      "at": "2026-12-23T15:52:35.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample (3928 cars)",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Newest reporting build changed from 2026.44.25.3 to 2026.44.25.12.",
+      "title": "Newest reporting build",
+      "id": "changed|tesla-software:newest-reporting|2026-12-23T15:52:35.000Z|2026.44.25.12"
+    },
     {
       "type": "changed",
       "factId": "starlink:in-orbit",
