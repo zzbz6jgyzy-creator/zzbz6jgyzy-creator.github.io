@@ -82,3 +82,30 @@ test('Crew-13 relocation is recorded as completed docking using actual NASA time
  assert.equal(Date.parse(crew.end)-Date.parse(crew.start),48*60*1000);assert.match(crew.note,/48-minute orbital relocation/);
  assert.match(M.calendar([crew]),/STATUS:CONFIRMED/);
 });
+
+test('ISS spacewalks have their own category, stable IDs and occurrence precision',()=>{
+ const stream102='https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/';
+ const stream103='https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/';
+ const manual={events:{
+  'iss-us-eva-102':{title:'ISS U.S. Spacewalk 102 · cooling-system repair',group:'spacex',start:'2026-12-24T12:30:00Z',precision:'datetime',status:'scheduled',href:stream102,summary:'Coverage at 11:00 UTC.'},
+  'iss-us-eva-103':{title:'ISS U.S. Spacewalk 103 · pump replacement',group:'spacex',date:'2026-12-26',precision:'day',status:'expected',href:stream103,summary:'Coverage at 10:30 UTC; EVA start unconfirmed.'}
+ }};
+ const result=M.normalize({},manual,{results:[]},{},'2026-12-23T12:00Z');
+ const [a,b]=result.events;
+ assert.equal(a.id,'iss-us-eva-102');assert.equal(b.id,'iss-us-eva-103');
+ assert.equal(a.category,'Spacewalk');assert.equal(b.category,'Spacewalk');
+ assert.equal(a.href,stream102);assert.equal(b.href,stream103);
+ assert.equal(a.start,'2026-12-24T12:30:00Z');assert.equal(a.end,'');
+ assert.match(M.time(a,'Europe/Dublin'),/^12:30/);assert.match(M.time(a,'America/New_York'),/^07:30/);
+ assert.equal(b.precision,'day');assert.equal(M.dayKey(b,'Pacific/Auckland'),'2026-12-26');
+ assert.match(M.time(b,'Europe/Dublin'),/time unconfirmed/i);
+ assert.match(M.calendar([a]),/DTSTART:20261224T123000Z/);assert.doesNotMatch(M.calendar([a]),/DTEND:/);
+ assert.match(M.calendar([b]),/DTSTART;VALUE=DATE:20261226/);assert.match(M.calendar([b]),/DTEND;VALUE=DATE:20261227/);
+ assert.match(M.calendar([a,b]),/STATUS:TENTATIVE/);
+ assert.equal(M.windowOpen(a,'2026-12-24T12:31Z'),false);
+ assert.equal(M.filter(result.events,{...state,category:'Spacewalk'},new Date('2026-12-23T12:00Z')).length,2);
+ assert.equal(M.filter(result.events,{...state,category:'Launch'},new Date('2026-12-23T12:00Z')).length,0);
+ const viewer=JSON.parse(fs.readFileSync(new URL('../data/launch-viewing.json',import.meta.url)));
+ assert.ok(!viewer.launches.some(x=>x.id.startsWith('iss-us-eva-')));
+ for (const id of ['iss-us-eva-102','iss-us-eva-103']) assert.equal(data.events.find(x=>x.id===id)?.category,'Spacewalk');
+});
