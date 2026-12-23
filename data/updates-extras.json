@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T07:57:09Z",
+ "updated": "2026-12-23T15:52:35Z",
  "teslafi": {
   "source": "TeslaFi",
   "sourceUrl": "https://www.teslafi.com/firmware",
-  "fetched": "2026-12-23T07:57:09Z",
+  "fetched": "2026-12-23T15:52:35Z",
   "fleet": 12274,
   "versions": [
    {
@@ -20,67 +20,73 @@
    },
    {
     "id": "2026.44.26",
-    "installs": 99,
-    "percent": 0.8,
-    "pending": 34
+    "installs": 111,
+    "percent": 0.9,
+    "pending": 22
+   },
+   {
+    "id": "2026.44.25.12",
+    "installs": 3,
+    "percent": 0.0,
+    "pending": 0
    },
    {
     "id": "2026.44.25.11",
-    "installs": 17,
+    "installs": 16,
     "percent": 0.1,
-    "pending": 4
+    "pending": 3
    },
    {
     "id": "2026.44.25.8",
-    "installs": 1455,
-    "percent": 11.8,
-    "pending": 200
+    "installs": 1505,
+    "percent": 12.2,
+    "pending": 154
    },
    {
     "id": "2026.44.25.7",
-    "installs": 270,
-    "percent": 2.2,
+    "installs": 221,
+    "percent": 1.8,
     "pending": 18
    },
    {
     "id": "2026.44.25.3",
-    "installs": 38,
-    "percent": 0.3,
-    "pending": 58
+    "installs": 48,
+    "percent": 0.4,
+    "pending": 92
    },
    {
     "id": "2026.44.25.2",
-    "installs": 4175,
-    "percent": 34.0,
-    "pending": 1974
+    "installs": 4724,
+    "percent": 38.4,
+    "pending": 2136
    },
    {
     "id": "2026.44.25.1",
-    "installs": 855,
-    "percent": 7.0,
-    "pending": 22
+    "installs": 735,
+    "percent": 6.0,
+    "pending": 15
    },
    {
     "id": "2026.44.25",
-    "installs": 1794,
-    "percent": 14.6,
-    "pending": 17
+    "installs": 1486,
+    "percent": 12.1,
+    "pending": 14
    },
    {
     "id": "2026.44.3.2",
-    "installs": 1142,
-    "percent": 9.3,
-    "pending": 25
+    "installs": 1026,
+    "percent": 8.3,
+    "pending": 19
    },
    {
     "id": "2026.44.3.1",
-    "installs": 24,
+    "installs": 23,
     "percent": 0.2,
     "pending": 2
    },
    {
     "id": "2026.44.1",
-    "installs": 213,
+    "installs": 206,
     "percent": 1.7,
     "pending": 2
    },
@@ -116,7 +122,7 @@
    },
    {
     "id": "2026.38.6.13",
-    "installs": 22,
+    "installs": 20,
     "percent": 0.2,
     "pending": 0
    },
@@ -140,19 +146,19 @@
    },
    {
     "id": "2026.38.6.1",
-    "installs": 232,
+    "installs": 228,
     "percent": 1.9,
     "pending": 3
    },
    {
     "id": "2026.38.6",
-    "installs": 211,
+    "installs": 207,
     "percent": 1.7,
     "pending": 4
    },
    {
     "id": "2026.38.5.13",
-    "installs": 51,
+    "installs": 50,
     "percent": 0.4,
     "pending": 1
    },
@@ -164,13 +170,13 @@
    },
    {
     "id": "2026.38.5.11",
-    "installs": 67,
+    "installs": 64,
     "percent": 0.5,
     "pending": 1
    },
    {
     "id": "2026.38.5.6",
-    "installs": 63,
+    "installs": 56,
     "percent": 0.5,
     "pending": 0
    },
@@ -314,7 +320,7 @@
    },
    {
     "id": "2026.20.6.1",
-    "installs": 67,
+    "installs": 66,
     "percent": 0.5,
     "pending": 1
    },
@@ -479,98 +485,92 @@
     "installs": 1,
     "percent": 0.0,
     "pending": 0
-   },
-   {
-    "id": "2025.38.14",
-    "installs": 166,
-    "percent": 1.4,
-    "pending": 11
    }
   ]
  },
  "recent": {
   "source": "Teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fetched": "2026-12-23T07:57:09Z",
+  "fetched": "2026-12-23T15:52:35Z",
   "items": [
    {
-    "t": "2026-12-23T07:53:43Z",
-    "to": "2026.44.25.8",
-    "from": "2026.44.25.7",
-    "model": "Model 3 SR (2024)",
-    "hw": "4.0",
-    "country": "United States"
-   },
-   {
-    "t": "2026-12-23T07:52:43Z",
-    "to": "2026.44.25.2",
-    "from": "2026.44.3.2",
-    "model": "Model X 100D (2020)",
+    "t": "2026-12-23T15:31:59Z",
+    "to": "2026.44.25.3",
+    "from": "2026.44.25.2",
+    "model": "Model S Plaid (2022)",
     "hw": "3.0",
-    "country": "South Korea"
-   },
-   {
-    "t": "2026-12-23T07:45:42Z",
-    "to": "2026.44.25.2",
-    "from": "2026.44.3.2",
-    "model": "Model 3 AWD LR (2025)",
-    "hw": "4.0",
     "country": "United States"
    },
    {
-    "t": "2026-12-23T07:44:42Z",
-    "to": "2026.44.25.8",
-    "from": "2026.44.25.7",
+    "t": "2026-12-23T15:23:22Z",
+    "to": "2026.44.25.12",
+    "from": "2026.44.25.8",
     "model": "Model 3 RWD LR (2025)",
     "hw": "4.0",
     "country": "United States"
    },
    {
-    "t": "2026-12-23T07:44:08Z",
-    "to": "2026.44.25.8",
-    "from": "2026.44.25",
-    "model": "Model Y AWD LR (2027)",
+    "t": "2026-12-23T15:22:14Z",
+    "to": "2026.44.25.2",
+    "from": "2026.44.3.2",
+    "model": "Model 3 AWD LR (2026)",
     "hw": "4.0",
-    "country": "United States"
+    "country": "Germany"
    },
    {
-    "t": "2026-12-23T07:42:19Z",
-    "to": "2026.44.25.2",
-    "from": "2026.44.25",
-    "model": "Model Y AWD LR (2021)",
-    "hw": "3.0",
-    "country": "United States"
-   },
-   {
-    "t": "2026-12-23T07:39:44Z",
-    "to": "2026.44.25.2",
-    "from": "2026.44.25",
-    "model": "Model 3 AWD LR (2020)",
-    "hw": "3.0",
-    "country": "United States"
-   },
-   {
-    "t": "2026-12-23T07:37:45Z",
-    "to": "2026.44.25.8",
-    "from": "2026.44.25.7",
+    "t": "2026-12-23T15:19:23Z",
+    "to": "2026.44.25.12",
+    "from": "2026.44.25.8",
     "model": "Model 3 SR (2024)",
-    "hw": "4.0",
+    "hw": "3.0",
     "country": "Canada"
    },
    {
-    "t": "2026-12-23T07:26:54Z",
-    "to": "2026.44.25.8",
-    "from": "2026.44.25.7",
+    "t": "2026-12-23T15:12:25Z",
+    "to": "2026.44.25.12",
+    "from": "2026.44.25.8",
     "model": "Model Y RWD LR (2026)",
     "hw": "4.0",
     "country": "United States"
    },
    {
-    "t": "2026-12-23T07:26:54Z",
+    "t": "2026-12-23T14:47:22Z",
     "to": "2026.44.25.2",
-    "from": "2026.44.1",
-    "model": "Model S 75D (2018)",
+    "from": "2026.44.3.2",
+    "model": "Model Y AWD LR (2026)",
+    "hw": "4.0",
+    "country": "United States"
+   },
+   {
+    "t": "2026-12-23T14:47:11Z",
+    "to": "2026.44.25.12",
+    "from": "2026.44.25.8",
+    "model": "Model Y Performance (2026)",
+    "hw": "4.0",
+    "country": "United States"
+   },
+   {
+    "t": "2026-12-23T14:46:11Z",
+    "to": "2026.44.25.2",
+    "from": "2026.44.25.1",
+    "model": "Model 3 AWD LR (2022)",
     "hw": "3.0",
+    "country": "United States"
+   },
+   {
+    "t": "2026-12-23T14:44:10Z",
+    "to": "2024.44.100.1",
+    "from": "2026.44.25.7",
+    "model": "Model Y Performance (2023)",
+    "hw": "4.0",
+    "country": "United States"
+   },
+   {
+    "t": "2026-12-23T14:42:31Z",
+    "to": "2026.44.25.8",
+    "from": "2026.44.25.7",
+    "model": "Model Y AWD LR (2026)",
+    "hw": "4.0",
     "country": "United States"
    }
   ]
