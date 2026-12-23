@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23T01:49:09Z",
+  "updated": "2026-12-23T07:57:09Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3906,
+  "fleet": 3918,
   "latest": "2026.44.25.3",
   "versions": [
     {
       "id": "2026.44.25.3",
       "date": "2026-12-23",
-      "count": 2,
-      "fleet": 3906,
-      "percent": 0.1,
+      "count": 7,
+      "fleet": 3918,
+      "percent": 0.2,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -52,18 +52,67 @@
         "US"
       ],
       "countryCounts": {
-        "US": 2
+        "US": 7
       },
-      "pending": 7,
+      "pending": 10,
       "firstSeen": "2026-12-23T00:15:36Z",
-      "lastSeen": "2026-12-23T01:44:59Z"
+      "lastSeen": "2026-12-23T04:32:09Z"
+    },
+    {
+      "id": "2026.44.25.12",
+      "date": "2026-12-23",
+      "count": 0,
+      "fleet": 3918,
+      "percent": 0.0,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": "15.1.6",
+      "features": [
+        {
+          "title": "Bike Rack Mode",
+          "text": "With Bike Rack Mode, you can now engage FSD (Supervised) and Autosteer when a bike rack or similar hitch accessory is installed. When Bike Rack Mode is enabled, FSD (Supervised) pulls over near your destination and does\u2026"
+        },
+        {
+          "title": "Disney+",
+          "text": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers."
+        },
+        {
+          "title": "Driving Visualization",
+          "text": "The driving visualization and Self-Driving controls now appear on the center display."
+        },
+        {
+          "title": "FSD (Supervised) v15.1.6",
+          "text": "v15 upgrades every part of the end-to-end driving network. Includes: - Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and d\u2026"
+        },
+        {
+          "title": "Grok Bots",
+          "text": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates."
+        },
+        {
+          "title": "Grok Text Messaging",
+          "text": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the mi\u2026"
+        },
+        {
+          "title": "HBO Max",
+          "text": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers."
+        },
+        {
+          "title": "Holiday Update",
+          "text": "Swipe up to see your new features in the 2026 Holiday Update."
+        }
+      ],
+      "countries": [],
+      "countryCounts": {},
+      "pending": 8,
+      "firstSeen": "2026-12-23T07:33:10Z",
+      "lastSeen": "2026-12-23T07:33:10Z"
     },
     {
       "id": "2026.44.25.11",
       "date": "2026-12-22",
-      "count": 4,
-      "fleet": 3902,
-      "percent": 0.1,
+      "count": 12,
+      "fleet": 3918,
+      "percent": 0.3,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.4",
@@ -105,17 +154,17 @@
         "US"
       ],
       "countryCounts": {
-        "US": 4
+        "US": 12
       },
-      "pending": 10,
+      "pending": 2,
       "firstSeen": "2026-12-22T19:35:28Z",
-      "lastSeen": "2026-12-23T01:03:06Z"
+      "lastSeen": "2026-12-23T04:47:45Z"
     },
     {
       "id": "2026.44.100",
       "date": "2026-12-21",
       "count": 1,
-      "fleet": 3906,
+      "fleet": 3918,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -135,9 +184,9 @@
     {
       "id": "2026.44.25.2",
       "date": "2026-12-20",
-      "count": 458,
-      "fleet": 3906,
-      "percent": 11.7,
+      "count": 478,
+      "fleet": 3918,
+      "percent": 12.2,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -183,8 +232,8 @@
         "CH",
         "FR",
         "ES",
-        "DK",
         "AT",
+        "DK",
         "PL",
         "IT",
         "NL",
@@ -207,15 +256,15 @@
         "IE"
       ],
       "countryCounts": {
-        "US": 313,
-        "GB": 33,
-        "CA": 27,
+        "US": 327,
+        "GB": 35,
+        "CA": 28,
         "DE": 13,
-        "CH": 11,
+        "CH": 12,
         "FR": 9,
         "ES": 7,
+        "AT": 7,
         "DK": 5,
-        "AT": 5,
         "PL": 5,
         "IT": 4,
         "NL": 3,
@@ -237,16 +286,16 @@
         "MY": 1,
         "IE": 1
       },
-      "pending": 156,
+      "pending": 148,
       "firstSeen": "2026-12-20T19:58:25Z",
-      "lastSeen": "2026-12-23T01:26:22Z"
+      "lastSeen": "2026-12-23T07:45:42Z"
     },
     {
       "id": "2026.44.26",
       "date": "2026-12-18",
-      "count": 93,
-      "fleet": 3906,
-      "percent": 2.4,
+      "count": 125,
+      "fleet": 3918,
+      "percent": 3.2,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -289,19 +338,19 @@
         "NZ"
       ],
       "countryCounts": {
-        "AU": 87,
-        "NZ": 5
+        "AU": 118,
+        "NZ": 6
       },
-      "pending": 57,
+      "pending": 28,
       "firstSeen": "2026-12-18T23:45:35Z",
-      "lastSeen": "2026-12-23T01:44:13Z"
+      "lastSeen": "2026-12-23T07:15:55Z"
     },
     {
       "id": "2026.44.25.8",
       "date": "2026-12-18",
-      "count": 704,
-      "fleet": 3906,
-      "percent": 18.0,
+      "count": 722,
+      "fleet": 3918,
+      "percent": 18.4,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.3",
@@ -346,20 +395,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 674,
-        "CA": 26,
+        "US": 690,
+        "CA": 28,
         "PR": 2,
         "MX": 1
       },
-      "pending": 90,
+      "pending": 74,
       "firstSeen": "2026-12-18T05:42:30Z",
-      "lastSeen": "2026-12-23T01:42:58Z"
+      "lastSeen": "2026-12-23T07:53:43Z"
     },
     {
       "id": "2026.44.25.1",
       "date": "2026-12-17",
       "count": 155,
-      "fleet": 3906,
+      "fleet": 3918,
       "percent": 4.0,
       "fsd": null,
       "fsdHw3": null,
@@ -450,7 +499,7 @@
         "BG": 1,
         "SK": 1
       },
-      "pending": 3,
+      "pending": 2,
       "firstSeen": "2026-12-17T19:17:35Z",
       "lastSeen": "2026-12-22T11:58:13Z"
     },
@@ -458,8 +507,8 @@
       "id": "2026.44.25.7",
       "date": "2026-12-15",
       "count": 769,
-      "fleet": 3906,
-      "percent": 19.7,
+      "fleet": 3918,
+      "percent": 19.6,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.2",
@@ -509,7 +558,7 @@
         "PR": 2,
         "MX": 2
       },
-      "pending": 14,
+      "pending": 15,
       "firstSeen": "2026-12-15T00:18:11Z",
       "lastSeen": "2026-12-22T23:45:24Z"
     },
@@ -517,7 +566,7 @@
       "id": "2026.44.25.6",
       "date": "2026-12-13",
       "count": 17,
-      "fleet": 3906,
+      "fleet": 3918,
       "percent": 0.4,
       "fsd": null,
       "fsdHw3": null,
@@ -572,8 +621,8 @@
       "id": "2026.44.25",
       "date": "2026-12-12",
       "count": 507,
-      "fleet": 3906,
-      "percent": 13.0,
+      "fleet": 3918,
+      "percent": 12.9,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "14.3.13",
@@ -681,7 +730,7 @@
       "id": "2026.44.2",
       "date": "2026-12-11",
       "count": 0,
-      "fleet": 3906,
+      "fleet": 3918,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -697,7 +746,7 @@
       "id": "2026.45.3.1",
       "date": "2026-12-06",
       "count": 55,
-      "fleet": 3906,
+      "fleet": 3918,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -770,8 +819,8 @@
       "id": "2026.44.3.2",
       "date": "2026-12-02",
       "count": 847,
-      "fleet": 3906,
-      "percent": 21.7,
+      "fleet": 3918,
+      "percent": 21.6,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -897,7 +946,7 @@
       "id": "2026.44.3.1",
       "date": "2026-11-27",
       "count": 132,
-      "fleet": 3906,
+      "fleet": 3918,
       "percent": 3.4,
       "fsd": null,
       "fsdHw3": null,
@@ -994,8 +1043,8 @@
       "id": "2026.44.1",
       "date": "2026-11-17",
       "count": 542,
-      "fleet": 3906,
-      "percent": 13.9,
+      "fleet": 3918,
+      "percent": 13.8,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -1100,77 +1149,6 @@
       "pending": 6,
       "firstSeen": "2026-11-17T04:38:20Z",
       "lastSeen": "2026-12-16T17:15:28Z"
-    },
-    {
-      "id": "2026.39.100",
-      "date": "2026-11-11",
-      "count": 51,
-      "fleet": 3906,
-      "percent": 1.3,
-      "fsd": null,
-      "fsdHw3": null,
-      "fsdHw4": null,
-      "features": [
-        {
-          "title": "FSD (Supervised) Naming Update",
-          "text": "This change only updates the name of certain features and text in your vehicle, and does not change the way your features behave."
-        },
-        {
-          "title": "Minor Fixes",
-          "text": "This release contains minor fixes and improvements"
-        },
-        {
-          "title": "Tesla Assisted Driving",
-          "text": "Under your supervision, Tesla Assisted Driving can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles\u2026"
-        },
-        {
-          "title": "Apple Music",
-          "text": "Go to Search, select Apple Music, then tap Library to find the songs, albums, and playlists you've added"
-        },
-        {
-          "title": "FSD (Supervised)",
-          "text": "Under your supervision, FSD (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other vehicles and ob\u2026"
-        },
-        {
-          "title": "Halloween Mode",
-          "text": "Spread holiday fear year round with Halloween Mode. Put a Ghost Costume on your car visualization. Turn on Trick or Treat Mode to play spooky sounds and flicker the lights when visitors approach. Schedule a haunting lig\u2026"
-        },
-        {
-          "title": "Security Improvements",
-          "text": "This update includes important security fixes and improvements."
-        },
-        {
-          "title": "Visual Updates",
-          "text": "The center display now features higher quality images of your Tesla, and an enhanced park scene environment."
-        }
-      ],
-      "countries": [
-        "NL",
-        "CZ",
-        "DK",
-        "BE",
-        "IT",
-        "LT",
-        "SK",
-        "FI",
-        "EE",
-        "SI"
-      ],
-      "countryCounts": {
-        "NL": 19,
-        "CZ": 8,
-        "DK": 6,
-        "BE": 6,
-        "IT": 6,
-        "LT": 2,
-        "SK": 1,
-        "FI": 1,
-        "EE": 1,
-        "SI": 1
-      },
-      "pending": 1,
-      "firstSeen": "2026-11-11T16:28:06Z",
-      "lastSeen": "2026-12-09T09:45:04Z"
     }
   ]
 }
