@@ -531,6 +531,44 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:iss-us-eva-102@superchargeddaily.com
+DTSTAMP:20261223T133902Z
+DTSTART:20261224T123000Z
+SUMMARY:[Target] ISS U.S. Spacewalk 102 · cooling-system repair
+DESCRIPTION:Scheduled target\nNASA and CSA astronauts Anil Menon and Joshua
+  Kutryk are scheduled to leave the Quest airlock at 12:30 UTC (7:30 a.m. E
+ ST) on 24 December. NASA+ coverage begins at 11:00 UTC (6:00 a.m. EST). Th
+ ey will prepare the failed external cooling-loop pump and its spare for re
+ placement. Kutryk arrived aboard SpaceX Crew-13. Loop A is operating norma
+ lly and the crew is safe\; this is an in-orbit repair\, not a launch.\nhtt
+ ps://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-
+ issue-replace-pump-module/\nhttps://www.nasa.gov/blogs/spacestation/2026/1
+ 2/21/nasa-troubleshooting-space-station-thermal-system-issue/\nhttps://plu
+ s.nasa.gov/scheduled-video/u-s-spacewalk-102/
+LOCATION:International Space Station · NASA / CSA
+URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-102
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iss-us-eva-103@superchargeddaily.com
+DTSTAMP:20261223T133902Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[Date only] ISS U.S. Spacewalk 103 · pump replacement
+DESCRIPTION:Date only · time unconfirmed\nNASA plans to remove the faulty 
+ pump and install the spare on 26 December. The EVA start time and crew ass
+ ignments have not been confirmed. NASA+ currently lists its coverage at 10
+ :30 UTC (5:30 a.m. EST)\, not the spacewalk start. A third spacewalk on 29
+  December is possible if further cleanup is required.\nhttps://www.nasa.go
+ v/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pu
+ mp-module/\nhttps://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/
+LOCATION:International Space Station · NASA
+URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-103
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ussf-494@superchargeddaily.com
 DTSTAMP:20261223T133902Z
 DTSTART:20261228T014800Z
