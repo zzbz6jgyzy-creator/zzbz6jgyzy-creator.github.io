@@ -1,3 +1,9 @@
+## 23 Dec 2026
+
+- Published 23 Dec evening dispatch (4 stories): SpaceX Ship 43 catch at Starbase completing the first full recovery of an orbital rocket (lead); Tesla's first autonomous personal Cybercab delivery in Austin; SpaceX's two-page Ukraine briefing on the 80 mph Starlink speed cap and Q1 2027 Starshield SDN target; and Grok Bot's iMessage launch with doubled weekly usage limits through 4 Jan 2027 (verified Tue 22 Dec closes & Wed 12:08pm ET prices).
+- Added 23 Dec update line on `starship-flight-16-catches-v3-booster-deploys-24-starlink-v3-ship-43-catch-watch`.
+- Updated FSD v15.0.3 December countdown from 9 days left to 8 days left (31 − 23 = 8).
+
 ## 22 Dec 2026
 
 - Published 22 Dec evening dispatch (4 stories): Starship Flight 16 V3 booster catch, 24 Starlink V3 deployment & Ship 43 catch watch (lead); Tesla Assisted Driving launch in Germany under Article 39(5); SpaceX IR confirmation of 9.2M children / 18.4M shares in Trump Accounts; and AT&T/T-Mobile/Verizon JV agreement in principle with AST SpaceMobile (verified Mon 21 Dec closes & Tue 12:05pm ET prices).

@@ -160,11 +160,11 @@
     ]
   },
   "software": {
-    "updated": "2026-12-23T07:57:09Z",
-    "id": "2026.44.25.3",
-    "firstSeen": "2026-12-23T00:15:36Z",
+    "updated": "2026-12-23T15:52:35Z",
+    "id": "2026.44.25.12",
+    "firstSeen": "2026-12-23T07:33:10Z",
     "source": "https://teslascope.com/software",
-    "count": 7
+    "count": 8
   },
   "europe": {
     "updated": "2026-12-22",
@@ -172,6 +172,15 @@
     "recognised": 13
   },
   "stories": [
+    {
+      "url": "/dispatch/tesla-delivers-first-personal-cybercab-autonomously-to-austin-buyer.html",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "title": "Tesla delivers first personal Cybercab autonomously to an Austin buyer, with no steering wheel or pedals",
+      "summary": "Tesla delivered the first personally owned Cybercab in Austin on 23 Dec, driving itself empty from Giga Texas to buyer Matt Holm's driveway. Full cost and contract terms inside.",
+      "tag": "Robotaxi",
+      "date": "2026-12-23T17:09:00Z",
+      "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
+    },
     {
       "url": "/dispatch/tesla-launches-assisted-driving-in-germany-ahead-of-eu-wide-rollout.html",
       "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
@@ -216,16 +225,7 @@
       "tag": "Robotaxi",
       "date": "2026-12-18T17:12:02Z",
       "thumb": "/assets/dispatch/tesla-cybercab-san-mateo-2025-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-applies-for-california-driverless-testing-permit-dmv-reviewing-no-paid-rides-yet.html",
-      "image": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026.jpg",
-      "title": "Tesla has applied to test driverless cars in California. The DMV is reviewing it, and paid rides need two more approvals",
-      "summary": "The DMV confirmed on 16 Dec that Tesla filed for a driverless testing permit and that it is the only such application under review. Paid driverless rides would still need two more approvals.",
-      "tag": "Robotaxi",
-      "date": "2026-12-18T17:10:02Z",
-      "thumb": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-22T17:10:00Z"
+  "articlesUpdated": "2026-12-23T17:10:00Z"
 }

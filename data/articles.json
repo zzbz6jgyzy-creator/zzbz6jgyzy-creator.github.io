@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-22T17:10:00Z",
+  "updated": "2026-12-23T17:10:00Z",
   "articles": [
+    {
+      "url": "/dispatch/starship-flight-16-catches-ship-43-completes-first-full-recovery-of-orbital-rocket.html",
+      "title": "SpaceX catches Ship 43 at Starbase, completing the first full recovery of an orbital rocket",
+      "date": "2026-12-23T17:10:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-ift5-jurvetson.jpg",
+      "summary": "Starship 43 returned to Starbase on 22 Dec after 22 hours in orbit and landed in the Pad 2 catch arms, completing the first full recovery of an orbital launch vehicle.",
+      "pinned": false,
+      "imageAlt": "A fully stacked SpaceX Starship standing lit up beside its launch tower at night at Starbase, Texas before Flight 5",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-ift5-jurvetson",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX catches Ship 43 at Starbase: first full recovery of an orbital rocket",
+      "homeTitle": "SpaceX catches Ship 43 at Starbase, completing first full orbital rocket recovery"
+    },
+    {
+      "url": "/dispatch/tesla-delivers-first-personal-cybercab-autonomously-to-austin-buyer.html",
+      "title": "Tesla delivers first personal Cybercab autonomously to an Austin buyer, with no steering wheel or pedals",
+      "date": "2026-12-23T17:09:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "summary": "Tesla delivered the first personally owned Cybercab in Austin on 23 Dec, driving itself empty from Giga Texas to buyer Matt Holm's driveway. Full cost and contract terms inside.",
+      "pinned": false,
+      "imageAlt": "Tesla Gigafactory Texas Building 1 in Austin seen across a road under a clear sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-building-1-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla delivers first personal Cybercab autonomously to an Austin buyer",
+      "homeTitle": "Tesla delivers first personal Cybercab autonomously to an Austin buyer"
+    },
+    {
+      "url": "/dispatch/spacex-ukraine-briefing-starlink-80-mph-speed-cap-starshield-q1-2027.html",
+      "title": "SpaceX details Ukraine Starlink 80 mph speed cap, says government-owned Starshield network reaches full capability by Q1 2027",
+      "date": "2026-12-23T17:08:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "In a 23 Dec briefing, SpaceX confirmed an October 80 mph speed cap on ~3,500 Ukraine roaming lines exposed unauthorized drone use and said it targets full U.S.-owned SDN capability in Ukraine by Q1 2027.",
+      "pinned": false,
+      "imageAlt": "Commercial Starlink flat-panel user terminal mounted on the roof of a truck",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX details Ukraine Starlink 80 mph speed cap and Q1 2027 Starshield target",
+      "homeTitle": "SpaceX details Ukraine Starlink 80 mph speed cap and Q1 2027 Starshield target"
+    },
+    {
+      "url": "/dispatch/grok-bot-launches-in-imessage-doubles-weekly-usage-limits-through-january-4.html",
+      "title": "Grok Bot launches in iMessage and doubles weekly usage limits through January 4",
+      "date": "2026-12-23T17:07:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "Grok Bot added direct and group iMessage support on 22 Dec and doubled weekly usage limits for all users through 4 Jan 2027, days after Elon Musk outlined a break-even-or-train policy.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks inside a BalticServers data center",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Grok Bot launches in iMessage and doubles weekly usage limits through 4 Jan",
+      "homeTitle": "Grok Bot launches in iMessage and doubles weekly limits through 4 Jan"
+    },
     {
       "url": "/dispatch/starship-flight-16-catches-v3-booster-deploys-24-starlink-v3-ship-43-catch-watch.html",
       "title": "Starship Flight 16 makes history with first double catch",
@@ -1424,7 +1524,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 9 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 8 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
