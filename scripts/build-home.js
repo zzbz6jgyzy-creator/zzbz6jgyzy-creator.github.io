@@ -113,13 +113,34 @@ const trkHtml = [
   ["fsd", () => homeTrackers.fsdCard(win.FSD_EUROPE)],
   ["software", () => homeTrackers.softwareCard(swLive)],
 ].map(([id, f]) => tryCard(f) || savedCard(id)).join("");
+// "Last updated": the newest of the latest Dispatch story and the trackers' own update times.
+const lastUpdated = (() => {
+  const cands = [];
+  try { const a = (JSON.parse(rd("data/articles.json")).articles || []).map((x) => x.date).filter(Boolean).sort().pop(); if (a) cands.push([a, "Dispatch", "/dispatch.html"]); } catch (e) {}
+  for (const [f, key, label, href] of [["updates-live.json", "updated", "Software tracker", "/updates.html"], ["data/starlink.json", "updated", "Starlink tracker", "/starlink.html"], ["live-data.json", "updated", "Launch board", "/calendar.html"]]) {
+    try { const v = JSON.parse(rd(f))[key]; if (v) cands.push([v, label, href]); } catch (e) {}
+  }
+  const now = Date.now(), ok = cands.filter(([t]) => Number.isFinite(Date.parse(t)) && Date.parse(t) <= now + 300000).sort((x, y) => Date.parse(y[0]) - Date.parse(x[0]));
+  if (!ok.length) return "";
+  const [t, label, href] = ok[0], d = new Date(t);
+  const text = new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false }).format(d).replace(",", "");
+  return `<p class="hv-updated">Last updated <time datetime="${esc(d.toISOString())}">${esc(text)} UTC</time> · <a href="${esc(href)}">${esc(label)}</a></p>`;
+})();
+
 // Snapshot refreshes must update saved counts without rewriting other pages.
 if (process.argv.includes("--trackers-only")) {
   const file = path.join(R, "index.html"), before = rd("index.html");
   const marker = /<!--hv:trk-->[\s\S]*?<!--\/hv:trk-->/;
   if (!marker.test(before)) throw new Error("homepage tracker markers missing");
   if (!trkHtml) { console.log("homepage trackers: nothing valid to write; kept as is"); process.exit(0); }
-  const after = before.replace(marker, () => `<!--hv:trk-->${trkHtml}<!--/hv:trk-->`);
+  let after = before.replace(marker, () => `<!--hv:trk-->${trkHtml}<!--/hv:trk-->`);
+  // Refresh only the saved date line, keeping the surrounding masthead and editorial regions intact.
+  if (lastUpdated) {
+    const mast = /<!--hv:mast-->[\s\S]*?<!--\/hv:mast-->/;
+    const stamp = /<p class="hv-updated">[\s\S]*?<\/p>/;
+    if (!mast.test(after) || !stamp.test(after.match(mast)[0])) throw new Error("homepage last-updated marker missing");
+    after = after.replace(mast, (html) => html.replace(stamp, () => lastUpdated));
+  }
   if (after !== before) fs.writeFileSync(file, after);
   console.log(after === before ? "homepage trackers unchanged" : "homepage trackers updated");
   process.exit(0);
@@ -231,20 +252,6 @@ try {
 const preload = sets.avif || sets.webp
   ? `<link rel="preload" as="image" type="${sets.avif ? "image/avif" : "image/webp"}" imagesrcset="${esc(sets.avif || sets.webp)}" imagesizes="${SZ}" fetchpriority="high" />`
   : "";
-
-// "Last updated": the newest of the latest Dispatch story and the trackers' own update times.
-const lastUpdated = (() => {
-  const cands = [];
-  try { const a = (JSON.parse(rd("data/articles.json")).articles || []).map((x) => x.date).filter(Boolean).sort().pop(); if (a) cands.push([a, "Dispatch", "/dispatch.html"]); } catch (e) {}
-  for (const [f, key, label, href] of [["updates-live.json", "updated", "Software tracker", "/updates.html"], ["data/starlink.json", "updated", "Starlink tracker", "/starlink.html"], ["live-data.json", "updated", "Launch board", "/calendar.html"]]) {
-    try { const v = JSON.parse(rd(f))[key]; if (v) cands.push([v, label, href]); } catch (e) {}
-  }
-  const now = Date.now(), ok = cands.filter(([t]) => Number.isFinite(Date.parse(t)) && Date.parse(t) <= now + 300000).sort((x, y) => Date.parse(y[0]) - Date.parse(x[0]));
-  if (!ok.length) return "";
-  const [t, label, href] = ok[0], d = new Date(t);
-  const text = new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false }).format(d).replace(",", "");
-  return `<p class="hv-updated">Last updated <time datetime="${esc(d.toISOString())}">${esc(text)} UTC</time> · <a href="${esc(href)}">${esc(label)}</a></p>`;
-})();
 
 // Small masthead: the site's plain title and the "last updated" line. The tagline lives once, in the footer.
 const DS = require("../ds-components.js");

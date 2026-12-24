@@ -24,3 +24,23 @@ test('Europe briefing counts national recognitions separately from Tesla listing
 });
 test('source text is escaped in saved/browser rendering',()=>{const d=structuredClone(saved);d.stories[0].title='<img src=x onerror=alert(1)>';assert.ok(!V.stories(d).includes('<img src=x'));assert.ok(V.stories(d).includes('&lt;img'));});
 test('builder is deterministic, preserves header/footer and publishes all sections without JavaScript',()=>{const dir=fs.mkdtempSync(path.join(os.tmpdir(),'tesla-overview-'));try{fs.mkdirSync(path.join(dir,'data'));for(const f of ['tesla.html','updates-live.json','data/production.json','data/fsd-europe.json','data/articles.json'])fs.copyFileSync(f,path.join(dir,f));const source=fs.readFileSync('tesla.html','utf8');buildTeslaOverview(dir);const first=fs.readFileSync(path.join(dir,'tesla.html'),'utf8');buildTeslaOverview(dir);assert.equal(fs.readFileSync(path.join(dir,'tesla.html'),'utf8'),first);assert.equal(first.slice(0,first.indexOf('<main')),source.slice(0,source.indexOf('<main')));assert.equal(first.slice(first.indexOf('</main>')),source.slice(source.indexOf('</main>')));for(const id of ['overview','lineup','trackers','discover','sources','to-data'])assert.ok(first.includes('id="'+id+'"'));assert.match(first,/CC BY-SA/);assert.match(first,/Exact values/);assert.match(first,/CollectionPage/);}finally{fs.rmSync(dir,{recursive:true,force:true});}});
+
+// Scheduled software commits use GITHUB_TOKEN, so a separate push-triggered build is not sufficient.
+test('software snapshot workflow publishes the refreshed Tesla overview itself',()=>{
+ const workflow=fs.readFileSync('.github/workflows/updates-snapshot.yml','utf8');
+ const refresh=workflow.indexOf('node scripts/build-tesla-overview.mjs');
+ const stage=workflow.split('\n').find(line=>line.includes('git add data/intelligence'));
+ assert.ok(refresh>workflow.indexOf('node scripts/build-home.js --trackers-only'));
+ assert.ok(stage.includes('data/tesla-overview.json')&&stage.includes('tesla.html'));
+ assert.ok(workflow.indexOf(stage)>refresh);
+ assert.doesNotMatch(workflow,/node scripts\/build-tesla-overview\.mjs\s*\|\|/);
+});
+test('saved software snapshot and overview use the same reporting build and source time',()=>{
+ const current=JSON.parse(fs.readFileSync('updates-live.json'));
+ const newest=M.newest(current.versions);
+ assert.ok(newest);
+ assert.deepEqual(saved.software,{updated:current.updated,id:newest.id,firstSeen:newest.firstSeen,source:'https://teslascope.com/software',count:newest.count});
+ const html=fs.readFileSync('tesla.html','utf8');
+ assert.ok(html.includes(V.brief(saved)),'saved HTML briefing matches the source snapshot');
+ assert.ok(html.includes(M.date(current.updated)),'saved HTML contains the source date');
+});
