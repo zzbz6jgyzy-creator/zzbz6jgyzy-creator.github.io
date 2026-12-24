@@ -34,13 +34,20 @@ try{
  for(const f of files){mkdirSync(dirname(join(temp,f)),{recursive:true});cpSync(f,join(temp,f));}
  mkdirSync(join(temp,'data'),{recursive:true});
  const fixture={...snapshot,history:[{date:'2026-10-22',cybercab:1234},{date:'2026-10-20',cybercab:1200}]};writeFileSync(join(temp,'data/robotaxi-tx.json'),JSON.stringify(fixture));
+ const updated=new Date().toISOString();
+ const firmware={updated,fleet:100,versions:[{id:'2026.99.1',count:0,pending:10,percent:0,firstSeen:updated},{id:'2026.99.0',count:1,percent:1,firstSeen:updated}]};
+ writeFileSync(join(temp,'updates-live.json'),JSON.stringify(firmware));
  const before=readFileSync(join(temp,'index.html'),'utf8');
  execFileSync(process.execPath,[join(temp,'scripts/build-home.js'),'--trackers-only']);
- const after=readFileSync(join(temp,'index.html'),'utf8'),rx=/<!--hv:trk-->[\s\S]*?<!--\/hv:trk-->/;
- assert.equal(before.replace(rx,''),after.replace(rx,''));assert.match(after,/data-mc="cybercab"[\s\S]*?<strong class="mc-v">1,234<\/strong>/);
+ const after=readFileSync(join(temp,'index.html'),'utf8'),rx=/<!--hv:trk-->[\s\S]*?<!--\/hv:trk-->/,stamp=/<p class="hv-updated">[\s\S]*?<\/p>/;
+ const outside=h=>h.replace(rx,'').replace(stamp,'');
+ assert.equal(outside(before),outside(after));assert.match(after,/data-mc="cybercab"[\s\S]*?<strong class="mc-v">1,234<\/strong>/);
+ const software=after.match(/<article[^>]+data-mc="software"[\s\S]*?<\/article>/)?.[0];
+ assert.ok(software.includes('2026.99.0|'+updated));assert.doesNotMatch(software,/2026\.99\.1/);
+ assert.ok(after.match(stamp)[0].includes('datetime="'+updated+'"'));assert.match(after.match(stamp)[0],/Software tracker/);
  writeFileSync(join(temp,'data/robotaxi-tx.json'),'<html>upstream unavailable</html>');
  execFileSync(process.execPath,[join(temp,'scripts/build-home.js'),'--trackers-only']);
  assert.equal(readFileSync(join(temp,'index.html'),'utf8'),after);
  assert.match(after,/Get the free briefing/);
- console.log('PASS tracker-only rebuild preserves every other homepage region and keeps the last good count on bad JSON');
+ console.log('PASS tracker-only rebuild refreshes the source timestamp and installed software, preserves other regions, and keeps last good counts');
 }finally{rmSync(temp,{recursive:true,force:true});}

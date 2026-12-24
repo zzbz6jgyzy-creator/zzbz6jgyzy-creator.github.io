@@ -12,6 +12,7 @@ on:
       - '.github/workflows/tesla-overview-checks.yml'
       - '.github/workflows/home-build.yml'
       - '.github/workflows/news-snapshot.yml'
+      - '.github/workflows/updates-snapshot.yml'
   workflow_dispatch:
 permissions:
   contents: read
