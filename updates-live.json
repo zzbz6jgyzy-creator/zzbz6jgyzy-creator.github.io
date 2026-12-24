@@ -1,15 +1,44 @@
 {
-  "updated": "2026-12-24T01:59:40Z",
+  "updated": "2026-12-24T08:59:42Z",
   "source": "teslascope",
   "sourceUrl": "https://teslascope.com/software",
-  "fleet": 3955,
-  "latest": "2026.46.3.2",
+  "fleet": 3971,
+  "latest": "2026.44.25.9",
   "versions": [
+    {
+      "id": "2026.44.25.9",
+      "date": "2026-12-24",
+      "count": 0,
+      "fleet": 3971,
+      "percent": 0.0,
+      "fsd": null,
+      "fsdHw3": null,
+      "fsdHw4": null,
+      "features": [
+        {
+          "title": "Schedule Preconditioning",
+          "text": "Fleet managers and owners can create one-time or weekly repeating schedules from Tesla for Business or the Mobile App to precondition the cabin and battery by a set \"ready by\" time. Preconditioning holds for 20 minutes\u2026"
+        },
+        {
+          "title": "Security Improvements",
+          "text": "This update includes important security fixes and improvements."
+        },
+        {
+          "title": "Welcome to Semi",
+          "text": "The Future of Trucking is Electric! Share feedback by pressing the mic and saying \"Bug Report\" or email: SemiFeedback@tesla.com"
+        }
+      ],
+      "countries": [],
+      "countryCounts": {},
+      "pending": 0,
+      "firstSeen": "2026-12-24T04:23:50Z",
+      "lastSeen": "2026-12-24T04:23:50Z"
+    },
     {
       "id": "2026.46.3.2",
       "date": "2026-12-23",
-      "count": 0,
-      "fleet": 3955,
+      "count": 1,
+      "fleet": 3971,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -36,18 +65,22 @@
           "text": "This update includes important security fixes and improvements."
         }
       ],
-      "countries": [],
-      "countryCounts": {},
-      "pending": 1,
+      "countries": [
+        "CO"
+      ],
+      "countryCounts": {
+        "CO": 1
+      },
+      "pending": 0,
       "firstSeen": "2026-12-23T20:48:26Z",
-      "lastSeen": "2026-12-23T20:48:26Z"
+      "lastSeen": "2026-12-24T05:17:55Z"
     },
     {
       "id": "2026.45.100",
       "date": "2026-12-23",
-      "count": 37,
-      "fleet": 3955,
-      "percent": 0.9,
+      "count": 44,
+      "fleet": 3971,
+      "percent": 1.1,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -88,42 +121,44 @@
       "countries": [
         "DE",
         "NL",
-        "CH",
         "CZ",
         "IT",
+        "CH",
         "BE",
         "DK",
         "FI",
         "ES",
         "SK",
-        "EE"
+        "EE",
+        "HR"
       ],
       "countryCounts": {
         "DE": 10,
-        "NL": 8,
+        "NL": 10,
+        "CZ": 6,
+        "IT": 5,
         "CH": 4,
-        "CZ": 4,
-        "IT": 3,
         "BE": 3,
         "DK": 1,
         "FI": 1,
         "ES": 1,
         "SK": 1,
-        "EE": 1
+        "EE": 1,
+        "HR": 1
       },
-      "pending": 18,
+      "pending": 10,
       "firstSeen": "2026-12-23T16:38:25Z",
-      "lastSeen": "2026-12-24T00:39:36Z"
+      "lastSeen": "2026-12-24T08:27:18Z"
     },
     {
       "id": "2026.44.25.3",
       "date": "2026-12-23",
-      "count": 36,
-      "fleet": 3955,
-      "percent": 0.9,
+      "count": 80,
+      "fleet": 3971,
+      "percent": 2.0,
       "fsd": null,
       "fsdHw3": null,
-      "fsdHw4": null,
+      "fsdHw4": "14.3.13",
       "features": [
         {
           "title": "Disney+",
@@ -160,22 +195,44 @@
       ],
       "countries": [
         "US",
-        "CA"
+        "GB",
+        "CA",
+        "PL",
+        "IE",
+        "IT",
+        "QA",
+        "CZ",
+        "AE",
+        "AT",
+        "DK",
+        "ES",
+        "FR"
       ],
       "countryCounts": {
-        "US": 35,
-        "CA": 1
+        "US": 62,
+        "GB": 5,
+        "CA": 2,
+        "PL": 2,
+        "IE": 1,
+        "IT": 1,
+        "QA": 1,
+        "CZ": 1,
+        "AE": 1,
+        "AT": 1,
+        "DK": 1,
+        "ES": 1,
+        "FR": 1
       },
-      "pending": 40,
+      "pending": 73,
       "firstSeen": "2026-12-23T00:15:36Z",
-      "lastSeen": "2026-12-24T01:17:23Z"
+      "lastSeen": "2026-12-24T08:54:07Z"
     },
     {
       "id": "2026.44.25.12",
       "date": "2026-12-23",
-      "count": 26,
-      "fleet": 3955,
-      "percent": 0.7,
+      "count": 49,
+      "fleet": 3971,
+      "percent": 1.2,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.6",
@@ -218,18 +275,18 @@
         "CA"
       ],
       "countryCounts": {
-        "US": 25,
+        "US": 48,
         "CA": 1
       },
-      "pending": 34,
+      "pending": 12,
       "firstSeen": "2026-12-23T07:33:10Z",
-      "lastSeen": "2026-12-24T01:48:13Z"
+      "lastSeen": "2026-12-24T08:08:06Z"
     },
     {
       "id": "2026.44.25.11",
       "date": "2026-12-22",
       "count": 13,
-      "fleet": 3955,
+      "fleet": 3971,
       "percent": 0.3,
       "fsd": null,
       "fsdHw3": null,
@@ -282,7 +339,7 @@
       "id": "2026.44.100",
       "date": "2026-12-21",
       "count": 1,
-      "fleet": 3955,
+      "fleet": 3971,
       "percent": 0.0,
       "fsd": null,
       "fsdHw3": null,
@@ -302,9 +359,9 @@
     {
       "id": "2026.44.25.2",
       "date": "2026-12-20",
-      "count": 563,
-      "fleet": 3955,
-      "percent": 14.2,
+      "count": 589,
+      "fleet": 3971,
+      "percent": 14.8,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
       "fsdHw4": "14.3.13",
@@ -346,26 +403,29 @@
         "US",
         "GB",
         "CA",
-        "DE",
         "FR",
+        "DE",
         "CH",
         "ES",
-        "AT",
         "DK",
+        "AT",
         "NL",
+        "KR",
+        "BE",
         "PL",
         "IT",
         "SE",
         "NO",
         "CZ",
-        "BE",
+        "IE",
         "TW",
         "HU",
-        "KR",
-        "IE",
+        "NZ",
+        "PT",
         "TR",
         "MY",
         "PH",
+        "SG",
         "IL",
         "TH",
         "BG",
@@ -376,29 +436,32 @@
         "SK"
       ],
       "countryCounts": {
-        "US": 359,
-        "GB": 44,
+        "US": 370,
+        "GB": 48,
         "CA": 31,
+        "FR": 19,
         "DE": 19,
-        "FR": 18,
         "CH": 12,
         "ES": 9,
+        "DK": 9,
         "AT": 9,
-        "DK": 8,
         "NL": 7,
+        "KR": 6,
+        "BE": 5,
         "PL": 5,
         "IT": 5,
         "SE": 4,
         "NO": 4,
         "CZ": 4,
-        "BE": 4,
+        "IE": 3,
         "TW": 3,
         "HU": 2,
-        "KR": 2,
-        "IE": 2,
+        "NZ": 1,
+        "PT": 1,
         "TR": 1,
         "MY": 1,
         "PH": 1,
+        "SG": 1,
         "IL": 1,
         "TH": 1,
         "BG": 1,
@@ -408,16 +471,16 @@
         "IS": 1,
         "SK": 1
       },
-      "pending": 138,
+      "pending": 113,
       "firstSeen": "2026-12-20T19:58:25Z",
-      "lastSeen": "2026-12-24T01:27:59Z"
+      "lastSeen": "2026-12-24T08:44:19Z"
     },
     {
       "id": "2026.44.26",
       "date": "2026-12-18",
-      "count": 147,
-      "fleet": 3955,
-      "percent": 3.7,
+      "count": 177,
+      "fleet": 3971,
+      "percent": 4.5,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": null,
@@ -460,19 +523,19 @@
         "NZ"
       ],
       "countryCounts": {
-        "AU": 140,
-        "NZ": 6
+        "AU": 166,
+        "NZ": 10
       },
-      "pending": 7,
+      "pending": 14,
       "firstSeen": "2026-12-18T23:45:35Z",
-      "lastSeen": "2026-12-24T01:48:38Z"
+      "lastSeen": "2026-12-24T08:13:42Z"
     },
     {
       "id": "2026.44.25.8",
       "date": "2026-12-18",
-      "count": 749,
-      "fleet": 3955,
-      "percent": 18.9,
+      "count": 755,
+      "fleet": 3971,
+      "percent": 19.0,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.3",
@@ -517,20 +580,20 @@
         "MX"
       ],
       "countryCounts": {
-        "US": 715,
-        "CA": 30,
+        "US": 720,
+        "CA": 31,
         "PR": 2,
         "MX": 1
       },
-      "pending": 38,
+      "pending": 34,
       "firstSeen": "2026-12-18T05:42:30Z",
-      "lastSeen": "2026-12-24T01:30:34Z"
+      "lastSeen": "2026-12-24T07:41:43Z"
     },
     {
       "id": "2026.44.25.1",
       "date": "2026-12-17",
       "count": 155,
-      "fleet": 3955,
+      "fleet": 3971,
       "percent": 3.9,
       "fsd": null,
       "fsdHw3": null,
@@ -629,8 +692,8 @@
       "id": "2026.44.25.7",
       "date": "2026-12-15",
       "count": 770,
-      "fleet": 3955,
-      "percent": 19.5,
+      "fleet": 3971,
+      "percent": 19.4,
       "fsd": null,
       "fsdHw3": null,
       "fsdHw4": "15.1.2",
@@ -688,7 +751,7 @@
       "id": "2026.44.25.6",
       "date": "2026-12-13",
       "count": 17,
-      "fleet": 3955,
+      "fleet": 3971,
       "percent": 0.4,
       "fsd": null,
       "fsdHw3": null,
@@ -735,7 +798,7 @@
         "US": 16,
         "CA": 1
       },
-      "pending": 35,
+      "pending": 0,
       "firstSeen": "2026-12-13T23:13:22Z",
       "lastSeen": "2026-12-15T15:55:34Z"
     },
@@ -743,7 +806,7 @@
       "id": "2026.44.25",
       "date": "2026-12-12",
       "count": 508,
-      "fleet": 3955,
+      "fleet": 3971,
       "percent": 12.8,
       "fsd": null,
       "fsdHw3": null,
@@ -852,7 +915,7 @@
       "id": "2026.45.3.1",
       "date": "2026-12-06",
       "count": 55,
-      "fleet": 3954,
+      "fleet": 3971,
       "percent": 1.4,
       "fsd": null,
       "fsdHw3": null,
@@ -925,7 +988,7 @@
       "id": "2026.44.3.2",
       "date": "2026-12-02",
       "count": 848,
-      "fleet": 3954,
+      "fleet": 3971,
       "percent": 21.4,
       "fsd": null,
       "fsdHw3": "14.3 Lite",
@@ -1047,103 +1110,6 @@
       "pending": 18,
       "firstSeen": "2026-12-02T19:28:21Z",
       "lastSeen": "2026-12-24T00:58:12Z"
-    },
-    {
-      "id": "2026.44.3.1",
-      "date": "2026-11-27",
-      "count": 132,
-      "fleet": 3954,
-      "percent": 3.3,
-      "fsd": null,
-      "fsdHw3": null,
-      "fsdHw4": null,
-      "features": [
-        {
-          "title": "Minor Fixes",
-          "text": "This release contains minor fixes and improvements"
-        },
-        {
-          "title": "Apple Music",
-          "text": "Go to Search, select Apple Music, then tap Library to find the songs, albums, and playlists you've added"
-        },
-        {
-          "title": "Arrival Options",
-          "text": "- You can now select an arrival option such as Parking Lot, Street, Driveway, and Pull Over for Robotaxi-style drop offs. - Your preferences for arrival options and preferred parking positions are persisted for each des\u2026"
-        },
-        {
-          "title": "Charger Network View",
-          "text": "Charger pins on the map now cluster at normal zoom levels, showing network coverage as you zoom out. Additional third-party fast charger locations have also been added."
-        },
-        {
-          "title": "Dynamic Headlight Leveling",
-          "text": "Low beams will automatically adjust their aim based on driving conditions and nearby traffic to maximize your visibility while reducing glare for other road users."
-        },
-        {
-          "title": "Emergency Drive Away",
-          "text": "Emergency Drive Away lets you shift into Drive while a Supercharger cable is still connected. Use it only in an emergency: driving away with the cable attached will damage your vehicle and the Supercharger, and you may\u2026"
-        },
-        {
-          "title": "FSD (Supervised) v14.3 Lite",
-          "text": "FSD (Supervised) v14.3 Lite includes: - Distilled the intelligence from HW4 V14 into HW3. This allows HW3 to directly learn how to handle scenarios using HW4 V14 as a guide. This process unlocks the improvements that ha\u2026"
-        },
-        {
-          "title": "Full Self-Driving (Supervised)",
-          "text": "Under your supervision, Full Self-Driving (Supervised) can drive your Tesla almost anywhere. It will start from a parked position, make lane changes, select forks to follow your navigation route, navigate around other v\u2026"
-        }
-      ],
-      "countries": [
-        "US",
-        "GB",
-        "DE",
-        "CH",
-        "FR",
-        "CA",
-        "ES",
-        "TW",
-        "AT",
-        "NL",
-        "DK",
-        "HU",
-        "IE",
-        "PL",
-        "IT",
-        "SE",
-        "UA",
-        "NO",
-        "PT",
-        "SK",
-        "TH",
-        "BG",
-        "BE"
-      ],
-      "countryCounts": {
-        "US": 63,
-        "GB": 12,
-        "DE": 9,
-        "CH": 8,
-        "FR": 7,
-        "CA": 4,
-        "ES": 4,
-        "TW": 3,
-        "AT": 3,
-        "NL": 3,
-        "DK": 3,
-        "HU": 2,
-        "IE": 1,
-        "PL": 1,
-        "IT": 1,
-        "SE": 1,
-        "UA": 1,
-        "NO": 1,
-        "PT": 1,
-        "SK": 1,
-        "TH": 1,
-        "BG": 1,
-        "BE": 1
-      },
-      "pending": 0,
-      "firstSeen": "2026-11-27T06:53:42Z",
-      "lastSeen": "2026-12-07T20:47:23Z"
     }
   ]
 }
