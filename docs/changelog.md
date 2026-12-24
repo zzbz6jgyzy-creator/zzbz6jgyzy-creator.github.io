@@ -1,3 +1,8 @@
+## 24 Dec 2026
+
+- Published 24 Dec evening dispatch (4 stories): SoftBank Starlink Mobile V2 deal in Japan and Airtel Seychelles V1 launch (lead); Tesla Cybercab EPA window sticker (176 MPGe, 279-mile range); Neuralink's first LINK Pivotal Study surgery for ALS in Miami; and Musk's 12-month volume-production remark on Tesla's Texas solar factory (verified Wed 23 Dec closes & Thu 12:08pm ET prices).
+- Updated FSD v15.0.3 December countdown from 8 days left to 7 days left (31 − 24 = 7).
+
 ## 23 Dec 2026
 
 - Published 23 Dec evening dispatch (4 stories): SpaceX Ship 43 catch at Starbase completing the first full recovery of an orbital rocket (lead); Tesla's first autonomous personal Cybercab delivery in Austin; SpaceX's two-page Ukraine briefing on the 80 mph Starlink speed cap and Q1 2027 Starshield SDN target; and Grok Bot's iMessage launch with doubled weekly usage limits through 4 Jan 2027 (verified Tue 22 Dec closes & Wed 12:08pm ET prices).

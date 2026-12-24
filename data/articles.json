@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-23T17:10:00Z",
+  "updated": "2026-12-24T17:10:00Z",
   "articles": [
+    {
+      "url": "/dispatch/starlink-mobile-v2-softbank-japan-deal-20x-throughput-airtel-seychelles.html",
+      "title": "SoftBank signs Starlink Mobile V2 deal with SpaceX in Japan as Airtel launches V1 in Seychelles",
+      "date": "2026-12-24T17:10:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "SoftBank signed a SpaceX agreement, announced 24 Dec 2026 in Japan, to deploy Starlink Mobile V2 in Japan, with ~20x V1 throughput (per SpaceX figures cited by SoftBank) and voice calls once commercial V2 service begins; pricing and launch date are not set.",
+      "pinned": false,
+      "imageAlt": "A Starlink flat-panel dish mounted on a truck roof in the United States",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SoftBank signs Starlink Mobile V2 deal in Japan as Airtel launches V1 in Seychelles",
+      "homeTitle": "SoftBank signs Starlink Mobile V2 deal in Japan; Airtel launches V1 in Seychelles"
+    },
+    {
+      "url": "/dispatch/tesla-cybercab-epa-window-sticker-176-mpge-279-mile-range-musk-eyes-200-mpge.html",
+      "title": "Cybercab EPA window sticker shows 176 MPGe and 279-mile range as Musk says 200 MPGe might be possible",
+      "date": "2026-12-24T17:09:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "summary": "The first delivered Tesla Cybercab's EPA Monroney sticker lists 176 MPGe combined, 19 kWh per 100 miles, 279 miles of range, and 60% US/Canadian parts content.",
+      "pinned": false,
+      "imageAlt": "Tesla Gigafactory Texas Building 1 near Austin, Texas",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-building-1-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Cybercab EPA window sticker: 176 MPGe, 279-mile range; Musk says 200 MPGe might be possible",
+      "homeTitle": "Cybercab EPA sticker shows 176 MPGe and 279-mile range"
+    },
+    {
+      "url": "/dispatch/neuralink-completes-first-surgery-fda-link-pivotal-study-als-miami.html",
+      "title": "Neuralink completes first surgery in FDA LINK Pivotal Study for ALS patients in Miami",
+      "date": "2026-12-24T17:08:00Z",
+      "topic": "tesla",
+      "tag": "Neuralink",
+      "image": "/assets/dispatch/pioneer-building-san-francisco-2019.jpg",
+      "summary": "Neuralink announced on 23 Dec 2026 that the first participant in its FDA-approved LINK Pivotal Study (NCT07990801) received an implant at the University of Miami.",
+      "pinned": false,
+      "imageAlt": "The Pioneer Building in San Francisco's Mission District, photographed in 2019 when it housed Neuralink offices",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/pioneer-building-san-francisco-2019",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1080
+        ]
+      },
+      "seoTitle": "Neuralink completes first surgery in FDA LINK Pivotal Study for ALS patients in Miami",
+      "homeTitle": "Neuralink completes first surgery in FDA LINK Pivotal Study in Miami"
+    },
+    {
+      "url": "/dispatch/musk-targets-12-month-volume-production-tesla-10-billion-texas-solar-factory.html",
+      "title": "Musk targets volume production within 12 months at Tesla's $10.1B Texas solar factory, years ahead of tax-filing timeline",
+      "date": "2026-12-24T17:07:00Z",
+      "topic": "tesla",
+      "tag": "Energy",
+      "image": "/assets/dispatch/east-blackland-solar-texas-2025.jpg",
+      "summary": "Elon Musk said on 24 Dec 2026 he would be disappointed if Tesla's solar factory did not reach volume production within 12 months, well ahead of Texas JETI filing dates.",
+      "pinned": false,
+      "imageAlt": "Rows of solar panels at the East Blackland Solar Project in Travis County, Texas",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/east-blackland-solar-texas-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk targets volume production within 12 months at Tesla's $10.1B Texas solar factory",
+      "homeTitle": "Musk targets solar volume production within 12 months at Tesla's Texas factory"
+    },
     {
       "url": "/dispatch/starship-flight-16-catches-ship-43-completes-first-full-recovery-of-orbital-rocket.html",
       "title": "SpaceX catches Ship 43 at Starbase, completing the first full recovery of an orbital rocket",
@@ -1524,7 +1624,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 8 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 7 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
