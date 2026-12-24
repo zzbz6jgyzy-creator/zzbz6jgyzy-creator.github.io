@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-24T00:15:23Z",
- "checked": "2026-12-24T00:15:23Z",
+ "updated": "2026-12-24T06:04:47Z",
+ "checked": "2026-12-24T06:04:47Z",
  "results": [
   {
    "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
@@ -287,7 +287,7 @@
    "net": "2026-12-17T06:19:16Z",
    "window_start": "2026-12-17T02:21:00Z",
    "window_end": "2026-12-17T06:21:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -310,7 +310,7 @@
    "net": "2026-12-19T11:18:00Z",
    "window_start": "2026-12-19T08:54:00Z",
    "window_end": "2026-12-19T11:18:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -333,7 +333,7 @@
    "net": "2026-12-21T21:13:57Z",
    "window_start": "2026-12-21T21:00:00Z",
    "window_end": "2026-12-21T22:15:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -349,6 +349,38 @@
     }
    },
    "last_updated": "2026-12-23T23:33:40Z"
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-26T19:18:00Z",
+   "window_start": "2026-12-26T19:18:00Z",
+   "window_end": "2026-12-26T23:18:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+   "status": {
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "net_precision": {
+    "name": "Minute",
+    "abbrev": "MIN"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": {
+     "name": "Vandenberg SFB, CA, USA"
+    }
+   },
+   "last_updated": "2026-12-24T03:42:30Z",
+   "mission": {
+    "name": "Starlink Group 15-21",
+    "type": "Communications",
+    "orbit": {
+     "name": "Low Earth Orbit",
+     "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
