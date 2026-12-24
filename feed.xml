@@ -728,6 +728,22 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/starlink-train-georgia-2020.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Tracker: 2026.46.3.2</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.46.3.2-2026-12-24T08:59:42.000Z-1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:59:42 +0000</pubDate>
+      <category>software</category>
+      <description>2026.46.3.2 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
+    </item>
+    <item>
+      <title>Tracker: 2026.44.25.3</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.25.3-2026-12-24T08:59:42.000Z-80</guid>
+      <pubDate>Thu, 24 Dec 2026 08:59:42 +0000</pubDate>
+      <category>software</category>
+      <description>2026.44.25.3 moved from 36 to 80 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+    </item>
+    <item>
       <title>Tracker: 2026.45.100</title>
       <link>https://superchargeddaily.com/updates.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.45.100-2026-12-23T21:24:04.000Z-15</guid>
@@ -758,14 +774,6 @@
       <pubDate>Wed, 23 Dec 2026 02:57:09 +0000</pubDate>
       <category>starlink</category>
       <description>McDowell snapshot: inOrbit 11,141 → 11,165; working 11,122 → 11,146; operational 9,758 → 9,800; launched 13,122 → 13,146. This is a published table snapshot, not a live operator feed.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.44.25.3</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.44.25.3-2026-12-23T01:49:09.000Z-2</guid>
-      <pubDate>Wed, 23 Dec 2026 01:49:09 +0000</pubDate>
-      <category>software</category>
-      <description>2026.44.25.3 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
     </item>
     <item>
       <title>Tracker: Texas Cybercab count</title>
@@ -814,14 +822,6 @@
       <pubDate>Sat, 19 Dec 2026 05:46:58 +0000</pubDate>
       <category>software</category>
       <description>2026.44.26 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.44.25.7</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.25.7-2026-12-18T16:57:40.000Z-709</guid>
-      <pubDate>Fri, 18 Dec 2026 16:57:40 +0000</pubDate>
-      <category>software</category>
-      <description>2026.44.25.7 moved from 661 to 709 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
   </channel>
 </rss>
