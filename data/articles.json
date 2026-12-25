@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-24T17:10:00Z",
+  "updated": "2026-12-25T17:12:00Z",
   "articles": [
+    {
+      "url": "/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html",
+      "title": "Musk switches Grok 4.8 to 1.8T looped model as 3.6T run starts on 220,000 GB300s",
+      "date": "2026-12-25T17:12:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "Elon Musk said on 24–25 Dec 2026 that Grok 4.8 will use a 1.8T looped model now in RL, while a 3.6T looped (k=2) model has begun a ~20-day training run on 220,000 GB300 GPUs.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks inside a BalticServers data center",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk switches Grok 4.8 to 1.8T looped model as 3.6T run starts on 220,000 GB300s",
+      "homeTitle": "Musk switches Grok 4.8 to 1.8T looped model; 3.6T run starts"
+    },
+    {
+      "url": "/dispatch/tesla-reveals-fsd-v15-2-tap-anywhere-in-reality-view-parking-control.html",
+      "title": "Tesla previews FSD v15.2 \"Tap anywhere in Reality View\" parking and pull-over control",
+      "date": "2026-12-25T17:11:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-seoul-commons.jpg",
+      "summary": "Tesla announced on 24 Dec 2026 that FSD v15.2 will let drivers tap anywhere in Reality View to pick a parking spot, pull over, or exit a garage, with a tappable holographic car to flip orientation.",
+      "pinned": false,
+      "imageAlt": "A black Tesla Model Y parked on a street in South Korea",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-seoul-commons",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla previews FSD v15.2 \"Tap anywhere in Reality View\" parking and pull-over control",
+      "homeTitle": "Tesla previews FSD v15.2 tap-anywhere Reality View parking control"
+    },
+    {
+      "url": "/dispatch/germany-cartel-office-clears-tesla-emag-acquisition-cites-humanoid-robots.html",
+      "title": "Germany's cartel office clears Tesla's EMAG asset deal, citing humanoid robot production",
+      "date": "2026-12-25T17:10:00Z",
+      "topic": "tesla",
+      "tag": "Optimus",
+      "image": "/assets/dispatch/optimus-stockholm-ulkl.jpg",
+      "summary": "Germany's Bundeskartellamt cleared Tesla's acquisition of EMAG Group precision machine-tool assets on 23 Dec 2026, noting the machines manufacture components including for humanoid robots.",
+      "pinned": false,
+      "imageAlt": "Earlier-generation Tesla Optimus humanoid robots on display in Stockholm in May 2024",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/optimus-stockholm-ulkl",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Germany's cartel office clears Tesla's EMAG asset deal, citing humanoid robot production",
+      "homeTitle": "Germany's cartel office clears Tesla's EMAG asset deal"
+    },
+    {
+      "url": "/dispatch/congressional-lawmakers-demand-musk-testimony-after-spacex-ukraine-starlink-briefing.html",
+      "title": "Lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing, sparking Christmas Eve clash",
+      "date": "2026-12-25T17:09:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "Rep. Jimmy Panetta and Sen. Ruben Gallego called on 24 Dec 2026 for Elon Musk to testify under oath after SpaceX's Ukraine Starlink briefing, prompting a sharp public reply from Musk.",
+      "pinned": false,
+      "imageAlt": "A commercial Starlink flat-panel user terminal mounted on a truck roof",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing",
+      "homeTitle": "Lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing"
+    },
     {
       "url": "/dispatch/starlink-mobile-v2-softbank-japan-deal-20x-throughput-airtel-seychelles.html",
       "title": "SoftBank signs Starlink Mobile V2 deal with SpaceX in Japan as Airtel launches V1 in Seychelles",
@@ -1624,7 +1724,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 7 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 6 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

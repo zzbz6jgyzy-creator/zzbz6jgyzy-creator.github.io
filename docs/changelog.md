@@ -1,3 +1,8 @@
+## 25 Dec 2026
+
+- Published 25 Dec evening dispatch (4 stories): Musk switches Grok 4.8 to a 1.8T looped model and starts 3.6T training on 220,000 GB300s (lead); Tesla previews FSD v15.2 tap-anywhere Reality View parking control; Germany's Bundeskartellamt clears Tesla's EMAG asset deal; and lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing (verified Thu 24 Dec early-close prices).
+- Updated FSD v15.0.3 December countdown from 7 days left to 6 days left (31 − 25 = 6).
+
 ## 24 Dec 2026
 
 - Published 24 Dec evening dispatch (4 stories): SoftBank Starlink Mobile V2 deal in Japan and Airtel Seychelles V1 launch (lead); Tesla Cybercab EPA window sticker (176 MPGe, 279-mile range); Neuralink's first LINK Pivotal Study surgery for ALS in Miami; and Musk's 12-month volume-production remark on Tesla's Texas solar factory (verified Wed 23 Dec closes & Thu 12:08pm ET prices).
