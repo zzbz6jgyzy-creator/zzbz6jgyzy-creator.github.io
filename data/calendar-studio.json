@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T14:25:00Z",
+ "updated": "2026-12-25T11:52:00Z",
  "launchChecked": "2026-12-25T05:53:08Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -918,50 +918,25 @@
    "title": "ISS U.S. Spacewalk 102 · cooling-system repair",
    "group": "spacex",
    "category": "Spacewalk",
-   "start": "2026-12-24T12:30:00Z",
-   "end": "",
+   "start": "2026-12-24T12:22:00Z",
+   "end": "2026-12-24T18:42:00Z",
    "date": "2026-12-24",
    "precision": "datetime",
-   "status": "scheduled",
-   "note": "NASA and CSA astronauts Anil Menon and Joshua Kutryk are scheduled to leave the Quest airlock at 12:30 UTC (7:30 a.m. EST) on 24 December. NASA+ coverage begins at 11:00 UTC (6:00 a.m. EST). They will prepare the failed external cooling-loop pump and its spare for replacement. Kutryk arrived aboard SpaceX Crew-13. Loop A is operating normally and the crew is safe; this is an in-orbit repair, not a launch.",
+   "status": "done",
+   "note": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed 6 hours 20 minutes outside the ISS on 24 December (12:22–18:42 UTC). They disconnected two of four ammonia fluid connectors and three of five electrical connectors; a stuck clamp prevented another fluid line from being disconnected. They loosened bolts and sent imagery to teams on Earth. The spacewalk is complete, but the cooling-system repair remains ongoing. The other cooling loop is operating and the crew is safe.",
    "where": "International Space Station · NASA / CSA",
    "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/",
    "sources": [
     {
-     "href": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
      "label": "nasa.gov"
     },
     {
-     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
      "label": "nasa.gov"
     },
     {
      "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/",
-     "label": "plus.nasa.gov"
-    }
-   ],
-   "origin": "Editorial calendar"
-  },
-  {
-   "id": "iss-us-eva-103",
-   "title": "ISS U.S. Spacewalk 103 · pump replacement",
-   "group": "spacex",
-   "category": "Spacewalk",
-   "start": "2026-12-26T12:00:00Z",
-   "end": "",
-   "date": "2026-12-26",
-   "precision": "day",
-   "status": "expected",
-   "note": "NASA plans to remove the faulty pump and install the spare on 26 December. The EVA start time and crew assignments have not been confirmed. NASA+ currently lists its coverage at 10:30 UTC (5:30 a.m. EST), not the spacewalk start. A third spacewalk on 29 December is possible if further cleanup is required.",
-   "where": "International Space Station · NASA",
-   "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
-   "sources": [
-    {
-     "href": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-     "label": "nasa.gov"
-    },
-    {
-     "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
      "label": "plus.nasa.gov"
     }
    ],
@@ -987,6 +962,35 @@
    "windowEnd": "2026-12-26T23:18:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "Go for Launch"
+  },
+  {
+   "id": "iss-us-eva-103",
+   "title": "ISS U.S. Spacewalk 103 · pump replacement",
+   "group": "spacex",
+   "category": "Spacewalk",
+   "start": "2026-12-27T12:30:00Z",
+   "end": "",
+   "date": "2026-12-27",
+   "precision": "datetime",
+   "status": "scheduled",
+   "note": "NASA now targets Sunday 27 December at 12:30 UTC (7:30 a.m. EST), with live coverage starting at 11:00 UTC (6:00 a.m. EST). Anil Menon and Joshua Kutryk are scheduled to continue repairs and attempt pump replacement after the Christmas Eve spacewalk. The date supersedes the earlier 26 December plan. A third spacewalk may be needed; no new date has been confirmed. This is a scheduled target, not a completed repair.",
+   "where": "International Space Station · NASA / CSA",
+   "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
+   "sources": [
+    {
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
+     "label": "plus.nasa.gov"
+    }
+   ],
+   "origin": "Editorial calendar"
   },
   {
    "id": "ussf-494",

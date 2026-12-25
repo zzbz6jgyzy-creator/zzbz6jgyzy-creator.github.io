@@ -109,3 +109,15 @@ test('ISS spacewalks have their own category, stable IDs and occurrence precisio
  assert.ok(!viewer.launches.some(x=>x.id.startsWith('iss-us-eva-')));
  for (const id of ['iss-us-eva-102','iss-us-eva-103']) assert.equal(data.events.find(x=>x.id===id)?.category,'Spacewalk');
 });
+
+ test('ISS EVA 102 is completed and EVA 103 has the revised target and stable calendar UIDs',()=>{
+ const a=data.events.find(x=>x.id==='iss-us-eva-102'),b=data.events.find(x=>x.id==='iss-us-eva-103'),at=new Date('2026-12-25T12:00Z');
+ assert.equal(a.status,'done');assert.ok(M.terminal(a));assert.equal(a.start,'2026-12-24T12:22:00Z');assert.equal(a.end,'2026-12-24T18:42:00Z');
+ assert.equal(Date.parse(a.end)-Date.parse(a.start),380*60*1000);assert.match(a.note,/repair remains ongoing/);
+ assert.equal(b.status,'scheduled');assert.equal(b.precision,'datetime');assert.equal(b.start,'2026-12-27T12:30:00Z');assert.equal(b.end,'');assert.match(b.note,/coverage starting at 11:00 UTC/);
+ assert.match(M.time(b,'Europe/Dublin'),/^12:30/);assert.match(M.time(b,'America/New_York'),/^07:30/);
+ assert.deepEqual(M.filter([a,b],{...state,category:'Spacewalk'},at).map(e=>e.id),[b.id]);
+ assert.deepEqual(M.filter([a,b],{...state,category:'Spacewalk',range:'past'},at).map(e=>e.id),[a.id]);
+ assert.match(M.calendar([a]),/UID:iss-us-eva-102@superchargeddaily.com/);assert.match(M.calendar([a]),/DTSTART:20261224T122200Z/);assert.match(M.calendar([a]),/DTEND:20261224T184200Z/);assert.match(M.calendar([a]),/STATUS:CONFIRMED/);
+ assert.match(M.calendar([b]),/UID:iss-us-eva-103@superchargeddaily.com/);assert.match(M.calendar([b]),/DTSTART:20261227T123000Z/);assert.doesNotMatch(M.calendar([b]),/DTEND:/);assert.match(M.calendar([b]),/STATUS:TENTATIVE/);
+});
