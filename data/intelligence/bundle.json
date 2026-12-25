@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-25T09:12:07.299Z",
+  "generatedAt": "2026-12-25T12:06:56.347Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -10,7 +10,7 @@
       "field": "event:tesla-2026-asm",
       "value": "2026-12-03T21:00:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting of Shareholders",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -24,7 +24,7 @@
       "field": "event:tesla-2026-asm-draw",
       "value": "2026-11-07T05:59:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting in-person drawing deadline",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -38,7 +38,7 @@
       "field": "event:starship-flight-16",
       "value": "2026-12-21T21:13:56.000Z|ended",
       "label": "Starship Flight 16",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2135121847352004900",
       "sourceUrl": "",
@@ -52,7 +52,7 @@
       "field": "event:starship-flight-15",
       "value": "2026-11-13T22:45:00.000Z|ended",
       "label": "Starship Flight 15",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2121479482582441991",
       "sourceUrl": "",
@@ -66,7 +66,7 @@
       "field": "event:crew-13-port-relocation",
       "value": "2026-12-21T11:20:00.000Z|done",
       "label": "Crew-13 Dragon redocking at the ISS",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
       "sourceUrl": "",
@@ -80,7 +80,7 @@
       "field": "event:crs35-docking",
       "value": "2026-10-15T14:27:00.000Z|done",
       "label": "Dragon · CRS-35 docked with the ISS",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "independently_corroborated",
       "source": "NASA space station blog, 15 Oct 2026: docked at 10:27 a.m. EDT",
       "sourceUrl": "",
@@ -94,7 +94,7 @@
       "field": "event:tesla-roadster-demo",
       "value": "2026-10-16T00:55:00.000Z|ended",
       "label": "Tesla Roadster reveal",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
       "sourceUrl": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
@@ -108,7 +108,7 @@
       "field": "event:spacex-q3-2026-earnings",
       "value": "2026-10-20T20:30:00.000Z|ended",
       "label": "SpaceX Q3 2026 earnings call",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
       "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
@@ -122,7 +122,7 @@
       "field": "event:tesla-q3-2026-earnings",
       "value": "2026-10-21T21:30:00.000Z|ended",
       "label": "Tesla Q3 2026 earnings call",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
@@ -136,7 +136,7 @@
       "field": "event:ussf-481",
       "value": "2026-10-16T00:02:07.000Z|done",
       "label": "Falcon 9 · USSF-481",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2110883955004035154",
       "sourceUrl": "",
@@ -150,7 +150,7 @@
       "field": "event:bandwagon-5",
       "value": "2026-10-20T11:04:00.000Z|done",
       "label": "Falcon 9 · Bandwagon-5 rideshare",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.spacex.com/launches/bandwagon5",
       "sourceUrl": "",
@@ -164,7 +164,7 @@
       "field": "event:spcx-q3-lockup-release",
       "value": "2026-10-22T00:00:00.000Z|ended",
       "label": "SpaceX lock-up release · up to 1.3B shares",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
       "sourceUrl": "",
@@ -176,28 +176,28 @@
       "topic": "spacex-launches",
       "tracker": "launches",
       "field": "event:iss-us-eva-102",
-      "value": "2026-12-24T12:30:00.000Z|scheduled",
+      "value": "2026-12-24T12:22:00.000Z|done",
       "label": "ISS U.S. Spacewalk 102 · cooling-system repair",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
       "sourceUrl": "",
       "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/",
-      "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk are scheduled to leave the Quest airlock at 12:30 UTC (7:30 a.m. EST) on 24 December. NASA+ coverage begins at 11:00 UTC (6:00 a.m. EST). They will prepare the failed external cooling-loop pump and its spare for replacement. Kutryk arrived aboard SpaceX Crew-13. Loop A is operating normally and the crew is safe; this is an in-orbit repair, not a launch."
+      "summary": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed 6 hours 20 minutes outside the ISS on 24 December (12:22–18:42 UTC). They disconnected two of four ammonia fluid connectors and three of five electrical connectors; a stuck clamp prevented another fluid line from being disconnected. They loosened bolts and sent imagery to teams on Earth. The spacewalk is complete, but the cooling-system repair remains ongoing. The other cooling loop is operating and the crew is safe."
     },
     {
       "id": "spacex-launches:event:iss-us-eva-103",
       "topic": "spacex-launches",
       "tracker": "launches",
       "field": "event:iss-us-eva-103",
-      "value": "2026-12-26T00:00:00.000Z|expected",
+      "value": "2026-12-27T12:30:00.000Z|scheduled",
       "label": "ISS U.S. Spacewalk 103 · pump replacement",
-      "at": "2026-12-23T14:25:00.000Z",
+      "at": "2026-12-25T11:52:00.000Z",
       "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
       "sourceUrl": "",
-      "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
-      "summary": "NASA plans to remove the faulty pump and install the spare on 26 December. The EVA start time and crew assignments have not been confirmed. NASA+ currently lists its coverage at 10:30 UTC (5:30 a.m. EST), not the spacewalk start. A third spacewalk on 29 December is possible if further cleanup is required."
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA now targets Sunday 27 December at 12:30 UTC (7:30 a.m. EST), with live coverage starting at 11:00 UTC (6:00 a.m. EST). Anil Menon and Joshua Kutryk are scheduled to continue repairs and attempt pump replacement after the Christmas Eve spacewalk. The date supersedes the earlier 26 December plan. A third spacewalk may be needed; no new date has been confirmed. This is a scheduled target, not a completed repair."
     },
     {
       "id": "tesla-software:newest-reporting",
@@ -329,20 +329,71 @@
   "changes": [
     {
       "type": "changed",
-      "factId": "tesla-software:most-common",
+      "factId": "spacex-launches:event:iss-us-eva-102",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:iss-us-eva-102",
+      "previous": "2026-12-24T12:30:00.000Z|scheduled",
+      "next": "2026-12-24T12:22:00.000Z|done",
+      "at": "2026-12-25T11:52:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "sourceUrl": "",
+      "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/",
+      "summary": "ISS U.S. Spacewalk 102 · cooling-system repair changed from 2026-12-24T12:30:00.000Z|scheduled to 2026-12-24T12:22:00.000Z|done.",
+      "title": "ISS U.S. Spacewalk 102 · cooling-system repair",
+      "id": "changed|spacex-launches:event:iss-us-eva-102|2026-12-25T11:52:00.000Z|2026-12-24T12:22:00.000Z|done"
+    },
+    {
+      "type": "changed",
+      "factId": "spacex-launches:event:iss-us-eva-103",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:iss-us-eva-103",
+      "previous": "2026-12-26T00:00:00.000Z|expected",
+      "next": "2026-12-27T12:30:00.000Z|scheduled",
+      "at": "2026-12-25T11:52:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "ISS U.S. Spacewalk 103 · pump replacement changed from 2026-12-26T00:00:00.000Z|expected to 2026-12-27T12:30:00.000Z|scheduled.",
+      "title": "ISS U.S. Spacewalk 103 · pump replacement",
+      "id": "changed|spacex-launches:event:iss-us-eva-103|2026-12-25T11:52:00.000Z|2026-12-27T12:30:00.000Z|scheduled"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25.4",
       "topic": "tesla-software",
       "tracker": "software",
-      "field": "most-common",
-      "previous": "2026.44.25.7@19.4",
-      "next": "2026.44.25.7@19.3",
+      "field": "wave:2026.44.25.4",
+      "previous": "71",
+      "next": "176",
       "at": "2026-12-25T09:12:03.000Z",
       "evidence": "reported_unconfirmed",
       "source": "Teslascope sample",
       "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html",
-      "summary": "Most common sample build changed from 2026.44.25.7@19.4 to 2026.44.25.7@19.3.",
-      "title": "Most common sample build",
-      "id": "changed|tesla-software:most-common|2026-12-25T09:12:03.000Z|2026.44.25.7@19.3"
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.4 moved from 71 to 176 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.4",
+      "id": "changed|tesla-software:wave:2026.44.25.4|2026-12-25T09:12:03.000Z|176"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25.12",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25.12",
+      "previous": "52",
+      "next": "95",
+      "at": "2026-12-25T09:12:03.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.12 moved from 52 to 95 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.12",
+      "id": "changed|tesla-software:wave:2026.44.25.12|2026-12-25T09:12:03.000Z|95"
     },
     {
       "type": "appeared",
@@ -955,40 +1006,6 @@
       "summary": "Mechazilla caught Booster 23, a first for a V3 Super Heavy.",
       "title": "Flight 16 change",
       "id": "logged|starship:schedule|2026-12-21T00:00:00.000Z|Mechazilla caught Booster 23, a first for a V3 Super Heavy."
-    },
-    {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.44.25.2",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.25.2",
-      "previous": "0",
-      "next": "10",
-      "at": "2026-12-20T22:54:19.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.25.2 first appeared in the Teslascope sample with 10 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.44.25.2",
-      "id": "appeared|tesla-software:wave:2026.44.25.2|2026-12-20T22:54:19.000Z|10"
-    },
-    {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.44.26",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.26",
-      "previous": "0",
-      "next": "1",
-      "at": "2026-12-19T05:46:58.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.26 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.44.26",
-      "id": "appeared|tesla-software:wave:2026.44.26|2026-12-19T05:46:58.000Z|1"
     },
     {
       "type": "changed",
@@ -2615,15 +2632,15 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
-      "lastVerified": "2026-12-23T14:25:00.000Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
+      "lastVerified": "2026-12-25T11:52:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
     {
@@ -2636,14 +2653,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-12-24T22:07:34.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2657,35 +2674,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-25T09:12:07.299Z",
+      "lastChecked": "2026-12-25T12:06:56.347Z",
       "lastVerified": "2026-12-25T09:12:03.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2694,87 +2711,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.272Z",
-      "finished": "2026-12-25T09:12:07.277Z"
+      "started": "2026-12-25T12:06:56.135Z",
+      "finished": "2026-12-25T12:06:56.330Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.277Z",
-      "finished": "2026-12-25T09:12:07.277Z"
+      "started": "2026-12-25T12:06:56.330Z",
+      "finished": "2026-12-25T12:06:56.330Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.277Z",
-      "finished": "2026-12-25T09:12:07.278Z"
+      "started": "2026-12-25T12:06:56.330Z",
+      "finished": "2026-12-25T12:06:56.330Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.278Z",
-      "finished": "2026-12-25T09:12:07.288Z"
+      "started": "2026-12-25T12:06:56.330Z",
+      "finished": "2026-12-25T12:06:56.340Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.288Z",
-      "finished": "2026-12-25T09:12:07.292Z"
+      "started": "2026-12-25T12:06:56.340Z",
+      "finished": "2026-12-25T12:06:56.343Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.292Z",
-      "finished": "2026-12-25T09:12:07.293Z"
+      "started": "2026-12-25T12:06:56.343Z",
+      "finished": "2026-12-25T12:06:56.343Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.293Z",
-      "finished": "2026-12-25T09:12:07.294Z"
+      "started": "2026-12-25T12:06:56.343Z",
+      "finished": "2026-12-25T12:06:56.344Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.294Z",
-      "finished": "2026-12-25T09:12:07.294Z"
+      "started": "2026-12-25T12:06:56.344Z",
+      "finished": "2026-12-25T12:06:56.344Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.294Z",
-      "finished": "2026-12-25T09:12:07.294Z"
+      "started": "2026-12-25T12:06:56.344Z",
+      "finished": "2026-12-25T12:06:56.344Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.294Z",
-      "finished": "2026-12-25T09:12:07.296Z"
+      "started": "2026-12-25T12:06:56.344Z",
+      "finished": "2026-12-25T12:06:56.345Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.296Z",
-      "finished": "2026-12-25T09:12:07.297Z"
+      "started": "2026-12-25T12:06:56.345Z",
+      "finished": "2026-12-25T12:06:56.346Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.297Z",
-      "finished": "2026-12-25T09:12:07.297Z"
+      "started": "2026-12-25T12:06:56.346Z",
+      "finished": "2026-12-25T12:06:56.346Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-25T09:12:07.297Z",
-      "finished": "2026-12-25T09:12:07.297Z"
+      "started": "2026-12-25T12:06:56.346Z",
+      "finished": "2026-12-25T12:06:56.346Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-25T09:12:07.299Z",
+    "generatedAt": "2026-12-25T12:06:56.347Z",
     "factCount": 23,
-    "changeCount": 131,
+    "changeCount": 132,
     "conflictCount": 3,
     "issues": [
       {
