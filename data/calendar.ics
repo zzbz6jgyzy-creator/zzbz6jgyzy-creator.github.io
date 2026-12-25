@@ -522,39 +522,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iss-us-eva-102@superchargeddaily.com
 DTSTAMP:20261225T055308Z
-DTSTART:20261224T123000Z
-SUMMARY:[Target] ISS U.S. Spacewalk 102 · cooling-system repair
-DESCRIPTION:Target passed · awaiting update\nNASA and CSA astronauts Anil 
- Menon and Joshua Kutryk are scheduled to leave the Quest airlock at 12:30 
- UTC (7:30 a.m. EST) on 24 December. NASA+ coverage begins at 11:00 UTC (6:
- 00 a.m. EST). They will prepare the failed external cooling-loop pump and 
- its spare for replacement. Kutryk arrived aboard SpaceX Crew-13. Loop A is
-  operating normally and the crew is safe\; this is an in-orbit repair\, no
- t a launch.\nhttps://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks
- -to-fix-thermal-issue-replace-pump-module/\nhttps://www.nasa.gov/blogs/spa
- cestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-iss
- ue/\nhttps://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/
+DTSTART:20261224T122200Z
+DTEND:20261224T184200Z
+SUMMARY:ISS U.S. Spacewalk 102 · cooling-system repair
+DESCRIPTION:Completed\nNASA astronaut Anil Menon and CSA astronaut Joshua K
+ utryk completed 6 hours 20 minutes outside the ISS on 24 December (12:22
+ –18:42 UTC). They disconnected two of four ammonia fluid connectors and 
+ three of five electrical connectors\; a stuck clamp prevented another flui
+ d line from being disconnected. They loosened bolts and sent imagery to te
+ ams on Earth. The spacewalk is complete\, but the cooling-system repair re
+ mains ongoing. The other cooling loop is operating and the crew is safe.\n
+ https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-fir
+ st-spacewalk-for-thermal-repairs/\nhttps://www.nasa.gov/blogs/spacestation
+ /2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-mod
+ ule/\nhttps://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/
 LOCATION:International Space Station · NASA / CSA
 URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-102
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iss-us-eva-103@superchargeddaily.com
-DTSTAMP:20261225T055308Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:[Date only] ISS U.S. Spacewalk 103 · pump replacement
-DESCRIPTION:Date only · time unconfirmed\nNASA plans to remove the faulty 
- pump and install the spare on 26 December. The EVA start time and crew ass
- ignments have not been confirmed. NASA+ currently lists its coverage at 10
- :30 UTC (5:30 a.m. EST)\, not the spacewalk start. A third spacewalk on 29
-  December is possible if further cleanup is required.\nhttps://www.nasa.go
- v/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pu
- mp-module/\nhttps://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/
-LOCATION:International Space Station · NASA
-URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-103
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -565,6 +549,26 @@ SUMMARY:[Target] Falcon 9 Block 5 | Starlink Group 15-21
 DESCRIPTION:Scheduled target\nCommunications · Low Earth Orbit\n
 LOCATION:Space Launch Complex 4E · Vandenberg SFB\, CA\, USA
 URL:https://superchargeddaily.com/calendar.html?event=starlink-15-21
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iss-us-eva-103@superchargeddaily.com
+DTSTAMP:20261225T055308Z
+DTSTART:20261227T123000Z
+SUMMARY:[Target] ISS U.S. Spacewalk 103 · pump replacement
+DESCRIPTION:Scheduled target\nNASA now targets Sunday 27 December at 12:30 
+ UTC (7:30 a.m. EST)\, with live coverage starting at 11:00 UTC (6:00 a.m. 
+ EST). Anil Menon and Joshua Kutryk are scheduled to continue repairs and a
+ ttempt pump replacement after the Christmas Eve spacewalk. The date supers
+ edes the earlier 26 December plan. A third spacewalk may be needed\; no ne
+ w date has been confirmed. This is a scheduled target\, not a completed re
+ pair.\nhttps://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spa
+ cewalk-dates-to-replace-space-station-pump-module/\nhttps://www.nasa.gov/b
+ logs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-therm
+ al-repairs/\nhttps://www.nasa.gov/live/
+LOCATION:International Space Station · NASA / CSA
+URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-103
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
