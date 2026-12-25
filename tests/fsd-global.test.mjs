@@ -41,3 +41,14 @@ test('footer contact mailto is wrapped so Cloudflare Email Obfuscation stays off
 test('the Swiss rollout appears separately from the checked worldwide list',()=>{const c=M.byCode(d,'CH');assert.equal(c.availability.status,'rolling_out');assert.equal(c.availability.checked,'2026-12-21');assert.equal(c.permission.status,'unknown');assert.match(M.carAdvice(c,'ai4'),/rollout has started/);assert.equal(M.stats(d).listed,24);});
 
 test('German rollout and national recognition are distinct from the dated global listing',()=>{const c=M.byCode(d,'DE');assert.equal(c.availability.status,'rolling_out');assert.equal(c.availability.checked,'2026-12-22');assert.equal(c.permission.status,'recorded');assert.equal(M.stats(d).listed,24);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');});
+
+test('Taiwan road-testing authorization is dated, sourced and not customer rollout',()=>{
+ const c=M.byCode(d,'TW');assert.equal(c.availability.status,'not_listed');assert.equal(c.availability.checked,raw.reviewed);
+ assert.equal(c.permission.status,'testing');assert.equal(c.permission.date,'2026-12-24');assert.equal(c.permission.checked,'2026-12-25');
+ assert.ok(M.sources(d,c.permission.sources).some(s=>s.type==='authority'&&s.url.includes('motc.gov.tw')));
+ assert.match(c.note,/not customer use/);assert.match(c.note,/5,600 km/);assert.match(c.note,/No customer rollout date is confirmed/);
+ assert.match(V.dossier(d,c),/Road tests approved only/);assert.match(V.compare(d,c,M.byCode(d,'DE')),/Road tests approved only/);
+ assert.match(M.carAdvice(c,'ai4'),/does not establish local activation/);
+ const ev=M.events(d,{country:'TW'})[0];assert.equal(ev.date,'2026-12-24');assert.equal(ev.type,'process');assert.match(ev.summary,/28 December/);assert.match(ev.summary,/Q1 2027/);assert.equal(M.stats(d).listed,24);
+ const invalid=copy(d);M.byCode(invalid,'TW').permission.sources=['tesla-world'];assert.throws(()=>M.validate(invalid),/authority evidence/);
+});

@@ -12,7 +12,7 @@ async def no_overflow(page,label):assert await page.evaluate('document.documentE
 async def main():
  async with async_playwright()as p:
   browser=await p.chromium.launch(executable_path=os.environ.get('CHROMIUM_EXECUTABLE')or shutil.which('google-chrome')or shutil.which('chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
-  cases=[(w,t,'normal')for w in [320,390,768,1440]for t in ['dark','light']]+[(390,'dark','nojs'),(1440,'light','nojs'),(390,'dark','blocked'),(390,'dark','bad-storage'),(390,'dark','malformed'),(390,'dark','country-link'),(390,'dark','bad-country'),(390,'dark','legacy')]
+  cases=[(w,t,'normal')for w in [320,390,768,1440]for t in ['dark','light']]+[(390,'dark','nojs'),(1440,'light','nojs'),(390,'dark','blocked'),(390,'dark','bad-storage'),(390,'dark','malformed'),(390,'dark','country-link'),(390,'dark','taiwan-link'),(390,'dark','bad-country'),(390,'dark','legacy')]
   for width,theme,mode in cases:
    ctx=await browser.new_context(viewport={'width':width,'height':1000},java_script_enabled=mode!='nojs',reduced_motion='reduce',service_workers='block')
    await ctx.add_init_script("try{localStorage.setItem('sd-theme',"+json.dumps(theme)+");}catch{}Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>Promise.reject(new Error('fixture'))}})")
@@ -30,7 +30,7 @@ async def main():
      return await r.fulfill(body=body,content_type=mimetypes.guess_type(str(f))[0]or'application/octet-stream')
     return await r.abort()
    await ctx.route('**/*',route)
-   suffix={'country-link':'?country=NZ#map','bad-country':'?country=%3Cscript%3E#map','legacy':'#versions'}.get(mode,'')
+   suffix={'country-link':'?country=NZ#map','taiwan-link':'?country=TW#map','bad-country':'?country=%3Cscript%3E#map','legacy':'#versions'}.get(mode,'')
    await page.goto('https://superchargeddaily.com/fsd.html'+suffix,wait_until='domcontentloaded');await page.wait_for_timeout(150)
    await no_overflow(page,(width,theme,mode,'initial'))
    assert await page.locator('h1').count()==1
@@ -45,10 +45,18 @@ async def main():
     await tap(page,'.fg-static-directory>summary');await tap(page,'.fg-static-grid>details:first-child>summary')
     assert await page.locator('.fg-static-grid>details:first-child p').first.is_visible()
     assert await page.locator('.fg-version-card').count()==4
+    taiwan=page.locator('.fg-static-grid>details').filter(has_text='Taiwan — Not on checked list');await taiwan.locator('summary').click();assert 'Road tests approved only' in await taiwan.inner_text()
     await no_overflow(page,(width,theme,mode,'fallback'))
    else:
     assert await page.locator('.fg-filter-tools').is_visible()
     if mode=='country-link':assert await page.locator('#fg-dossier h3').inner_text()=='New Zealand'
+    if mode=='taiwan-link':
+     assert await page.locator('#fg-dossier h3').inner_text()=='Taiwan'
+     dossier=await page.locator('#fg-dossier').inner_text()
+     for label in ['Road tests approved only','Not on checked list','28 December','5,600 km','No customer rollout date is confirmed']:assert label in dossier
+     await no_overflow(page,(width,theme,mode,'Taiwan permission'))
+     await page.locator('#fg-change-country').select_option('TW');assert 'Taiwan approves Tesla Assisted Driving road-testing plan' in await page.locator('#fg-changes').inner_text()
+     await page.locator('#fg-change-country').select_option('')
     if mode=='bad-country':assert await page.locator('#fg-dossier h3').inner_text()=='United States'
     if mode=='legacy':assert await page.locator('#versions').is_visible()
     if mode=='normal'and width in [390,1440]:await page.screenshot(path=str(OUT/f'hero-{width}-{theme}.png'))

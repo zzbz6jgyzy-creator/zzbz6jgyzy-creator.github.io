@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewed": "2026-12-15",
-  "revision": "2026-12-18-global-1",
+  "revision": "2026-12-25-global-1",
   "listed": [
     "US",
     "CA",
@@ -582,6 +582,22 @@
       "type": "manufacturer",
       "note": "Tesla’s regional account announced the start of v14 Lite for eligible AI3 Model 3 and Model Y cars. No local firmware build or completion date was given.",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "taiwan-motc-road-tests",
+      "label": "Taiwan MOTC — road test plan approved",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=a9ca7987-6017-47cb-8094-f0ef233ac480",
+      "type": "authority",
+      "note": "24 December plan approval is limited to supervised road testing; ordinary owners are not permitted to use the system under that decision.",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "taiwan-ucar-test-plan",
+      "label": "U-CAR — Tesla Taiwan test schedule",
+      "url": "https://news.u-car.com.tw/news/article/90600",
+      "type": "media",
+      "note": "Reports Tesla Taiwan’s announcement of a 28 December start, 40 scenarios on four routes and a first-quarter 2027 target to submit the test results.",
+      "checked": "2026-12-25"
     }
   ],
   "versions": [
@@ -647,6 +663,21 @@
     }
   ],
   "events": [
+    {
+      "id": "taiwan-tad-road-tests-2026-12-24",
+      "date": "2026-12-24",
+      "precision": "day",
+      "type": "process",
+      "title": "Taiwan approves Tesla Assisted Driving road-testing plan",
+      "summary": "The transport ministry approved the road-test plan only. Tesla plans to start on 28 December, complete at least 5,600 km across four routes and 40 scenarios, and submit results in Q1 2027. Independent monitors will record testing; the reports require technical review and ministry approval before any decision on customer access.",
+      "countries": [
+        "TW"
+      ],
+      "sources": [
+        "taiwan-motc-road-tests",
+        "taiwan-ucar-test-plan"
+      ]
+    },
     {
       "id": "aunz-ai3-v14-lite",
       "date": "2026-12-17",
@@ -794,6 +825,19 @@
     "AU": "Tesla lists this market for FSD (Supervised) and announced on 17 December that v14 Lite was starting to roll out to eligible AI3 Model 3 and Model Y cars. Availability still depends on the individual car and delivered software.",
     "NZ": "Tesla lists this market for FSD (Supervised) and announced on 17 December that v14 Lite was starting to roll out to eligible AI3 Model 3 and Model Y cars. Availability still depends on the individual car and delivered software.",
     "CH": "Tesla Europe confirmed a staged Swiss rollout on 21 December. The announcement did not give a build, hardware list or completion date. This Swiss rollout does not change EU approvals or Irish availability.",
-    "DE": "Germany accepts the provisional Dutch RDW type approval for Tesla Assisted Driving under Article 39(5) of Regulation (EU) 2018/858, effective 22 December. Tesla Europe announced that German rollout had started the same day. This is a national recognition, not the final EU-wide implementing decision or a confirmation that every eligible car has received the software. The dated worldwide Tesla list is unchanged pending a verified new market-list snapshot."
+    "DE": "Germany accepts the provisional Dutch RDW type approval for Tesla Assisted Driving under Article 39(5) of Regulation (EU) 2018/858, effective 22 December. Tesla Europe announced that German rollout had started the same day. This is a national recognition, not the final EU-wide implementing decision or a confirmation that every eligible car has received the software. The dated worldwide Tesla list is unchanged pending a verified new market-list snapshot.",
+    "TW": "Taiwan’s transport ministry approved the Tesla Assisted Driving (TAD) road-testing plan on 24 December, not customer use. Tesla plans to begin testing on 28 December: at least 5,600 km across four routes and 40 scenarios. Independent monitors will record the tests; Tesla aims to submit the results in Q1 2027 for technical and regulatory review. No customer rollout date is confirmed."
+  },
+  "permissions": {
+    "TW": {
+      "status": "testing",
+      "date": "2026-12-24",
+      "checked": "2026-12-25",
+      "sources": [
+        "taiwan-motc-road-tests",
+        "taiwan-ucar-test-plan"
+      ],
+      "authority": "Taiwan Ministry of Transportation and Communications (MOTC)"
+    }
   }
 }
