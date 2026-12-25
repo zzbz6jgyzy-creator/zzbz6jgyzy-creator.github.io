@@ -85,7 +85,7 @@ async def main():
     await page.locator('#cs-results [data-open="iss-us-eva-103"]').click()
     await expect(page.locator('#cs-dialog')).to_contain_text('27 December')
     await expect(page.locator('#cs-dialog')).to_contain_text('12:30 UTC')
-    await expect(page.locator('#cs-dialog a[href="https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/"]').first).to_be_visible()
+    await expect(page.locator('#cs-dialog a[href="https://www.nasa.gov/live/"]').first).to_be_visible()
     await page.keyboard.press('Escape')
     await page.locator('#cs-category').select_option('all')
    await page.locator('#cs-search').fill(SEARCH);await expect(page.locator('#cs-results .cs-event')).to_have_count(1)
