@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-25T21:40:31.308Z",
+  "updated": "2026-12-25T22:04:55.383Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25.4",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25.4",
+      "previous": "231",
+      "next": "290",
+      "at": "2026-12-25T21:40:25.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.4 moved from 231 to 290 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.4",
+      "id": "changed|tesla-software:wave:2026.44.25.4|2026-12-25T21:40:25.000Z|290"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html",
@@ -612,23 +629,6 @@
       "summary": "McDowell snapshot: inOrbit 11,153 → 11,141; working 11,138 → 11,122; operational 9,284 → 9,758. This is a published table snapshot, not a live operator feed.",
       "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-12-21T12:03:12.000Z|11141"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.44.25.2",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.25.2",
-      "previous": "10",
-      "next": "66",
-      "at": "2026-12-21T09:16:10.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.25.2 moved from 10 to 66 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.44.25.2",
-      "id": "changed|tesla-software:wave:2026.44.25.2|2026-12-21T09:16:10.000Z|66"
     },
     {
       "type": "logged",
