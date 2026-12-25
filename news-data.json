@@ -1,17 +1,189 @@
 {
-  "updated": "2026-12-25T01:44:46Z",
+  "updated": "2026-12-25T08:55:43Z",
   "items": [
     {
-      "id": "ee135c410a1e",
-      "topic": "tesla",
-      "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
-      "source": "Teslarati",
-      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
-      "published": "2026-12-25T00:28:24Z",
+      "id": "d1f3c8cb2a4d",
+      "topic": "grok",
+      "title": "Musk says Grok 4.8 with 1.8T parameters will launch soon",
+      "source": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/science/musk-says-grok-4-8-with-1-8t-parameters-will-launch-soon/story",
+      "published": "2026-12-25T08:26:32Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.0O7oa6YLfBggr8J_D7id3g&pid=News&w=640",
       "kind": "general",
-      "score": 14
+      "score": 4
+    },
+    {
+      "id": "33aae4729d51",
+      "topic": "grok",
+      "title": "xAI swaps Grok 4.8 to a bigger looped model days before its beta",
+      "source": "Business Upturn",
+      "url": "https://businessupturn.com/technology/xai-swaps-grok-4-8-to-a-bigger-looped-model-days-before-its-beta/",
+      "published": "2026-12-25T08:05:08Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "a9b02f60dd6e",
+      "topic": "spacex",
+      "title": "Database boom, SpaceX's Starship catch and Wix crossing $2B as AI agents reshape software",
+      "source": "Dealroom",
+      "url": "https://app.dealroom.co/news/note/database-boom-spacex-s-starship-catch-and-wix-crossing-2b-as-ai-agents-reshape-software",
+      "published": "2026-12-25T07:14:54Z",
+      "snippet": "",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "52431f762052",
+      "topic": "tesla",
+      "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+      "source": "Idaho Business Review",
+      "url": "https://idahobusinessreview.com/2026/12/25/tesla-delivers-first-cybercab-to-private-customer-amid-nhtsa-probe/",
+      "published": "2026-12-25T07:05:10Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.-tuby5N5gx6SRy9gx-DZHQ&pid=News&w=640",
+      "kind": "milestone",
+      "score": 11
+    },
+    {
+      "id": "f0e4efebb469",
+      "topic": "tesla",
+      "title": "Driver of Tesla that fatally struck CHP officer was drunk, prosecutors say",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/california/story/2026-12-24/tesla-driver-drunk-fatal-chp-officer-prosecutors-say",
+      "published": "2026-12-25T06:24:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.tTHMT668_KHB3JHazo7SHw&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "6d609a2ea32c",
+      "topic": "spacex",
+      "title": "SpaceX Lifts 80 mph Starlink Cap on 3,500 Ukraine Lines",
+      "source": "shattered.io",
+      "url": "https://shattered.io/spacex-lifts-80-mph-starlink-cap-3500-ukraine-lines-dec-25/",
+      "published": "2026-12-25T06:02:32Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "e3e7c3cd2137",
+      "topic": "grok",
+      "title": "xAI unveils Grok 4.8 with a 1.8 trillion-parameter model",
+      "source": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/science/xai-unveils-grok-48-with-a-18-trillion-parameter-model/tldr",
+      "published": "2026-12-25T05:38:02Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.tojhTCsJttXdLEPAijvWsQ&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "6fcfe17b180c",
+      "topic": "grok",
+      "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms",
+      "published": "2026-12-25T05:22:13Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "c564e12d1c11",
+      "topic": "grok",
+      "title": "Meta's Muse Captures Mass Market with Free Tier; Taiwan Subscriptions Start at NT$650, Cheaper than ChatGPT",
+      "source": "VOCO News",
+      "url": "https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/225454/",
+      "published": "2026-12-25T04:37:25Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "1ba858f4f264",
+      "topic": "spacex",
+      "title": "SpaceX data center in Cochise Co. faces 4 appeals",
+      "source": "KVOA",
+      "url": "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html",
+      "published": "2026-12-25T04:30:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.-xa5qP1Q5mbxsRv7RYHjDw&pid=News&w=640",
+      "kind": "regulatory",
+      "score": 10
+    },
+    {
+      "id": "7934b2f9d2d7",
+      "topic": "tesla",
+      "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+      "published": "2026-12-25T02:45:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.cbbKG4Eipf0U917X6em9-Q&pid=News&w=640",
+      "kind": "general",
+      "score": -2
+    },
+    {
+      "id": "965c9cc923cb",
+      "topic": "tesla",
+      "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+      "source": "WHNT.com",
+      "url": "https://whnt.com/news/national/tesla-faces-lawsuit-over-fatal-crash-involving-driver-assistance-technology/",
+      "published": "2026-12-25T02:28:51Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.vZ2GEBECoOgX8D7x44fWWg&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "870049f39241",
+      "topic": "spacex",
+      "title": "Could SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare",
+      "source": "WKMG",
+      "url": "https://www.clickorlando.com/news/local/2026/12/25/could-spacexs-starship-damage-your-home-cape-canaveral-leader-urges-residents-to-prepare/",
+      "published": "2026-12-25T02:18:18Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.uurWaEc10PMlVLAACBdZ8g&pid=News&w=640",
+      "kind": "launch",
+      "flag": "speculation",
+      "score": 12
+    },
+    {
+      "id": "e34f0d984233",
+      "topic": "grok",
+      "title": "How Much Does AI Cost in 2026? The Complete Pricing Comparison",
+      "source": "Fello AI",
+      "url": "https://felloai.com/ai-pricing-comparison/",
+      "published": "2026-12-25T01:28:01Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "0bc710dc3247",
+      "topic": "spacex",
+      "title": "SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/world-news/spacex-employee-made-to-work-80-hours-a-week-denied-medical-leave-he-dies-12508111",
+      "published": "2026-12-25T01:18:00Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "5b29afab948c",
+      "topic": "grok",
+      "title": "Grok Pricing Dec 2026: Subscription Plans $8 to $200",
+      "source": "Fello AI",
+      "url": "https://felloai.com/grok-pricing/",
+      "published": "2026-12-25T01:10:41Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "6511e2d0d9f0",
@@ -25,26 +197,51 @@
       "score": 4
     },
     {
-      "id": "6e3c0065e266",
-      "topic": "tesla",
-      "title": "Man created a wild stretch Tesla Model 3 drift car and that's just the start of his absolutely surreal collection of modded cars",
-      "source": "supercarblondie.com",
-      "url": "https://supercarblondie.com/stretch-tesla-model-3-limo-bmw-m3-v8-shoe/",
-      "published": "2026-12-25T00:05:00Z",
+      "id": "ed4bc60fcd7c",
+      "topic": "spacex",
+      "title": "Martina Navratilova Slams Elon Musk As $969 Billion-Worth Mogul’s SpaceX Admits Interfering With Starlink In Ukraine Amid Russia War",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/us/articles/martina-navratilova-slams-elon-musk-082049278.html",
+      "published": "2026-12-25T00:19:00Z",
+      "snippet": "Tennis legend Martina Navratilova has criticized Elon Musk after SpaceX recently admitted to interfering with Starlink services in Ukraine amid the ongoing Russia-Ukraine war. Musk’s SpaceX recently ...",
+      "image": "https://www.bing.com/th?id=ONUT._nFBjxNWDsDsHVT4NP10og&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "a99288e87a2e",
+      "topic": "grok",
+      "title": "Will SpaceX Grok 4.8 1.8T Looped Model Get to Top 6 or Top 10 Model ?",
+      "source": "NextBigFuture.com",
+      "url": "https://www.nextbigfuture.com/2026/12/will-spacex-grok-4-8-1-8t-looped-model-get-to-top-6-or-top-10-model.html",
+      "published": "2026-12-25T00:01:48Z",
       "snippet": "",
       "kind": "general",
       "score": 4
     },
     {
-      "id": "2e704506f5be",
+      "id": "6058be671f9e",
       "topic": "tesla",
-      "title": "Update 2026.44.26 (FSD 14.3 Lite & 14.3.13) - Release Notes",
-      "source": "Not a Tesla App",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
-      "published": "2026-12-24T23:12:04Z",
+      "title": "What new Tesla models are coming in 2027? The Cybercab, a six-seat Model Y and a Cybertruck wind-down",
+      "source": "Nacionale",
+      "url": "https://www.nacionale.com/en/articles/new-tesla-models-2027-cybercab-model-y-l-cybertruck-ending-model-3-update",
+      "published": "2026-12-24T23:32:23Z",
       "snippet": "",
-      "kind": "software",
-      "score": 21
+      "image": "https://www.bing.com/th?id=ONUT.TzMt4pvqMmuSw3E2l3A7yQ&pid=News&w=640",
+      "kind": "milestone",
+      "score": 11
+    },
+    {
+      "id": "ee135c410a1e",
+      "topic": "tesla",
+      "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+      "published": "2026-12-24T23:29:16Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.0O7oa6YLfBggr8J_D7id3g&pid=News&w=640",
+      "kind": "general",
+      "score": 14
     },
     {
       "id": "8f57a81c598e",
@@ -54,30 +251,31 @@
       "url": "https://ipmnewsroom.org/family-of-peoria-doctor-killed-in-2025-crash-adds-tesla-to-lawsuit/",
       "published": "2026-12-24T23:00:00Z",
       "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.K8NqXN7sADvxyXNGVCEyBw&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
     {
-      "id": "d8eedbe11b6d",
+      "id": "ab8b05f1c036",
       "topic": "tesla",
-      "title": "2026.44.25.3 Official Tesla Release Notes - Software Updates",
-      "source": "Not a Tesla App",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.3/release-notes",
-      "published": "2026-12-24T22:38:56Z",
-      "snippet": "",
-      "kind": "software",
-      "score": 21
-    },
-    {
-      "id": "f8af92b6983e",
-      "topic": "spacex",
-      "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580",
-      "published": "2026-12-24T21:37:52Z",
+      "title": "‘It Feels Like It Can Do Another 250,000 Miles’: High-Mileage Tesla Model 3 Needed Only One Minor Part Replacement",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/807916/250000-miles-tesla-model-3-costs-maintenance-owner-review/",
+      "published": "2026-12-24T21:23:13Z",
       "snippet": "",
       "kind": "general",
-      "score": 8
+      "score": 4
+    },
+    {
+      "id": "05de493bf90d",
+      "topic": "tesla",
+      "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
+      "published": "2026-12-24T21:20:09Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "0d92ec801206",
@@ -99,7 +297,6 @@
       "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
       "published": "2026-12-24T21:00:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.xniih1O9S0HXCDpwCIoFXA&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -127,15 +324,15 @@
       "score": 11
     },
     {
-      "id": "7d7c9d695240",
-      "topic": "grok",
-      "title": "SpaceX AI Expansion Shapes Its Valuation Outlook Through 2030",
-      "source": "bsinews.id",
-      "url": "https://bsinews.id/en/spacex-ai-valuation-outlook",
-      "published": "2026-12-24T19:45:00Z",
+      "id": "c8df4335e46b",
+      "topic": "tesla",
+      "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/812152/tesla-roadster-backflip-suction-2g/",
+      "published": "2026-12-24T19:48:41Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
+      "kind": "milestone",
+      "score": 11
     },
     {
       "id": "1a080005ae51",
@@ -149,26 +346,15 @@
       "score": 4
     },
     {
-      "id": "aef44668f272",
-      "topic": "spacex",
-      "title": "Did SpaceX dodge tougher pollution rules for its Texas data center?",
-      "source": "San Antonio Express-News",
-      "url": "https://www.expressnews.com/business/article/spacex-texas-data-center-pollution-permits-22595548.php",
-      "published": "2026-12-24T19:20:52Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "85cf9640d857",
+      "id": "17208749222d",
       "topic": "tesla",
-      "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
-      "published": "2026-12-24T19:16:03Z",
+      "title": "Tesla Launches New Aero Cargo Box for Model Y, Model Y L",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5250/tesla-launches-new-aero-cargo-box-for-model-y-model-y-l",
+      "published": "2026-12-24T19:34:00Z",
       "snippet": "",
       "kind": "general",
-      "score": 4
+      "score": 14
     },
     {
       "id": "8013047c9b27",
@@ -178,7 +364,6 @@
       "url": "https://www.foxbusiness.com/lifestyle/entrepreneur-pledges-1m-match-first-trump-account-deposits-christmas-day",
       "published": "2026-12-24T19:14:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.VX6g_ee3tZmitAG5mWWg_Q&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -192,30 +377,6 @@
       "snippet": "",
       "kind": "software",
       "score": 11
-    },
-    {
-      "id": "794142f2c423",
-      "topic": "spacex",
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16",
-      "published": "2026-12-24T19:08:00Z",
-      "snippet": "",
-      "kind": "speculation",
-      "flag": "speculation",
-      "score": 1
-    },
-    {
-      "id": "b445872dd5b6",
-      "topic": "tesla",
-      "title": "Tesla Software Update Changelog 2026: Every Version",
-      "source": "Tesla North",
-      "url": "https://teslanorth.com/tesla-software-update-changelog/",
-      "published": "2026-12-24T18:55:59Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.A8LD4Cbl9la0gSGv1e6wvQ&pid=News&w=640",
-      "kind": "software",
-      "score": 19
     },
     {
       "id": "969b91871e28",
@@ -237,6 +398,7 @@
       "url": "https://spacenews.com/spacex-cites-extraordinary-efforts-to-accelerate-pentagon-satellite-network/",
       "published": "2026-12-24T18:23:15Z",
       "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.JEO1HRF7l3rQVJCa7c0BAw&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -253,18 +415,6 @@
       "score": 4
     },
     {
-      "id": "f8608ba984e6",
-      "topic": "spacex",
-      "title": "Elon Musk calls US lawmaker 'traitor' as Congress demands probe over Starlink restrictions in Ukraine",
-      "source": "Moneycontrol",
-      "url": "https://www.moneycontrol.com/world/elon-musk-calls-us-lawmaker-traitor-as-congress-demands-probe-over-starlink-restrictions-in-ukraine-article-14111207.html",
-      "published": "2026-12-24T17:40:00Z",
-      "snippet": "Elon Musk called US lawmaker Jimmy Panetta a 'traitor' after he sought a congressional probe into SpaceX's Starlink restrictions in Ukraine.",
-      "image": "https://www.bing.com/th?id=ONUT.C8Ej6w7uYjCEntzeN7ZnZg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "b443c98d6f90",
       "topic": "spacex",
       "title": "How to claim SpaceX shares in your Trump Account and who gets them",
@@ -272,82 +422,9 @@
       "url": "https://www.usatoday.com/story/news/politics/2026/12/24/trump-accounts-eligibilty-spacex-how-to/93370756007/",
       "published": "2026-12-24T17:18:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.4-CAFXUxSk7h9Rwih_rZrQ&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.4glPji342RlSwN6sVX_ArQ&pid=News&w=640",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "656166852a12",
-      "topic": "spacex",
-      "title": "Elon Musk calls US lawmaker a 'traitor' after Congress seeks probe into Starlink restrictions in Ukraine",
-      "source": "Firstpost",
-      "url": "https://www.firstpost.com/world/elon-musk-calls-us-lawmaker-a-traitor-after-congress-seeks-probe-into-starlink-restrictions-in-ukraine-14068990.html",
-      "published": "2026-12-24T17:07:00Z",
-      "snippet": "The public spat took place after SpaceX acknowledged imposing speed limits on Starlink in Ukraine in October, citing unauthorised drone activity and contractual restrictions ...",
-      "image": "https://www.bing.com/th?id=ONUT.USLEWJebj2i-8lOBO0Eqgw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "1097274cb631",
-      "topic": "tesla",
-      "title": "Tesla delivers first Cybercab to an external customer",
-      "source": "KEYE",
-      "url": "https://cbsaustin.com/news/local/tesla-delivers-first-cybercab-to-an-external-customer",
-      "published": "2026-12-24T17:06:01Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.wZqvqThRUV1XJtN4LefWAg&pid=News&w=640",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "5c8d7fc93b18",
-      "topic": "grok",
-      "title": "Four Months After $60 Billion Acquisition, Cursor Is Renamed Grok Build, Triggering Developer Exodus",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/d5aabd24-a7b9-4edd-b0eb-3e8666655c28",
-      "published": "2026-12-24T16:21:37Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "af443076995d",
-      "topic": "tesla",
-      "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/24/should-you-pay-usd400-for-a-share-of-tesla-before-2027/",
-      "published": "2026-12-24T16:20:02Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.IXmU4bjD18ivR70CQPTHhg&pid=News&w=640",
-      "kind": "general",
-      "score": -2
-    },
-    {
-      "id": "ed0d6722b282",
-      "topic": "tesla",
-      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html",
-      "published": "2026-12-24T15:47:16Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.MjwQnr0ERbEM5UlKCmimTg&pid=News&w=640",
-      "kind": "milestone",
-      "flag": "speculation",
-      "score": 11
-    },
-    {
-      "id": "ecc87cf29983",
-      "topic": "tesla",
-      "title": "Robinhood Plots a Tesla-Style Payout—How Many Billions the CEO Could Get",
-      "source": "Barron's",
-      "url": "https://www.barrons.com/articles/robinhood-stock-price-tesla-ceo-pay-8e18bd9a",
-      "published": "2026-12-24T15:41:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.CrGCDs8zUm2mhu9S4fa1DA&pid=News&w=640",
-      "kind": "speculation",
-      "flag": "speculation",
-      "score": 1
     },
     {
       "id": "d3f3a20ee96f",
@@ -361,27 +438,17 @@
       "score": 4
     },
     {
-      "id": "05de493bf90d",
+      "id": "ed0d6722b282",
       "topic": "tesla",
-      "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
-      "published": "2026-12-24T14:06:18Z",
+      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html",
+      "published": "2026-12-24T15:00:00Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "43cb3815e66e",
-      "topic": "spacex",
-      "title": "SpaceX acknowledges restricting Ukraine’s Starlink communications as Elon Musk previously blamed Kyiv for using the network in offensive drone strikes against Russia",
-      "source": "Wonderwall",
-      "url": "https://www.wonderwall.com/politics/spacex-starlink-speed-limits-ukraine-drone-warfare/",
-      "published": "2026-12-24T12:55:00Z",
-      "snippet": "SpaceX said it imposed Starlink speed limits in Ukraine after discovering the network was being used for unauthorized drone operations.",
-      "image": "https://www.bing.com/th?id=ONUT.z8gTUPNqqubAw8Q6v9QiIw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
+      "image": "https://www.bing.com/th?id=ONUT.MjwQnr0ERbEM5UlKCmimTg&pid=News&w=640",
+      "kind": "milestone",
+      "flag": "speculation",
+      "score": 11
     },
     {
       "id": "d0a06410688e",
@@ -391,20 +458,20 @@
       "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
       "published": "2026-12-24T12:52:12Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.8TeVyKmPcPOk3o6TD6FkFw&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.kaUXGgV8sd8GpZtiIrOvVg&pid=News&w=640",
       "kind": "general",
       "score": 7
     },
     {
-      "id": "51d7765553b8",
+      "id": "071e455c2c66",
       "topic": "spacex",
-      "title": "SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/",
-      "published": "2026-12-24T12:14:31Z",
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time - ABC News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/Technology/wireStory/spacex-starship-blasts-off-test-flight-redo-aiming-139102861",
+      "published": "2026-12-24T12:41:37Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
+      "kind": "launch",
+      "score": 12
     },
     {
       "id": "936e1e260f7f",
@@ -421,7 +488,7 @@
     {
       "id": "3f4878c207a3",
       "topic": "spacex",
-      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
       "published": "2026-12-24T11:09:00Z",
@@ -464,18 +531,6 @@
       "score": 4
     },
     {
-      "id": "2566d11ba91e",
-      "topic": "spacex",
-      "title": "SpaceX Starship Flight 15 could be a major step toward full rocket reusability and cheaper missions - ABC News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://abcnews.com/US/spacex-starship-flight-15-major-step-full-rocket/story?id=138053402",
-      "published": "2026-12-24T10:14:49Z",
-      "snippet": "",
-      "kind": "launch",
-      "flag": "speculation",
-      "score": 12
-    },
-    {
       "id": "8ba2ab932835",
       "topic": "spacex",
       "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
@@ -507,102 +562,33 @@
       "url": "https://techgenyz.com/artificial-intelligence/grok-bot-imessage-group-chats-privacy/",
       "published": "2026-12-24T08:59:19Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.6HHDaiiLNDsWAFBGd_ddfw&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
     {
-      "id": "850cb1a36c2f",
-      "topic": "grok",
-      "title": "SpaceX admits slowing Starlink in Ukraine over drone use",
-      "source": "Pasquale Pillitteri",
-      "url": "https://pasqualepillitteri.it/en/news/45939/spacex-admits-slowing-starlink-ukraine-drones",
-      "published": "2026-12-24T08:20:25Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "f3413da62cb6",
-      "topic": "tesla",
-      "title": "Tesla tops car brands owners would buy again. See the top 10",
+      "id": "5f116352dce5",
+      "topic": "spacex",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
       "source": "USA TODAY",
-      "url": "https://www.usatoday.com/story/cars/research/2026/12/24/consumer-reports-car-owner-satisfaction-2027-rankings/93346182007/",
-      "published": "2026-12-24T08:16:00Z",
-      "snippet": "Tesla leads Consumer Reports' 2027 owner satisfaction rankings, with 86% willing to buy again. See which brands earned the most loyalty.",
-      "image": "https://www.bing.com/th?id=ONUT.oR3368EsflEgENx28geW-A&pid=News&w=640",
+      "url": "https://www.usatoday.com/story/news/world/2026/12/24/spacex-admits-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use/93372371007/",
+      "published": "2026-12-24T08:54:00Z",
+      "snippet": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of Starlink in October.",
+      "image": "https://www.bing.com/th?id=ONUT.v0HRsBuorKDvZGINfGRSIg&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
     {
-      "id": "2b53a377d63d",
-      "topic": "tesla",
-      "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/tesla-at-392-still-my-most-annoying-unshakeable-buy/",
-      "published": "2026-12-24T07:38:00Z",
-      "snippet": "The stock is down for the year, the earnings multiple looks absurd, and profits are shrinking. Yet one investor keeps adding shares every pullback, and three specific receipts explain why a cheaper ...",
-      "image": "https://www.bing.com/th?id=ONUT.yp7VlB9IWK26bYS3ES6X-g&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "9cf97c4eff65",
-      "topic": "tesla",
-      "title": "“I’d be disappointed”: Elon Musk weighs in on the expected launch of Tesla’s Texas solar production facility",
-      "source": "PRIMETIMER",
-      "url": "https://www.primetimer.com/news/i-d-be-disappointed-elon-musk-weighs-in-on-the-expected-launch-of-tesla-s-texas-solar-production-facility",
-      "published": "2026-12-24T07:37:00Z",
-      "snippet": "Elon Musk expects Tesla’s solar production to reach volume manufacturing within 12 months, raising questions about the timeline for its planned Texas factory.",
-      "image": "https://www.bing.com/th?id=ONUT.vhtGLezEMd6SSAgPeAvKzw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "686c079903ed",
+      "id": "63cc0be04358",
       "topic": "tesla",
       "title": "A Major Breakthrough Could Change the Future of Tesla Stock",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/major-breakthrough-could-change-future-150405613.html",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/24/a-major-breakthrough-could-change-the-future-of-tesla-stock/",
       "published": "2026-12-24T07:04:00Z",
-      "snippet": "A driverless Cybercab, a collapsed SpaceX deal, and a $100 billion chip bet are pulling Tesla in opposite directions. Our model weighs the autonomy payoff against the spending, and the verdict may ...",
-      "image": "https://www.bing.com/th?id=ONUT.m82ON8mbgAR5z6dOub07Fw&pid=News&w=640",
+      "snippet": "A driverless Cybercab, a collapsed SpaceX deal, and a $100 billion chip bet are pulling Tesla in opposite directions. Our model weighs the autonomy payoff against the spending, and the verdict may surprise bulls and bear",
+      "image": "https://www.bing.com/th?id=ONUT.CzVj1gP3uRWhIdPUr8tXEg&pid=News&w=640",
       "kind": "speculation",
       "flag": "speculation",
       "score": 1
-    },
-    {
-      "id": "f6aefee991ef",
-      "topic": "grok",
-      "title": "SpaceX Sued Over Alleged 80-Hour Workweeks and Denied Medical Accommodations Before Technician's Death",
-      "source": "www.techtimes.co.uk",
-      "url": "https://www.techtimes.co.uk/spacex-disability-lawsuit-technician-work-hours-1811423",
-      "published": "2026-12-24T06:38:47Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "3cd22642359b",
-      "topic": "spacex",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
-      "published": "2026-12-24T06:16:12Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 9
-    },
-    {
-      "id": "81f303786b86",
-      "topic": "grok",
-      "title": "a16z Named in Report on Investments in \"One-Click Undressing\" AI, as TTP Report Reveals Hundreds of Millions in Funding Flows",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/8d7ba715-18c5-45dc-9872-5b51c22d5194",
-      "published": "2026-12-24T05:35:00Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
     },
     {
       "id": "5774cd5ef36c",
@@ -629,13 +615,14 @@
       "score": -2
     },
     {
-      "id": "68c41f625928",
-      "topic": "grok",
-      "title": "2026 Best Coding Agent: Top AI Tool That Lets Users Forget All About Coding",
-      "source": "36Kr",
-      "url": "https://eu.36kr.com/en/p/4125681184330496",
-      "published": "2026-12-24T04:22:18Z",
-      "snippet": "",
+      "id": "1a6818811d02",
+      "topic": "spacex",
+      "title": "SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims",
+      "source": "The Washington Post on MSN",
+      "url": "https://www.msn.com/en-us/money/human-resources/spacex-denied-medical-leave-for-employee-working-80-hour-weeks-lawsuit-claims/ar-AA2kh1Io",
+      "published": "2026-12-24T04:12:10Z",
+      "snippet": "The mother of Elijah Barclay, who died in July, accused the firm of failing to accommodate his disability, which caused chronic back pain that left him unable to walk.",
+      "image": "https://www.bing.com/th?id=ONUT.iaMTn1XP2bu_YNiufGnemA&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -652,18 +639,6 @@
       "score": 4
     },
     {
-      "id": "1f31b23da9a6",
-      "topic": "tesla",
-      "title": "5 big changes coming to Tesla in 2027",
-      "source": "BGR on MSN",
-      "url": "https://www.msn.com/en-us/autos/general/5-big-changes-coming-to-tesla-in-2027/ar-AA2kgUuM",
-      "published": "2026-12-24T03:17:00Z",
-      "snippet": "The EV manufacturer has been shifting its focus from vehicles to other offerings, and some of the changes coming to Tesla in 2027 are extending those pivots.",
-      "image": "https://www.bing.com/th?id=ONUT.xniih1O9S0HXCDpwCIoFXA&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "2dcf6404f4c5",
       "topic": "spacex",
       "title": "Democrats vow to investigate Elon Musk and SpaceX over restrictions on Ukraine’s wartime use of Starlink",
@@ -672,17 +647,6 @@
       "published": "2026-12-24T02:29:45Z",
       "snippet": "“You unilaterally altered a global conflict with the flick of a switch, costing innocent civilians their lives. Then you lied about it,\" a senator says.",
       "image": "https://www.bing.com/th?id=ONUT.X7WdbVwG7Knix1p92ih5WQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "ca7e19845a64",
-      "topic": "grok",
-      "title": "Cursor says its acquisition by SpaceX has closed and the team is joining SpaceXAI",
-      "source": "Digg",
-      "url": "https://digg.com/tech/hmiyf3fg",
-      "published": "2026-12-24T02:13:13Z",
-      "snippet": "",
       "kind": "general",
       "score": 4
     },
@@ -709,54 +673,6 @@
       "image": "https://www.bing.com/th?id=ONUT.u_hjZqQj0FJRpzR1q5dgfQ&pid=News&w=640",
       "kind": "general",
       "score": 9
-    },
-    {
-      "id": "7e6e168da453",
-      "topic": "spacex",
-      "title": "SpaceX Says It Throttled Ukraine's Starlink Connection Due To Unauthorized Drone Use",
-      "source": "Engadget on MSN",
-      "url": "https://www.msn.com/en-us/news/other/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/ar-AA2kfkOk",
-      "published": "2026-12-23T23:53:55Z",
-      "snippet": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
-      "image": "https://www.bing.com/th?id=ONUT.4T28dZ7iAAqgqnxNb0fdyA&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "f196d588cc6f",
-      "topic": "tesla",
-      "title": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html",
-      "published": "2026-12-23T19:30:00Z",
-      "snippet": "Quick Read Used Tesla Cybertruck listings have climbed 21.48% in 90 days to an average asking price of $97,047, bucking a broader used-car market that has declined. The increase follows Tesla’s plan ...",
-      "image": "https://www.bing.com/th?id=ONUT.K43mb7I0dZOBcjpcLWM7Uw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "9d31f9c541e1",
-      "topic": "spacex",
-      "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-      "source": "CBS News on MSN",
-      "url": "https://www.msn.com/en-us/technology/tech-companies/spacex-offers-new-details-on-why-it-restricted-starlink-in-ukraine/ar-AA2keR0N",
-      "published": "2026-12-23T17:50:06Z",
-      "snippet": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-      "image": "https://www.bing.com/th?id=ONUT.wYjFw3HVIFWKeWT9SmJIlw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "74b662892b0c",
-      "topic": "spacex",
-      "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
-      "published": "2026-12-23T16:05:00Z",
-      "snippet": "SpaceX offered fresh details about its decision in October to throttle the speed of its Starlink communication service in Ukraine, an episode that sparked a backlash among Democratic lawmakers who ...",
-      "image": "https://www.bing.com/th?id=ONUT.QcFoZhHENndez_qz2FC43A&pid=News&w=640",
-      "kind": "general",
-      "score": 8
     }
   ]
 }
