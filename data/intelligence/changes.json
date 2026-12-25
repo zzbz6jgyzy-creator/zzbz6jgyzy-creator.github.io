@@ -1,40 +1,6 @@
 {
-  "updated": "2026-12-25T12:06:56.347Z",
+  "updated": "2026-12-25T12:30:39.073Z",
   "changes": [
-    {
-      "type": "changed",
-      "factId": "spacex-launches:event:iss-us-eva-102",
-      "topic": "spacex-launches",
-      "tracker": "launches",
-      "field": "event:iss-us-eva-102",
-      "previous": "2026-12-24T12:30:00.000Z|scheduled",
-      "next": "2026-12-24T12:22:00.000Z|done",
-      "at": "2026-12-25T11:52:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-      "sourceUrl": "",
-      "href": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-102/",
-      "summary": "ISS U.S. Spacewalk 102 · cooling-system repair changed from 2026-12-24T12:30:00.000Z|scheduled to 2026-12-24T12:22:00.000Z|done.",
-      "title": "ISS U.S. Spacewalk 102 · cooling-system repair",
-      "id": "changed|spacex-launches:event:iss-us-eva-102|2026-12-25T11:52:00.000Z|2026-12-24T12:22:00.000Z|done"
-    },
-    {
-      "type": "changed",
-      "factId": "spacex-launches:event:iss-us-eva-103",
-      "topic": "spacex-launches",
-      "tracker": "launches",
-      "field": "event:iss-us-eva-103",
-      "previous": "2026-12-26T00:00:00.000Z|expected",
-      "next": "2026-12-27T12:30:00.000Z|scheduled",
-      "at": "2026-12-25T11:52:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-      "sourceUrl": "",
-      "href": "https://www.nasa.gov/live/",
-      "summary": "ISS U.S. Spacewalk 103 · pump replacement changed from 2026-12-26T00:00:00.000Z|expected to 2026-12-27T12:30:00.000Z|scheduled.",
-      "title": "ISS U.S. Spacewalk 103 · pump replacement",
-      "id": "changed|spacex-launches:event:iss-us-eva-103|2026-12-25T11:52:00.000Z|2026-12-27T12:30:00.000Z|scheduled"
-    },
     {
       "type": "changed",
       "factId": "tesla-software:wave:2026.44.25.4",
