@@ -730,10 +730,10 @@
     <item>
       <title>Tracker: 2026.44.25.4</title>
       <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.25.4-2026-12-25T09:12:03.000Z-176</guid>
-      <pubDate>Fri, 25 Dec 2026 09:12:03 +0000</pubDate>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.25.4-2026-12-25T16:41:39.000Z-231</guid>
+      <pubDate>Fri, 25 Dec 2026 16:41:39 +0000</pubDate>
       <category>software</category>
-      <description>2026.44.25.4 moved from 71 to 176 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+      <description>2026.44.25.4 moved from 176 to 231 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
       <title>Tracker: 2026.44.25.12</title>
@@ -742,6 +742,14 @@
       <pubDate>Fri, 25 Dec 2026 09:12:03 +0000</pubDate>
       <category>software</category>
       <description>2026.44.25.12 moved from 52 to 95 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+    </item>
+    <item>
+      <title>Tracker: Starlink in orbit</title>
+      <link>https://superchargeddaily.com/starlink.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/starlink.html#changed-starlink:in-orbit-2026-12-25T00:13:54.000Z-11164</guid>
+      <pubDate>Fri, 25 Dec 2026 00:13:54 +0000</pubDate>
+      <category>starlink</category>
+      <description>Starlink in orbit changed from 11165 to 11164.</description>
     </item>
     <item>
       <title>Tracker: 2026.46.3.2</title>
@@ -814,14 +822,6 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>starship</category>
       <description>SpaceX confirmed Ship 43 caught at Starbase at 19:46 UTC; at 19:47 UTC it confirmed full recovery of the orbital launch vehicle.</description>
-    </item>
-    <item>
-      <title>Tracker: 2026.44.100</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.44.100-2026-12-21T19:13:28.000Z-1</guid>
-      <pubDate>Mon, 21 Dec 2026 19:13:28 +0000</pubDate>
-      <category>software</category>
-      <description>2026.44.100 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
     </item>
   </channel>
 </rss>
