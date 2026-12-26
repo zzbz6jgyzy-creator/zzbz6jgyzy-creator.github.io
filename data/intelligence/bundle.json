@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-26T12:33:36.009Z",
+  "generatedAt": "2026-12-26T14:56:17.721Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -10,7 +10,7 @@
       "field": "event:tesla-2026-asm",
       "value": "2026-12-03T21:00:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting of Shareholders",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -24,7 +24,7 @@
       "field": "event:tesla-2026-asm-draw",
       "value": "2026-11-07T05:59:00.000Z|ended",
       "label": "Tesla 2026 Annual Meeting in-person drawing deadline",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.votetesla.com/annual-meeting-details/",
       "sourceUrl": "",
@@ -38,7 +38,7 @@
       "field": "event:starship-flight-16",
       "value": "2026-12-21T21:13:56.000Z|ended",
       "label": "Starship Flight 16",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2135121847352004900",
       "sourceUrl": "",
@@ -52,7 +52,7 @@
       "field": "event:starship-flight-15",
       "value": "2026-11-13T22:45:00.000Z|ended",
       "label": "Starship Flight 15",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2121479482582441991",
       "sourceUrl": "",
@@ -66,7 +66,7 @@
       "field": "event:crew-13-port-relocation",
       "value": "2026-12-21T11:20:00.000Z|done",
       "label": "Crew-13 Dragon redocking at the ISS",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
       "sourceUrl": "",
@@ -80,7 +80,7 @@
       "field": "event:crs35-docking",
       "value": "2026-10-15T14:27:00.000Z|done",
       "label": "Dragon · CRS-35 docked with the ISS",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "independently_corroborated",
       "source": "NASA space station blog, 15 Oct 2026: docked at 10:27 a.m. EDT",
       "sourceUrl": "",
@@ -94,7 +94,7 @@
       "field": "event:tesla-roadster-demo",
       "value": "2026-10-16T00:55:00.000Z|ended",
       "label": "Tesla Roadster reveal",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
       "sourceUrl": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
@@ -108,7 +108,7 @@
       "field": "event:spacex-q3-2026-earnings",
       "value": "2026-10-20T20:30:00.000Z|ended",
       "label": "SpaceX Q3 2026 earnings call",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
       "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Post-Third-Quarter-2026-Results-and-Host-Webcast-on-October-20-2026-2026-QssQGye3im/default.aspx",
@@ -122,7 +122,7 @@
       "field": "event:tesla-q3-2026-earnings",
       "value": "2026-10-21T21:30:00.000Z|ended",
       "label": "Tesla Q3 2026 earnings call",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm",
@@ -136,7 +136,7 @@
       "field": "event:ussf-481",
       "value": "2026-10-16T00:02:07.000Z|done",
       "label": "Falcon 9 · USSF-481",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://x.com/SpaceX/status/2110883955004035154",
       "sourceUrl": "",
@@ -150,7 +150,7 @@
       "field": "event:bandwagon-5",
       "value": "2026-10-20T11:04:00.000Z|done",
       "label": "Falcon 9 · Bandwagon-5 rideshare",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.spacex.com/launches/bandwagon5",
       "sourceUrl": "",
@@ -164,7 +164,7 @@
       "field": "event:spcx-q3-lockup-release",
       "value": "2026-10-22T00:00:00.000Z|ended",
       "label": "SpaceX lock-up release · up to 1.3B shares",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "officially_confirmed",
       "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
       "sourceUrl": "",
@@ -178,7 +178,7 @@
       "field": "event:iss-us-eva-102",
       "value": "2026-12-24T12:22:00.000Z|done",
       "label": "ISS U.S. Spacewalk 102 · cooling-system repair",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
       "sourceUrl": "",
@@ -192,12 +192,54 @@
       "field": "event:iss-us-eva-103",
       "value": "2026-12-27T12:30:00.000Z|scheduled",
       "label": "ISS U.S. Spacewalk 103 · pump replacement",
-      "at": "2026-12-25T11:52:00.000Z",
+      "at": "2026-12-26T14:43:00.000Z",
       "evidence": "independently_corroborated",
       "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
       "sourceUrl": "",
       "href": "https://www.nasa.gov/live/",
       "summary": "NASA now targets Sunday 27 December at 12:30 UTC (7:30 a.m. EST), with live coverage starting at 11:00 UTC (6:00 a.m. EST). Anil Menon and Joshua Kutryk are scheduled to continue repairs and attempt pump replacement after the Christmas Eve spacewalk. The date supersedes the earlier 26 December plan. A third spacewalk may be needed; no new date has been confirmed. This is a scheduled target, not a completed repair."
+    },
+    {
+      "id": "spacex-launches:event:artemis-iii-short-stack-rollout",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:artemis-iii-short-stack-rollout",
+      "value": "2026-12-28T11:00:00.000Z|net",
+      "label": "Artemis III · SLS short-stack rollout",
+      "at": "2026-12-26T14:43:00.000Z",
+      "evidence": "estimated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA targets no earlier than 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. The SLS core and solid boosters will move to Pad 39B without the upper stage or Orion. Timing depends on weather and preparations. This is a rollout, not a launch."
+    },
+    {
+      "id": "spacex-launches:event:artemis-iii-tanking-coverage",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:artemis-iii-tanking-coverage",
+      "value": "2027-01-06T12:00:00.000Z|scheduled",
+      "label": "Artemis III · short-stack tanking test coverage",
+      "at": "2026-12-26T14:43:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA plans live coverage from 12:00 UTC (7:00 a.m. EST) on 6 January. The ground test concerns updated hardware after earlier hydrogen leaks. Coverage timing may change; this is not a launch or a result."
+    },
+    {
+      "id": "spacex-launches:event:artemis-iii-tanking-briefing",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:artemis-iii-tanking-briefing",
+      "value": "2027-01-07T18:00:00.000Z|scheduled",
+      "label": "Artemis III · tanking test news conference",
+      "at": "2026-12-26T14:43:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA schedules a follow-up briefing for 18:00 UTC (1:00 p.m. EST) on 7 January with Artemis programme and SLS leadership. The meeting follows the planned tanking test; no test outcome is implied."
     },
     {
       "id": "tesla-software:newest-reporting",
@@ -327,6 +369,57 @@
     }
   ],
   "changes": [
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:artemis-iii-short-stack-rollout",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:artemis-iii-short-stack-rollout",
+      "previous": "",
+      "next": "2026-12-28T11:00:00.000Z|net",
+      "at": "2026-12-26T14:43:00.000Z",
+      "evidence": "estimated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA targets no earlier than 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. The SLS core and solid boosters will move to Pad 39B without the upper stage or Orion. Timing depends on weather and preparations. This is a rollout, not a launch.",
+      "title": "Artemis III · SLS short-stack rollout",
+      "id": "appeared|spacex-launches:event:artemis-iii-short-stack-rollout|2026-12-26T14:43:00.000Z|2026-12-28T11:00:00.000Z|net"
+    },
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:artemis-iii-tanking-coverage",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:artemis-iii-tanking-coverage",
+      "previous": "",
+      "next": "2027-01-06T12:00:00.000Z|scheduled",
+      "at": "2026-12-26T14:43:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA plans live coverage from 12:00 UTC (7:00 a.m. EST) on 6 January. The ground test concerns updated hardware after earlier hydrogen leaks. Coverage timing may change; this is not a launch or a result.",
+      "title": "Artemis III · short-stack tanking test coverage",
+      "id": "appeared|spacex-launches:event:artemis-iii-tanking-coverage|2026-12-26T14:43:00.000Z|2027-01-06T12:00:00.000Z|scheduled"
+    },
+    {
+      "type": "appeared",
+      "factId": "spacex-launches:event:artemis-iii-tanking-briefing",
+      "topic": "spacex-launches",
+      "tracker": "launches",
+      "field": "event:artemis-iii-tanking-briefing",
+      "previous": "",
+      "next": "2027-01-07T18:00:00.000Z|scheduled",
+      "at": "2026-12-26T14:43:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "sourceUrl": "",
+      "href": "https://www.nasa.gov/live/",
+      "summary": "NASA schedules a follow-up briefing for 18:00 UTC (1:00 p.m. EST) on 7 January with Artemis programme and SLS leadership. The meeting follows the planned tanking test; no test outcome is implied.",
+      "title": "Artemis III · tanking test news conference",
+      "id": "appeared|spacex-launches:event:artemis-iii-tanking-briefing|2026-12-26T14:43:00.000Z|2027-01-07T18:00:00.000Z|scheduled"
+    },
     {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.44.25.15",
@@ -2615,15 +2708,15 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
-      "lastVerified": "2026-12-25T11:52:00.000Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
+      "lastVerified": "2026-12-26T14:43:00.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
     {
@@ -2636,14 +2729,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-12-26T11:52:16.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2657,35 +2750,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-26T12:33:36.009Z",
+      "lastChecked": "2026-12-26T14:56:17.721Z",
       "lastVerified": "2026-12-26T08:48:03.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2694,87 +2787,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-26T12:33:35.881Z",
-      "finished": "2026-12-26T12:33:35.981Z"
+      "started": "2026-12-26T14:56:17.689Z",
+      "finished": "2026-12-26T14:56:17.695Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-26T12:33:35.981Z",
-      "finished": "2026-12-26T12:33:35.981Z"
+      "started": "2026-12-26T14:56:17.695Z",
+      "finished": "2026-12-26T14:56:17.695Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-26T12:33:35.981Z",
-      "finished": "2026-12-26T12:33:35.981Z"
+      "started": "2026-12-26T14:56:17.695Z",
+      "finished": "2026-12-26T14:56:17.695Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-26T12:33:35.981Z",
-      "finished": "2026-12-26T12:33:35.990Z"
+      "started": "2026-12-26T14:56:17.695Z",
+      "finished": "2026-12-26T14:56:17.710Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-26T12:33:35.990Z",
-      "finished": "2026-12-26T12:33:36.003Z"
+      "started": "2026-12-26T14:56:17.710Z",
+      "finished": "2026-12-26T14:56:17.714Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.003Z",
-      "finished": "2026-12-26T12:33:36.004Z"
+      "started": "2026-12-26T14:56:17.714Z",
+      "finished": "2026-12-26T14:56:17.715Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.004Z",
-      "finished": "2026-12-26T12:33:36.005Z"
+      "started": "2026-12-26T14:56:17.715Z",
+      "finished": "2026-12-26T14:56:17.717Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.005Z",
-      "finished": "2026-12-26T12:33:36.005Z"
+      "started": "2026-12-26T14:56:17.717Z",
+      "finished": "2026-12-26T14:56:17.717Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.005Z",
-      "finished": "2026-12-26T12:33:36.005Z"
+      "started": "2026-12-26T14:56:17.717Z",
+      "finished": "2026-12-26T14:56:17.717Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.005Z",
-      "finished": "2026-12-26T12:33:36.006Z"
+      "started": "2026-12-26T14:56:17.717Z",
+      "finished": "2026-12-26T14:56:17.718Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.006Z",
-      "finished": "2026-12-26T12:33:36.008Z"
+      "started": "2026-12-26T14:56:17.718Z",
+      "finished": "2026-12-26T14:56:17.721Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.008Z",
-      "finished": "2026-12-26T12:33:36.008Z"
+      "started": "2026-12-26T14:56:17.721Z",
+      "finished": "2026-12-26T14:56:17.721Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-26T12:33:36.008Z",
-      "finished": "2026-12-26T12:33:36.008Z"
+      "started": "2026-12-26T14:56:17.721Z",
+      "finished": "2026-12-26T14:56:17.721Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-26T12:33:36.009Z",
-    "factCount": 23,
-    "changeCount": 131,
+    "generatedAt": "2026-12-26T14:56:17.721Z",
+    "factCount": 26,
+    "changeCount": 134,
     "conflictCount": 3,
     "issues": [
       {
