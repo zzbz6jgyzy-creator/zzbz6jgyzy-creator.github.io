@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-25T11:52:00Z",
- "launchChecked": "2026-12-26T05:45:38Z",
+ "launchChecked": "2026-12-26T12:54:27Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -1623,27 +1623,6 @@
    "providerStatus": "To Be Determined"
   },
   {
-   "id": "ll2-d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "title": "Falcon Heavy | Griffin Mission One",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2027-01-31T00:00:00Z",
-   "end": "",
-   "date": "2027-01-31",
-   "precision": "month",
-   "status": "TBD",
-   "note": "Lunar Exploration · Lunar Orbit",
-   "where": "Launch Complex 39A · Kennedy Space Center, FL, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "windowStart": "2027-01-31T00:00:00Z",
-   "windowEnd": "2027-01-31T00:00:00Z",
-   "vehicle": "Falcon Heavy",
-   "providerStatus": "To Be Determined"
-  },
-  {
    "id": "starship-17",
    "title": "Starship | Starlink Group 30-1 (Starship Flight 17)",
    "group": "spacex",
@@ -1725,6 +1704,27 @@
    "windowStart": "2027-02-28T00:00:00Z",
    "windowEnd": "2027-02-28T00:00:00Z",
    "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "To Be Determined"
+  },
+  {
+   "id": "ll2-d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "title": "Falcon Heavy | Griffin Mission One",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2027-02-28T00:00:00Z",
+   "end": "",
+   "date": "2027-02-28",
+   "precision": "month",
+   "status": "TBD",
+   "note": "Lunar Exploration · Lunar Orbit",
+   "where": "Launch Complex 39A · Kennedy Space Center, FL, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "windowStart": "2027-02-28T00:00:00Z",
+   "windowEnd": "2027-02-28T00:00:00Z",
+   "vehicle": "Falcon Heavy",
    "providerStatus": "To Be Determined"
   },
   {

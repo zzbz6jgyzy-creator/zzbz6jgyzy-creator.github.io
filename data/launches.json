@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-26T05:45:38Z",
- "checked": "2026-12-26T05:45:38Z",
+ "updated": "2026-12-26T12:54:27Z",
+ "checked": "2026-12-26T12:54:27Z",
  "results": [
   {
    "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
@@ -34,7 +34,7 @@
    "net": "2026-11-13T22:47:36Z",
    "window_start": "2026-11-13T22:45:00Z",
    "window_end": "2026-11-14T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -333,7 +333,7 @@
    "net": "2026-12-21T21:13:57Z",
    "window_start": "2026-12-21T21:00:00Z",
    "window_end": "2026-12-21T22:15:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -1151,38 +1151,6 @@
    "vehicle": "Falcon 9 Block 5"
   },
   {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-31T00:00:00Z",
-   "window_start": "2027-01-31T00:00:00Z",
-   "window_end": "2027-01-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
-   "status": {
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "net_precision": {
-    "name": "Month",
-    "abbrev": "M"
-   },
-   "pad": {
-    "name": "Launch Complex 39A",
-    "location": {
-     "name": "Kennedy Space Center, FL, USA"
-    }
-   },
-   "last_updated": "2026-12-07T06:01:51Z",
-   "mission": {
-    "name": "Griffin Mission One",
-    "type": "Lunar Exploration",
-    "orbit": {
-     "name": "Lunar Orbit",
-     "abbrev": "LO"
-    }
-   },
-   "vehicle": "Falcon Heavy"
-  },
-  {
    "id": "de3d5d91-f115-4a86-b923-203a91a08735",
    "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
    "net": "2027-01-31T00:00:00Z",
@@ -1373,6 +1341,38 @@
     }
    },
    "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-02-28T00:00:00Z",
+   "window_start": "2027-02-28T00:00:00Z",
+   "window_end": "2027-02-28T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Month",
+    "abbrev": "M"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "location": {
+     "name": "Kennedy Space Center, FL, USA"
+    }
+   },
+   "last_updated": "2026-12-26T11:41:59Z",
+   "mission": {
+    "name": "Griffin Mission One",
+    "type": "Lunar Exploration",
+    "orbit": {
+     "name": "Lunar Orbit",
+     "abbrev": "LO"
+    }
+   },
+   "vehicle": "Falcon Heavy"
   },
   {
    "id": "3624047e-9891-420b-820f-7db4a7570383",
