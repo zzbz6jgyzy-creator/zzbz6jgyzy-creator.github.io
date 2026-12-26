@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T11:52:00Z",
+ "updated": "2026-12-26T14:43:00Z",
  "launchChecked": "2026-12-26T12:54:27Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -993,6 +993,31 @@
    "origin": "Editorial calendar"
   },
   {
+   "id": "artemis-iii-short-stack-rollout",
+   "title": "Artemis III · SLS short-stack rollout",
+   "group": "spacex",
+   "category": "Rollout",
+   "start": "2026-12-28T11:00:00Z",
+   "end": "",
+   "date": "2026-12-28",
+   "precision": "datetime",
+   "status": "net",
+   "note": "NASA targets no earlier than 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. The SLS core and solid boosters will move to Pad 39B without the upper stage or Orion. Timing depends on weather and preparations. This is a rollout, not a launch.",
+   "where": "NASA Kennedy Space Center · Vehicle Assembly Building to Pad 39B",
+   "href": "https://www.nasa.gov/live/",
+   "sources": [
+    {
+     "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/live/",
+     "label": "nasa.gov"
+    }
+   ],
+   "origin": "Editorial calendar"
+  },
+  {
    "id": "ussf-494",
    "title": "Falcon 9 Block 5 | USSF-494",
    "group": "spacex",
@@ -1492,6 +1517,56 @@
     {
      "href": "https://ir.tesla.com",
      "label": "ir.tesla.com"
+    }
+   ],
+   "origin": "Editorial calendar"
+  },
+  {
+   "id": "artemis-iii-tanking-coverage",
+   "title": "Artemis III · short-stack tanking test coverage",
+   "group": "spacex",
+   "category": "Test",
+   "start": "2027-01-06T12:00:00Z",
+   "end": "",
+   "date": "2027-01-06",
+   "precision": "datetime",
+   "status": "scheduled",
+   "note": "NASA plans live coverage from 12:00 UTC (7:00 a.m. EST) on 6 January. The ground test concerns updated hardware after earlier hydrogen leaks. Coverage timing may change; this is not a launch or a result.",
+   "where": "NASA Kennedy Space Center · Pad 39B",
+   "href": "https://www.nasa.gov/live/",
+   "sources": [
+    {
+     "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/live/",
+     "label": "nasa.gov"
+    }
+   ],
+   "origin": "Editorial calendar"
+  },
+  {
+   "id": "artemis-iii-tanking-briefing",
+   "title": "Artemis III · tanking test news conference",
+   "group": "spacex",
+   "category": "Briefing",
+   "start": "2027-01-07T18:00:00Z",
+   "end": "",
+   "date": "2027-01-07",
+   "precision": "datetime",
+   "status": "scheduled",
+   "note": "NASA schedules a follow-up briefing for 18:00 UTC (1:00 p.m. EST) on 7 January with Artemis programme and SLS leadership. The meeting follows the planned tanking test; no test outcome is implied.",
+   "where": "NASA Kennedy Space Center · news conference",
+   "href": "https://www.nasa.gov/live/",
+   "sources": [
+    {
+     "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/live/",
+     "label": "nasa.gov"
     }
    ],
    "origin": "Editorial calendar"

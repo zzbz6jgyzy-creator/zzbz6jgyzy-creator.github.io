@@ -25,6 +25,7 @@
     return e.group && GROUPS[e.group] ? e.group : /spacex|starship|falcon|dragon|starlink|spcx|ussf/i.test(e.title) ? "spacex" : /grok|xai/i.test(e.title) ? "xai" : "tesla";
   }
   function category(e) {
+    if (["Rollout", "Test", "Briefing"].includes(e.category)) return e.category;
     return /\bspacewalk\b/i.test(e.title) ? "Spacewalk" : /dock(ed|ing)/i.test(e.title) ? "Docking" : /earnings/i.test(e.title) ? "Earnings" : /lock.up/i.test(e.title) ? "Markets" : /deliveries/i.test(e.title) ? "Deliveries" : /shareholder|annual meeting|\bagm\b|drawing deadline/i.test(e.title) ? "Meeting" : /starship|falcon|starlink|ussf|bandwagon|crs|transporter|nrol/i.test(e.title) ? "Launch" : /grok/i.test(e.title) ? "Release" : "Reveal";
   }
   function sources(e) {
