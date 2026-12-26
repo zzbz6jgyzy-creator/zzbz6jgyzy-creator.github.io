@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-25T17:12:00Z",
+  "updated": "2026-12-26T17:30:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-rolls-out-fsd-v15-2-early-access-adds-grok-voice-chauffeur-control.html",
+      "title": "Tesla rolls out FSD v15.2 to Early Access owners, adding Grok voice driving and route control",
+      "date": "2026-12-26T17:30:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
+      "summary": "Tesla began rolling out FSD (Supervised) v15.2 in software update 2026.44.25.15 to Early Access testers on the night of 25 Dec 2026, adding Grok voice driving commands alongside Tap to Go parking controls.",
+      "pinned": false,
+      "imageAlt": "Interior and center touchscreen of a 2025 Tesla Model Y",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-2025-interior",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla rolls out FSD v15.2 to Early Access owners, adding Grok voice driving and route control",
+      "homeTitle": "Tesla rolls out FSD v15.2 to Early Access owners with Grok voice control"
+    },
+    {
+      "url": "/dispatch/tesla-ends-5-dollar-cybercab-launch-promo-in-miami-moves-to-model-y-fare-parity.html",
+      "title": "Tesla ends $5 Cybercab launch promo in Miami as dynamic fares match Model Y",
+      "date": "2026-12-26T17:29:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/brickell-downtown-miami-dec-2023.jpg",
+      "summary": "Sixteen days after opening Miami Cybercab rides at a flat $5 promotional fare, Tesla moved the two-seat robotaxi to dynamic pricing on 26 Dec 2026, with a rider's sampled quote matching the Model Y fare.",
+      "pinned": false,
+      "imageAlt": "Brickell and downtown Miami skyline, December 2023",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/brickell-downtown-miami-dec-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla ends $5 Cybercab launch promo in Miami as dynamic fares match Model Y",
+      "homeTitle": "Tesla ends $5 Cybercab launch promo in Miami"
+    },
+    {
+      "url": "/dispatch/ana-selects-spacex-starlink-for-boeing-787-fleet-from-2028-keeps-viasat-long-haul.html",
+      "title": "All Nippon Airways picks SpaceX Starlink for Boeing 787 fleet from 2028, keeps Viasat on long-haul jets",
+      "date": "2026-12-26T17:28:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starlink-dish-truck-roof-2023.jpg",
+      "summary": "All Nippon Airways announced on 25 Dec 2026 that it will install SpaceX Starlink Wi-Fi on Boeing 787-8, 787-9 and 787-10 jets starting in 2028, free in all cabins, while keeping Viasat on designated long-haul aircraft.",
+      "pinned": false,
+      "imageAlt": "A Starlink flat-panel dish mounted on the roof of a pickup truck in the United States, October 2023",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starlink-dish-truck-roof-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "All Nippon Airways picks SpaceX Starlink for Boeing 787 fleet from 2028, keeps Viasat on long-haul jets",
+      "homeTitle": "ANA picks SpaceX Starlink for Boeing 787 fleet from 2028"
+    },
+    {
+      "url": "/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html",
+      "title": "Musk says SpaceX AI training is 50x faster since June on pure C, 90% peak rack power, dynamic looping next",
+      "date": "2026-12-26T17:27:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "In X posts on 25–26 Dec 2026, Elon Musk said SpaceX's AI calendar training time has improved ~50x since June, said the stack is plain C, cited GPU rack power peaking near 90% of Nvidia's MaxP, and said \"dynamic looping is next.\"",
+      "pinned": false,
+      "imageAlt": "Rows of server racks inside a BalticServers data center in Lithuania",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk says SpaceX AI training is 50x faster since June on pure C, 90% peak rack power, dynamic looping next",
+      "homeTitle": "Musk says SpaceX AI training is 50x faster since June"
+    },
     {
       "url": "/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html",
       "title": "Musk switches Grok 4.8 to 1.8T looped model as 3.6T run starts on 220,000 GB300s",
@@ -1724,7 +1824,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 6 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 5 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

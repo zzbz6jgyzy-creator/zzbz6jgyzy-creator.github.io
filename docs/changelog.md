@@ -1,3 +1,8 @@
+## 26 Dec 2026
+
+- Published 26 Dec evening dispatch (4 stories): Tesla rolls out FSD v15.2 to Early Access owners with Grok voice control (lead); Tesla ends the $5 Cybercab launch promo in Miami and moves to Model Y fare parity; ANA picks SpaceX Starlink for its Boeing 787 fleet from 2028; and Musk says SpaceX AI training is ~50x faster since June on pure C, with dynamic looping next (verified Thu 24 Dec early-close prices).
+- Updated FSD v15.0.3 December countdown from 6 days left to 5 days left (31 − 26 = 5).
+
 ## 25 Dec 2026
 
 - Published 25 Dec evening dispatch (4 stories): Musk switches Grok 4.8 to a 1.8T looped model and starts 3.6T training on 220,000 GB300s (lead); Tesla previews FSD v15.2 tap-anywhere Reality View parking control; Germany's Bundeskartellamt clears Tesla's EMAG asset deal; and lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing (verified Thu 24 Dec early-close prices).
