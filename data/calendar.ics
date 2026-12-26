@@ -573,6 +573,23 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:artemis-iii-short-stack-rollout@superchargeddaily.com
+DTSTAMP:20261226T125427Z
+DTSTART:20261228T110000Z
+SUMMARY:[Target] Artemis III · SLS short-stack rollout
+DESCRIPTION:Provisional target\nNASA targets no earlier than 11:00 UTC (6:0
+ 0 a.m. EST) on 28 December for rollout and live coverage. The SLS core and
+  solid boosters will move to Pad 39B without the upper stage or Orion. Tim
+ ing depends on weather and preparations. This is a rollout\, not a launch.
+ \nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-roll
+ out-tanking-test-coverage/\nhttps://www.nasa.gov/live/
+LOCATION:NASA Kennedy Space Center · Vehicle Assembly Building to Pad 39B
+URL:https://superchargeddaily.com/calendar.html?event=artemis-iii-short-sta
+ ck-rollout
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ussf-494@superchargeddaily.com
 DTSTAMP:20261226T125427Z
 DTSTART:20261230T012000Z
@@ -591,6 +608,38 @@ SUMMARY:[Target] Falcon 9 Block 5 | Starlink Group 15-19
 DESCRIPTION:Scheduled target\nCommunications · Low Earth Orbit\n
 LOCATION:Space Launch Complex 4E · Vandenberg SFB\, CA\, USA
 URL:https://superchargeddaily.com/calendar.html?event=starlink-15-19
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:artemis-iii-tanking-coverage@superchargeddaily.com
+DTSTAMP:20261226T125427Z
+DTSTART:20270106T120000Z
+SUMMARY:[Target] Artemis III · short-stack tanking test coverage
+DESCRIPTION:Scheduled target\nNASA plans live coverage from 12:00 UTC (7:00
+  a.m. EST) on 6 January. The ground test concerns updated hardware after e
+ arlier hydrogen leaks. Coverage timing may change\; this is not a launch o
+ r a result.\nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-short
+ -stack-rollout-tanking-test-coverage/\nhttps://www.nasa.gov/live/
+LOCATION:NASA Kennedy Space Center · Pad 39B
+URL:https://superchargeddaily.com/calendar.html?event=artemis-iii-tanking-c
+ overage
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:artemis-iii-tanking-briefing@superchargeddaily.com
+DTSTAMP:20261226T125427Z
+DTSTART:20270107T180000Z
+SUMMARY:[Target] Artemis III · tanking test news conference
+DESCRIPTION:Scheduled target\nNASA schedules a follow-up briefing for 18:00
+  UTC (1:00 p.m. EST) on 7 January with Artemis programme and SLS leadershi
+ p. The meeting follows the planned tanking test\; no test outcome is impli
+ ed.\nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-r
+ ollout-tanking-test-coverage/\nhttps://www.nasa.gov/live/
+LOCATION:NASA Kennedy Space Center · news conference
+URL:https://superchargeddaily.com/calendar.html?event=artemis-iii-tanking-b
+ riefing
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

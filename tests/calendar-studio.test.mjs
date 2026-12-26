@@ -121,3 +121,14 @@ test('ISS spacewalks have their own category, stable IDs and occurrence precisio
  assert.match(M.calendar([a]),/UID:iss-us-eva-102@superchargeddaily.com/);assert.match(M.calendar([a]),/DTSTART:20261224T122200Z/);assert.match(M.calendar([a]),/DTEND:20261224T184200Z/);assert.match(M.calendar([a]),/STATUS:CONFIRMED/);
  assert.match(M.calendar([b]),/UID:iss-us-eva-103@superchargeddaily.com/);assert.match(M.calendar([b]),/DTSTART:20261227T123000Z/);assert.doesNotMatch(M.calendar([b]),/DTEND:/);assert.match(M.calendar([b]),/STATUS:TENTATIVE/);
 });
+test('Artemis III broadcasts retain distinct IDs, correct UTC times, filters, and NASA coverage',()=>{
+ const rows=[
+  ['artemis-iii-short-stack-rollout','Rollout','2026-12-28T11:00:00Z','20261228T110000Z'],
+  ['artemis-iii-tanking-coverage','Test','2027-01-06T12:00:00Z','20270106T120000Z'],
+  ['artemis-iii-tanking-briefing','Briefing','2027-01-07T18:00:00Z','20270107T180000Z']
+ ];
+ const at=new Date('2026-12-26T14:43:00Z');
+ for(const [id,category,start,ics] of rows){
+  const e=data.events.find(x=>x.id===id);assert.ok(e);assert.equal(e.category,category);assert.equal(e.start,start);assert.equal(e.href,'https://www.nasa.gov/live/');assert.ok(M.upcoming(e,at,'Europe/Dublin'));assert.ok(M.filter(data.events,{...state,category},at).some(x=>x.id===id));assert.ok(!M.filter(data.events,{...state,category:'Launch'},at).some(x=>x.id===id));assert.ok(M.calendar([e]).includes('DTSTART:'+ics));assert.ok(M.calendar([e]).includes('UID:'+id+'@superchargeddaily.com'));assert.match(V.detail(e,'Europe/Dublin',at),/NASA|nasa\.gov/);
+ }
+});
