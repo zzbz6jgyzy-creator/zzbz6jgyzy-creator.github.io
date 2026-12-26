@@ -2,8 +2,8 @@
  "_about": "SpaceX launch snapshot from The Space Devs / Launch Library 2 v2.3 (upcoming plus the last ~45 days of previous launches). Refreshed hourly by launches-refresh.yml. Targets may change; this is not live telemetry.",
  "source": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "previousSource": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__name=SpaceX&limit=15&mode=list",
- "updated": "2026-12-26T12:54:27Z",
- "checked": "2026-12-26T12:54:27Z",
+ "updated": "2026-12-26T18:02:02Z",
+ "checked": "2026-12-26T18:02:02Z",
  "results": [
   {
    "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
@@ -11,7 +11,7 @@
    "net": "2026-11-12T04:36:30Z",
    "window_start": "2026-11-12T02:35:00Z",
    "window_end": "2026-11-12T06:35:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/6aa7b90b-e5ed-45d8-a52e-04fbf399d178/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/6aa7b90b-e5ed-45d8-a52e-04fbf399d178/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -57,7 +57,7 @@
    "net": "2026-11-21T04:20:35Z",
    "window_start": "2026-11-21T02:32:00Z",
    "window_end": "2026-11-21T06:32:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -80,7 +80,7 @@
    "net": "2026-11-22T12:23:56Z",
    "window_start": "2026-11-22T12:16:00Z",
    "window_end": "2026-11-22T12:46:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -103,7 +103,7 @@
    "net": "2026-11-24T16:08:59Z",
    "window_start": "2026-11-24T15:55:00Z",
    "window_end": "2026-11-24T19:55:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -126,7 +126,7 @@
    "net": "2026-11-29T15:47:23Z",
    "window_start": "2026-11-29T15:47:23Z",
    "window_end": "2026-11-29T15:47:23Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -141,7 +141,7 @@
      "name": null
     }
    },
-   "last_updated": "2026-12-25T14:36:31Z"
+   "last_updated": "2026-12-26T14:32:24Z"
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -149,7 +149,7 @@
    "net": "2026-11-30T04:22:05Z",
    "window_start": "2026-11-30T02:26:00Z",
    "window_end": "2026-11-30T06:26:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -172,7 +172,7 @@
    "net": "2026-12-04T12:55:00Z",
    "window_start": "2026-12-04T12:55:00Z",
    "window_end": "2026-12-04T13:24:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -195,7 +195,7 @@
    "net": "2026-12-05T21:00:00Z",
    "window_start": "2026-12-05T19:48:00Z",
    "window_end": "2026-12-05T23:48:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -218,7 +218,7 @@
    "net": "2026-12-07T15:50:00Z",
    "window_start": "2026-12-07T15:50:00Z",
    "window_end": "2026-12-07T15:50:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -241,7 +241,7 @@
    "net": "2026-12-11T14:00:00Z",
    "window_start": "2026-12-11T14:00:00Z",
    "window_end": "2026-12-11T15:20:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -264,7 +264,7 @@
    "net": "2026-12-14T02:10:58Z",
    "window_start": "2026-12-14T00:11:00Z",
    "window_end": "2026-12-14T04:11:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -333,7 +333,7 @@
    "net": "2026-12-21T21:13:57Z",
    "window_start": "2026-12-21T21:00:00Z",
    "window_end": "2026-12-21T22:15:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
    "status": {
     "name": "Launch Successful",
     "abbrev": "Success"
@@ -353,7 +353,7 @@
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:00:00Z",
+   "net": "2026-12-26T20:07:45Z",
    "window_start": "2026-12-26T19:18:00Z",
    "window_end": "2026-12-26T23:18:00Z",
    "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
@@ -371,7 +371,7 @@
      "name": "Vandenberg SFB, CA, USA"
     }
    },
-   "last_updated": "2026-12-25T20:56:31Z",
+   "last_updated": "2026-12-26T16:06:28Z",
    "mission": {
     "name": "Starlink Group 15-21",
     "type": "Communications",
@@ -474,38 +474,6 @@
     "orbit": {
      "name": "Polar Orbit",
      "abbrev": "PO"
-    }
-   },
-   "vehicle": "Falcon 9 Block 5"
-  },
-  {
-   "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
-   "name": "Falcon 9 Block 5 | Telesat Lightspeed 1",
-   "net": "2026-12-31T00:00:00Z",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/",
-   "status": {
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "net_precision": {
-    "name": "Month",
-    "abbrev": "M"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": {
-     "name": "Cape Canaveral SFS, FL, USA"
-    }
-   },
-   "last_updated": "2026-10-23T06:27:52Z",
-   "mission": {
-    "name": "Telesat Lightspeed 1",
-    "type": "Communications",
-    "orbit": {
-     "name": "Low Earth Orbit",
-     "abbrev": "LEO"
     }
    },
    "vehicle": "Falcon 9 Block 5"
@@ -1828,7 +1796,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1860,7 +1828,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1892,7 +1860,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1924,7 +1892,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1956,7 +1924,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -1988,7 +1956,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2084,7 +2052,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2116,7 +2084,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2212,7 +2180,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2244,7 +2212,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2276,7 +2244,7 @@
    "net": "2027-06-30T00:00:00Z",
    "window_start": "2027-06-30T00:00:00Z",
    "window_end": "2027-06-30T00:00:00Z",
-   "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json",
    "status": {
     "name": "To Be Determined",
     "abbrev": "TBD"
@@ -2298,6 +2266,294 @@
     "orbit": {
      "name": "Unknown",
      "abbrev": "N/A"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+   "name": "Falcon Heavy | NROL-86",
+   "net": "2027-06-30T00:00:00Z",
+   "window_start": "2027-06-30T00:00:00Z",
+   "window_end": "2027-06-30T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Fiscal Year",
+    "abbrev": "FY"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "location": {
+     "name": "Kennedy Space Center, FL, USA"
+    }
+   },
+   "last_updated": "2025-10-04T17:45:36Z",
+   "mission": {
+    "name": "NROL-86",
+    "type": "Government/Top Secret",
+    "orbit": {
+     "name": "Unknown",
+     "abbrev": "N/A"
+    }
+   },
+   "vehicle": "Falcon Heavy"
+  },
+  {
+   "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
+   "name": "Falcon Heavy | USSF-155",
+   "net": "2027-06-30T00:00:00Z",
+   "window_start": "2027-06-30T00:00:00Z",
+   "window_end": "2027-06-30T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Fiscal Year",
+    "abbrev": "FY"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "location": {
+     "name": "Kennedy Space Center, FL, USA"
+    }
+   },
+   "last_updated": "2025-10-04T17:44:47Z",
+   "mission": {
+    "name": "USSF-155",
+    "type": "Government/Top Secret",
+    "orbit": {
+     "name": "Unknown",
+     "abbrev": "N/A"
+    }
+   },
+   "vehicle": "Falcon Heavy"
+  },
+  {
+   "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
+   "name": "Falcon Heavy | WGS-12 (USSF-206)",
+   "net": "2027-06-30T00:00:00Z",
+   "window_start": "2027-06-30T00:00:00Z",
+   "window_end": "2027-06-30T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Fiscal Year",
+    "abbrev": "FY"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "location": {
+     "name": "Kennedy Space Center, FL, USA"
+    }
+   },
+   "last_updated": "2025-10-04T17:46:23Z",
+   "mission": {
+    "name": "WGS-12 (USSF-206)",
+    "type": "Government/Top Secret",
+    "orbit": {
+     "name": "Geostationary Transfer Orbit",
+     "abbrev": "GTO"
+    }
+   },
+   "vehicle": "Falcon Heavy"
+  },
+  {
+   "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
+   "name": "Falcon 9 Block 5 | Vast-PAM-1 (Vast ISS Mission 1)",
+   "net": "2027-07-13T00:00:00Z",
+   "window_start": "2027-07-13T00:00:00Z",
+   "window_end": "2027-07-13T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Day",
+    "abbrev": "DAY"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "location": {
+     "name": "Cape Canaveral SFS, FL, USA"
+    }
+   },
+   "last_updated": "2026-11-24T19:49:08Z",
+   "mission": {
+    "name": "Vast-PAM-1 (Vast ISS Mission 1)",
+    "type": "Tourism",
+    "orbit": {
+     "name": "Low Earth Orbit",
+     "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "99875c7b-400c-40e2-b16c-bb9b2a02a0d8",
+   "name": "Falcon 9 Block 5 | Haven-1 Crew-1",
+   "net": "2027-07-31T00:00:00Z",
+   "window_start": "2027-07-31T00:00:00Z",
+   "window_end": "2027-07-31T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Month",
+    "abbrev": "M"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "location": {
+     "name": "Cape Canaveral SFS, FL, USA"
+    }
+   },
+   "last_updated": "2026-09-09T22:22:18Z",
+   "mission": {
+    "name": "Haven-1 Crew-1",
+    "type": "Human Exploration",
+    "orbit": {
+     "name": "Low Earth Orbit",
+     "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "50a054f3-4e03-4158-af80-18f0b25ad644",
+   "name": "Falcon 9 Block 5 | COSI (Compton Spectrometer and Imager)",
+   "net": "2027-08-31T00:00:00Z",
+   "window_start": "2027-08-31T00:00:00Z",
+   "window_end": "2027-08-31T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Month",
+    "abbrev": "M"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "location": {
+     "name": "Cape Canaveral SFS, FL, USA"
+    }
+   },
+   "last_updated": "2024-07-02T20:27:11Z",
+   "mission": {
+    "name": "COSI (Compton Spectrometer and Imager)",
+    "type": "Astrophysics",
+    "orbit": {
+     "name": "Low Earth Orbit",
+     "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
+   "name": "Falcon 9 Block 5 | Telesat Lightspeed 1",
+   "net": "2027-09-30T00:00:00Z",
+   "window_start": "2027-09-30T00:00:00Z",
+   "window_end": "2027-09-30T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Quarter 3",
+    "abbrev": "Q3"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": {
+     "name": "Cape Canaveral SFS, FL, USA"
+    }
+   },
+   "last_updated": "2026-10-29T21:54:01Z",
+   "mission": {
+    "name": "Telesat Lightspeed 1",
+    "type": "Communications",
+    "orbit": {
+     "name": "Low Earth Orbit",
+     "abbrev": "LEO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "c07cac30-849b-4e24-91e2-c064e6db456e",
+   "name": "Falcon 9 Block 5 | Arabsat 7A",
+   "net": "2027-10-31T00:00:00Z",
+   "window_start": "2027-10-31T00:00:00Z",
+   "window_end": "2027-10-31T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Month",
+    "abbrev": "M"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": {
+     "name": "Cape Canaveral SFS, FL, USA"
+    }
+   },
+   "last_updated": "2025-09-19T14:14:28Z",
+   "mission": {
+    "name": "Arabsat 7A",
+    "type": "Communications",
+    "orbit": {
+     "name": "Geostationary Transfer Orbit",
+     "abbrev": "GTO"
+    }
+   },
+   "vehicle": "Falcon 9 Block 5"
+  },
+  {
+   "id": "a831a433-f60c-4229-864c-b1b0429b1890",
+   "name": "Falcon 9 Block 5 | Transporter 21 (Dedicated SSO Rideshare)",
+   "net": "2027-10-31T00:00:00Z",
+   "window_start": "2027-10-31T00:00:00Z",
+   "window_end": "2027-10-31T00:00:00Z",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/?format=json",
+   "status": {
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "net_precision": {
+    "name": "Month",
+    "abbrev": "M"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": {
+     "name": "Vandenberg SFB, CA, USA"
+    }
+   },
+   "last_updated": "2026-09-30T06:42:53Z",
+   "mission": {
+    "name": "Transporter 21 (Dedicated SSO Rideshare)",
+    "type": "Dedicated Rideshare",
+    "orbit": {
+     "name": "Sun-Synchronous Orbit",
+     "abbrev": "SSO"
     }
    },
    "vehicle": "Falcon 9 Block 5"
