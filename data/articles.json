@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-26T17:30:00Z",
+  "updated": "2026-12-27T17:25:00Z",
   "articles": [
+    {
+      "url": "/dispatch/musk-shares-grok-4-8-artificial-analysis-chart-56-8-sixth-place.html",
+      "title": "Musk shares internal Grok 4.8 benchmark chart putting 1.8T model sixth at 56.8",
+      "date": "2026-12-27T17:25:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "Elon Musk posted an internal Artificial Analysis v5.1.1 chart early on 27 Dec 2026 showing the 1.8T Grok 4.8 candidate at 56.8 (#6), up 22.4 points from Grok 4.7, with a 500B model at 46.7.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks inside a BalticServers data center in Lithuania",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk shares internal Grok 4.8 benchmark chart putting 1.8T model sixth at 56.8",
+      "homeTitle": "Musk shares internal Grok 4.8 benchmark chart: sixth at 56.8"
+    },
+    {
+      "url": "/dispatch/musk-pledges-second-wave-spacex-shares-for-millions-of-late-claimed-trump-accounts.html",
+      "title": "Musk pledges second wave of SpaceX shares for millions of newly claimed Trump Accounts",
+      "date": "2026-12-27T17:24:00Z",
+      "topic": "spacex",
+      "tag": "SpaceX",
+      "image": "/assets/dispatch/spacex-hq-hawthorne-2012.jpg",
+      "summary": "Elon Musk said on 26 Dec 2026 that SpaceX will transfer two shares each as soon as possible to millions of American children whose Trump Accounts were claimed after the initial 9.2 million wave.",
+      "pinned": false,
+      "imageAlt": "The SpaceX logo on the white facade of the company's headquarters building in Hawthorne, California, under a blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/spacex-hq-hawthorne-2012",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk pledges second wave of SpaceX shares for millions of newly claimed Trump Accounts",
+      "homeTitle": "Musk pledges second wave of SpaceX shares for Trump Accounts"
+    },
+    {
+      "url": "/dispatch/tesla-fsd-v15-2-expands-beyond-early-access-cuts-reality-view-lag-by-nearly-100ms.html",
+      "title": "Tesla FSD v15.2 expands beyond Early Access as tests show Reality View lag down nearly 100 ms",
+      "date": "2026-12-27T17:23:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-seoul-commons.jpg",
+      "summary": "Tesla began pushing FSD v15.2 (build 2026.44.25.15) beyond Early Access testers on 26–27 Dec 2026, while tester measurements show Reality View display lag falling from 501 ms to 409 ms.",
+      "pinned": false,
+      "imageAlt": "A black Tesla Model Y parked on a street in South Korea",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-seoul-commons",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla FSD v15.2 expands beyond Early Access as tests show Reality View lag down nearly 100 ms",
+      "homeTitle": "Tesla FSD v15.2 expands beyond Early Access; Reality View lag down"
+    },
+    {
+      "url": "/dispatch/spacex-resumes-falcon-9-starlink-launches-after-aircraft-scrub-constellation-tops-11188.html",
+      "title": "SpaceX resumes Falcon 9 Starlink launches after private-plane scrub as constellation hits 11,188 satellites",
+      "date": "2026-12-27T17:22:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/falcon-9-oneweb-17-launch-2023.jpg",
+      "summary": "SpaceX launched 27 Starlink V2 Mini satellites from Vandenberg on 26 Dec 2026 after a private plane scrubbed the 23 Dec attempt, while Starlink reaches 11,188 satellites in orbit compared with 452 for Amazon Leo.",
+      "pinned": false,
+      "imageAlt": "A SpaceX Falcon 9 rocket lifting off into a blue sky from Cape Canaveral",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/falcon-9-oneweb-17-launch-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX resumes Falcon 9 Starlink launches after private-plane scrub as constellation hits 11,188 satellites",
+      "homeTitle": "SpaceX resumes Falcon 9 Starlink launches; constellation hits 11,188"
+    },
     {
       "url": "/dispatch/tesla-rolls-out-fsd-v15-2-early-access-adds-grok-voice-chauffeur-control.html",
       "title": "Tesla rolls out FSD v15.2 to Early Access owners, adding Grok voice driving and route control",
@@ -1824,7 +1924,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 5 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 4 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

@@ -1,3 +1,8 @@
+## 27 Dec 2026
+
+- Published 27 Dec evening dispatch (4 stories): Musk shares an internal Grok 4.8 benchmark chart putting the 1.8T model sixth at 56.8 (lead); Musk pledges a second wave of SpaceX shares for newly claimed Trump Accounts; Tesla FSD v15.2 expands beyond Early Access with lower Reality View lag; and SpaceX resumes Falcon 9 Starlink launches after an aircraft scrub as the constellation tops 11,188 (verified Thu 24 Dec early-close prices).
+- Updated FSD v15.0.3 December countdown from 5 days left to 4 days left (31 − 27 = 4).
+
 ## 26 Dec 2026
 
 - Published 26 Dec evening dispatch (4 stories): Tesla rolls out FSD v15.2 to Early Access owners with Grok voice control (lead); Tesla ends the $5 Cybercab launch promo in Miami and moves to Model Y fare parity; ANA picks SpaceX Starlink for its Boeing 787 fleet from 2028; and Musk says SpaceX AI training is ~50x faster since June on pure C, with dynamic looping next (verified Thu 24 Dec early-close prices).
