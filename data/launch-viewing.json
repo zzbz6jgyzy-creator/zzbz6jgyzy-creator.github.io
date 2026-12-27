@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-27T01:27:56Z",
+ "checked": "2026-12-27T08:44:50Z",
  "editorialUpdated": "2026-12-26T14:43:00Z",
  "presets": [
   {
@@ -513,33 +513,6 @@
     "az": 186,
     "coast": "west"
    }
-  },
-  {
-   "id": "ussf-627",
-   "title": "Falcon 9 Block 5 | USSF-627",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2026-11-12T04:36:30Z",
-   "end": "",
-   "date": "2026-11-12",
-   "precision": "datetime",
-   "status": "done",
-   "note": "Launch Library 2 schedule. Launch targets can change.",
-   "where": "",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
-   "windowStart": "2026-11-12T02:35:00Z",
-   "windowEnd": "2026-11-12T06:35:00Z",
-   "vehicle": "",
-   "providerStatus": "Launch Successful",
-   "coverage": {
-    "url": "https://www.spacex.com/launches/ussf627",
-    "article": "",
-    "status": "ended"
-   },
-   "pad": null
   },
   {
    "id": "starship-15",
