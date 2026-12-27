@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-26T14:43:00Z",
- "launchChecked": "2026-12-26T21:44:13Z",
+ "launchChecked": "2026-12-27T01:27:56Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -951,17 +951,17 @@
    "end": "",
    "date": "2026-12-26",
    "precision": "datetime",
-   "status": "Go",
-   "note": "Communications · Low Earth Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "status": "done",
+   "note": "Launch Library 2 schedule. Launch targets can change.",
+   "where": "",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "windowStart": "2026-12-26T19:18:00Z",
    "windowEnd": "2026-12-26T23:18:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch"
+   "vehicle": "",
+   "providerStatus": "Launch Successful"
   },
   {
    "id": "iss-us-eva-103",
