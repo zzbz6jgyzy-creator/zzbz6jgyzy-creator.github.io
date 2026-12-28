@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:24:33.250Z",
+  "generatedAt": "2026-12-28T14:43:27.374Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -314,9 +314,9 @@
       "topic": "starlink",
       "tracker": "starlink",
       "field": "in-orbit",
-      "value": "11188",
+      "value": "11185",
       "label": "Starlink in orbit",
-      "at": "2026-12-26T23:19:15.000Z",
+      "at": "2026-12-28T08:39:31.000Z",
       "evidence": "independently_corroborated",
       "source": "Jonathan McDowell Starlink statistics",
       "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
@@ -330,7 +330,7 @@
       "field": "tx-cybercab",
       "value": "2128",
       "label": "Texas Cybercab registrations",
-      "at": "2026-12-27T00:00:00.000Z",
+      "at": "2026-12-28T00:00:00.000Z",
       "evidence": "independently_corroborated",
       "source": "Texas DMV list via fsddb.com",
       "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
