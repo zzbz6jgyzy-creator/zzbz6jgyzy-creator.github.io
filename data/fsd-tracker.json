@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-22",
+  "reviewed": "2026-12-28",
   "sources": [
     {
       "id": "q1-update",
@@ -355,6 +355,11 @@
     "caveat": "The ratio is our own calculation: active subscriptions divided by cumulative deliveries, which Tesla defines as all new vehicles delivered to customers plus any unsupervised Robotaxis placed into commercial operation. Older cars leave the fleet and some owners use FSD on a car they bought secondhand, so it is a proxy for take rate, not a figure Tesla reports."
   },
   "changes": [
+    {
+      "date": "2026-12-28",
+      "kind": "update",
+      "text": "Sweden accepted the Dutch provisional approval on 28 December; Tesla announced staged rollout the same day. EU-wide approval and individual installations remain separate."
+    },
     {
       "date": "2026-12-22",
       "kind": "update",
@@ -1382,7 +1387,7 @@
         "region": "Europe",
         "lon": 15.2,
         "lat": 62.2,
-        "status": "not_listed"
+        "status": "rolling_out"
       },
       {
         "code": "GR",
@@ -1659,7 +1664,7 @@
     ]
   },
   "europe": {
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-28",
     "popSource": "eurostat",
     "popAsOf": "2025-01-01",
     "populationTotal": 450646971,
@@ -1780,8 +1785,8 @@
       {
         "code": "SE",
         "name": "Sweden",
-        "recognised": false,
-        "permission": "unknown",
+        "recognised": true,
+        "permission": "recorded",
         "listed": false,
         "observed": false,
         "population": 10587710
@@ -2032,6 +2037,15 @@
         "kind": "authority",
         "links": [
           "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "code": "SE",
+        "name": "Sweden",
+        "kind": "authority",
+        "links": [
+          "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/transportstyrelsens-syn-pa-avancerade-forarstodssystem-i-sverige/"
         ]
       }
     ]

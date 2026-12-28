@@ -52,3 +52,5 @@ test('Taiwan road-testing authorization is dated, sourced and not customer rollo
  const ev=M.events(d,{country:'TW'})[0];assert.equal(ev.date,'2026-12-24');assert.equal(ev.type,'process');assert.match(ev.summary,/28 December/);assert.match(ev.summary,/Q1 2027/);assert.equal(M.stats(d).listed,24);
  const invalid=copy(d);M.byCode(invalid,'TW').permission.sources=['tesla-world'];assert.throws(()=>M.validate(invalid),/authority evidence/);
 });
+
+test('Sweden is recognised and rollout announced but not added to the dated list',()=>{const c=M.byCode(d,'SE');assert.equal(c.availability.status,'rolling_out');assert.equal(c.availability.checked,'2026-12-28');assert.equal(c.permission.status,'recorded');assert.match(c.note,/HW4/);assert.match(c.note,/exemption.*not been confirmed/);assert.equal(M.stats(d).listed,24);assert.equal(d.countries.filter(x=>['listed','rolling_out'].includes(x.availability.status)).length,27);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');});
