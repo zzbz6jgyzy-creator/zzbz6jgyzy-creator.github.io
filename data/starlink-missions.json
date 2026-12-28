@@ -2,39 +2,84 @@
   "schema": 1,
   "note": "Sourced SpaceX mission log: the latest launch that deployed Starlink satellites, Falcon 9 or Starship. A deployed batch is not added to McDowell’s in-orbit total until that table moves. Hardware generation is stored only as a secondary report when SpaceX’s page does not name the bus.",
   "latest": {
-    "id": "starship-flight-16",
-    "name": "Starship Flight 16 (Starlink Group 31-3)",
-    "liftoff": "2026-12-21T21:13:56Z",
-    "pad": "Pad 2 · Starbase, Texas",
-    "vehicle": "Starship",
-    "booster": "Super Heavy B23",
-    "satellites": 24,
-    "hardware": "V3",
-    "hardwareNote": "SpaceX confirmed all 24 Starlink V3 satellites were deployed into orbit on 21 December. The McDowell counts snapshot at 21:40 UTC predates the confirmed deployment; no satellites have been added to the independent totals by inference. Booster 23 was caught at Starbase on 21 December and Ship 43 on 22 December.",
-    "landing": "Booster and ship caught at Starbase (21–22 Dec)",
+    "id": "starlink-15-21",
+    "name": "Falcon 9 · Starlink Group 15-21",
+    "liftoff": "2026-12-26T22:28:02Z",
+    "pad": "SLC-4E · Vandenberg SFB, California",
+    "vehicle": "Falcon 9",
+    "booster": "B1095",
+    "boosterFlight": 10,
+    "satellites": 27,
+    "hardware": "V2 Mini Optimized",
+    "hardwareNote": "SpaceX confirmed deployment of all 27 satellites. Spaceflight Now reports V2 Mini Optimized hardware; SpaceX does not specify the hardware bus in its deployment confirmation. The independent McDowell totals are reported separately, not increased by inference.",
+    "landing": "Landed on Of Course I Still Love You",
+    "ocean": "Pacific Ocean",
     "outcome": "deployed",
-    "checked": "2026-12-22T20:20:00Z",
+    "checked": "2026-12-28T12:15:00Z",
     "sources": [
       {
-        "href": "https://x.com/SpaceX/status/2135140756843069584",
-        "label": "SpaceX: all 24 satellites deployed",
-        "role": "primary: deployment and V3"
+        "href": "https://x.com/SpaceX/status/2136968018433642959",
+        "label": "SpaceX: all 27 satellites deployed",
+        "role": "primary: deployment"
       },
       {
-        "href": "https://x.com/SpaceX/status/2135462210201907359",
-        "label": "SpaceX: both stages recovered",
-        "role": "primary: both stages recovered"
-      },
-      {
-        "href": "https://www.spacex.com/launches/starship-flight-16",
-        "label": "SpaceX Flight 16 page",
+        "href": "https://www.spacex.com/launches/sl-15-21",
+        "label": "SpaceX Starlink Group 15-21 mission page",
         "role": "primary: mission and planned payload"
       },
       {
-        "href": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+        "href": "https://nextspaceflight.com/launches/details/8441/",
+        "label": "Next Spaceflight mission record",
+        "role": "liftoff, booster flight and landing"
+      },
+      {
+        "href": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
         "label": "Launch Library 2",
-        "role": "liftoff time, pad, booster serial, group name"
+        "role": "liftoff time, pad and mission name"
+      },
+      {
+        "href": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/?mr=falcon-9",
+        "label": "Spaceflight Now mission report",
+        "role": "secondary: reported hardware bus and landing"
       }
     ]
-  }
+  },
+  "history": [
+    {
+      "id": "starship-flight-16",
+      "name": "Starship Flight 16 (Starlink Group 31-3)",
+      "liftoff": "2026-12-21T21:13:56Z",
+      "pad": "Pad 2 · Starbase, Texas",
+      "vehicle": "Starship",
+      "booster": "Super Heavy B23",
+      "satellites": 24,
+      "hardware": "V3",
+      "hardwareNote": "SpaceX confirmed all 24 Starlink V3 satellites were deployed into orbit on 21 December. The McDowell counts snapshot at 21:40 UTC predates the confirmed deployment; no satellites have been added to the independent totals by inference. Booster 23 was caught at Starbase on 21 December and Ship 43 on 22 December.",
+      "landing": "Booster and ship caught at Starbase (21–22 Dec)",
+      "outcome": "deployed",
+      "checked": "2026-12-22T20:20:00Z",
+      "sources": [
+        {
+          "href": "https://x.com/SpaceX/status/2135140756843069584",
+          "label": "SpaceX: all 24 satellites deployed",
+          "role": "primary: deployment and V3"
+        },
+        {
+          "href": "https://x.com/SpaceX/status/2135462210201907359",
+          "label": "SpaceX: both stages recovered",
+          "role": "primary: both stages recovered"
+        },
+        {
+          "href": "https://www.spacex.com/launches/starship-flight-16",
+          "label": "SpaceX Flight 16 page",
+          "role": "primary: mission and planned payload"
+        },
+        {
+          "href": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+          "label": "Launch Library 2",
+          "role": "liftoff time, pad, booster serial, group name"
+        }
+      ]
+    }
+  ]
 }
