@@ -1,7 +1,7 @@
 """Newsroom checks with all non-site services blocked; no signup or account mutation."""
 import asyncio,json,mimetypes,os,re,shutil
 from pathlib import Path
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
 from urllib.parse import urlparse
 from playwright.async_api import async_playwright
 ROOT=Path(__file__).resolve().parents[1];OUT=Path('/tmp/news-studio');OUT.mkdir(exist_ok=True)
@@ -20,6 +20,15 @@ async def main():
    if mode=='blocked':await ctx.add_init_script("const g=Storage.prototype.getItem,s=Storage.prototype.setItem;Storage.prototype.getItem=function(k){if(k.startsWith('sd-personal'))throw Error('blocked');return g.call(this,k)};Storage.prototype.setItem=function(k,v){if(k.startsWith('sd-personal'))throw Error('blocked');return s.call(this,k,v)}")
    if mode=='bad-storage':await ctx.add_init_script("localStorage.setItem('sd-personal-guest-v1','{broken')")
    page=await ctx.new_page();page.set_default_timeout(15000);errors=[];requests=[]
+   # Use a fixture clock relative to the saved article feed, so 'fresh' remains
+   # newer than a publication that was just timestamped ahead of this CI runner.
+   fresh=None
+   if mode=='fresh-story':
+    saved=json.loads((ROOT/'data/articles.json').read_text())['updated']
+    saved_at=datetime.fromisoformat(saved.replace('Z','+00:00'))
+    fresh_at=max(datetime.now(timezone.utc),saved_at+timedelta(minutes=1))
+    fresh=fresh_at.isoformat().replace('+00:00','Z')
+    await page.clock.set_fixed_time(fresh_at)
    page.on('pageerror',lambda error:errors.append(str(error)))
    async def route(r):
     u=urlparse(r.request.url);requests.append(r.request.url)
@@ -32,7 +41,7 @@ async def main():
      if mode=='older-feed'and u.path in ['/data/articles.json','/news-data.json']:
       data=json.loads(body);data['updated']='2000-01-01T00:00:00Z';body=json.dumps(data).encode()
      if mode=='fresh-story'and u.path=='/data/articles.json':
-      data=json.loads(body);fresh=datetime.now(timezone.utc).isoformat().replace('+00:00','Z');data['updated']=fresh;data['articles'].insert(0,{'url':'/dispatch/fixture-new-story.html','title':'Starship fixture fresh story','date':fresh,'topic':'spacex','tag':'Starship','summary':'New source fixture for the newsroom.'});body=json.dumps(data).encode()
+      data=json.loads(body);data['updated']=fresh;data['articles'].insert(0,{'url':'/dispatch/fixture-new-story.html','title':'Starship fixture fresh story','date':fresh,'topic':'spacex','tag':'Starship','summary':'New source fixture for the newsroom.'});body=json.dumps(data).encode()
      return await r.fulfill(body=body,content_type=mimetypes.guess_type(str(f))[0]or'application/octet-stream')
     return await r.abort()
    await ctx.route('**/*',route)
