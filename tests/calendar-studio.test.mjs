@@ -107,19 +107,21 @@ test('ISS spacewalks have their own category, stable IDs and occurrence precisio
  assert.equal(M.filter(result.events,{...state,category:'Launch'},new Date('2026-12-23T12:00Z')).length,0);
  const viewer=JSON.parse(fs.readFileSync(new URL('../data/launch-viewing.json',import.meta.url)));
  assert.ok(!viewer.launches.some(x=>x.id.startsWith('iss-us-eva-')));
- for (const id of ['iss-us-eva-102','iss-us-eva-103']) assert.equal(data.events.find(x=>x.id===id)?.category,'Spacewalk');
+ for (const id of ['iss-us-eva-102','iss-us-eva-103','iss-us-eva-104']) assert.equal(data.events.find(x=>x.id===id)?.category,'Spacewalk');
 });
 
- test('ISS EVA 102 is completed and EVA 103 has the revised target and stable calendar UIDs',()=>{
- const a=data.events.find(x=>x.id==='iss-us-eva-102'),b=data.events.find(x=>x.id==='iss-us-eva-103'),at=new Date('2026-12-25T12:00Z');
+test('ISS EVAs 102 and 103 are completed; EVA 104 is the next target and exports stable UIDs',()=>{
+ const a=data.events.find(x=>x.id==='iss-us-eva-102'),b=data.events.find(x=>x.id==='iss-us-eva-103'),c=data.events.find(x=>x.id==='iss-us-eva-104'),at=new Date('2026-12-28T12:00Z');
  assert.equal(a.status,'done');assert.ok(M.terminal(a));assert.equal(a.start,'2026-12-24T12:22:00Z');assert.equal(a.end,'2026-12-24T18:42:00Z');
  assert.equal(Date.parse(a.end)-Date.parse(a.start),380*60*1000);assert.match(a.note,/repair remains ongoing/);
- assert.equal(b.href,'https://www.nasa.gov/live/');assert.equal(b.status,'scheduled');assert.equal(b.precision,'datetime');assert.equal(b.start,'2026-12-27T12:30:00Z');assert.equal(b.end,'');assert.match(b.note,/coverage starting at 11:00 UTC/);
- assert.match(M.time(b,'Europe/Dublin'),/^12:30/);assert.match(M.time(b,'America/New_York'),/^07:30/);
- assert.deepEqual(M.filter([a,b],{...state,category:'Spacewalk'},at).map(e=>e.id),[b.id]);
- assert.deepEqual(M.filter([a,b],{...state,category:'Spacewalk',range:'past'},at).map(e=>e.id),[a.id]);
+ assert.equal(b.status,'done');assert.ok(M.terminal(b));assert.equal(b.start,'2026-12-27T12:14:00Z');assert.equal(b.end,'2026-12-27T18:23:00Z');assert.equal(Date.parse(b.end)-Date.parse(b.start),369*60*1000);assert.match(b.note,/Loop B is not yet restored/);
+ assert.equal(c.href,'https://www.nasa.gov/live/');assert.equal(c.status,'net');assert.equal(c.precision,'datetime');assert.equal(c.start,'2026-12-29T12:30:00Z');assert.equal(c.end,'');assert.match(c.note,/coverage beginning at 11:00 UTC/);
+ assert.match(M.time(c,'Europe/Dublin'),/^12:30/);assert.match(M.time(c,'America/New_York'),/^07:30/);
+ assert.deepEqual(M.filter([a,b,c],{...state,category:'Spacewalk'},at).map(e=>e.id),[c.id]);
+ assert.deepEqual(M.filter([a,b,c],{...state,category:'Spacewalk',range:'past'},at).map(e=>e.id),[a.id,b.id]);
  assert.match(M.calendar([a]),/UID:iss-us-eva-102@superchargeddaily.com/);assert.match(M.calendar([a]),/DTSTART:20261224T122200Z/);assert.match(M.calendar([a]),/DTEND:20261224T184200Z/);assert.match(M.calendar([a]),/STATUS:CONFIRMED/);
- assert.match(M.calendar([b]),/UID:iss-us-eva-103@superchargeddaily.com/);assert.match(M.calendar([b]),/DTSTART:20261227T123000Z/);assert.doesNotMatch(M.calendar([b]),/DTEND:/);assert.match(M.calendar([b]),/STATUS:TENTATIVE/);
+ assert.match(M.calendar([b]),/UID:iss-us-eva-103@superchargeddaily.com/);assert.match(M.calendar([b]),/DTSTART:20261227T121400Z/);assert.match(M.calendar([b]),/DTEND:20261227T182300Z/);assert.match(M.calendar([b]),/STATUS:CONFIRMED/);
+ assert.match(M.calendar([c]),/UID:iss-us-eva-104@superchargeddaily.com/);assert.match(M.calendar([c]),/DTSTART:20261229T123000Z/);assert.doesNotMatch(M.calendar([c]),/DTEND:/);assert.match(M.calendar([c]),/STATUS:TENTATIVE/);
 });
 test('Artemis III broadcasts retain distinct IDs, correct UTC times, filters, and NASA coverage',()=>{
  const rows=[

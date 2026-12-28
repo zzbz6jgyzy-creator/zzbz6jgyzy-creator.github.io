@@ -544,21 +544,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iss-us-eva-103@superchargeddaily.com
 DTSTAMP:20261228T080141Z
-DTSTART:20261227T123000Z
-SUMMARY:[Target] ISS U.S. Spacewalk 103 · pump replacement
-DESCRIPTION:Target passed · awaiting update\nNASA now targets Sunday 27 De
- cember at 12:30 UTC (7:30 a.m. EST)\, with live coverage starting at 11:00
-  UTC (6:00 a.m. EST). Anil Menon and Joshua Kutryk are scheduled to contin
- ue repairs and attempt pump replacement after the Christmas Eve spacewalk.
-  The date supersedes the earlier 26 December plan. A third spacewalk may b
- e needed\; no new date has been confirmed. This is a scheduled target\, no
- t a completed repair.\nhttps://www.nasa.gov/blogs/spacestation/2026/12/24/
- nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/\nhttps:
- //www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spa
- cewalk-for-thermal-repairs/\nhttps://www.nasa.gov/live/
+DTSTART:20261227T121400Z
+DTEND:20261227T182300Z
+SUMMARY:ISS U.S. Spacewalk 103 · pump replacement
+DESCRIPTION:Completed\nNASA astronaut Anil Menon and CSA astronaut Joshua K
+ utryk completed 6 hours 9 minutes outside the ISS on 27 December (12:14–
+ 18:23 UTC). They freed the stuck clamp\, disconnected the remaining lines 
+ and cables\, temporarily stowed the failed pump\, installed and bolted dow
+ n the spare\, and connected all five electrical cables. Ground control bri
+ efly spun up the spare pump’s motors successfully. Four ammonia fluid li
+ nes still need to be connected and the failed pump permanently stowed\; Lo
+ op B is not yet restored. NASA targets a third spacewalk for 29 December t
+ o finish the repair.\nhttps://www.nasa.gov/blogs/spacestation/2026/12/27/s
+ pacewalkers-successfully-install-spare-pump-module/\nhttps://www.nasa.gov/
+ blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-ther
+ mal-repairs/
 LOCATION:International Space Station · NASA / CSA
 URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-103
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -566,15 +569,34 @@ UID:artemis-iii-short-stack-rollout@superchargeddaily.com
 DTSTAMP:20261228T080141Z
 DTSTART:20261228T110000Z
 SUMMARY:[Target] Artemis III · SLS short-stack rollout
-DESCRIPTION:Provisional target\nNASA targets no earlier than 11:00 UTC (6:0
- 0 a.m. EST) on 28 December for rollout and live coverage. The SLS core and
-  solid boosters will move to Pad 39B without the upper stage or Orion. Tim
- ing depends on weather and preparations. This is a rollout\, not a launch.
- \nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-roll
- out-tanking-test-coverage/\nhttps://www.nasa.gov/live/
+DESCRIPTION:Target passed · awaiting update\nNASA targets no earlier than 
+ 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. Th
+ e SLS core and solid boosters will move to Pad 39B without the upper stage
+  or Orion. Timing depends on weather and preparations. This is a rollout\,
+  not a launch.\nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-sh
+ ort-stack-rollout-tanking-test-coverage/\nhttps://www.nasa.gov/live/
 LOCATION:NASA Kennedy Space Center · Vehicle Assembly Building to Pad 39B
 URL:https://superchargeddaily.com/calendar.html?event=artemis-iii-short-sta
  ck-rollout
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iss-us-eva-104@superchargeddaily.com
+DTSTAMP:20261228T080141Z
+DTSTART:20261229T123000Z
+SUMMARY:[Target] ISS U.S. Spacewalk 104 · finish pump installation
+DESCRIPTION:Provisional target\nNASA targets no earlier than Tuesday 29 Dec
+ ember at 12:30 UTC (7:30 a.m. EST)\, with live coverage beginning at 11:00
+  UTC (6:00 a.m. EST). Two crew members will connect four ammonia fluid lin
+ es to the spare pump\, move the failed pump to permanent storage on the po
+ rt truss\, and finish cleanup. The replacement pump was installed and elec
+ trically connected on 27 December\, but Loop B has not been restored. The 
+ start is a target\, not a confirmed outcome.\nhttps://www.nasa.gov/blogs/s
+ pacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module
+ /\nhttps://www.nasa.gov/live/
+LOCATION:International Space Station · NASA
+URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-104
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

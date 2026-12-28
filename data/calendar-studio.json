@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T14:43:00Z",
+ "updated": "2026-12-28T12:14:26Z",
  "launchChecked": "2026-12-28T08:01:41Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -942,25 +942,21 @@
    "title": "ISS U.S. Spacewalk 103 · pump replacement",
    "group": "spacex",
    "category": "Spacewalk",
-   "start": "2026-12-27T12:30:00Z",
-   "end": "",
+   "start": "2026-12-27T12:14:00Z",
+   "end": "2026-12-27T18:23:00Z",
    "date": "2026-12-27",
    "precision": "datetime",
-   "status": "scheduled",
-   "note": "NASA now targets Sunday 27 December at 12:30 UTC (7:30 a.m. EST), with live coverage starting at 11:00 UTC (6:00 a.m. EST). Anil Menon and Joshua Kutryk are scheduled to continue repairs and attempt pump replacement after the Christmas Eve spacewalk. The date supersedes the earlier 26 December plan. A third spacewalk may be needed; no new date has been confirmed. This is a scheduled target, not a completed repair.",
+   "status": "done",
+   "note": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed 6 hours 9 minutes outside the ISS on 27 December (12:14–18:23 UTC). They freed the stuck clamp, disconnected the remaining lines and cables, temporarily stowed the failed pump, installed and bolted down the spare, and connected all five electrical cables. Ground control briefly spun up the spare pump’s motors successfully. Four ammonia fluid lines still need to be connected and the failed pump permanently stowed; Loop B is not yet restored. NASA targets a third spacewalk for 29 December to finish the repair.",
    "where": "International Space Station · NASA / CSA",
-   "href": "https://www.nasa.gov/live/",
+   "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
    "sources": [
     {
-     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
      "label": "nasa.gov"
     },
     {
      "href": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-     "label": "nasa.gov"
-    },
-    {
-     "href": "https://www.nasa.gov/live/",
      "label": "nasa.gov"
     }
    ],
@@ -982,6 +978,31 @@
    "sources": [
     {
      "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/live/",
+     "label": "nasa.gov"
+    }
+   ],
+   "origin": "Editorial calendar"
+  },
+  {
+   "id": "iss-us-eva-104",
+   "title": "ISS U.S. Spacewalk 104 · finish pump installation",
+   "group": "spacex",
+   "category": "Spacewalk",
+   "start": "2026-12-29T12:30:00Z",
+   "end": "",
+   "date": "2026-12-29",
+   "precision": "datetime",
+   "status": "net",
+   "note": "NASA targets no earlier than Tuesday 29 December at 12:30 UTC (7:30 a.m. EST), with live coverage beginning at 11:00 UTC (6:00 a.m. EST). Two crew members will connect four ammonia fluid lines to the spare pump, move the failed pump to permanent storage on the port truss, and finish cleanup. The replacement pump was installed and electrically connected on 27 December, but Loop B has not been restored. The start is a target, not a confirmed outcome.",
+   "where": "International Space Station · NASA",
+   "href": "https://www.nasa.gov/live/",
+   "sources": [
+    {
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
      "label": "nasa.gov"
     },
     {
