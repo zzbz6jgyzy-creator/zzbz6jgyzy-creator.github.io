@@ -68,6 +68,9 @@ async def main():
     assert ('storage is unavailable'if mode=='blocked'else'Saved.')in await page.locator('#fg-save-status').inner_text()
     if mode=='blocked':assert 'storage unavailable'in await page.locator('#fg-my-country').inner_text()
     await tap(page,'#fg-share');assert await page.locator('#fg-copy-link').input_value()=='https://superchargeddaily.com/fsd.html?country=GB#map'
+    await tap(page,'#fg-reset');await page.locator('#fg-search').fill('Saudi Arabia');assert await page.locator('#fg-list .fg-country-row').count()==1
+    assert 'Rollout soon' in await page.locator('#fg-list').inner_text()
+    await tap(page,'#fg-list [data-fg-country="SA"]');assert 'Rollout announced — soon' in await page.locator('#fg-dossier').inner_text();assert 'Not on checked list' in await page.locator('#fg-dossier').inner_text()
     await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('rolling_out');assert await page.locator('#fg-list .fg-country-row').count()==3
     await tap(page,'#fg-list [data-fg-country="SE"]');assert await page.locator('#fg-dossier h3').inner_text()=='Sweden'
     assert 'Rollout started (Tesla)' in await page.locator('#fg-dossier').inner_text()
