@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-26T14:43:00Z",
- "launchChecked": "2026-12-27T20:38:28Z",
+ "launchChecked": "2026-12-28T01:00:14Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -2487,6 +2487,27 @@
    "providerId": "a831a433-f60c-4229-864c-b1b0429b1890",
    "windowStart": "2027-10-31T00:00:00Z",
    "windowEnd": "2027-10-31T00:00:00Z",
+   "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "To Be Determined"
+  },
+  {
+   "id": "ll2-2b33643b-681b-4616-96a2-f1e986e03615",
+   "title": "Falcon 9 Block 5 | SICRAL 3B",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2027-11-30T00:00:00Z",
+   "end": "",
+   "date": "2027-11-30",
+   "precision": "month",
+   "status": "TBD",
+   "note": "Communications · Geostationary Transfer Orbit",
+   "where": "Unknown Pad · Cape Canaveral SFS, FL, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "2b33643b-681b-4616-96a2-f1e986e03615",
+   "windowStart": "2027-11-30T00:00:00Z",
+   "windowEnd": "2027-11-30T00:00:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "To Be Determined"
   },
