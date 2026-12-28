@@ -16,7 +16,7 @@
   const x=(c.lon+180)*1000/360,y=(90-c.lat)*500/180;const halo=$('fg-selected-halo');halo.setAttribute('cx',x);halo.setAttribute('cy',y);halo.hidden=false;halo.removeAttribute('hidden');
   all('#fg-land path[data-code]').forEach(el=>el.classList.toggle('fg-selected',el.dataset.code===c.code));
   all('[data-fg-country]').forEach(el=>{if(el.dataset.fgCountry===c.code)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');});
-  $('fg-map-caption').textContent=c.name.toUpperCase()+' / '+M.labels[c.availability.status].toUpperCase();
+  $('fg-map-caption').textContent=c.name.toUpperCase()+' / '+M.availabilityLabel(c).toUpperCase();
   if(fly){const w=['US','CA','AU','CN','BR'].includes(c.code)?420:c.region==='Europe'?160:230;applyBox([x-w/2,y-w*.36,w,w*.72]);all('[data-fg-region]').forEach(el=>el.setAttribute('aria-pressed','false'));}
  }
  function banner(){

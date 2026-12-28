@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewed": "2026-12-15",
-  "revision": "2026-12-28-sweden-1",
+  "revision": "2026-12-28-saudi-rollout-soon-1",
   "listed": [
     "US",
     "CA",
@@ -321,7 +321,17 @@
       "name": "Saudi Arabia",
       "region": "Middle East & Africa",
       "lon": 45,
-      "lat": 24
+      "lat": 24,
+      "announcement": {
+        "stage": "soon",
+        "date": "2026-12-28",
+        "sources": [
+          "tesla-sa-rollout-soon-20261228",
+          "tesla-sa-model3",
+          "tesla-sa-fleet",
+          "sa-saso-av-planning"
+        ]
+      }
     },
     {
       "code": "ZA",
@@ -598,6 +608,38 @@
       "type": "media",
       "note": "Reports Tesla Taiwan’s announcement of a 28 December start, 40 scenarios on four routes and a first-quarter 2027 target to submit the test results.",
       "checked": "2026-12-25"
+    },
+    {
+      "id": "tesla-sa-rollout-soon-20261228",
+      "label": "Tesla Europe, Middle East & Africa, 28 Dec: Saudi rollout announced soon",
+      "url": "https://x.com/teslaeurope/status/2137624658879115328",
+      "type": "manufacturer",
+      "checked": "2026-12-28",
+      "note": "Manufacturer announcement of upcoming rollout. No start date, first customer installation, local build or eligibility list confirmed."
+    },
+    {
+      "id": "tesla-sa-model3",
+      "label": "Tesla Saudi Arabia Model 3 — local availability",
+      "url": "https://www.tesla.com/en_sa/model3",
+      "type": "manufacturer",
+      "checked": "2026-12-28",
+      "note": "Saudi product page describes FSD (Supervised) as not yet available."
+    },
+    {
+      "id": "tesla-sa-fleet",
+      "label": "Tesla Saudi Arabia fleet — local availability",
+      "url": "https://www.tesla.com/en_sa/fleet",
+      "type": "manufacturer",
+      "checked": "2026-12-28",
+      "note": "Saudi fleet page describes FSD (Supervised) as not yet available; development and regulatory approval apply."
+    },
+    {
+      "id": "sa-saso-av-planning",
+      "label": "Saudi transport ministry / SASO autonomous-vehicles planning presentation (page 17)",
+      "url": "https://www.saso.gov.sa/ar/mediacenter/events/Documents/Presentation-Autonomous-Vehicles.pdf#page=17",
+      "type": "authority",
+      "checked": "2026-12-28",
+      "note": "Deployment planning, data-export exemption under approval, and a Q3 2027 Cybercab testing plan. Planning does not establish a published FSD approval, completed test or customer rollout."
     }
   ],
   "versions": [
@@ -663,6 +705,36 @@
     }
   ],
   "events": [
+    {
+      "id": "saudi-tad-rollout-soon-2026-12-28",
+      "date": "2026-12-28",
+      "precision": "day",
+      "type": "statement",
+      "title": "Tesla announces Saudi Arabia FSD (Supervised) rollout soon",
+      "summary": "Tesla Europe, Middle East & Africa said Saudi Arabia rollout would begin soon on 28 December. No exact start date, Saudi firmware build or first customer installation is confirmed. Tesla’s local pages still describe the system as unavailable. This manufacturer announcement is not a separately published regulator decision.",
+      "countries": [
+        "SA"
+      ],
+      "sources": [
+        "tesla-sa-rollout-soon-20261228",
+        "tesla-sa-model3",
+        "tesla-sa-fleet"
+      ]
+    },
+    {
+      "id": "saudi-av-planning-reviewed-2026-12-28",
+      "date": "2026-12-28",
+      "precision": "day",
+      "type": "review",
+      "title": "Saudi deployment planning reviewed",
+      "summary": "The Saudi transport ministry / SASO presentation describes a data-export exemption under approval, current work on supervised FSD and a Q3 2027 Cybercab testing plan. It does not confirm completed tests, a Tesla regulatory approval or current customer rollout. This is the editorial check date, not the presentation or launch date.",
+      "countries": [
+        "SA"
+      ],
+      "sources": [
+        "sa-saso-av-planning"
+      ]
+    },
     {
       "id": "taiwan-tad-road-tests-2026-12-24",
       "date": "2026-12-24",
@@ -827,7 +899,8 @@
     "CH": "Tesla Europe confirmed a staged Swiss rollout on 21 December. The announcement did not give a build, hardware list or completion date. This Swiss rollout does not change EU approvals or Irish availability.",
     "DE": "Germany accepts the provisional Dutch RDW type approval for Tesla Assisted Driving under Article 39(5) of Regulation (EU) 2018/858, effective 22 December. Tesla Europe announced that German rollout had started the same day. This is a national recognition, not the final EU-wide implementing decision or a confirmation that every eligible car has received the software. The dated worldwide Tesla list is unchanged pending a verified new market-list snapshot.",
     "TW": "Taiwan’s transport ministry approved the Tesla Assisted Driving (TAD) road-testing plan on 24 December, not customer use. Tesla plans to begin testing on 28 December: at least 5,600 km across four routes and 40 scenarios. Independent monitors will record the tests; Tesla aims to submit the results in Q1 2027 for technical and regulatory review. No customer rollout date is confirmed.",
-    "SE": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. Tesla Europe announced that rollout starts in Sweden on 28 December. This is a manufacturer-announced staged rollout; no first customer installation, specific Swedish build or completion date has been independently verified. RDW describes eligibility for HW4 / AI4 or later. Sweden’s Transport Agency provides a route for manufacturers to apply for an exemption from registration inspection for a defined group of existing vehicles; the grant of an exemption for specific Tesla vehicles has not been confirmed here. The driver remains responsible."
+    "SE": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. Tesla Europe announced that rollout starts in Sweden on 28 December. This is a manufacturer-announced staged rollout; no first customer installation, specific Swedish build or completion date has been independently verified. RDW describes eligibility for HW4 / AI4 or later. Sweden’s Transport Agency provides a route for manufacturers to apply for an exemption from registration inspection for a defined group of existing vehicles; the grant of an exemption for specific Tesla vehicles has not been confirmed here. The driver remains responsible.",
+    "SA": "Rollout announced — soon, not started. Tesla Europe, Middle East & Africa announced the upcoming Saudi Arabia rollout on 28 December. Tesla’s local Model 3 and fleet pages still describe FSD (Supervised) as unavailable. A Saudi transport ministry / SASO presentation records deployment planning, a data-export exemption under approval and a planned Cybercab test in Q3 2027. These are not a published FSD regulatory approval or proof of customer access. No exact start date, Saudi firmware build, eligible vehicle list or first customer installation has been verified."
   },
   "permissions": {
     "TW": {
