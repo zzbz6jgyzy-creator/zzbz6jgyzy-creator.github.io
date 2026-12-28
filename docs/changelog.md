@@ -1,3 +1,8 @@
+## 28 Dec 2026
+
+- Published 28 Dec evening dispatch (4 stories): Tesla starts its Assisted Driving rollout in Sweden after Transportstyrelsen accepted the Dutch RDW approval (lead); Tesla needs 483,901 Q4 deliveries on Saturday to beat its 2023 annual record; SpaceX reaches 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth's annual total; and Tesla's Robotaxi lead says a Cybercab grab bar is in finishing touches after a prototype review (verified Thu 24 Dec closes and Mon 28 Dec intraday prices).
+- Updated FSD v15.0.3 December countdown from 4 days left to 3 days left (31 − 28 = 3).
+
 ## 27 Dec 2026
 
 - Published 27 Dec evening dispatch (4 stories): Musk shares an internal Grok 4.8 benchmark chart putting the 1.8T model sixth at 56.8 (lead); Musk pledges a second wave of SpaceX shares for newly claimed Trump Accounts; Tesla FSD v15.2 expands beyond Early Access with lower Reality View lag; and SpaceX resumes Falcon 9 Starlink launches after an aircraft scrub as the constellation tops 11,188 (verified Thu 24 Dec early-close prices).

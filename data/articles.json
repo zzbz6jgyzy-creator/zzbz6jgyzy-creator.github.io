@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-27T17:25:00Z",
+  "updated": "2026-12-28T17:40:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html",
+      "title": "Tesla starts Assisted Driving rollout in Sweden after regulator accepts Dutch approval",
+      "date": "2026-12-28T17:40:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-seoul-commons.jpg",
+      "summary": "Tesla began rolling out Tesla Assisted Driving to customers in Sweden on 28 Dec 2026 after Transportstyrelsen accepted the Netherlands' provisional RDW approval, ahead of the formal EU implementing decision.",
+      "pinned": false,
+      "imageAlt": "A black Tesla Model Y parked on a street in South Korea",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-seoul-commons",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla starts Assisted Driving rollout in Sweden after regulator accepts Dutch approval",
+      "homeTitle": "Tesla starts Assisted Driving rollout in Sweden"
+    },
+    {
+      "url": "/dispatch/tesla-q4-2026-deliveries-preview-483901-to-beat-2023-record-497100-for-best-quarter.html",
+      "title": "Tesla needs 483,901 Q4 deliveries on Saturday to beat its 2023 annual record",
+      "date": "2026-12-28T17:39:00Z",
+      "topic": "tesla",
+      "tag": "Earnings",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "summary": "Heading into Tesla's Saturday, 2 Jan 2027 delivery report, 2026 deliveries through Q3 of 1,324,681 leave Tesla needing 483,901 in Q4 to beat its 2023 annual record and 497,100 for its best quarter.",
+      "pinned": false,
+      "imageAlt": "Tesla Gigafactory Texas Building 1 exterior near Austin, Texas",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-building-1-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla needs 483,901 Q4 deliveries on Saturday to beat its 2023 annual record",
+      "homeTitle": "Tesla needs 483,901 Q4 deliveries to beat its 2023 record"
+    },
+    {
+      "url": "/dispatch/spacex-closes-2026-with-139-orbital-launches-as-musk-projects-starship-daily-mass-record.html",
+      "title": "SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth",
+      "date": "2026-12-28T17:38:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starship-ift5-jurvetson.jpg",
+      "summary": "SpaceX has completed 139 orbital launches and 141 stage landings in 2026 through 26 Dec, with one more Falcon 9 listed for 29 Dec, as Elon Musk projects Starship will out-lift the rest of Earth's annual mass in a single day within 3 to 4 years.",
+      "pinned": false,
+      "imageAlt": "A fully stacked SpaceX Starship standing lit up beside its launch tower at night at Starbase, Texas before Flight 5",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-ift5-jurvetson",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth",
+      "homeTitle": "SpaceX hits 139 orbital launches in 2026"
+    },
+    {
+      "url": "/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html",
+      "title": "Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review",
+      "date": "2026-12-28T17:37:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
+      "summary": "Tesla Robotaxi leader Eric Earley said on 27 Dec 2026 that engineering is putting finishing touches on a Cybercab grab bar after reviewing the latest prototype, without setting a production or retrofit date.",
+      "pinned": false,
+      "imageAlt": "Interior and center touchscreen of a 2025 Tesla Model Y",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-2025-interior",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review",
+      "homeTitle": "Tesla Robotaxi lead: Cybercab grab bar in 'finishing touches'"
+    },
     {
       "url": "/dispatch/musk-shares-grok-4-8-artificial-analysis-chart-56-8-sixth-place.html",
       "title": "Musk shares internal Grok 4.8 benchmark chart putting 1.8T model sixth at 56.8",
@@ -1924,7 +2024,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 4 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 3 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
