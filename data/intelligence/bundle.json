@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-28T14:43:27.374Z",
+  "generatedAt": "2026-12-28T17:21:15.717Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -384,6 +384,74 @@
   ],
   "changes": [
     {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla starts Assisted Driving rollout in Sweden after regulator accepts Dutch approval",
+      "at": "2026-12-28T17:40:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html",
+      "href": "/dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html",
+      "summary": "Tesla began rolling out Tesla Assisted Driving to customers in Sweden on 28 Dec 2026 after Transportstyrelsen accepted the Netherlands' provisional RDW approval, ahead of the formal EU implementing decision.",
+      "title": "Tesla starts Assisted Driving rollout in Sweden after regulator accepts Dutch approval",
+      "id": "logged|dispatch:/dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html|2026-12-28T17:40:00.000Z|Tesla starts Assisted Driving rollout in Sweden after regulator accepts Dutch approval"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-q4-2026-deliveries-preview-483901-to-beat-2023-record-497100-for-best-quarter.html",
+      "topic": "production",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla needs 483,901 Q4 deliveries on Saturday to beat its 2023 annual record",
+      "at": "2026-12-28T17:39:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-q4-2026-deliveries-preview-483901-to-beat-2023-record-497100-for-best-quarter.html",
+      "href": "/dispatch/tesla-q4-2026-deliveries-preview-483901-to-beat-2023-record-497100-for-best-quarter.html",
+      "summary": "Heading into Tesla's Saturday, 2 Jan 2027 delivery report, 2026 deliveries through Q3 of 1,324,681 leave Tesla needing 483,901 in Q4 to beat its 2023 annual record and 497,100 for its best quarter.",
+      "title": "Tesla needs 483,901 Q4 deliveries on Saturday to beat its 2023 annual record",
+      "id": "logged|dispatch:/dispatch/tesla-q4-2026-deliveries-preview-483901-to-beat-2023-record-497100-for-best-quarter.html|2026-12-28T17:39:00.000Z|Tesla needs 483,901 Q4 deliveries on Saturday to beat its 2023 annual record"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/spacex-closes-2026-with-139-orbital-launches-as-musk-projects-starship-daily-mass-record.html",
+      "topic": "starship",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth",
+      "at": "2026-12-28T17:38:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/spacex-closes-2026-with-139-orbital-launches-as-musk-projects-starship-daily-mass-record.html",
+      "href": "/dispatch/spacex-closes-2026-with-139-orbital-launches-as-musk-projects-starship-daily-mass-record.html",
+      "summary": "SpaceX has completed 139 orbital launches and 141 stage landings in 2026 through 26 Dec, with one more Falcon 9 listed for 29 Dec, as Elon Musk projects Starship will out-lift the rest of Earth's annual mass in a single day within 3 to 4 years.",
+      "title": "SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth",
+      "id": "logged|dispatch:/dispatch/spacex-closes-2026-with-139-orbital-launches-as-musk-projects-starship-daily-mass-record.html|2026-12-28T17:38:00.000Z|SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html",
+      "topic": "production",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review",
+      "at": "2026-12-28T17:37:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html",
+      "href": "/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html",
+      "summary": "Tesla Robotaxi leader Eric Earley said on 27 Dec 2026 that engineering is putting finishing touches on a Cybercab grab bar after reviewing the latest prototype, without setting a production or retrofit date.",
+      "title": "Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review",
+      "id": "logged|dispatch:/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html|2026-12-28T17:37:00.000Z|Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review"
+    },
+    {
       "type": "changed",
       "factId": "starlink:in-orbit",
       "topic": "starlink",
@@ -395,9 +463,9 @@
       "evidence": "independently_corroborated",
       "source": "Jonathan McDowell Starlink statistics",
       "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
-      "href": "/starlink.html",
-      "summary": "Starlink in orbit changed from 11188 to 11185.",
-      "title": "Starlink in orbit",
+      "href": "/starlink.html#counts-changed",
+      "summary": "McDowell snapshot: inOrbit 11,188 → 11,185; working 11,170 → 11,167. This is a published table snapshot, not a live operator feed.",
+      "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2026-12-28T08:39:31.000Z|11185"
     },
     {
@@ -705,74 +773,6 @@
       "summary": "2026.44.25.4 moved from 231 to 290 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.4",
       "id": "changed|tesla-software:wave:2026.44.25.4|2026-12-25T21:40:25.000Z|290"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html",
-      "topic": "grok",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Musk switches Grok 4.8 to 1.8T looped model as 3.6T run starts on 220,000 GB300s",
-      "at": "2026-12-25T17:12:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html",
-      "href": "/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html",
-      "summary": "Elon Musk said on 24–25 Dec 2026 that Grok 4.8 will use a 1.8T looped model now in RL, while a 3.6T looped (k=2) model has begun a ~20-day training run on 220,000 GB300 GPUs.",
-      "title": "Musk switches Grok 4.8 to 1.8T looped model as 3.6T run starts on 220,000 GB300s",
-      "id": "logged|dispatch:/dispatch/musk-switches-grok-4-8-to-1-8t-looped-model-starts-3-6t-training-on-220k-gb300s.html|2026-12-25T17:12:00.000Z|Musk switches Grok 4.8 to 1.8T looped model as 3.6T run starts on 220,000 GB300s"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-reveals-fsd-v15-2-tap-anywhere-in-reality-view-parking-control.html",
-      "topic": "fsd",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla begins limited FSD v15.2 rollout with Tap to Go and Grok voice control",
-      "at": "2026-12-25T17:11:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-reveals-fsd-v15-2-tap-anywhere-in-reality-view-parking-control.html",
-      "href": "/dispatch/tesla-reveals-fsd-v15-2-tap-anywhere-in-reality-view-parking-control.html",
-      "summary": "FSD v15.2 build 2026.44.25.15 is appearing on AI4 vehicles in the US and Canada, adding Tap to Go parking and Grok voice commands.",
-      "title": "Tesla begins limited FSD v15.2 rollout with Tap to Go and Grok voice control",
-      "id": "logged|dispatch:/dispatch/tesla-reveals-fsd-v15-2-tap-anywhere-in-reality-view-parking-control.html|2026-12-25T17:11:00.000Z|Tesla begins limited FSD v15.2 rollout with Tap to Go and Grok voice control"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/germany-cartel-office-clears-tesla-emag-acquisition-cites-humanoid-robots.html",
-      "topic": "production",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Germany's cartel office clears Tesla's EMAG asset deal, citing humanoid robot production",
-      "at": "2026-12-25T17:10:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/germany-cartel-office-clears-tesla-emag-acquisition-cites-humanoid-robots.html",
-      "href": "/dispatch/germany-cartel-office-clears-tesla-emag-acquisition-cites-humanoid-robots.html",
-      "summary": "Germany's Bundeskartellamt cleared Tesla's acquisition of EMAG Group precision machine-tool assets on 23 Dec 2026, noting the machines manufacture components including for humanoid robots.",
-      "title": "Germany's cartel office clears Tesla's EMAG asset deal, citing humanoid robot production",
-      "id": "logged|dispatch:/dispatch/germany-cartel-office-clears-tesla-emag-acquisition-cites-humanoid-robots.html|2026-12-25T17:10:00.000Z|Germany's cartel office clears Tesla's EMAG asset deal, citing humanoid robot production"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/congressional-lawmakers-demand-musk-testimony-after-spacex-ukraine-starlink-briefing.html",
-      "topic": "starlink",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing, sparking Christmas Eve clash",
-      "at": "2026-12-25T17:09:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/congressional-lawmakers-demand-musk-testimony-after-spacex-ukraine-starlink-briefing.html",
-      "href": "/dispatch/congressional-lawmakers-demand-musk-testimony-after-spacex-ukraine-starlink-briefing.html",
-      "summary": "Rep. Jimmy Panetta and Sen. Ruben Gallego called on 24 Dec 2026 for Elon Musk to testify under oath after SpaceX's Ukraine Starlink briefing, prompting a sharp public reply from Musk.",
-      "title": "Lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing, sparking Christmas Eve clash",
-      "id": "logged|dispatch:/dispatch/congressional-lawmakers-demand-musk-testimony-after-spacex-ukraine-starlink-briefing.html|2026-12-25T17:09:00.000Z|Lawmakers demand Musk testify after SpaceX's Ukraine Starlink briefing, sparking Christmas Eve clash"
     },
     {
       "type": "changed",
@@ -2705,14 +2705,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-28T12:14:26.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2726,14 +2726,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-28T14:43:25.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2747,35 +2747,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-28T14:43:27.374Z",
+      "lastChecked": "2026-12-28T17:21:15.717Z",
       "lastVerified": "2026-12-28T08:53:58.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2784,85 +2784,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.356Z",
-      "finished": "2026-12-28T14:43:27.360Z"
+      "started": "2026-12-28T17:21:15.689Z",
+      "finished": "2026-12-28T17:21:15.694Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.360Z",
-      "finished": "2026-12-28T14:43:27.360Z"
+      "started": "2026-12-28T17:21:15.694Z",
+      "finished": "2026-12-28T17:21:15.694Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.360Z",
-      "finished": "2026-12-28T14:43:27.360Z"
+      "started": "2026-12-28T17:21:15.694Z",
+      "finished": "2026-12-28T17:21:15.695Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.360Z",
-      "finished": "2026-12-28T14:43:27.368Z"
+      "started": "2026-12-28T17:21:15.695Z",
+      "finished": "2026-12-28T17:21:15.705Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.368Z",
-      "finished": "2026-12-28T14:43:27.370Z"
+      "started": "2026-12-28T17:21:15.705Z",
+      "finished": "2026-12-28T17:21:15.709Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.370Z",
-      "finished": "2026-12-28T14:43:27.370Z"
+      "started": "2026-12-28T17:21:15.709Z",
+      "finished": "2026-12-28T17:21:15.710Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.370Z",
-      "finished": "2026-12-28T14:43:27.371Z"
+      "started": "2026-12-28T17:21:15.710Z",
+      "finished": "2026-12-28T17:21:15.711Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.371Z",
-      "finished": "2026-12-28T14:43:27.371Z"
+      "started": "2026-12-28T17:21:15.711Z",
+      "finished": "2026-12-28T17:21:15.711Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.371Z",
-      "finished": "2026-12-28T14:43:27.371Z"
+      "started": "2026-12-28T17:21:15.711Z",
+      "finished": "2026-12-28T17:21:15.711Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.371Z",
-      "finished": "2026-12-28T14:43:27.372Z"
+      "started": "2026-12-28T17:21:15.711Z",
+      "finished": "2026-12-28T17:21:15.713Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.372Z",
-      "finished": "2026-12-28T14:43:27.374Z"
+      "started": "2026-12-28T17:21:15.713Z",
+      "finished": "2026-12-28T17:21:15.716Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.374Z",
-      "finished": "2026-12-28T14:43:27.374Z"
+      "started": "2026-12-28T17:21:15.716Z",
+      "finished": "2026-12-28T17:21:15.716Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-28T14:43:27.374Z",
-      "finished": "2026-12-28T14:43:27.374Z"
+      "started": "2026-12-28T17:21:15.716Z",
+      "finished": "2026-12-28T17:21:15.716Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-28T14:43:27.374Z",
+    "generatedAt": "2026-12-28T17:21:15.717Z",
     "factCount": 27,
     "changeCount": 133,
     "conflictCount": 3,
