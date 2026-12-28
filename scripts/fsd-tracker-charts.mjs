@@ -123,7 +123,9 @@ export function euMeters(eu){
 export function recognitionSteps(rec){
   const W=720,H=320,L=44,R=24,T=28,B=52,pw=W-L-R,ph=H-T-B,n=rec.length;
   const t0=Date.parse('2026-04-01T00:00:00Z'),t1=Date.parse(rec.at(-1).date+'T00:00:00Z')+9*864e5,t=d=>Date.parse(d+'T00:00:00Z');
-  const x=d=>L+pw*(t(d)-t0)/(t1-t0),y=v=>T+ph-ph*v/Math.max(10,n);
+  // The chart coordinates are rendered to a tenth of a CSS unit, below the visible pixel scale.
+  const tenth=v=>Math.round(v*10)/10;
+  const x=d=>tenth(L+pw*(t(d)-t0)/(t1-t0)),y=v=>tenth(T+ph-ph*v/Math.max(10,n));
   let s=`<svg class="ft-chart" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="ft-r-t ft-r-d" focusable="false"><title id="ft-r-t">Number of EU states recognising Tesla's FSD approval, by date</title><desc id="ft-r-d">The count steps from 0 to ${n} between ${dayLabel(rec[0].date)} and ${dayLabel(rec.at(-1).date)} 2026, one step per country. The list below the chart gives each date.</desc>`;
   for(let v=0;v<=10;v+=5)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="ft-grid"/><text x="${L-10}" y="${y(v)+4}" class="ft-ax" text-anchor="end">${v}</text>`;
   const pts=[[t0,0]];rec.forEach((r,i)=>{pts.push([t(r.date),i]);pts.push([t(r.date),i+1]);});pts.push([t1,n]);

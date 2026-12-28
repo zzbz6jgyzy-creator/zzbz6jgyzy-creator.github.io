@@ -26,6 +26,7 @@ async def main():
      raise AssertionError((width,theme,view,'overflow'))
    await page.locator('[data-view-link="countries"]').click();await page.locator('#fe-search').fill('Slovakia');assert await page.locator('.country-card:visible').count()==1
    await page.locator('.country-card > summary').click();assert await page.locator('#fe-country').input_value()=='SK'
+   await page.locator('#fe-country').select_option('SE');assert 'Tesla says customer rollout has started' in await page.locator('#fe-country-detail').inner_text();assert '2026' in await page.locator('#fe-country-detail').inner_text()
    await page.locator('#fe-country').select_option('NL');assert 'Recognition recorded' in await page.locator('#fe-country-detail').inner_text()
    await page.evaluate('scrollTo(0,0)');await page.screenshot(path=str(OUT/f'overview-{width}-{theme}.png'),full_page=True);await page.screenshot(path=str(OUT/f'overview-{width}-{theme}-top.png'))
    assert not errors,errors
