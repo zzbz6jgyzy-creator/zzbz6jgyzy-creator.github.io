@@ -10,14 +10,22 @@
     "build": "node scripts/prepare-legacy.mjs && astro build",
     "check": "astro check",
     "parity": "node scripts/parity.mjs",
-    "preview": "wrangler dev"
+    "preview": "wrangler dev",
+    "preparity": "node scripts/check-svg-compat.mjs"
   },
   "dependencies": {
-    "astro": "7.4.2"
+    "astro": "7.5.4"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "typescript": "5.9.3",
-    "wrangler": "4.153.0"
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    },
+    "semver": "7.8.6"
   }
 }
