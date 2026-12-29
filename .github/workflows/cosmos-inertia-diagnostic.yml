@@ -8,7 +8,7 @@ permissions:
 jobs:
   reduced-motion:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -17,4 +17,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 -m pip install playwright==1.62.0 Pillow==11.3.0
-      - run: COSMOS_WIDTHS=none CHROMIUM_PATH="$(command -v google-chrome)" python3 -u tests/cosmos-browser.py
+      - run: python3 -m playwright install ffmpeg
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+      - run: CHROMIUM_PATH="$(command -v google-chrome)" python3 -u tests/cosmos-browser.py
