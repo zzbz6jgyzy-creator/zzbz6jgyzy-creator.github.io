@@ -33,7 +33,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        page: [home, article, updates]
+        # Ordinary PR QA remains three pages; manual full audits also include the four key trackers.
+        page: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["home","article","updates","calendar","fsd-europe","launch-viewer","cybercab"]' || '["home","article","updates"]') }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
