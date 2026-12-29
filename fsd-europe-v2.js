@@ -29,7 +29,11 @@
   mount.addEventListener('submit',e=>{if(e.target.matches('.filters'))e.preventDefault();});
   mount.addEventListener('keydown',e=>{const tab=e.target.closest('[data-view-link]'),shape=e.target.closest('[data-map-country]');if(tab){const all=[...tabs.querySelectorAll('[data-view-link]')],i=all.indexOf(tab);let n;if(['ArrowRight','ArrowDown'].includes(e.key))n=(i+1)%all.length;else if(['ArrowLeft','ArrowUp'].includes(e.key))n=(i+all.length-1)%all.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=all.length-1;else return;e.preventDefault();all[n].click();all[n].focus();}if(shape){if(['Enter',' '].includes(e.key)){e.preventDefault();shape.dispatchEvent(new MouseEvent('click',{bubbles:true}));}else if(['ArrowLeft','ArrowUp','ArrowRight','ArrowDown'].includes(e.key)){e.preventDefault();const all=[...mount.querySelectorAll('[data-map-country]')],i=all.indexOf(shape),next=all[(i+(['ArrowLeft','ArrowUp'].includes(e.key)?all.length-1:1))%all.length];select(next.dataset.mapCountry,true);next.focus();}}});
   addEventListener('hashchange',()=>route(location.hash,true));addEventListener('popstate',()=>{const p=new URLSearchParams(location.search);if(valid(p.get('country')))select(p.get('country'));state.query=p.get('q')||'';state.scope=p.get('scope')||'';state.status=p.get('status')||'';$('fe-search').value=state.query;$('fe-scope').value=state.scope;$('fe-status').value=state.status;$('fe-library').innerHTML=V.countryCards(data,state);route(location.hash,true);});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
-  $('fe-search').value=state.query;$('fe-scope').value=state.scope;$('fe-status').value=state.status;$('fe-library').innerHTML=V.countryCards(data,state);select(state.country);route();
+  $('fe-search').value=state.query;$('fe-scope').value=state.scope;$('fe-status').value=state.status;
+  // The initial saved atlas already contains all 31 country records. A matching,
+  // unfiltered snapshot must not discard and rebuild that entire library.
+  if(saved.revision!==data.revision||saved.updated!==data.updated||state.query||state.scope||state.status)$('fe-library').innerHTML=V.countryCards(data,state);
+  select(state.country);route();
   // Optional enhancements are attached in later review steps through this small interface.
   window.SDFEWorkspace={data,state,mount,M,V,$,select,route,urlState,paintMap,eventFilter,stop,setPlayback:id=>{stop();playing=id;},setFollowUpdater:fn=>{updateFollow=fn;fn();}};
   $('fe-workspace').dataset.enhanced='true';
