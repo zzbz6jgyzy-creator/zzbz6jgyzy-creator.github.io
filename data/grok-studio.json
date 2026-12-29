@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-22",
+  "checked": "2026-12-29",
   "sources": [
     {
       "id": "grok",
@@ -73,6 +73,12 @@
       "title": "Bot approvals and privacy",
       "url": "https://docs.x.ai/grok-bot/approvals-security-and-privacy",
       "note": "Action boundaries, secure handoffs and Auto Review controls."
+    },
+    {
+      "id": "build-changelog",
+      "title": "Grok Build official changelog",
+      "url": "https://grok.com/product/build/changelog",
+      "note": "Versioned updates for the coding agent."
     },
     {
       "id": "build",
@@ -809,6 +815,14 @@
   ],
   "releases": [
     {
+      "id": "build-2030",
+      "date": "2026-12-28",
+      "type": "Build / v2.0.30",
+      "title": "Live subagent views and clearer pull request status",
+      "summary": "Nested subagents now show live messages and tool calls in their own view. Pull request links in chat indicate whether the PR is open, a draft, merged or closed, and /sessions opens the session picker.",
+      "source": "build-changelog"
+    },
+    {
       "id": "bot-1140",
       "date": "2026-12-20",
       "type": "Bot / v1.14.0",
@@ -915,5 +929,11 @@
       "src": "/assets/dispatch/grok-bot-claude.mp4",
       "source": "bot-launch"
     }
-  ]
+  ],
+  "privateBeta": {
+    "name": "Grok 4.8",
+    "date": "2026-12-29",
+    "summary": "Elon Musk says testing is limited to SpaceX, Tesla and trusted partners. No public release date has been announced. Grok 4.7 remains the flagship in the public API catalogue.",
+    "dispatch": "/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html"
+  }
 }
