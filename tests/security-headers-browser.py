@@ -85,6 +85,10 @@ async def main():
         await page.clock.set_fixed_time(datetime(2026,10,24,16,tzinfo=timezone.utc)); await page.goto(SITE+'/see-the-launch.html',wait_until='domcontentloaded')
         await page.wait_for_selector('.lv-enhanced');await page.locator('#lv-geo').click()
         await expect(page.locator('#lv-location-status')).to_contain_text('53.34°, -6.26°', timeout=15000)
+        await page.locator('#lv-map').scroll_into_view_if_needed()
+        load_map = page.get_by_role('button',name='Load map',exact=True)
+        if await load_map.is_visible():
+            await load_map.click()
         await expect(page.locator('#lv-map svg').first).to_be_visible(timeout=20000)
         print('PASS: real launch-viewer map and simulated browser geolocation',flush=True)
         await page.goto(SITE+'/members.html',wait_until='domcontentloaded')
