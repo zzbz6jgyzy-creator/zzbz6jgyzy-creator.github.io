@@ -37,7 +37,7 @@ async def main():
             if r.request.url.startswith(PROJECT + '/'):
                 if u.path == '/auth/v1/authorize':
                     oauth.append(parse_qs(u.query))
-                    return await r.fulfill(status=302, headers={'location': 'https://accounts.google.com/o/oauth2/v2/auth?mock=1'}, body='')
+                    return await r.fulfill(status=200, content_type='text/html', body='<p>Mock Google authorization</p>')
                 return await r.fulfill(status=200, headers={'access-control-allow-origin': SITE, 'access-control-allow-headers': '*', 'content-type': 'application/json'}, body='{}')
             if u.hostname == 'accounts.google.com':
                 return await r.fulfill(body='<p>Mock Google authorization</p>', content_type='text/html')
@@ -88,7 +88,7 @@ async def main():
         await page.get_by_role('button',name='Continue with Google',exact=True).click(timeout=15000)
         await expect(page.get_by_text('Mock Google authorization')).to_be_visible(timeout=15000)
         assert oauth and oauth[0]['provider']==['google'] and oauth[0].get('code_challenge') and oauth[0]['code_challenge_method']==['s256'] and oauth[0]['redirect_to']==[SITE+'/members.html'],oauth
-        print('PASS: real member OAuth initiation and mocked Google navigation, no live sign-in',flush=True)
+        print('PASS: real member OAuth initiation and mocked Google authorization endpoint, no live sign-in',flush=True)
         await browser.close()
 
 asyncio.run(main())
