@@ -17,7 +17,7 @@ const clone = x => structuredClone(x);
 test('the guide has six distinct surfaces, twelve actionable lessons and a dated official source trail', () => {
   assert.equal(d.products.length, 6);
   assert.equal(d.lessons.length, 12);
-  assert.equal(d.sources.length, 19);
+  assert.equal(d.sources.length, 20);
   assert.match(d.checked, /^\d{4}-\d{2}-\d{2}$/);
   const latestBot = d.releases.find(release => release.source === 'bot-changelog');
   assert.equal(latestBot.date, '2026-12-20');
@@ -31,6 +31,13 @@ test('the guide has six distinct surfaces, twelve actionable lessons and a dated
     assert.equal(l.steps.length, 3);
     assert.ok(l.check && l.prompt && l.sources.length);
   }
+});
+test('Build releases and limited beta stay separate from the public model comparison', () => {
+  const view = V.build(d, articles);
+  assert.match(view, /Grok 4\.8 is in private beta/);
+  assert.match(view, /No public release date has been announced/);
+  assert.ok(d.models.every(model => !model.id.includes('4.8')));
+  assert.ok(d.releases.some(release => release.type === 'Build / v2.0.30' && release.source === 'build-changelog'));
 });
 test('invalid references, duplicate IDs and unsafe source URLs fail before interactive enhancement', () => {
   for (const mutate of [

@@ -33,7 +33,8 @@
     const lessons = unique(d.lessons, 'lessons'), templates = unique(d.templates, 'templates');
     unique(d.plans, 'plans'); unique(d.releases, 'releases'); unique(d.media, 'media');
     const sourceOK = id => sources.has(id);
-    if (d.sources.some(s => !s.title || !safeURL(s.url) || !/^(docs\.)?x\.ai$/.test(new URL(s.url).hostname))) throw Error('Invalid official source');
+    if (d.sources.some(s => !s.title || !safeURL(s.url) || !/^(?:docs\.)?(?:x\.ai|grok\.com)$/.test(new URL(s.url).hostname))) throw Error('Invalid official source');
+    if (d.privateBeta && (!d.privateBeta.name || !d.privateBeta.summary || !/^\d{4}-\d{2}-\d{2}$/.test(d.privateBeta.date || '') || d.privateBeta.date > d.checked || !internal(d.privateBeta.dispatch))) throw Error('Invalid private beta');
     for (const p of d.products) {
       if (!p.name || !p.headline || !p.description || !p.boundary || !p.use?.length || !sourceOK(p.source) || !sourceOK(p.extra_source) || !lessons.has(p.lesson) || !templates.has(p.template)) throw Error('Invalid product');
     }

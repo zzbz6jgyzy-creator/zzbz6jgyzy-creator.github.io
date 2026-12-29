@@ -101,6 +101,7 @@
       '<section class="gx-section gx-models" id="models">',
       sectionHead('04 / Under the interface','The model matters.<br/>So does the context.','Compare the published API references, then test against your own work. Context length, token prices and capabilities are different dimensions.'),
       '<p class="gx-snapshot"><span></span>Reference checked '+M.date(d.checked)+' / API models and rates / USD</p>',
+      (d.privateBeta ? '<p class="gx-fine"><strong>'+e(d.privateBeta.name)+' is in private beta.</strong> '+e(d.privateBeta.summary)+' <a class="gx-text-link" href="'+e(d.privateBeta.dispatch)+'">Read our '+M.date(d.privateBeta.date)+' report '+arrow+'</a></p>' : ''),
       '<div class="gx-compare-controls gx-js"><label for="gx-model-a">First model<select id="gx-model-a">'+options+'</select></label><span aria-hidden="true">↔</span><label for="gx-model-b">Compare with<select id="gx-model-b">'+options.replace('value="grok-4.3"','value="grok-4.3" selected')+'</select></label></div>',
       '<div class="gx-model-grid" id="gx-model-results">'+d.models.map(m=>model(m,d)).join('')+'</div>',
       '<details class="gx-rates"><summary>See all listed token rates and billing boundaries</summary>'+rates(d)+'</details>',

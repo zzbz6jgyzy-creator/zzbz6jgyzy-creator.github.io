@@ -115,7 +115,7 @@ export function hubSection(id, title, href, linkText, inner, attrs = "") {
   return `<section class="ds-section ds-hub-stories"${attrs} aria-labelledby="${id}">` + DS.sectionHead({ id, title, href, linkText }) + inner + "</section>";
 }
 
-export const GROK_LABEL = { model: "Grok model", bot: "Grok Bot", voice: "Grok Voice", imagine: "Grok Imagine", api: "xAI API" };
+export const GROK_LABEL = { model: "Grok model", bot: "Grok Bot", build: "Grok Build", voice: "Grok Voice", imagine: "Grok Imagine", api: "xAI API" };
 
 /** inject-js-bundles.py (run by the bots on every page) collapses blank-line runs; transforms match it so they agree. */
 export const settle = (html) => html.replace(/\n{3,}/g, "\n\n");
