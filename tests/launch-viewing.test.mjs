@@ -23,3 +23,13 @@ test('a linked Flight 16 remains selectable through the published window',()=>{
  assert.deepEqual(M.upcoming(feed,new Date('2026-12-20T21:45:00Z')),[flight]);
  assert.deepEqual(M.upcoming(feed,new Date('2026-12-20T22:15:00Z')),[]);
 });
+
+test('initial HTML retains static map but omits embedded world data',()=>{
+ buildLaunchViewing();
+ const page=fs.readFileSync(new URL('../see-the-launch.html',import.meta.url),'utf8');
+ assert.match(page,/<script type="application\/json" id="lv-world">\{"deferred":true\}<\/script>/);
+ assert.match(page,/class="lv-globe"/);
+ const a=V.analysis(data,launch,place,M.options(),true,null);
+ assert.equal(a.map,'');
+ assert.ok(a.scenario&&a.metrics&&a.compass&&a.sky);
+});

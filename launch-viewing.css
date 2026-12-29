@@ -2002,3 +2002,9 @@ html[data-theme=light] .lv-page .lv-verdict-text{color:#3f5266}
 html[data-theme=light] .lv-page .lv-tag{color:#36506a}
 html[data-theme=light] .lv-page .lv-tag.lv-open{color:#1c6552}
 html[data-theme=light] .lv-page #lv-compass-card .lv-text-link{color:#36506a}
+
+/* Reserve the atlas space while the detailed outlines stream in. */
+.lv-atlas-grid #lv-map .lv-map-placeholder{display:grid;place-content:center;justify-items:center;gap:12px;width:100%;aspect-ratio:6/5;max-height:460px;padding:24px;text-align:center;box-sizing:border-box;color:var(--lv-ink)}
+.lv-map-placeholder p{font-size:13px;line-height:1.55;max-width:28ch;margin:0}
+.lv-map-placeholder .lv-button{min-height:44px}
+@media(max-width:650px){.lv-atlas-grid #lv-map .lv-map-placeholder{max-height:none}}
