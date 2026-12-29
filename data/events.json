@@ -1,6 +1,6 @@
 {
   "_about": "Single source of truth for key upcoming-event dates. Read by starship.js, calendar.js and live.js (homepage/Starship live card). Edit dates HERE only. MAJOR EVENTS: set \"major\": true on Roadster-reveal-level events (product reveals, Starship flights, major Tesla/SpaceX/xAI events). The homepage shows a big countdown for any major event starting within 7 days, until 30 min before start (then the Live now card takes over). Use either date(+precision/tz) or start/end ISO; entries with only start/end are not touched by live.js. Every entry needs a real source URL.",
-  "updated": "2026-12-28T12:14:26Z",
+  "updated": "2026-12-29T19:03:05Z",
   "events": {
     "tesla-2026-asm": {
       "title": "Tesla 2026 Annual Meeting of Shareholders",
@@ -219,16 +219,18 @@
     "iss-us-eva-104": {
       "title": "ISS U.S. Spacewalk 104 · finish pump installation",
       "group": "spacex",
-      "start": "2026-12-29T12:30:00Z",
+      "start": "2026-12-29T12:06:00Z",
       "precision": "datetime",
-      "status": "net",
-      "where": "International Space Station · NASA",
-      "href": "https://www.nasa.gov/live/",
-      "summary": "NASA targets no earlier than Tuesday 29 December at 12:30 UTC (7:30 a.m. EST), with live coverage beginning at 11:00 UTC (6:00 a.m. EST). Two crew members will connect four ammonia fluid lines to the spare pump, move the failed pump to permanent storage on the port truss, and finish cleanup. The replacement pump was installed and electrically connected on 27 December, but Loop B has not been restored. The start is a target, not a confirmed outcome.",
+      "status": "done",
+      "where": "International Space Station · NASA / CSA",
+      "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "summary": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed 6 hours 27 minutes outside the ISS on 29 December (12:06–18:33 UTC). They connected all four ammonia fluid lines, moved the failed pump to permanent storage on the port truss, and completed cleanup. Ground teams successfully started the spare pump and cooling Loop B is operating normally. Over the coming days, teams will restore power to nonessential systems and payloads that were shut down after the loop went offline on 21 December.",
       "sources": [
-        "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
-        "https://www.nasa.gov/live/"
-      ]
+        "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+        "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+        "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+      ],
+      "end": "2026-12-29T18:33:00Z"
     },
     "artemis-iii-short-stack-rollout": {
       "title": "Artemis III · SLS short-stack rollout",
@@ -236,14 +238,16 @@
       "category": "Rollout",
       "start": "2026-12-28T11:00:00Z",
       "precision": "datetime",
-      "status": "net",
+      "status": "done",
       "where": "NASA Kennedy Space Center · Vehicle Assembly Building to Pad 39B",
-      "href": "https://www.nasa.gov/live/",
-      "summary": "NASA targets no earlier than 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. The SLS core and solid boosters will move to Pad 39B without the upper stage or Orion. Timing depends on weather and preparations. This is a rollout, not a launch.",
+      "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "summary": "NASA confirms the Artemis III SLS short stack left the Vehicle Assembly Building shortly after 11:00 UTC (6:00 a.m. EST) on 28 December and arrived at Launch Pad 39B at approximately 21:00 UTC (4:00 p.m. EST). The roughly 10-hour rollout carried the integrated core stage and solid rocket boosters without the upper stage or Orion. Both calendar times are approximate. The short-stack tanking test coverage remains targeted for 6 January. This was a rollout, not a launch.",
       "sources": [
-        "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-        "https://www.nasa.gov/live/"
-      ]
+        "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+        "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+        "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+      ],
+      "end": "2026-12-28T21:00:00Z"
     },
     "artemis-iii-tanking-coverage": {
       "title": "Artemis III · short-stack tanking test coverage",
