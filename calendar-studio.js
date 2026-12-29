@@ -16,7 +16,7 @@
   } catch {
     storage = false;
   }
-  let state = M.preferences(raw), now = () => /* @__PURE__ */ new Date(), local = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  let state = { ...M.preferences(raw), enhanced: true }, now = () => /* @__PURE__ */ new Date(), local = Intl.DateTimeFormat().resolvedOptions().timeZone;
   state.zone = M.zone(raw.zone || local || "UTC");
   state.month = M.today(now(), state.zone).slice(0, 7);
   state.selected = M.today(now(), state.zone);
