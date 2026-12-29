@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-29T16:18:30.403Z",
+  "generatedAt": "2026-12-29T17:13:40.172Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -384,6 +384,74 @@
   ],
   "changes": [
     {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html",
+      "topic": "starlink",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "SpaceX asks FCC to approve 605-satellite Lunarlink network for the Moon",
+      "at": "2026-12-29T17:30:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html",
+      "href": "/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html",
+      "summary": "SpaceX filed an FCC application on 28 Dec 2026 to launch and operate Lunarlink, a 605-satellite lunar and cislunar communications, imagery and navigation constellation. The request is not yet approved and sets no launch date.",
+      "title": "SpaceX asks FCC to approve 605-satellite Lunarlink network for the Moon",
+      "id": "logged|dispatch:/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html|2026-12-29T17:30:00.000Z|SpaceX asks FCC to approve 605-satellite Lunarlink network for the Moon"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/nhtsa-expands-tesla-electronic-door-handle-probe-to-3-7-million-vehicles.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "NHTSA expands Tesla electronic door-handle probe to 3.7 million U.S. vehicles",
+      "at": "2026-12-29T17:29:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/nhtsa-expands-tesla-electronic-door-handle-probe-to-3-7-million-vehicles.html",
+      "href": "/dispatch/nhtsa-expands-tesla-electronic-door-handle-probe-to-3-7-million-vehicles.html",
+      "summary": "NHTSA upgraded its Tesla electronic door-handle investigation to Engineering Analysis EA26008 on 28 Dec 2026, expanding coverage from about 174,290 Model Ys to an estimated 3,702,444 vehicles across five models.",
+      "title": "NHTSA expands Tesla electronic door-handle probe to 3.7 million U.S. vehicles",
+      "id": "logged|dispatch:/dispatch/nhtsa-expands-tesla-electronic-door-handle-probe-to-3-7-million-vehicles.html|2026-12-29T17:29:00.000Z|NHTSA expands Tesla electronic door-handle probe to 3.7 million U.S. vehicles"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin",
+      "at": "2026-12-29T17:28:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html",
+      "href": "/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html",
+      "summary": "Tesla posted \"Rolling out soon\" for Saudi Arabia on 28 Dec 2026 hours after the Saudi Ministry of Transport announced initial supervised trials in Riyadh, though customer rollout timing remains unconfirmed.",
+      "title": "Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin",
+      "id": "logged|dispatch:/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html|2026-12-29T17:28:00.000Z|Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html",
+      "topic": "grok",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Musk says Grok 4.8 beta is limited to SpaceX, Tesla, and trusted partners",
+      "at": "2026-12-29T17:27:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html",
+      "href": "/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html",
+      "summary": "Elon Musk confirmed on 28 Dec 2026 that Grok 4.8 is currently in private beta at SpaceX, Tesla and trusted partners, with no public launch date.",
+      "title": "Musk says Grok 4.8 beta is limited to SpaceX, Tesla, and trusted partners",
+      "id": "logged|dispatch:/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html|2026-12-29T17:27:00.000Z|Musk says Grok 4.8 beta is limited to SpaceX, Tesla, and trusted partners"
+    },
+    {
       "type": "changed",
       "factId": "tesla-software:wave:2026.44.25.15",
       "topic": "tesla-software",
@@ -620,74 +688,6 @@
       "summary": "2026.44.25.12 moved from 493 to 617 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.12",
       "id": "changed|tesla-software:wave:2026.44.25.12|2026-12-26T19:46:33.000Z|617"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-rolls-out-fsd-v15-2-early-access-adds-grok-voice-chauffeur-control.html",
-      "topic": "fsd",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla rolls out FSD v15.2 to Early Access owners, adding Grok voice driving and route control",
-      "at": "2026-12-26T17:30:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-rolls-out-fsd-v15-2-early-access-adds-grok-voice-chauffeur-control.html",
-      "href": "/dispatch/tesla-rolls-out-fsd-v15-2-early-access-adds-grok-voice-chauffeur-control.html",
-      "summary": "Tesla began rolling out FSD (Supervised) v15.2 in software update 2026.44.25.15 to Early Access testers on the night of 25 Dec 2026, adding Grok voice driving commands alongside Tap to Go parking controls.",
-      "title": "Tesla rolls out FSD v15.2 to Early Access owners, adding Grok voice driving and route control",
-      "id": "logged|dispatch:/dispatch/tesla-rolls-out-fsd-v15-2-early-access-adds-grok-voice-chauffeur-control.html|2026-12-26T17:30:00.000Z|Tesla rolls out FSD v15.2 to Early Access owners, adding Grok voice driving and route control"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-ends-5-dollar-cybercab-launch-promo-in-miami-moves-to-model-y-fare-parity.html",
-      "topic": "robotaxi",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla ends $5 Cybercab launch promo in Miami as dynamic fares match Model Y",
-      "at": "2026-12-26T17:29:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-ends-5-dollar-cybercab-launch-promo-in-miami-moves-to-model-y-fare-parity.html",
-      "href": "/dispatch/tesla-ends-5-dollar-cybercab-launch-promo-in-miami-moves-to-model-y-fare-parity.html",
-      "summary": "Sixteen days after opening Miami Cybercab rides at a flat $5 promotional fare, Tesla moved the two-seat robotaxi to dynamic pricing on 26 Dec 2026, with a rider's sampled quote matching the Model Y fare.",
-      "title": "Tesla ends $5 Cybercab launch promo in Miami as dynamic fares match Model Y",
-      "id": "logged|dispatch:/dispatch/tesla-ends-5-dollar-cybercab-launch-promo-in-miami-moves-to-model-y-fare-parity.html|2026-12-26T17:29:00.000Z|Tesla ends $5 Cybercab launch promo in Miami as dynamic fares match Model Y"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/ana-selects-spacex-starlink-for-boeing-787-fleet-from-2028-keeps-viasat-long-haul.html",
-      "topic": "starlink",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "All Nippon Airways picks SpaceX Starlink for Boeing 787 fleet from 2028, keeps Viasat on long-haul jets",
-      "at": "2026-12-26T17:28:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/ana-selects-spacex-starlink-for-boeing-787-fleet-from-2028-keeps-viasat-long-haul.html",
-      "href": "/dispatch/ana-selects-spacex-starlink-for-boeing-787-fleet-from-2028-keeps-viasat-long-haul.html",
-      "summary": "All Nippon Airways announced on 25 Dec 2026 that it will install SpaceX Starlink Wi-Fi on Boeing 787-8, 787-9 and 787-10 jets starting in 2028, free in all cabins, while keeping Viasat on designated long-haul aircraft.",
-      "title": "All Nippon Airways picks SpaceX Starlink for Boeing 787 fleet from 2028, keeps Viasat on long-haul jets",
-      "id": "logged|dispatch:/dispatch/ana-selects-spacex-starlink-for-boeing-787-fleet-from-2028-keeps-viasat-long-haul.html|2026-12-26T17:28:00.000Z|All Nippon Airways picks SpaceX Starlink for Boeing 787 fleet from 2028, keeps Viasat on long-haul jets"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html",
-      "topic": "grok",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Musk says SpaceX AI training is 50x faster since June on pure C, 90% peak rack power, dynamic looping next",
-      "at": "2026-12-26T17:27:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html",
-      "href": "/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html",
-      "summary": "In X posts on 25–26 Dec 2026, Elon Musk said SpaceX's AI calendar training time has improved ~50x since June, said the stack is plain C, cited GPU rack power peaking near 90% of Nvidia's MaxP, and said \"dynamic looping is next.\"",
-      "title": "Musk says SpaceX AI training is 50x faster since June on pure C, 90% peak rack power, dynamic looping next",
-      "id": "logged|dispatch:/dispatch/musk-spacex-ai-training-50x-faster-since-june-pure-c-stack-dynamic-looping-next.html|2026-12-26T17:27:00.000Z|Musk says SpaceX AI training is 50x faster since June on pure C, 90% peak rack power, dynamic looping next"
     },
     {
       "type": "appeared",
@@ -2705,14 +2705,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-28T12:14:26.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2726,14 +2726,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-29T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-29T13:50:51.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2747,35 +2747,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-29T16:18:30.403Z",
+      "lastChecked": "2026-12-29T17:13:40.172Z",
       "lastVerified": "2026-12-29T11:19:38.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2784,85 +2784,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.114Z",
-      "finished": "2026-12-29T16:18:30.381Z"
+      "started": "2026-12-29T17:13:39.916Z",
+      "finished": "2026-12-29T17:13:40.151Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.381Z",
-      "finished": "2026-12-29T16:18:30.381Z"
+      "started": "2026-12-29T17:13:40.151Z",
+      "finished": "2026-12-29T17:13:40.151Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.381Z",
-      "finished": "2026-12-29T16:18:30.381Z"
+      "started": "2026-12-29T17:13:40.151Z",
+      "finished": "2026-12-29T17:13:40.151Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.381Z",
-      "finished": "2026-12-29T16:18:30.395Z"
+      "started": "2026-12-29T17:13:40.151Z",
+      "finished": "2026-12-29T17:13:40.163Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.395Z",
-      "finished": "2026-12-29T16:18:30.398Z"
+      "started": "2026-12-29T17:13:40.163Z",
+      "finished": "2026-12-29T17:13:40.167Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.398Z",
-      "finished": "2026-12-29T16:18:30.398Z"
+      "started": "2026-12-29T17:13:40.167Z",
+      "finished": "2026-12-29T17:13:40.167Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.398Z",
-      "finished": "2026-12-29T16:18:30.399Z"
+      "started": "2026-12-29T17:13:40.167Z",
+      "finished": "2026-12-29T17:13:40.168Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.399Z",
-      "finished": "2026-12-29T16:18:30.400Z"
+      "started": "2026-12-29T17:13:40.168Z",
+      "finished": "2026-12-29T17:13:40.169Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.400Z",
-      "finished": "2026-12-29T16:18:30.400Z"
+      "started": "2026-12-29T17:13:40.169Z",
+      "finished": "2026-12-29T17:13:40.169Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.400Z",
-      "finished": "2026-12-29T16:18:30.401Z"
+      "started": "2026-12-29T17:13:40.169Z",
+      "finished": "2026-12-29T17:13:40.170Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.401Z",
-      "finished": "2026-12-29T16:18:30.403Z"
+      "started": "2026-12-29T17:13:40.170Z",
+      "finished": "2026-12-29T17:13:40.172Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.403Z",
-      "finished": "2026-12-29T16:18:30.403Z"
+      "started": "2026-12-29T17:13:40.172Z",
+      "finished": "2026-12-29T17:13:40.172Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-29T16:18:30.403Z",
-      "finished": "2026-12-29T16:18:30.403Z"
+      "started": "2026-12-29T17:13:40.172Z",
+      "finished": "2026-12-29T17:13:40.172Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-29T16:18:30.403Z",
+    "generatedAt": "2026-12-29T17:13:40.172Z",
     "factCount": 27,
     "changeCount": 133,
     "conflictCount": 3,
