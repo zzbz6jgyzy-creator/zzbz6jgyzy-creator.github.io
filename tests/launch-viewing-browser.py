@@ -22,6 +22,7 @@ async def main():
      return await r.fulfill(body=json.dumps(body),content_type='application/geo+json')
     if u.hostname!='superchargeddaily.com':return await r.abort()
     if mode=='blocked-js'and'/see-the-launch.bundle.'in u.path:return await r.abort()
+    if u.path=='/data/viewing/world.json' and mode=='map-failed':return await r.abort()
     if u.path=='/data/launch-viewing.json':
      if mode=='source-failed':return await r.abort()
      if mode=='malformed':return await r.fulfill(body='{"version":1,"launches":[]}',content_type='application/json')
@@ -75,7 +76,7 @@ async def main():
    await expect(page.locator('#lv-readiness [data-check=location]')).to_have_attribute('data-ready','true')
    if width==390:await preview(page,'launch-compass-390','#lv-compass-card')
    if width==1440:await preview(page,'launch-primary-board-1440','.lv-primary-board')
-   await page.locator('[data-map=region]').click();assert 'REGIONAL GEOMETRY'in await page.locator('#lv-map').inner_text()
+   await page.locator('[data-map=region]').click();await expect(page.locator('#lv-map')).to_contain_text('REGIONAL GEOMETRY')
    await page.locator('#lv-horizon').select_option('20');await page.locator('#lv-units').select_option('mi');await expect(page.locator('#lv-metrics')).to_contain_text('mi');await page.reload();await page.wait_for_selector('.lv-enhanced');await expect(page.locator('#lv-location-status')).to_contain_text('Santa Barbara');assert await page.locator('#lv-horizon').input_value()=='20'
    await page.locator('#lv-share-open').click();link=await page.locator('#lv-share-text').input_value();assert 'lat='not in link and'lon='not in link;await page.locator('#lv-share-location').check();link=await page.locator('#lv-share-text').input_value();assert 'lat=34.42'in link and'lon=-119.70'in link;await page.locator('#lv-share-copy').click();assert 'lat=34.42'in await page.evaluate('window.__copied');await page.keyboard.press('Escape')
    await page.locator('#lv-field-open').click();await expect(page.locator('#lv-field-bearing')).to_have_text('286°');await page.locator('#lv-night').click();assert 'lv-night'in await page.locator('#lv-field').get_attribute('class');await page.keyboard.press('Escape');assert not await page.locator('#lv-field').is_visible()
@@ -85,10 +86,31 @@ async def main():
    await page.locator('#lv-location').fill('Dublin');await expect(page.locator('#lv-suggestions')).to_contain_text('Dublin');await page.locator('#lv-location').press('Enter');await expect(page.locator('#lv-location-status')).to_contain_text('Dublin');assert 'Europe/Dublin'in await page.locator('#lv-location-status').inner_text();assert not any('open-meteo'in r or'll.thespacedevs.com'in r for r in requests)
    await page.locator('#lv-location').fill('34.42, -119.70');await page.locator('#lv-search').click();await expect(page.locator('#lv-location-status')).to_contain_text('Pinned coordinates')
    assert not errors,errors;await c.close()
+
+  # A phone at the top of the page must not fetch the map dataset. Approaching
+  # the atlas triggers one request; load failure has an accessible retry and
+  # does not make the other tools unusable.
+  c,page,errors,requests=await context(390);await page.wait_for_load_state('networkidle')
+  assert not any('/data/viewing/world.json' in r for r in requests),requests
+  assert await page.locator('#lv-direction-text b').count()==1
+  await page.locator('#lv-map').scroll_into_view_if_needed()
+  await expect(page.locator('#lv-map svg')).to_have_count(1)
+  assert len([r for r in requests if '/data/viewing/world.json' in r])==1
+  assert not errors,errors;await c.close();cases.append('deferred map')
+  c,page,errors,requests=await context(390,mode='map-failed')
+  await page.locator('#lv-map').scroll_into_view_if_needed()
+  await expect(page.locator('#lv-map')).to_contain_text('Detailed map data is unavailable')
+  await expect(page.locator('#lv-map button')).to_have_text('Retry map')
+  await page.locator('#lv-map button').click()
+  await expect(page.locator('#lv-map button')).to_have_text('Retry map')
+  assert len([r for r in requests if '/data/viewing/world.json' in r])==2
+  await page.locator('[data-place="Santa Barbara"]').click()
+  await expect(page.locator('#lv-direction-text b')).to_have_text('286° true')
+  assert not errors, errors;await c.close();cases.append('map failure and retry')
   for mode in ['light','no-js','blocked-js','bad-prefs','blocked-storage','legacy','source-failed','malformed','older','invalid-checked','weather-failed','no-forecast']:
    c,page,errors,requests=await context(mode=mode)
    if mode in ['no-js','blocked-js']:
-    assert await page.locator('#lv-guide').is_visible();assert await page.locator('#lv-map svg').count()==1;assert await page.locator('.lv-launch-card').count()>0;assert not await page.locator('#lv-location').is_visible()
+    assert await page.locator('#lv-guide').is_visible();assert await page.locator('#lv-map svg').count()==1;assert await page.locator('.lv-launch-card').count()>0;assert not await page.locator('#lv-location').is_visible();assert not any('/data/viewing/world.json' in r for r in requests)
    elif mode=='blocked-storage':await expect(page.locator('#lv-storage')).to_contain_text('unavailable')
    elif mode=='legacy':await expect(page.locator('#lv-location-status')).to_contain_text('Santa Barbara')
    elif mode in ['source-failed','malformed','older','invalid-checked']:await expect(page.locator('#lv-freshness')).to_contain_text('Launch times may be out of date')

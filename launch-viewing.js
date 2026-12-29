@@ -11,10 +11,9 @@
       ids.add(e.id); return true;
     });
   }
-  let data, world;
+  let data, world = null, worldRequest = null, worldError = false, worldObserver = null;
   try {
     data = JSON.parse($("lv-data").textContent);
-    world = JSON.parse($("lv-world").textContent);
     if (!validSnapshot(data)) return;
   } catch {
     return;
@@ -211,6 +210,39 @@
     }
     $("lv-weather-result").innerHTML = '<div class="lv-weather-stats"><div><span>Forecast cloud cover</span><b>' + Math.round(wx.cloud) + "<small>%</small></b></div><div><span>Precipitation chance</span><b>" + (wx.rain === null ? "—" : Math.round(wx.rain) + "<small>%</small>") + '</b></div></div><p class="lv-small">' + (wx.stale ? "Older forecast · " : "Updated ") + M.esc(wx.updated) + ' · <a href="https://forecast.weather.gov/MapClick.php?lat=' + p.lat.toFixed(3) + "&lon=" + p.lon.toFixed(3) + '">National Weather Service ↗</a></p><p class="lv-small">Valid for this launch target. Ground-level grid forecast; cloud along the complete line of sight and launch clearance are not assessed.</p>';
   }
+  // The detailed world dataset is needed only for the geographic map. The server
+  // still renders an accessible static map, and all non-map tools work immediately.
+  function mapPlaceholder() {
+    return '<div class="lv-map-placeholder"><p role="status">' + (worldError ? 'Detailed map data is unavailable. Your viewing brief remains available.' : worldRequest ? 'Loading the detailed map…' : 'The detailed map loads when it comes into view.') + '</p><button type="button" class="lv-button" data-load-map' + (worldRequest ? ' disabled' : '') + '>' + (worldError ? 'Retry map' : 'Load map') + '</button></div>';
+  }
+  function paintMap() {
+    const e = selected(), p = observer(), scenario = M.scenario(e, p, state);
+    if (!scenario) return;
+    $("lv-map").innerHTML = world ? V.globe(world, e, p, scenario, state.map || "globe") : mapPlaceholder();
+  }
+  function loadWorld() {
+    if (world || worldRequest || !M.scenario(selected(), observer(), state)) return;
+    worldObserver?.disconnect();
+    // If the visitor activated the placeholder button, keep keyboard focus on the
+    // map region instead of dropping it when the asynchronous content is replaced.
+    const map = $("lv-map");
+    if (document.activeElement?.hasAttribute("data-load-map")) {
+      map.tabIndex = -1;
+      map.focus({ preventScroll: true });
+    }
+    worldError = false;
+    worldRequest = fetch("/data/viewing/world.json", { signal: AbortSignal.timeout(12e3) }).then((r) => {
+      if (!r.ok) throw Error("Map unavailable");
+      return r.json();
+    }).then((d) => {
+      if (d?.type !== "FeatureCollection" || !Array.isArray(d.features) || !d.features.length || d.features.some(f => f.type !== "Feature" || !f.geometry)) throw Error("Bad map data");
+      world = d;
+    }).catch(() => { worldError = true; }).finally(() => {
+      worldRequest = null;
+      paintMap();
+    });
+    paintMap();
+  }
   function draw() {
     const e = selected(), p = observer();
     if (!e) {
@@ -241,7 +273,7 @@
       stopCompass();
       clearField();
     }
-    $("lv-map").innerHTML = a.map;
+    $("lv-map").innerHTML = a.scenario && !world ? mapPlaceholder() : a.map;
     $("lv-metrics").innerHTML = a.metrics;
     $("lv-brief").innerHTML = a.copy;
     $("lv-sky-visual").innerHTML = a.sky;
@@ -402,7 +434,9 @@
     if (b.dataset.map) {
       state.map = b.dataset.map;
       draw();
+      loadWorld();
     }
+    if (b.hasAttribute("data-load-map")) loadWorld();
   });
   $("lv-launch").addEventListener("change", (ev) => {
     chooseLaunch(ev.target.value);
@@ -643,6 +677,12 @@
   if (state.place) $("lv-location").value = M.cityLabel(state.place);
   draw();
   showView(state.view);
+  if ("IntersectionObserver" in window) {
+    worldObserver = new IntersectionObserver((entries) => {
+      if (entries.some(e => e.isIntersecting)) loadWorld();
+    }, { rootMargin: "250px" });
+    worldObserver.observe($("lv-map"));
+  }
   // Keep the selected target and all instruments consistent when a timed target elapses.
   setInterval(() => {
     if (document.hidden) return;
