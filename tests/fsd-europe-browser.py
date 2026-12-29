@@ -8,6 +8,7 @@ async def main():
   for width,theme in [(320,'dark'),(390,'dark'),(768,'dark'),(1440,'dark'),(390,'light'),(1440,'light')]:
    c=await browser.new_context(viewport={'width':width,'height':980},reduced_motion='reduce');page=await c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
    if theme=='light':await c.add_init_script("localStorage.setItem('sd-theme','light')")
+   await c.add_init_script("""(() => {const d=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');window.__feLibraryWrites=0;Object.defineProperty(Element.prototype,'innerHTML',{...d,set(value){if(this.id==='fe-library')window.__feLibraryWrites++;return d.set.call(this,value);}})})()""")
    async def route(r):
     u=urlparse(r.request.url);f=ROOT/u.path.lstrip('/')
     if u.hostname=='superchargeddaily.com' and u.path=='/live-data.json':
@@ -17,6 +18,8 @@ async def main():
     await r.fulfill(body=f.read_bytes(),content_type=mimetypes.guess_type(str(f))[0] or 'application/octet-stream')
    await page.route('**/*',route);await page.goto(SITE+'/fsd-europe.html');await page.locator('#fe-workspace[data-enhanced="true"]').wait_for(timeout=8000)
    assert await page.locator('h1').count()==1
+   assert await page.evaluate('window.__feLibraryWrites')==0,'Unfiltered saved library unnecessarily rebuilt'
+   assert await page.locator('.country-card').count()==31
    for view in ['overview','countries','changes','guide']:
     await page.locator(f'[data-view-link="{view}"]').click();assert await page.locator('#'+view).is_visible()
     
@@ -24,7 +27,7 @@ async def main():
      await page.screenshot(path=str(OUT/'overflow.png'))
      print(await page.evaluate("JSON.stringify(['html','body','.site-shell','main.fe','#fe-workspace','.page-grid','.workspace','.rail','.intro','.signals','.map-layout','.inspector'].map(s=>{let e=document.querySelector(s);return{s,w:e.getBoundingClientRect().width,sw:e.scrollWidth,cssWidth:getComputedStyle(e).width,display:getComputedStyle(e).display}}))"));print(await page.evaluate("[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cl:e.className?.baseVal||e.className,id:e.id,r:e.getBoundingClientRect().right,w:e.getBoundingClientRect().width})).filter(e=>e.r>innerWidth+1).filter(e=>e.id==='fe-workspace'||e.cl==='fe'||e.cl==='site-shell'||(typeof e.cl==='string'&&e.cl.includes('panel'))).slice(0,20)"))
      raise AssertionError((width,theme,view,'overflow'))
-   await page.locator('[data-view-link="countries"]').click();await page.locator('#fe-search').fill('Slovakia');assert await page.locator('.country-card:visible').count()==1
+   await page.locator('[data-view-link="countries"]').click();await page.locator('#fe-search').fill('Slovakia');assert await page.locator('.country-card:visible').count()==1;assert await page.evaluate('window.__feLibraryWrites')>=1
    await page.locator('.country-card > summary').click();assert await page.locator('#fe-country').input_value()=='SK'
    await page.locator('#fe-country').select_option('SE');assert 'Tesla says customer rollout has started' in await page.locator('#fe-country-detail').inner_text();assert '2026' in await page.locator('#fe-country-detail').inner_text()
    await page.locator('#fe-country').select_option('NL');assert 'Recognition recorded' in await page.locator('#fe-country-detail').inner_text()
