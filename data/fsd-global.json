@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewed": "2026-12-15",
-  "revision": "2026-12-29-sweden-existing-vehicle-exemption-1",
+  "revision": "2026-12-29-saudi-supervised-trials-1",
   "listed": [
     "US",
     "CA",
@@ -434,6 +434,14 @@
   ],
   "sources": [
     {
+      "id": "sa-transport-riyadh-trials-20261228",
+      "label": "Saudi Ministry of Transport and Logistic Services, 28 Dec: supervised initial Riyadh trials",
+      "url": "https://x.com/SaudiTransport/status/2137575510800478315",
+      "type": "authority",
+      "checked": "2026-12-29",
+      "note": "Official ministry statement and graphic: initial trials began in Riyadh under driver supervision within approved regulatory frameworks to gather data and assess readiness before any expansion. Does not establish customer permission or a date."
+    },
+    {
       "id": "tesla-world",
       "label": "Tesla worldwide rollout list",
       "url": "https://www.tesla.com/fsd/safety",
@@ -706,6 +714,21 @@
   ],
   "events": [
     {
+      "id": "saudi-riyadh-supervised-trials-20261228",
+      "date": "2026-12-28",
+      "precision": "day",
+      "type": "process",
+      "title": "Saudi transport ministry confirms initial supervised Riyadh trials",
+      "summary": "On 28 December the Ministry of Transport and Logistic Services confirmed initial trials in Riyadh under driver supervision and approved regulatory frameworks, gathering data and testing readiness before any expansion. The trial authorisation is not a wider retail deployment decision. No customer date, trial fleet size or duration is confirmed. Tesla’s separate announcement says rollout is coming soon.",
+      "countries": [
+        "SA"
+      ],
+      "sources": [
+        "sa-transport-riyadh-trials-20261228",
+        "tesla-sa-rollout-soon-20261228"
+      ]
+    },
+    {
       "id": "saudi-tad-rollout-soon-2026-12-28",
       "date": "2026-12-28",
       "precision": "day",
@@ -900,7 +923,7 @@
     "DE": "Germany accepts the provisional Dutch RDW type approval for Tesla Assisted Driving under Article 39(5) of Regulation (EU) 2018/858, effective 22 December. Tesla Europe announced that German rollout had started the same day. This is a national recognition, not the final EU-wide implementing decision or a confirmation that every eligible car has received the software. The dated worldwide Tesla list is unchanged pending a verified new market-list snapshot.",
     "TW": "Taiwan’s transport ministry approved the Tesla Assisted Driving (TAD) road-testing plan on 24 December, not customer use. Tesla plans to begin testing on 28 December: at least 5,600 km across four routes and 40 scenarios. Independent monitors will record the tests; Tesla aims to submit the results in Q1 2027 for technical and regulatory review. No customer rollout date is confirmed.",
     "SE": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. Tesla Europe announced that rollout starts in Sweden on 28 December. This is a manufacturer-announced staged rollout; no first customer installation, specific Swedish build or completion date has been independently verified. Teknikveckan reported on 29 December that the Swedish Transport Agency confirmed Tesla applied on 22 December and that an exemption from registration inspection for specified existing Tesla vehicles had been granted (case TSV 2026-13861). The grant date and case document have not been independently obtained. Reported earliest production dates and type-approval IDs: Model 3 — 1 July 2023 (e4*2007/46*1293*32); Model Y GFBB (Berlin) — 7 April 2024 (e4*2007/46*1293*35); Model Y GFSH (Shanghai) — 28 March 2024 (e4*2007/46*1293*35); Model Y SP — 7 May 2024 (e4*2018/858*00135*10); Model S/X — 27 January 2023 (e4*2018/858*00086*04); Model S Plaid — 1 June 2025 (e4*KS18/858*00070*00). Build date alone does not establish entitlement: the applicable type approval, HW4 / AI4 or later, eligible software and package are required. Tesla must communicate vehicle eligibility; no Swedish build, first customer installation or existing-car rollout date is independently verified. The driver remains responsible.",
-    "SA": "Rollout announced — soon, not started. Tesla Europe, Middle East & Africa announced the upcoming Saudi Arabia rollout on 28 December. Tesla’s local Model 3 and fleet pages still describe FSD (Supervised) as unavailable. A Saudi transport ministry / SASO presentation records deployment planning, a data-export exemption under approval and a planned Cybercab test in Q3 2027. These are not a published FSD regulatory approval or proof of customer access. No exact start date, Saudi firmware build, eligible vehicle list or first customer installation has been verified.",
+    "SA": "Rollout announced — soon, not started. Saudi Arabia’s Ministry of Transport and Logistic Services announced on 28 December that initial trials have begun in Riyadh under driver supervision and approved regulatory frameworks to gather data and assess readiness before further expansion. This is a trial-only regulatory milestone, not permission for general customer use. Tesla Europe, Middle East & Africa announced a future rollout the same day. Tesla’s local Model 3 and fleet pages describe FSD (Supervised) as unavailable. An earlier Saudi transport ministry / SASO roadmap documents deployment planning, a data-export exemption under review and planned Cybercab testing in Q3 2027; those plans are distinct from the current trials. Neither the regulator announcement nor Tesla’s rollout post gives a confirmed customer start date, Saudi firmware build, eligible vehicle list, subscription price or first customer installation.",
     "AT": "Austria’s mobility ministry confirmed on 29 December that Tesla Assisted Driving is not yet permitted on Austrian public roads. The Automated Driving Ordinance is being reviewed to incorporate DCAS under UN R171. The ministry reports 22 EU states representing 93.61% of the population backed the 15 December vote and expects EU-wide type approval around mid-to-late January 2027; that estimate is not a customer rollout date. OTA addition of TAD to an already registered car requires notification and approval under §33 KFG. A separate physical inspection can generally be waived with manufacturer confirmation of approved variant/type conformity and correct installation. No Austrian customer release, first installation or specific software build is confirmed."
   },
   "permissions": {
@@ -913,6 +936,15 @@
         "taiwan-ucar-test-plan"
       ],
       "authority": "Taiwan Ministry of Transportation and Communications (MOTC)"
+    },
+    "SA": {
+      "status": "testing",
+      "date": "2026-12-28",
+      "checked": "2026-12-29",
+      "sources": [
+        "sa-transport-riyadh-trials-20261228"
+      ],
+      "authority": "Saudi Ministry of Transport and Logistic Services"
     }
   }
 }
