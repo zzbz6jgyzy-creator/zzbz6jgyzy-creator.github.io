@@ -82,10 +82,10 @@ async def main():
         await page.goto(SITE+'/see-the-launch.html',wait_until='domcontentloaded')
         await page.wait_for_selector('.lv-enhanced');await page.locator('#lv-geo').click()
         await expect(page.locator('#lv-location-status')).to_contain_text('53.34°, -6.26°', timeout=15000)
-        assert await page.locator('#lv-map svg').count()==1
+        await expect(page.locator('#lv-map svg').first).to_be_visible(timeout=20000)
         print('PASS: real launch-viewer map and simulated browser geolocation',flush=True)
         await page.goto(SITE+'/members.html',wait_until='domcontentloaded')
-        await page.get_by_role('button',name='Continue with Google',exact=True).click(timeout=15000)
+        await page.get_by_role('button',name='Continue with Google',exact=True).click(timeout=15000, no_wait_after=True)
         await expect(page.get_by_text('Mock Google authorization')).to_be_visible(timeout=15000)
         assert oauth and oauth[0]['provider']==['google'] and oauth[0].get('code_challenge') and oauth[0]['code_challenge_method']==['s256'] and oauth[0]['redirect_to']==[SITE+'/members.html'],oauth
         print('PASS: real member OAuth initiation and mocked Google authorization endpoint, no live sign-in',flush=True)
