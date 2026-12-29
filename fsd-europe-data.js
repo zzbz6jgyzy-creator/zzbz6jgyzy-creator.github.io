@@ -1,8 +1,8 @@
 // Generated from data/fsd-europe.json by scripts/build-fsd-europe.mjs. Edit the JSON source.
 window.FSD_EUROPE = {
   "schemaVersion": 1,
-  "updated": "2026-12-28",
-  "revision": "europe-2026-12-28-swedish-recognition-rollout",
+  "updated": "2026-12-29",
+  "revision": "europe-2026-12-29-austria-legal-process",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -1711,17 +1711,19 @@ window.FSD_EUROPE = {
       "permission": {
         "status": "unknown",
         "date": null,
-        "evidence": [],
-        "reviewedAt": null
+        "evidence": [
+          "s-bmimi-tad-20261229"
+        ],
+        "reviewedAt": "2026-12-29"
       },
       "availability": {
         "status": "not_listed",
         "date": null,
         "evidence": [
-          "s-c55a052f27a6"
+          "s-tesla-safety-markets-20261215"
         ],
-        "reviewedAt": "2026-10-23",
-        "note": "This country is absent from the checked Tesla availability list. This is not a finding about every possible permit or demonstration."
+        "reviewedAt": "2026-12-15",
+        "note": "Austria is absent from the 15 December Tesla market list. BMIMI confirmed on 29 December that TAD is not yet permitted on Austrian public roads. No customer rollout date is established."
       },
       "observations": {
         "status": "unverified",
@@ -1730,27 +1732,29 @@ window.FSD_EUROPE = {
         "note": "First customer installation date not yet confirmed."
       },
       "conditions": {
-        "hardware": null,
+        "hardware": "HW4 / AI4 or later under RDW guidance; Austrian road use remains prohibited",
         "software": null,
         "model": null,
-        "note": "Consult Tesla’s current vehicle eligibility guidance and the Tesla app. A market listing does not establish eligibility for a particular car.",
+        "note": "BMIMI says that adding TAD to an already registered Austrian vehicle by OTA update requires notification and approval under §33 KFG. A separate physical inspection can generally be waived where the manufacturer certifies conformity with an approved variant or type extension and confirms the update followed its instructions. That procedure does not itself permit TAD road use. No Austrian customer build, launch date or first installation is verified.",
         "evidence": [
-          "s-c55a052f27a6"
+          "s-bmimi-tad-20261229",
+          "s-rdw-tad-eu-process-20261215"
         ]
       },
       "context": {
-        "summary": "No national recognition; waits for EU",
+        "summary": "BMIMI confirms TAD road use is not yet permitted in Austria. The national Automated Driving Ordinance (AutomatFahrV) is being revised to accommodate UN R171 / DCAS.",
         "evidence": [
-          "s-ceb8f4f6d674",
-          "s-ddf43be4eb49"
+          "s-bmimi-tad-20261229",
+          "s-rdw-tad-eu-process-20261215"
         ],
-        "reviewedAt": null,
-        "note": "Imported editorial context; follow the linked dated sources. It is not a recorded committee vote."
+        "reviewedAt": "2026-12-29",
+        "note": "The EU committee vote concerns type approval, not current Austrian permission for road use or the delivery of Tesla software. BMIMI expects the EU type-approval process to conclude around mid-to-late January 2027; there is no fixed date for Austrian customer use."
       },
       "sourceIds": [
-        "s-c55a052f27a6",
-        "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-bmimi-tad-20261229",
+        "s-rdw-tad-eu-process-20261215",
+        "s-tesla-safety-markets-20261215",
+        "s-c55a052f27a6"
       ],
       "status": "watch",
       "stage": "watch",
@@ -1758,19 +1762,15 @@ window.FSD_EUROPE = {
       "date": null,
       "pop": 9.1,
       "regulator": "BMIMI",
-      "note": "Tesla does not list customer availability for this market in the checked source. A national permission decision is not established here.",
+      "note": "Austria is absent from the 15 December Tesla market list. BMIMI confirmed on 29 December that TAD is not yet permitted on Austrian public roads. No customer rollout date is established.",
       "sources": [
         {
-          "label": "Tesla Assisted Driving availability and conditions",
-          "url": "https://www.tesla.com/nl_NL/support/tesla-assisted-driving"
+          "label": "Austrian mobility ministry (BMIMI), 29 Dec: TAD road use, EU vote and existing-vehicle approval",
+          "url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/"
         },
         {
-          "label": "notanfsdtracker",
-          "url": "https://notanfsdtracker.com/eu-tracker"
-        },
-        {
-          "label": "tad-tracker",
-          "url": "https://tad-tracker.eu/en/"
+          "label": "RDW, 15 Dec: TAD type approval procedure and HW4 or later",
+          "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
         }
       ]
     },
@@ -2450,6 +2450,14 @@ window.FSD_EUROPE = {
   ],
   "sources": [
     {
+      "id": "s-bmimi-tad-20261229",
+      "url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/",
+      "label": "Austrian mobility ministry (BMIMI), 29 Dec: TAD road use, EU vote and existing-vehicle approval",
+      "type": "authority",
+      "publishedAt": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
       "id": "s-transportstyrelsen-sweden-recognition-20261228",
       "url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/transportstyrelsens-syn-pa-avancerade-forarstodssystem-i-sverige/",
       "label": "Swedish Transport Agency, 28 Dec: acceptance of Dutch provisional TAD approval",
@@ -2995,6 +3003,20 @@ window.FSD_EUROPE = {
   ],
   "events": [
     {
+      "id": "event-austria-road-use-20261229",
+      "date": "2026-12-29",
+      "precision": "day",
+      "country": "AT",
+      "type": "statement",
+      "summary": "Austrian ministry confirms TAD is not yet allowed on Austrian public roads; inclusion of DCAS (UN R171) in domestic rules is under review. Existing registered vehicles receiving TAD by OTA need notification and approval under §33 KFG; a manufacturer conformity confirmation can generally replace a physical inspection. No Austrian customer release date is confirmed.",
+      "evidence": [
+        "s-bmimi-tad-20261229",
+        "s-rdw-tad-eu-process-20261215"
+      ],
+      "sourceType": "authority",
+      "reviewedAt": "2026-12-29"
+    },
+    {
       "id": "event-sweden-availability-20261228",
       "date": "2026-12-28",
       "precision": "day",
@@ -3499,17 +3521,35 @@ window.FSD_EUROPE = {
       "precision": "day",
       "country": null,
       "type": "committee",
-      "summary": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
+      "summary": "The Austrian mobility ministry reports that 22 of 27 EU member states, representing 93.61% of the EU population, backed the Tesla Assisted Driving type-approval proposal in the TCMV on 15 December. BMIMI puts anticipated EU-wide type approval around mid-to-late January 2027, without a firm date. The Commission must formally adopt, translate and publish its implementing act, then RDW must amend the existing approval. New registrations and actual road use are separate: national rules still govern customer activation and use. The January estimate is not a rollout date.",
       "evidence": [
+        "s-bmimi-tad-20261229",
+        "s-rdw-tad-eu-process-20261215",
         "s-tesla-eu-vote-20261215",
         "s-ft-commission-20261215",
         "s-tesla-eu-rollout-20261215"
       ],
-      "sourceType": "manufacturer",
-      "reviewedAt": "2026-12-15"
+      "sourceType": "authority",
+      "reviewedAt": "2026-12-29"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-29",
+      "code": "AT",
+      "type": "statement",
+      "text": "Austrian ministry confirms TAD is not yet allowed on Austrian public roads; inclusion of DCAS (UN R171) in domestic rules is under review. Existing registered vehicles receiving TAD by OTA need notification and approval under §33 KFG; a manufacturer conformity confirmation can generally replace a physical inspection. No Austrian customer release date is confirmed.",
+      "source": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/",
+      "evidence": "authority"
+    },
+    {
+      "date": "2026-12-29",
+      "code": "",
+      "type": "committee",
+      "text": "The Austrian mobility ministry reports that 22 of 27 EU member states, representing 93.61% of the EU population, backed the Tesla Assisted Driving type-approval proposal in the TCMV on 15 December. BMIMI puts anticipated EU-wide type approval around mid-to-late January 2027, without a firm date. The Commission must formally adopt, translate and publish its implementing act, then RDW must amend the existing approval. New registrations and actual road use are separate: national rules still govern customer activation and use. The January estimate is not a rollout date.",
+      "source": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/",
+      "evidence": "authority"
+    },
     {
       "date": "2026-12-28",
       "code": "SE",
@@ -3861,11 +3901,15 @@ window.FSD_EUROPE = {
       "precision": "month",
       "confirmed": false,
       "evidence": [
+        "s-bmimi-tad-20261229",
+        "s-rdw-tad-eu-process-20261215",
         "s-ft-commission-20261215"
       ]
     },
-    "summary": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
+    "summary": "The Austrian mobility ministry reports that 22 of 27 EU member states, representing 93.61% of the EU population, backed the Tesla Assisted Driving type-approval proposal in the TCMV on 15 December. BMIMI puts anticipated EU-wide type approval around mid-to-late January 2027, without a firm date. The Commission must formally adopt, translate and publish its implementing act, then RDW must amend the existing approval. New registrations and actual road use are separate: national rules still govern customer activation and use. The January estimate is not a rollout date.",
     "evidence": [
+      "s-bmimi-tad-20261229",
+      "s-rdw-tad-eu-process-20261215",
       "s-fr-ministry-20261204",
       "s-nbc-changes-202612",
       "s-nfsd-agm-20261203",
@@ -3880,8 +3924,10 @@ window.FSD_EUROPE = {
     "reportedMeeting": {
       "date": "2026-12-15",
       "confirmed": true,
-      "note": "EU member states voted in favour of EU-wide type approval for Tesla Assisted Driving on 15 December. The European Commission expects to adopt its authorising decision in January 2027, with no exact date announced. Dutch regulator RDW would then need to grant EU-wide type approval before Tesla can roll it out to eligible vehicles in additional EU markets. The vote itself does not change national availability or vehicle eligibility.",
+      "note": "The Austrian mobility ministry reports that 22 of 27 EU member states, representing 93.61% of the EU population, backed the Tesla Assisted Driving type-approval proposal in the TCMV on 15 December. BMIMI puts anticipated EU-wide type approval around mid-to-late January 2027, without a firm date. The Commission must formally adopt, translate and publish its implementing act, then RDW must amend the existing approval. New registrations and actual road use are separate: national rules still govern customer activation and use. The January estimate is not a rollout date.",
       "evidence": [
+        "s-bmimi-tad-20261229",
+        "s-rdw-tad-eu-process-20261215",
         "s-tesla-eu-vote-20261215",
         "s-ft-commission-20261215",
         "s-tesla-eu-rollout-20261215"
