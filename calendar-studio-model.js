@@ -37,7 +37,7 @@
     let start = e.precision === "day" && e.date ? e.date + "T12:00:00Z" : e.date && e.time ? e.date + "T" + e.time + (e.time.length === 5 ? ":00" : "") + (e.tz || "Z") : e.start || (e.date ? e.date + "T12:00:00Z" : "");
     if (start && !valid(start)) start = "";
     const date = e.date || start.slice(0, 10);
-    return { id: identity(e), title: String(e.title || ""), group: group(e), category: category(e), start, end: valid(e.end) ? e.end : "", date, precision, status: String(e.status || "expected"), note: String(e.summary || e.note || ""), where: String(e.where || ""), href: link(e.href), sources: sources(e), origin: e.origin || "Editorial calendar", ...e.coverage ? { coverage: e.coverage } : {} };
+    return { id: identity(e), title: String(e.title || ""), group: group(e), category: category(e), start, end: valid(e.end) ? e.end : "", date, precision, status: String(e.status || "expected"), note: String(e.summary || e.note || ""), where: String(e.where || ""), href: link(e.href), sources: sources(e), origin: e.origin || "Editorial calendar", ...e.completionEnd === true ? { completionEnd: true } : {}, ...e.coverage ? { coverage: e.coverage } : {} };
   }
   function launchStatus(abbrev) {
     const s = String(abbrev || "");
@@ -85,7 +85,10 @@
         }
         continue;
       }
-      put({ ...old, ...e, note: old && old.origin === "Editorial calendar" ? old.note : e.note, sources: [...old?.sources || [], ...e.sources] });
+      // A provider's successful launch record does not describe the end of a multi-day mission.
+      // Preserve only an explicit, completed editorial endpoint; older planned window ends are not mission completion.
+      const verifiedEnd = old?.origin === "Editorial calendar" && old.completionEnd === true && terminal(old) && /^success$/i.test(rawStatus) && valid(old.end) && Date.parse(old.end) > Date.parse(e.start);
+      put({ ...old, ...e, end: verifiedEnd ? old.end : e.end, note: old && old.origin === "Editorial calendar" ? old.note : e.note, sources: [...old?.sources || [], ...e.sources] });
     }
     for (const e of rows) {
       const coverage = (live.events || []).find((l) => identity(l) === e.id || Merge.sameLaunch(l, e));

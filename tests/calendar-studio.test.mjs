@@ -61,6 +61,19 @@ test('Flight 16 exports actual liftoff and completed recovery as confirmed', () 
   assert.match(M.calendar([{...flight,status:'expected'}]), /STATUS:TENTATIVE/);
 });
 
+test('successful provider launch cannot erase the verified editorial Flight 16 mission end',()=>{
+ const manual=JSON.parse(fs.readFileSync(new URL('../data/events.json',import.meta.url)));const launches=JSON.parse(fs.readFileSync(new URL('../data/launches.json',import.meta.url)));
+ const source=manual.events['starship-flight-16'];assert.equal(source.completionEnd,true);
+ const result=M.normalize({curated:[],watching:[]},manual,launches,{});const f=result.events.find(x=>x.id==='starship-16');assert.equal(f.status,'done');assert.equal(f.end,source.end);
+ assert.match(M.calendar([f]),/DTEND:20261222T194600Z/);
+ const saved=data.events.find(x=>x.id==='starship-16');assert.equal(saved.end,source.end);
+ const viewer=JSON.parse(fs.readFileSync(new URL('../data/launch-viewing.json',import.meta.url)));assert.equal(viewer.launches.find(x=>x.id==='starship-16').end,source.end);
+ const synthetic={results:[{id:'sample',name:'Starship | Starlink Group 31-3 (Starship Flight 16)',net:'2026-12-21T21:13:57Z',net_precision:{abbrev:'SEC'},status:{abbrev:'Success',name:'Launch Successful'},pad:{}}]};
+ const norm=(m,l)=>M.normalize({curated:[],watching:[]},{events:{'starship-flight-16':m}},l,{}).events[0];
+ assert.equal(norm({...source,completionEnd:false},synthetic).end,'');
+ assert.equal(norm(source,{results:[{...synthetic.results[0],status:{abbrev:'Failure'}}]}).end,'');
+});
+
 test('only an explicit nonterminal launch window stays upcoming until its close',()=>{
  const launch={...event,category:'Launch',precision:'datetime',status:'expected',start:'2026-12-20T15:00:00-06:00',end:'2026-12-20T16:15:00-06:00'};
  const before='2026-12-20T20:59:59Z',at='2026-12-20T21:00:00Z',inside='2026-12-20T21:45:00Z',close='2026-12-20T22:15:00Z';
