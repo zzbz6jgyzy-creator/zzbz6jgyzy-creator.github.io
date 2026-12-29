@@ -1,0 +1,19 @@
+name: Public Worker checks
+on:
+  pull_request:
+    paths:
+      - 'workers/**'
+      - 'tests/worker-guards.test.mjs'
+      - '.github/workflows/public-worker-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  worker-guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/worker-guards.test.mjs

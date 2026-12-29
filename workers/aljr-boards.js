@@ -1,110 +1,96 @@
-// World boards for Catch, Hot Staging, and Robotaxi Boss.
-// Live: https://aljr-boards.superchargeddaily.workers.dev
-// KV binding BOARDS → aljr-game-boards.
+// Historical world boards. Edition 02 arcade scores remain local.
+import { allowed, browserSite, httpHeaders, json, readBounded, RequestTooLarge } from "./request-guard.js";
 
 const GAMES = ["catch", "staging", "robotaxi"];
 const MAX_ROWS = 20;
 const MAX_SCORE = 9999999;
-const RATE_MS = 8000;
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
-  "Access-Control-Max-Age": "86400",
-  "Cache-Control": "no-store",
-};
-
-function json(data, status = 200) {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json; charset=utf-8" },
-  });
-}
+const MAX_RUNS = 999;
+const REPLAY_MS = 30000;
 
 function sanitizeName(raw) {
-  const name = String(raw || "")
-    .toUpperCase()
-    .replace(/[^A-Z0-9 _.-]/g, "")
-    .replace(/\s+/g, " ")
-    .trim()
-    .slice(0, 12);
-  return name || "PILOT";
+  return raw.toUpperCase().replace(/[^A-Z0-9 _.-]/g, "")
+    .replace(/\s+/g, " ").trim().slice(0, 12) || "PILOT";
 }
 
 function gameFromPath(pathname) {
-  const parts = pathname.replace(/\/+$/, "").split("/").filter(Boolean);
-  const last = parts[parts.length - 1];
-  if (last === "boards" || last === "api") return "";
-  return last;
+  const clean = pathname.replace(/\/$/, "") || "/";
+  if (["/", "/boards", "/api", "/api/boards"].includes(clean)) return "";
+  const parts = /^\/(?:api\/boards\/|api\/|boards\/)?(catch|staging|robotaxi)$/.exec(clean);
+  return parts?.[1] ?? null;
 }
 
+function validScore(score) {
+  return Number.isSafeInteger(score) && score >= 1 && score <= MAX_SCORE;
+}
+
+const order = (a, b) => b.score - a.score || a.at - b.at;
 async function readBoard(env, game) {
   const raw = await env.BOARDS.get(game, "json");
-  return Array.isArray(raw) ? raw : [];
+  return Array.isArray(raw) ? raw.slice(0, MAX_ROWS).filter(row => row &&
+    typeof row.id === "string" && typeof row.name === "string" &&
+    validScore(row.score) && Number.isSafeInteger(row.at))
+    .map(row => ({
+      id: row.id.slice(0, 65), name: sanitizeName(row.name), score: row.score,
+      flights: Number.isSafeInteger(row.flights) ? Math.max(0, Math.min(row.flights, MAX_RUNS)) : 0, at: row.at,
+    })).sort(order) : [];
 }
 
 export default {
   async fetch(request, env) {
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: cors });
-    }
-
+    const reply = (data, status, options) => json(request, env, data, status, options);
     const url = new URL(request.url);
     const game = gameFromPath(url.pathname);
+    if (game === null) return reply({ error: "unknown game" }, 404);
+    const from = browserSite(request, env);
+    if (request.headers.has("Origin") && !from) return reply({ error: "origin" }, 403);
 
-    if (request.method === "GET" && !game) {
-      const all = {};
-      for (const id of GAMES) all[id] = await readBoard(env, id);
-      return json({ boards: all });
-    }
-
-    if (!GAMES.includes(game)) {
-      return json({ error: "unknown game" }, 404);
+    if (request.method === "OPTIONS") {
+      const proposed = request.headers.get("Access-Control-Request-Method");
+      if (!from) return reply({ error: "origin" }, 403);
+      if (proposed !== "GET" && (proposed !== "POST" || !game)) return reply({ error: "method" }, 405);
+      return new Response(null, { status: 204, headers: httpHeaders(request, env, { preflight: true }) });
     }
 
     if (request.method === "GET") {
-      return json({ game, rows: await readBoard(env, game) });
+      const accept = await allowed(request, env.BOARD_READ_LIMITER, "board-read");
+      if (accept === null) return reply({ error: "temporarily unavailable" }, 503);
+      if (!accept) return reply({ error: "slow down" }, 429, { retry: 60 });
+      if (!game) {
+        const all = await Promise.all(GAMES.map(async id => [id, await readBoard(env, id)]));
+        return reply({ boards: Object.fromEntries(all) });
+      }
+      return reply({ game, rows: await readBoard(env, game) });
     }
 
-    if (request.method !== "POST") {
-      return json({ error: "method" }, 405);
-    }
-
-    const ip = request.headers.get("CF-Connecting-IP") || "0";
-    const rlKey = `rl:${game}:${ip}`;
-    const last = Number((await env.BOARDS.get(rlKey)) || 0);
-    if (last && Date.now() - last < RATE_MS) {
-      return json({ error: "slow down" }, 429);
-    }
+    if (request.method !== "POST" || !game) return reply({ error: "method" }, 405);
+    if (!from) return reply({ error: "origin" }, 403);
+    if (request.headers.get("Content-Type")?.split(";", 1)[0].trim().toLowerCase() !== "application/json")
+      return reply({ error: "expected JSON" }, 415);
 
     let body;
     try {
-      body = await request.json();
-    } catch {
-      return json({ error: "bad json" }, 400);
+      body = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(await readBounded(request, 1024)));
+    } catch (e) {
+      return reply({ error: e instanceof RequestTooLarge ? "request too large" : "bad json" }, e instanceof RequestTooLarge ? 413 : 400);
     }
+    if (!body || typeof body !== "object" || Array.isArray(body) ||
+        (body.name !== undefined && (typeof body.name !== "string" || body.name.length > 64)) || !validScore(body.score))
+      return reply({ error: "bad score or name" }, 400);
+    const flights = body.flights ?? body.rides ?? 0;
+    if (!Number.isSafeInteger(flights) || flights < 0 || flights > MAX_RUNS)
+      return reply({ error: "bad flight or ride count" }, 400);
 
-    const score = Math.round(Number(body.score));
-    const flights = Math.round(Number(body.flights ?? body.rides) || 0);
-    if (!Number.isFinite(score) || score < 1 || score > MAX_SCORE) {
-      return json({ error: "bad score" }, 400);
-    }
+    const accept = await allowed(request, env.BOARD_WRITE_LIMITER, "board-write");
+    if (accept === null) return reply({ error: "temporarily unavailable" }, 503);
+    if (!accept) return reply({ error: "slow down" }, 429, { retry: 60 });
 
-    const entry = {
-      id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
-      name: sanitizeName(body.name),
-      score,
-      flights: Math.max(0, Math.min(flights, 999)),
-      at: Date.now(),
-    };
-
-    const rows = await readBoard(env, game);
-    rows.push(entry);
-    rows.sort((a, b) => b.score - a.score || a.at - b.at);
-    const top = rows.slice(0, MAX_ROWS);
-    await env.BOARDS.put(game, JSON.stringify(top));
-    await env.BOARDS.put(rlKey, String(Date.now()), { expirationTtl: 60 });
-    return json({ game, rows: top, id: entry.id });
+    // This is a casual, client-reported score board, not server-validated gameplay.
+    const now = Date.now(), name = sanitizeName(body.name ?? ""), rows = await readBoard(env, game);
+    const same = rows.find(row => row.name === name && row.score === body.score && row.flights === flights && now >= row.at && now - row.at < REPLAY_MS);
+    if (same) return reply({ game, rows, id: same.id });
+    const entry = { id: crypto.randomUUID(), name, score: body.score, flights, at: now };
+    const top = [...rows, entry].sort(order).slice(0, MAX_ROWS);
+    if (top.includes(entry)) await env.BOARDS.put(game, JSON.stringify(top));
+    return reply({ game, rows: top, id: entry.id });
   },
 };

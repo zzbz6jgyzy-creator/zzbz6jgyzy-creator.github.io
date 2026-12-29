@@ -98,7 +98,7 @@ and the main tracker pages get a matching `.sd-band` injected at build time betw
 
 ## Site event tracking (sign-ups, latest-issue clicks, Tesla referral clicks)
 
-Privacy-friendly counters, no cookies, no IPs, no user IDs, no cookie banner needed.
+Privacy-friendly counters: no event cookies, user IDs, or addresses stored in analytics KV. Cloudflare’s native rate limiter uses a transient edge address key.
 
 - **What's counted** (`/track.js`, loaded by `script.js` and `grow.js` on every page). Never sends the search box text, emails, or user IDs:
   - `signup_submit`: a newsletter form with an email was submitted (sleek bar and any other form).
@@ -112,9 +112,7 @@ Privacy-friendly counters, no cookies, no IPs, no user IDs, no cookie banner nee
   - `dispatch_filter`: a Dispatch topic chip was pressed (not the local search box).
   Worker allowlist lives in `workers/sd-events/sd-events.js`. Live Worker updated 19 Oct 2026 (eight names).
 - **Where counts live**: Cloudflare Worker `sd-events` + KV namespace `sd-events` (id `57ee0b9c3c2647fe84176ca976aba17e`), account Superchargeddaily@gmail.com. Code: `workers/sd-events/`. Free tier.
-- **Read the numbers**: `GET https://sd-events.superchargeddaily.workers.dev/stats?days=30` returns JSON
-  `{ since, totals:{event:n}, byDay:{"YYYY-MM-DD":{event:n}}, topPages:{event:{path:n}} }` (UTC days; topPages all-time).
-  Unlisted page `/counts.html` paints that JSON. `noindex`. Linked from About. Not in the nav. Not unique visitors.
+- **Read the numbers**: after the hardened Worker is deployed, the read-only `/stats?days=30` endpoint requires the owner’s `STATS_TOKEN` via an Authorization: Bearer header. See [Worker operations](../workers/README.md).
 - **Beehiiv attribution**: sign-ups redirect to Beehiiv with `utm_source=website`, `utm_medium=site-band` (sleek bar) / `site-article` (Dispatch) / `site-tracker` (trackers) / `site-pop` (scroll prompt) / `site-form` (other), and `utm_campaign=<page path>`. The latest-issue link carries `utm_medium=site-band|site-article|site-tracker&utm_campaign=latest-issue`. See Beehiiv → Subscribers → acquisition source.
 - **Pageviews** remain in Cloudflare Web Analytics (beacon on every page). No GA, Plausible or Zaraz on the site (the domain is DNS-only to GitHub Pages, so Zaraz can't run).
 - Counts are approximate: ad blockers may drop beacons, and the Worker only accepts requests from superchargeddaily.com.
