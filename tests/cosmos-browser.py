@@ -156,8 +156,10 @@ async def reduced_motion_flight(browser,route_ctx):
  await page.evaluate("document.getElementById('earth-canvas').focus()");await page.keyboard.press('f');await wait_state(page,"s.flight.mode==='free'");a=(await page.evaluate(STATE))['cameraKm']
  await page.keyboard.press('w');await wait_state(page,"Math.hypot(...s.cameraKm.map((v,i)=>v-"+json.dumps(a)+"[i]))>0")
  # A key press is held for at least 140 ms, so the step can land over a couple of frames; read the position once that window has passed.
- await page.wait_for_timeout(400);b=(await page.evaluate(STATE))['cameraKm']
- await page.wait_for_timeout(800);assert (await page.evaluate(STATE))['cameraKm']==b,'no coasting under reduced motion'
+ await page.wait_for_timeout(400);b=await page.evaluate(STATE)
+ await page.wait_for_timeout(800);c=await page.evaluate(STATE)
+ print('REDUCED_MOTION_TRACE',json.dumps({'before_key':a,'after_step':{k:b[k] for k in ('cameraKm','flight','time','paused','frames','running','focus')},'after_wait':{k:c[k] for k in ('cameraKm','flight','time','paused','frames','running','focus')},'delta_km':dist3(b['cameraKm'],c['cameraKm'])}),flush=True)
+ assert c['cameraKm']==b['cameraKm'],'no coasting under reduced motion'
  assert not errors,errors;await ctx.close()
 
 async def main():
