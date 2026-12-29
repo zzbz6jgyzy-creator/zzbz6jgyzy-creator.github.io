@@ -58,6 +58,24 @@ export function publishSet() {
   return files.sort();
 }
 
+// Starting policy for compatibility testing, not an enforcement switch. Intentional inline scripts/styles and
+// HTTPS media/data requests remain allowed while the site is inventoried. No report collector is configured:
+// browser developer tools can inspect policy violations without sending readers' URLs to a new service.
+export const CSP_REPORT_ONLY = [
+  "default-src 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+  "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://static.cloudflareinsights.com https://platform.twitter.com https://cdn.syndication.twimg.com https://syndication.twitter.com https://s3.tradingview.com https://accounts.google.com https://www.gstatic.com",
+  "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com",
+  "font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com",
+  "img-src 'self' data: blob: https:",
+  "media-src 'self' blob: https:",
+  "connect-src 'self' https: wss:",
+  "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://platform.twitter.com https://syndication.twitter.com https://*.tradingview.com https://obviouslater.com https://accounts.google.com",
+  "worker-src 'self' blob:",
+  "form-action 'self' https:",
+].join('; ');
+
 export function headers(files) {
   const assetDirs = [...new Set(files.filter((f) => /^assets\/[^/]+\//.test(f)).map((f) => f.split('/')[1]))].sort();
   const rootData = files.filter((f) => !f.includes('/') && f.endsWith('.json'));
@@ -65,6 +83,9 @@ export function headers(files) {
     // No Cache-Control here: Cloudflare merges every matching rule, so overlapping rules would concatenate values.
     ['/*', [
       'X-Content-Type-Options: nosniff',
+      // Same-origin interactive 3D viewers still work; this governs who may frame us, not outbound embeds.
+      'X-Frame-Options: SAMEORIGIN',
+      'Content-Security-Policy-Report-Only: ' + CSP_REPORT_ONLY,
       'Referrer-Policy: strict-origin-when-cross-origin',
       'Permissions-Policy: camera=(), microphone=(), payment=(), usb=()',
       'Strict-Transport-Security: max-age=31536000',

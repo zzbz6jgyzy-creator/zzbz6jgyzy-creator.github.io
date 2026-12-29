@@ -21,7 +21,7 @@ Needs Node 22.23.4 or newer (Astro 7). `engines` enforces it.
 - `html_handling: "none"` also stops `/` mapping to `index.html`, so `worker/index.js` handles `/` only (`run_worker_first: ["/"]`).
 - Publish list is an allowlist in `prepare-legacy.mjs`. Repo-only folders (`scripts tests docs supabase workers templates .github .claude astro dev`) and `*.md` outside `assets/` and `data/` never publish.
 - Four meta-refresh stubs and two directory URLs become real 301s. `/grok-bot.html` and `/dispatch/grok-crew.html` point at `/grok.html#tutorial`; a fragment can't go in a Cloudflare redirect rule here, so those two stay as the stub pages.
-- Cache rules are in `_headers`: hashed bundles and fonts immutable for a year, HTML `s-maxage=300` with stale-while-revalidate, data 60 s. No CSP yet, because inline scripts exist.
+- Cache rules are in `_headers`: hashed bundles and fonts immutable for a year, HTML `s-maxage=300` with stale-while-revalidate, data 60 s. The preview generates baseline security headers, same-origin frame protection, and a report-only CSP (not enforced) while inline scripts and third-party embeds remain. See [security-header rollout](security-headers.md); live GitHub Pages does not inherit these headers.
 
 ## Rollback
 Delete `astro/`, `.github/workflows/astro-checks.yml` and `tests/test_astro_scaffold.py`. Nothing else was touched.
