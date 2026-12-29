@@ -31,6 +31,18 @@ class Scaffold(unittest.TestCase):
         worker = (ASTRO / "worker" / "index.js").read_text(encoding="utf-8")
         self.assertIn("X-Robots-Tag", worker)
         self.assertIn("if (!env.PREVIEW) return res;", worker, "production responses stay untouched")
+        # The Worker forwards the actual asset response headers rather than reconstructing them.
+        smoke = """import assert from 'node:assert/strict';
+        import worker from './astro/worker/index.js';
+        import {headers} from './astro/scripts/prepare-legacy.mjs';
+        const h=Object.fromEntries(headers([]).split('\\n\\n')[0].split('\\n').slice(1).map(x=>x.trim().split(/: (.*)/).slice(0,2)));
+        const asset=()=>new Response('page',{headers:h});
+        for (const PREVIEW of [undefined,'1']) {const out=await worker.fetch(new Request('https://preview.example.test/'),{PREVIEW,ASSETS:{fetch:async r=>{assert.equal(new URL(r.url).pathname,'/index.html');return asset();}}});
+          for (const [k,v] of Object.entries(h))assert.equal(out.headers.get(k),v);
+          assert.equal(out.headers.get('X-Robots-Tag'),PREVIEW?'noindex, nofollow':null);}
+        """
+        run = subprocess.run(["node", "--input-type=module", "-e", smoke], capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(run.returncode, 0, run.stderr)
         wf = (ROOT / ".github" / "workflows" / "astro-preview.yml").read_text(encoding="utf-8")
         self.assertIn("--config wrangler.preview.jsonc", wf)
         self.assertIn("workflow_dispatch", wf)
@@ -79,6 +91,24 @@ class Packaging(unittest.TestCase):
         h = (out / "_headers").read_text(encoding="utf-8")
         self.assertIn("/assets/js/*\n  Cache-Control: public, max-age=31536000, immutable", h)
         self.assertIn("X-Content-Type-Options: nosniff", h)
+        self.assertIn("X-Frame-Options: SAMEORIGIN", h)
+        self.assertIn("Referrer-Policy: strict-origin-when-cross-origin", h)
+        self.assertIn("Permissions-Policy: camera=(), microphone=(), payment=(), usb=()", h)
+        self.assertNotRegex(h, r"(?im)^\s*content-security-policy:", "no enforcing CSP before a separate compatibility review")
+        csp = re.search(r"(?im)^\s*content-security-policy-report-only: ([^\n]+)$", h).group(1)
+        directives = {row.strip().split()[0]: row.strip().split()[1:] for row in csp.split(";")}
+        self.assertEqual(directives["object-src"], ["'none'"])
+        self.assertIn("'self'", directives["frame-src"], "same-origin 3D viewers must remain allowed")
+        for origin in ("https://www.youtube-nocookie.com", "https://platform.twitter.com", "https://*.tradingview.com", "https://obviouslater.com", "https://accounts.google.com"):
+            self.assertIn(origin, directives["frame-src"])
+        self.assertIn("https://cdn.jsdelivr.net", directives["script-src"], "Cesium maps load from this CDN")
+        self.assertIn("https:", directives["connect-src"], "weather, map, membership and other data APIs use HTTPS")
+        self.assertIn("'unsafe-inline'", directives["script-src"], "existing first-party inline scripts have not been ported to nonces/hashes")
+        self.assertIn("blob:", directives["worker-src"])
+        self.assertNotIn("report-uri", directives, "do not collect reader data without a reviewed destination")
+        self.assertNotIn("report-to", directives)
+        self.assertIn(csp, (ROOT / "docs" / "security-headers.md").read_text(encoding="utf-8"), "documented Cloudflare value must match generated policy")
+        self.assertTrue(all(len(line) <= 2000 for line in h.splitlines()), "Cloudflare static asset header-line limit")
         self.assertEqual(len(re.findall(r"^/\*\n", h, re.M)), 1)
         self.assertNotIn("Cache-Control", h.split("\n\n")[0], "the catch-all rule must not set Cache-Control: rules merge")
         r = (out / "_redirects").read_text(encoding="utf-8")
