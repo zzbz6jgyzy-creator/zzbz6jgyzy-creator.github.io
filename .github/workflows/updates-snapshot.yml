@@ -49,7 +49,8 @@ jobs:
             git commit --amend --no-edit
           fi
           node scripts/build-tracker-snapshots.mjs --page updates
-          git add data/updates-extras.json updates.html
+          python3 scripts/refresh-tracker-seo.py updates.html
+          git add data/updates-extras.json updates.html sitemap.xml
           if git diff --cached --quiet && git diff --quiet origin/main HEAD; then
             echo "No firmware change"
           else
