@@ -8,3 +8,17 @@ compatibility_date = "2025-10-01"
 [[kv_namespaces]]
 binding = "BOARDS"
 id = "ef52bf8877034d3fa713efcb9f86eb1e"
+
+[[ratelimits]]
+name = "BOARD_READ_LIMITER"
+namespace_id = "290861"
+  [ratelimits.simple]
+  limit = 120
+  period = 60
+
+[[ratelimits]]
+name = "BOARD_WRITE_LIMITER"
+namespace_id = "290862"
+  [ratelimits.simple]
+  limit = 10
+  period = 60
