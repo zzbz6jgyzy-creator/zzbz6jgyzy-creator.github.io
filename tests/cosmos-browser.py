@@ -151,6 +151,10 @@ async def reduced_motion_flight(browser,route_ctx):
  await page.goto(SITE+'/mission-control.html',wait_until='domcontentloaded');await page.locator('#earth-enter').click()
  await page.wait_for_function('window.__earthPreview?.getState().ready&&window.__earthPreview.getState().cosmos?.skyReady',timeout=100000)
  assert (await page.evaluate(STATE))['paused']
+ # Camera coordinates follow the celestial anchor. Freeze the simulated UTC so an asynchronous
+ # texture redraw cannot move Mars during this test of input inertia, not orbital motion.
+ fixed=await page.evaluate("window.__earthPreview.setTimeDate(window.__earthPreview.getState().time.ms)")
+ assert not fixed['live'] and fixed['speed']==0
  await page.evaluate("window.__earthPreview.setScale('Mars')");await wait_state(page,"s.focus==='Mars'&&s.flight.mode==='orbit'",timeout=60000)
  assert not (await page.evaluate(STATE))['travelling'],'reduced motion must not animate a trip'
  await page.evaluate("document.getElementById('earth-canvas').focus()");await page.keyboard.press('f');await wait_state(page,"s.flight.mode==='free'");a=(await page.evaluate(STATE))['cameraKm']
