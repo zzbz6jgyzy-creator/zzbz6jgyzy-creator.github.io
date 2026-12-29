@@ -23,6 +23,17 @@ def squash(s):
 
 
 class Render(unittest.TestCase):
+    def test_story_body_bounds_accept_title_first_and_legacy_templates(self):
+        for heading in ('<h1>Old title</h1>',
+                        '<p class="eyebrow">Old tag</p><h1>Old title</h1>'):
+            shell = ('<header><h1>Site masthead</h1></header>'
+                     '<article class="article rs-article">\n' + heading +
+                     '<p>Old text</p><!-- seo:about --></article>')
+            start, end = ra.na.article_body_bounds(shell)
+            self.assertEqual(shell[start:end], heading + '<p>Old text</p>')
+        with self.assertRaises(ValueError):
+            ra.na.article_body_bounds('<article class="article"><h1>Missing end</h1></article>')
+
     def test_basic_page(self):
         p = page("## A section\n\n- one [a](https://example.com/a)\n- two\n")
         self.assertIn("<h1>A headline that states the news</h1>", p)

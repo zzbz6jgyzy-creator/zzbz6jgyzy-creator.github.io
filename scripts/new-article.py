@@ -35,13 +35,33 @@ def label(date_iso):
     return f"{d.day} {d.strftime('%b %Y')}"
 
 
+def article_body_bounds(page):
+    """Find the replaceable body in legacy and current Dispatch shells."""
+    article = re.search(r'<article\b[^>]*\bclass="[^"]*\barticle\b[^"]*"[^>]*>', page)
+    if not article:
+        raise ValueError("Dispatch template has no story article")
+    end = page.find("<!-- seo:about -->", article.end())
+    close = page.find("</article>", article.end())
+    if not article.end() < end < close:
+        raise ValueError("Dispatch template has no story end marker")
+    # Keep body replacement inside the story, not the navigation or related links.
+    start = re.search(r'<p class="eyebrow">|<h1(?:\s[^>]*)?>', page[article.end():end])
+    if not start:
+        raise ValueError("Dispatch template has no story heading")
+    return article.end() + start.start(), end
+
+
 def skeleton(articles):
     for a in articles:
         p = ROOT / a["url"].lstrip("/")
         if not p.exists():
             continue
         s = p.read_text(encoding="utf-8")
-        if "figure-video" not in s and "twitter-tweet" not in s and "<!-- seo:about -->" in s:
+        if "figure-video" not in s and "twitter-tweet" not in s:
+            try:
+                article_body_bounds(s)
+            except ValueError:
+                continue
             return a, s
     sys.exit("no text-only article to use as a skeleton")
 
@@ -115,8 +135,7 @@ def build(args):
 
     # breadcrumb + body
     page = re.sub(r'(<li aria-current="page">)[^<]*(</li>)', lambda m: m.group(1) + html.escape(args.title) + m.group(2), page, count=1)
-    start = page.index('<p class="eyebrow">')
-    end = page.index("<!-- seo:about -->")
+    start, end = article_body_bounds(page)
     body = (
         f'<p class="eyebrow">{html.escape(args.tag)} · {label(when)}</p>\n'
         f"          <h1>{html.escape(args.title)}</h1>\n"
