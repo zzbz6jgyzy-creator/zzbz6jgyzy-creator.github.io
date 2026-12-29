@@ -71,6 +71,7 @@ async def main():
      await page.evaluate('scrollTo(0,0)');await page.screenshot(path=str(OUT/f'{view}-{width}.png'),full_page=True)
     checks.append([width,view])
    await page.locator('[data-view=agenda]').click()
+   assert await page.locator('#cs-results .cs-static-detail').count()==0,'Interactive agenda should not duplicate hidden event details'
    if width==390:
     await page.locator('#cs-category').select_option('Spacewalk')
     await expect(page.locator('#cs-results [data-event-card="iss-us-eva-102"]')).to_have_count(0)

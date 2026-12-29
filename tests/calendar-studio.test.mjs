@@ -159,3 +159,12 @@ test('provider deep-link aliases resolve canonical launch IDs without confusing 
  assert.equal(M.resolveEvent(rows,'ll2-'),undefined);
  assert.equal(M.resolveEvent(rows,null),undefined);
 });
+
+test('static event cards keep unique details and sources but avoid duplicating summary; interactive cards defer the hidden detail markup',()=>{
+ const e={...event,title:'Unique test title',note:'Unique summary text',where:'Unique location',origin:'Editorial calendar',sources:[{href:'https://example.com/source',label:'Source'}]};
+ const staticCard=V.card(e,state,now),interactive=V.card(e,{...state,enhanced:true},now),modal=V.detail(e,'UTC',now);
+ for(const t of ['Unique test title','Unique summary text','Unique location']){assert.ok(staticCard.includes(t));assert.ok(interactive.includes(t));assert.ok(modal.includes(t))}
+ assert.equal(staticCard.split('Unique summary text').length,2);
+ assert.match(staticCard,/cs-static-detail/);assert.match(staticCard,/https:\/\/example\.com\/source/);assert.match(staticCard,/Timing precision/);
+ assert.doesNotMatch(interactive,/cs-static-detail/);assert.match(modal,/https:\/\/example\.com\/source/);
+});
