@@ -176,6 +176,51 @@ def inject_updated(src, published, revised):
     return src
 
 
+# Durable, editorially chosen resource links. These are navigation to living
+# context, not updates to what an archived news article reported. Keep this
+# source map out of generated HTML/registry files so the Markdown renderer
+# cannot lose the links.
+CONTEXT_LINKS = {
+    'dispatch/tesla-q4-2026-deliveries-preview-483901-to-beat-2023-record-497100-for-best-quarter.html': (
+        'The year-to-date total comes from',
+        'Compare every published quarter and the next release in our <a href="/production.html">Tesla production and deliveries tracker</a>.'),
+    'dispatch/starship-flight-16-catches-ship-43-completes-first-full-recovery-of-orbital-rocket.html': (
+        'SpaceX confirmed the catch',
+        'For background on the milestone, our <a href="/explainers/booster-catch.html">booster-catch explainer</a> explains the concept and shows the previous flight records.'),
+    'dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html': (
+        'The ministry did not disclose',
+        'Follow the <a href="/fsd.html?country=SA#map">Saudi Arabia entry in the global FSD tracker</a> for subsequent confirmed changes to testing, approvals and availability.'),
+    'dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html': (
+        'The rollout follows an updated notice',
+        'Follow the <a href="/fsd.html?country=SE#map">Sweden entry in the global FSD tracker</a> and compare national decisions in the <a href="/fsd-europe.html">European approval tracker</a>.'),
+    'dispatch/tesla-robotaxi-next-cities-vegas-jacksonville-phoenix.html': (
+        'The <a href="https://x.com/Tesla/status/2128604219531989330">post</a> went up',
+        'Follow evidence as it develops in our city trackers for <a href="/cybercab-cities/las-vegas.html">Las Vegas</a>, <a href="/cybercab-cities/jacksonville.html">Jacksonville</a> and <a href="/cybercab-cities/phoenix.html">Phoenix</a>.'),
+    'dispatch/finland-fsd-eleventh-eu.html': (
+        'Traficom <a href=',
+        'Follow national approval sources and subsequent changes on our <a href="/fsd-europe/finland.html">Tesla Assisted Driving in Finland tracker</a>.'),
+    'dispatch/latvia-fsd-tenth-eu.html': (
+        "Tesla's European account posted",
+        'Follow national approval sources and subsequent changes on our <a href="/fsd-europe/latvia.html">Tesla Assisted Driving in Latvia tracker</a>.'),
+}
+
+
+def inject_context_links(src, rel):
+    spec = CONTEXT_LINKS.get(rel)
+    if not spec:
+        return src
+    # Strip exactly our own block so repeated builds are idempotent.
+    src = re.sub(r'\n?  <!-- seo:context-links -->.*?<!-- /seo:context-links -->', '', src, flags=re.S)
+    start, body = spec
+    block = '\n  <!-- seo:context-links --><p>' + body + '</p><!-- /seo:context-links -->'
+    target = re.search(r'<p>' + re.escape(start) + r'.*?</p>', src, flags=re.S)
+    # A rewritten Markdown article can change the wording. The current
+    # resource remains useful; keep it in the article as a final link.
+    if target:
+        return src[:target.end()] + block + src[target.end():]
+    return re.sub(r'</article>', lambda m: block + m[0], src, count=1)
+
+
 def articles():
     data = json.load(open(os.path.join(ROOT, "data", "articles.json")))
     publisher = org()
@@ -267,6 +312,7 @@ def articles():
         new = inject_nav(new, short)
         new = inject_about(new)
         new = inject_updated(new, a["date"], revised)
+        new = inject_context_links(new, a["url"].lstrip("/"))
         new = seo_lib.drop_handwritten_newsarticle(new)
         new = seo_lib.ensure_twitter_image(new)
         new = seo_lib.ensure_twitter_creator(new)

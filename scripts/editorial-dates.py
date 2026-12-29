@@ -2,6 +2,8 @@
 import datetime
 import functools
 import hashlib
+import json
+from pathlib import Path
 from html.parser import HTMLParser
 import re
 import subprocess
@@ -14,7 +16,7 @@ BLOCKS = [('seo:nav','/seo:nav'), ('seo:about','/seo:about'),
           # 83 stories "Updated", and the redesign moves it below the lead photo.
           ('rs:tools','/rs:tools'),
           ('seo:updated','/seo:updated'), ('seo:disclosure','/seo:disclosure'),
-          ('seo:topic-stories','/seo:topic-stories'),
+          ('seo:topic-stories','/seo:topic-stories'), ('seo:context-links','/seo:context-links'),
           ('seo:ld','/seo:ld')]
 # Furniture-only commits must not move sitemap lastmod or dateModified.
 BOT_SUBJECT = re.compile(
@@ -228,13 +230,107 @@ def git_file_date(root, path):
     return None
 
 
+def observation_stamp(value):
+    """Normalise an audited provider timestamp or date to UTC for comparison."""
+    if isinstance(value, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', value):
+        value += 'T00:00:00Z'
+    return timestamp(value)
+
+
+def latest_observation_change(rows, date_field, values):
+    """Date of the latest *change* in the measured values, not the last poll.
+
+    History rows with different timestamps but identical measurements do not
+    move lastmod. Retain the first observation of the newest distinct value.
+    A first observed value is meaningful when that is all the history has.
+    """
+    dated = [(observation_stamp(row.get(date_field)), row) for row in rows
+             if isinstance(row, dict)]
+    dated = sorted(((t, row) for t, row in dated if t is not None), key=lambda x: x[0])
+    previous = None
+    changed = None
+    for t, row in dated:
+        current = values(row)
+        if current is None:
+            continue
+        # Some histories retain a source-observed change marker before
+        # reducing samples. Trust it only when it is a valid, nonfuture
+        # observation relative to the row carrying it.
+        recorded = observation_stamp(row.get('changedAt'))
+        if recorded is not None and recorded <= t:
+            if changed is None or recorded > changed:
+                changed = recorded
+        elif changed is None or current != previous:
+            changed = t
+        previous = current
+    return changed.astimezone(datetime.timezone.utc).isoformat().replace('+00:00', 'Z') if changed else None
+
+
+def read_snapshot(root, path):
+    try:
+        return json.loads((Path(root) / path).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+
+
+def max_observation_date(*dates):
+    valid = [(observation_stamp(d), d) for d in dates if observation_stamp(d) is not None]
+    return max(valid, key=lambda x: x[0])[1] if valid else None
+
+
+def tracker_observed_date(root, rel):
+    """Source-owned history, including substantive automated snapshots.
+
+    Deliberately separate this from git author/subject filtering: scheduled
+    updates are often the actual content of a tracker, not page furniture.
+    The inputs are provider snapshots, not the build clock.
+    """
+    if rel == 'updates.html':
+        rows = list(read_snapshot(root, 'data/updates-history.json').get('snapshots', []))
+        live = read_snapshot(root, 'updates-live.json')
+        if live.get('updated') and isinstance(live.get('versions'), list):
+            rows.append({'t': live['updated'], 'fleet': live.get('fleet'),
+                         'v': {v['id']: [v.get('count', 0), v.get('countryCounts') or {}]
+                               for v in live['versions'] if isinstance(v, dict) and 'id' in v}})
+        return latest_observation_change(rows, 't', lambda row:
+            (row.get('fleet'), row.get('v')) if isinstance(row.get('v'), dict) and row['v'] else None)
+    if rel == 'cybercab.html':
+        registry = read_snapshot(root, 'data/robotaxi-tx.json')
+        observations = list(registry.get('observations', []))
+        key = lambda row: tuple(row.get(k) for k in ('cybercab', 'modelY', 'other')) if 'cybercab' in row else None
+        # Merge daily and intraday records into one history. A truncated
+        # intraday log cannot restamp a count that had already been recorded.
+        observed_days = {row.get('date') for row in observations if isinstance(row, dict)}
+        observations.extend({**row, 'at': row.get('date')} for row in registry.get('history', [])
+                            if isinstance(row, dict) and row.get('date') not in observed_days)
+        tx = latest_observation_change(observations, 'at', key)
+        fleet = read_snapshot(root, 'data/robotaxi-fleet.json').get('history', [])
+        regions = latest_observation_change(fleet, 'date', lambda row:
+            {k: v.get('count') for k, v in row.items() if isinstance(v, dict) and 'count' in v} or None)
+        cities = read_snapshot(root, 'data/robotaxi-areas-history.json').get('cities', {})
+        area_events = [event.get('date') for city in cities.values() if isinstance(city, dict)
+                       for event in city.get('log', []) if isinstance(event, dict)]
+        return max_observation_date(tx, regions, *area_events)
+    if rel == 'starlink.html':
+        rows = list(read_snapshot(root, 'data/starlink-history.json').get('snapshots', []))
+        try:
+            live_src = (Path(root) / 'starlink-live.js').read_text(encoding='utf-8')
+            live = json.loads(live_src[live_src.index('{'):live_src.rindex('}') + 1])
+            rows.append({'updated': live.get('updated'), **live.get('totals', {})})
+        except (OSError, ValueError, TypeError):
+            pass
+        counts = ('launched', 'inOrbit', 'working', 'operational')
+        return latest_observation_change(rows, 'updated', lambda row:
+            tuple(row[k] for k in counts) if all(k in row for k in counts) else None)
+    return None
+
+
 def tracker_date(root, rel):
     sources = TRACKER_SOURCES.get(rel)
     if not sources:
         return None
     dates = [git_file_date(root, p) for p in sources]
-    dates = [d for d in dates if d]
-    return max(dates) if dates else None
+    return max_observation_date(tracker_observed_date(root, rel), *dates)
 
 
 @functools.lru_cache(maxsize=None)
@@ -242,7 +338,7 @@ def page_revision_date(root, path, current_source):
     """Honest lastmod for a non-article page: tracker data files, else main-copy git history."""
     rel = path.replace('\\', '/')
     data_date = tracker_date(root, rel)
-    initial = timestamp(data_date) if data_date else None
+    initial = observation_stamp(data_date) if data_date else None
     def git(*args):
         return subprocess.run(['git', *args], cwd=root, capture_output=True)
     shallow = git('rev-parse', '--is-shallow-repository')
