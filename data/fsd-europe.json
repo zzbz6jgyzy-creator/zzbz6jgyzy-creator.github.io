@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-29",
-  "revision": "europe-2026-12-29-austria-legal-process",
+  "revision": "europe-2026-12-29-sweden-existing-vehicle-exemption",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -1062,9 +1062,10 @@
         "status": "recorded",
         "date": "2026-12-28",
         "evidence": [
-          "s-transportstyrelsen-sweden-recognition-20261228"
+          "s-transportstyrelsen-sweden-recognition-20261228",
+          "s-teknikveckan-sweden-exemption-20261229"
         ],
-        "reviewedAt": "2026-12-28"
+        "reviewedAt": "2026-12-29"
       },
       "availability": {
         "status": "rolling_out",
@@ -1085,16 +1086,17 @@
         "hardware": "HW4 / AI4 or later (RDW guidance)",
         "software": null,
         "model": null,
-        "note": "RDW describes eligibility for HW4 / AI4 or later. Sweden’s Transport Agency provides a route for manufacturers to apply for an exemption from registration inspection for a defined group of existing vehicles; the grant of an exemption for specific Tesla vehicles has not been confirmed here. The driver remains responsible.",
+        "note": "Teknikveckan reported on 29 December that the Swedish Transport Agency confirmed Tesla applied on 22 December and that an exemption from registration inspection for specified existing Tesla vehicles had been granted (case TSV 2026-13861). The grant date and case document have not been independently obtained. Reported earliest production dates and type-approval IDs: Model 3 — 1 July 2023 (e4*2007/46*1293*32); Model Y GFBB (Berlin) — 7 April 2024 (e4*2007/46*1293*35); Model Y GFSH (Shanghai) — 28 March 2024 (e4*2007/46*1293*35); Model Y SP — 7 May 2024 (e4*2018/858*00135*10); Model S/X — 27 January 2023 (e4*2018/858*00086*04); Model S Plaid — 1 June 2025 (e4*KS18/858*00070*00). Build date alone does not establish entitlement: the applicable type approval, HW4 / AI4 or later, eligible software and package are required. Tesla must communicate vehicle eligibility; no Swedish build, first customer installation or existing-car rollout date is independently verified. The driver remains responsible.",
         "evidence": [
           "s-transportstyrelsen-sweden-conditions-20261228",
           "s-rdw-tad-eu-process-20261215",
           "s-tesla-sweden-rollout-20261228",
-          "s-c55a052f27a6"
+          "s-c55a052f27a6",
+          "s-teknikveckan-sweden-exemption-20261229"
         ]
       },
       "context": {
-        "summary": "Swedish national recognition on 28 December; rollout announced.",
+        "summary": "Swedish national recognition and rollout announcement, 28 December; registration-inspection exemption for specified existing cars confirmed to Teknikveckan on 29 December.",
         "evidence": [
           "s-transportstyrelsen-sweden-recognition-20261228",
           "s-tesla-sweden-rollout-20261228",
@@ -1102,10 +1104,11 @@
           "s-rdw-tad-eu-process-20261215",
           "s-6e10a62f6935",
           "s-ceb8f4f6d674",
-          "s-ddf43be4eb49"
+          "s-ddf43be4eb49",
+          "s-teknikveckan-sweden-exemption-20261229"
         ],
-        "reviewedAt": "2026-12-28",
-        "note": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. RDW describes eligibility for HW4 / AI4 or later. Sweden’s Transport Agency provides a route for manufacturers to apply for an exemption from registration inspection for a defined group of existing vehicles; the grant of an exemption for specific Tesla vehicles has not been confirmed here. The driver remains responsible."
+        "reviewedAt": "2026-12-29",
+        "note": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. Tesla Europe announced that rollout starts in Sweden on 28 December. This is a manufacturer-announced staged rollout; no first customer installation, specific Swedish build or completion date has been independently verified. Teknikveckan reports that Sweden’s Transport Agency directly confirmed the grant of Tesla’s registration-inspection exemption for specified existing vehicles, case TSV 2026-13861, after a 22 December application. The report lists six production-date/type-approval combinations for Model 3, Y, S and X, not a blanket grant for every car. The grant date and underlying case record have not been independently obtained. This does not confirm delivery of software to existing cars."
       },
       "sourceIds": [
         "s-transportstyrelsen-sweden-recognition-20261228",
@@ -1115,7 +1118,8 @@
         "s-c55a052f27a6",
         "s-6e10a62f6935",
         "s-ceb8f4f6d674",
-        "s-ddf43be4eb49"
+        "s-ddf43be4eb49",
+        "s-teknikveckan-sweden-exemption-20261229"
       ],
       "status": "approved",
       "stage": "live",
@@ -1156,6 +1160,10 @@
         {
           "label": "tad-tracker",
           "url": "https://tad-tracker.eu/en/"
+        },
+        {
+          "label": "Teknikveckan, 29 Dec: Swedish Transport Agency response on exemption TSV 2026-13861",
+          "url": "https://teknikveckan.se/gront-ljus-for-tad-i-teslor-som-redan-rullar-pa-svenska-vagar/"
         }
       ]
     },
@@ -2449,6 +2457,14 @@
   ],
   "sources": [
     {
+      "id": "s-teknikveckan-sweden-exemption-20261229",
+      "url": "https://teknikveckan.se/gront-ljus-for-tad-i-teslor-som-redan-rullar-pa-svenska-vagar/",
+      "label": "Teknikveckan, 29 Dec: Swedish Transport Agency response on exemption TSV 2026-13861",
+      "type": "media",
+      "publishedAt": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
       "id": "s-bmimi-tad-20261229",
       "url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/",
       "label": "Austrian mobility ministry (BMIMI), 29 Dec: TAD road use, EU vote and existing-vehicle approval",
@@ -3002,6 +3018,21 @@
   ],
   "events": [
     {
+      "id": "event-sweden-existing-cars-exemption-20261229",
+      "date": "2026-12-29",
+      "precision": "day",
+      "country": "SE",
+      "type": "statement",
+      "summary": "Teknikveckan reports that Sweden’s Transport Agency directly confirmed the grant of Tesla’s registration-inspection exemption for specified existing vehicles, case TSV 2026-13861, after a 22 December application. The report lists six production-date/type-approval combinations for Model 3, Y, S and X, not a blanket grant for every car. The grant date and underlying case record have not been independently obtained. This does not confirm delivery of software to existing cars.",
+      "evidence": [
+        "s-teknikveckan-sweden-exemption-20261229",
+        "s-transportstyrelsen-sweden-conditions-20261228",
+        "s-rdw-tad-eu-process-20261215"
+      ],
+      "sourceType": "media",
+      "reviewedAt": "2026-12-29"
+    },
+    {
       "id": "event-austria-road-use-20261229",
       "date": "2026-12-29",
       "precision": "day",
@@ -3533,6 +3564,14 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-29",
+      "code": "SE",
+      "type": "statement",
+      "text": "Teknikveckan reports that Sweden’s Transport Agency directly confirmed the grant of Tesla’s registration-inspection exemption for specified existing vehicles, case TSV 2026-13861, after a 22 December application. The report lists six production-date/type-approval combinations for Model 3, Y, S and X, not a blanket grant for every car. The grant date and underlying case record have not been independently obtained. This does not confirm delivery of software to existing cars.",
+      "source": "https://teknikveckan.se/gront-ljus-for-tad-i-teslor-som-redan-rullar-pa-svenska-vagar/",
+      "evidence": "media"
+    },
     {
       "date": "2026-12-29",
       "code": "AT",
