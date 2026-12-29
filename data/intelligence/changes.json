@@ -1,40 +1,6 @@
 {
-  "updated": "2026-12-29T19:11:43.526Z",
+  "updated": "2026-12-29T21:19:35.184Z",
   "changes": [
-    {
-      "type": "changed",
-      "factId": "spacex-launches:event:iss-us-eva-104",
-      "topic": "spacex-launches",
-      "tracker": "launches",
-      "field": "event:iss-us-eva-104",
-      "previous": "2026-12-29T12:30:00.000Z|net",
-      "next": "2026-12-29T12:06:00.000Z|done",
-      "at": "2026-12-29T19:03:05.000Z",
-      "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-      "sourceUrl": "",
-      "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-      "summary": "ISS U.S. Spacewalk 104 · finish pump installation changed from 2026-12-29T12:30:00.000Z|net to 2026-12-29T12:06:00.000Z|done.",
-      "title": "ISS U.S. Spacewalk 104 · finish pump installation",
-      "id": "changed|spacex-launches:event:iss-us-eva-104|2026-12-29T19:03:05.000Z|2026-12-29T12:06:00.000Z|done"
-    },
-    {
-      "type": "changed",
-      "factId": "spacex-launches:event:artemis-iii-short-stack-rollout",
-      "topic": "spacex-launches",
-      "tracker": "launches",
-      "field": "event:artemis-iii-short-stack-rollout",
-      "previous": "2026-12-28T11:00:00.000Z|net",
-      "next": "2026-12-28T11:00:00.000Z|done",
-      "at": "2026-12-29T19:03:05.000Z",
-      "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-      "sourceUrl": "",
-      "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-      "summary": "Artemis III · SLS short-stack rollout changed from 2026-12-28T11:00:00.000Z|net to 2026-12-28T11:00:00.000Z|done.",
-      "title": "Artemis III · SLS short-stack rollout",
-      "id": "changed|spacex-launches:event:artemis-iii-short-stack-rollout|2026-12-29T19:03:05.000Z|2026-12-28T11:00:00.000Z|done"
-    },
     {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.45.100.1",

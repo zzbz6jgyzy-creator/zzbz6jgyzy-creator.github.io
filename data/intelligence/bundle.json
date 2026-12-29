@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-29T19:11:43.526Z",
+  "generatedAt": "2026-12-29T21:19:35.184Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -383,40 +383,6 @@
     }
   ],
   "changes": [
-    {
-      "type": "changed",
-      "factId": "spacex-launches:event:iss-us-eva-104",
-      "topic": "spacex-launches",
-      "tracker": "launches",
-      "field": "event:iss-us-eva-104",
-      "previous": "2026-12-29T12:30:00.000Z|net",
-      "next": "2026-12-29T12:06:00.000Z|done",
-      "at": "2026-12-29T19:03:05.000Z",
-      "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-      "sourceUrl": "",
-      "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-      "summary": "ISS U.S. Spacewalk 104 · finish pump installation changed from 2026-12-29T12:30:00.000Z|net to 2026-12-29T12:06:00.000Z|done.",
-      "title": "ISS U.S. Spacewalk 104 · finish pump installation",
-      "id": "changed|spacex-launches:event:iss-us-eva-104|2026-12-29T19:03:05.000Z|2026-12-29T12:06:00.000Z|done"
-    },
-    {
-      "type": "changed",
-      "factId": "spacex-launches:event:artemis-iii-short-stack-rollout",
-      "topic": "spacex-launches",
-      "tracker": "launches",
-      "field": "event:artemis-iii-short-stack-rollout",
-      "previous": "2026-12-28T11:00:00.000Z|net",
-      "next": "2026-12-28T11:00:00.000Z|done",
-      "at": "2026-12-29T19:03:05.000Z",
-      "evidence": "independently_corroborated",
-      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-      "sourceUrl": "",
-      "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-      "summary": "Artemis III · SLS short-stack rollout changed from 2026-12-28T11:00:00.000Z|net to 2026-12-28T11:00:00.000Z|done.",
-      "title": "Artemis III · SLS short-stack rollout",
-      "id": "changed|spacex-launches:event:artemis-iii-short-stack-rollout|2026-12-29T19:03:05.000Z|2026-12-28T11:00:00.000Z|done"
-    },
     {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.45.100.1",
@@ -2739,14 +2705,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-29T19:03:05.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2760,14 +2726,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-29T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-29T13:50:51.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2781,35 +2747,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-29T19:11:43.526Z",
+      "lastChecked": "2026-12-29T21:19:35.184Z",
       "lastVerified": "2026-12-29T18:57:37.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2818,87 +2784,87 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.432Z",
-      "finished": "2026-12-29T19:11:43.509Z"
+      "started": "2026-12-29T21:19:35.154Z",
+      "finished": "2026-12-29T21:19:35.160Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.509Z",
-      "finished": "2026-12-29T19:11:43.509Z"
+      "started": "2026-12-29T21:19:35.160Z",
+      "finished": "2026-12-29T21:19:35.160Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.509Z",
-      "finished": "2026-12-29T19:11:43.509Z"
+      "started": "2026-12-29T21:19:35.160Z",
+      "finished": "2026-12-29T21:19:35.161Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.509Z",
-      "finished": "2026-12-29T19:11:43.518Z"
+      "started": "2026-12-29T21:19:35.161Z",
+      "finished": "2026-12-29T21:19:35.173Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.518Z",
-      "finished": "2026-12-29T19:11:43.521Z"
+      "started": "2026-12-29T21:19:35.173Z",
+      "finished": "2026-12-29T21:19:35.177Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.521Z",
-      "finished": "2026-12-29T19:11:43.521Z"
+      "started": "2026-12-29T21:19:35.177Z",
+      "finished": "2026-12-29T21:19:35.178Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.522Z",
-      "finished": "2026-12-29T19:11:43.522Z"
+      "started": "2026-12-29T21:19:35.178Z",
+      "finished": "2026-12-29T21:19:35.179Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.522Z",
-      "finished": "2026-12-29T19:11:43.523Z"
+      "started": "2026-12-29T21:19:35.179Z",
+      "finished": "2026-12-29T21:19:35.179Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.523Z",
-      "finished": "2026-12-29T19:11:43.523Z"
+      "started": "2026-12-29T21:19:35.179Z",
+      "finished": "2026-12-29T21:19:35.179Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.523Z",
-      "finished": "2026-12-29T19:11:43.524Z"
+      "started": "2026-12-29T21:19:35.179Z",
+      "finished": "2026-12-29T21:19:35.181Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.524Z",
-      "finished": "2026-12-29T19:11:43.526Z"
+      "started": "2026-12-29T21:19:35.181Z",
+      "finished": "2026-12-29T21:19:35.184Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.526Z",
-      "finished": "2026-12-29T19:11:43.526Z"
+      "started": "2026-12-29T21:19:35.184Z",
+      "finished": "2026-12-29T21:19:35.184Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-29T19:11:43.526Z",
-      "finished": "2026-12-29T19:11:43.526Z"
+      "started": "2026-12-29T21:19:35.184Z",
+      "finished": "2026-12-29T21:19:35.184Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-29T19:11:43.526Z",
+    "generatedAt": "2026-12-29T21:19:35.184Z",
     "factCount": 27,
-    "changeCount": 135,
+    "changeCount": 133,
     "conflictCount": 3,
     "issues": [
       {
