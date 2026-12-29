@@ -44,7 +44,29 @@ const sdJSON = (() => {
     // Lead image: card image, else the article's og:image / first image, else a licensed site image from another card
     const img = $("[data-hv-img]");
     const fallback = (cards.find((c) => c.img) || {}).img || "/assets/dispatch/cybercab-austin-poster.jpg";
-    const setImg = (src) => { if (img.getAttribute("src") === src) return; if (img.parentNode && img.parentNode.tagName === "PICTURE") img.parentNode.querySelectorAll("source").forEach((x) => x.remove()); img.alt = L.h.trim(); img.src = src; img.onerror = () => { img.onerror = null; img.src = fallback; }; };
+    const setImg = (src) => {
+      img.alt = String(L.imageAlt || L.h).trim();
+      if (img.getAttribute("src") === src) return;
+      const picture = img.parentNode?.tagName === "PICTURE" ? img.parentNode : null;
+      const removeSources = () => picture?.querySelectorAll("source").forEach((x) => x.remove());
+      removeSources();
+      // The refresh feed lists only derivatives verified by the same builder as the saved hero.
+      // No guessed image URLs, and older feeds without metadata still retain a JPEG fallback.
+      if (picture && src === L.img && L.imageSets) {
+        const sizes = "(min-width: 1100px) 820px, (min-width: 760px) calc(100vw - 56px), 100vw";
+        for (const fmt of ["avif", "webp"]) {
+          const srcset = L.imageSets[fmt];
+          if (typeof srcset !== "string" || !srcset.trim()) continue;
+          const source = document.createElement("source");
+          source.type = "image/" + fmt;
+          source.srcset = srcset;
+          source.sizes = sizes;
+          picture.insertBefore(source, img);
+        }
+      }
+      img.onerror = () => { img.onerror = null; removeSources(); img.src = fallback; };
+      img.src = src;
+    };
     if (sameLead) { /* lead image already rendered */ } else if (L.img) setImg(L.img);
     else fetch(L.href, { cache: "no-cache" }).then((r) => r.text()).then((h) => {
       const d = new DOMParser().parseFromString(h, "text/html");

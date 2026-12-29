@@ -44,6 +44,18 @@ const creditFor = (url) => {
 };
 // "10 Dec · By Alex R · 8 min read" under the lead headline.
 const leadMeta = (a) => [a && a.date ? day(new Date(a.date)) : "", a && a.author ? "By " + a.author : "", a && a.minutes ? a.minutes + " min read" : ""].filter(Boolean).join(" · ");
+// Only advertise variants actually present in the checkout, including for a refreshed lead.
+const pictureSets = (src) => {
+  const sets = {};
+  if (/^\/assets\/.+\.(jpe?g|png)$/i.test(src)) {
+    const base = src.replace(/\.(jpe?g|png)$/i, ""), dir = path.join(R, path.dirname(src)), stem = path.basename(base);
+    for (const fmt of ["avif", "webp"]) {
+      const ws = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).map((f) => (f.match(new RegExp("^" + stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "-(\\d+)w\\." + fmt + "$")) || [])[1]).filter(Boolean).map(Number).filter((w) => w <= 1600).sort((a, b) => a - b);
+      if (ws.length) sets[fmt] = ws.map((w) => `${base}-${w}w.${fmt} ${w}w`).join(", ");
+    }
+  }
+  return sets;
+};
 // A small feed for home-v2.js, written from the same cards as the page, so the browser no longer downloads all of
 // dispatch.html and data/articles.json to repaint the lead, the supporting stories and the headline pairing.
 {
@@ -53,8 +65,8 @@ const leadMeta = (a) => [a && a.date ? day(new Date(a.date)) : "", a && a.author
   const extra = (a) => Object.assign(Object.fromEntries(["homeTitle", "homeSummary"].filter((k) => a && typeof a[k] === "string" && a[k].trim()).map((k) => [k, a[k].trim()])),
     a ? { meta: leadMeta(a), credit: creditFor(a.url) } : {});
   const feed = {
-    cards: cards.slice(0, 8).map((c) => ({ ...c, ...extra(byUrl.get(c.href)) })),
-    pins: arts.filter((a) => a.pinned).map((a) => ({ href: a.url, pinUntil: a.pinUntil || "", img: a.image || "", tag: a.tag || "Dispatch", h: a.title || "", p: a.summary || "", ...extra(a) })),
+    cards: cards.slice(0, 8).map((c) => ({ ...c, ...extra(byUrl.get(c.href)), imageAlt: byUrl.get(c.href)?.imageAlt || c.h, imageSets: pictureSets(c.img) })),
+    pins: arts.filter((a) => a.pinned).map((a) => ({ href: a.url, pinUntil: a.pinUntil || "", img: a.image || "", tag: a.tag || "Dispatch", h: a.title || "", p: a.summary || "", ...extra(a), imageAlt: a.imageAlt || a.title || "", imageSets: pictureSets(a.image || "") })),
     // What home-pair.js needs to pair an off-site headline with one of our stories
     stories: arts.map((a) => ({ url: a.url, title: a.title || "", tag: a.tag || "", date: a.date || "" })),
   };
@@ -77,14 +89,7 @@ const homeCopy = (key, fallback) => homeArticle && typeof homeArticle[key] === "
 // Lead image: <picture> with the AVIF/WebP sets build-images.mjs makes (<name>-<w>w.avif/webp), plus a preload
 const pinAlt = (() => { try { const a = (JSON.parse(rd("data/articles.json")).articles || []).find((x) => L && x.url === L.href); return a && a.imageAlt; } catch (e) { return ""; } })();
 const leadSrc = (L && L.img) || "/assets/dispatch/cybercab-austin-poster.jpg";
-const sets = {};
-if (/^\/assets\/.+\.(jpe?g|png)$/i.test(leadSrc)) {
-  const base = leadSrc.replace(/\.(jpe?g|png)$/i, ""), dir = path.join(R, path.dirname(leadSrc)), stem = path.basename(base);
-  for (const fmt of ["avif", "webp"]) {
-    const ws = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).map((f) => (f.match(new RegExp("^" + stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "-(\\d+)w\\." + fmt + "$")) || [])[1]).filter(Boolean).map(Number).filter((w) => w <= 1600).sort((a, b) => a - b);
-    if (ws.length) sets[fmt] = ws.map((w) => `${base}-${w}w.${fmt} ${w}w`).join(", ");
-  }
-}
+const sets = pictureSets(leadSrc);
 // The lead runs full-bleed on phones, full width on tablets and two thirds of the front on desktops.
 const SZ = "(min-width: 1100px) 820px, (min-width: 760px) calc(100vw - 56px), 100vw";
 const leadAlt = pinAlt || (L ? L.h : "");

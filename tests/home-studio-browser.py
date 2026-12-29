@@ -241,6 +241,24 @@ async def main():
             assert not errors, (label, errors)
             print(label, 'passed', flush=True)
             await context.close()
+        # Force a different cached lead with actual generated variants, not a fictional URL.
+        responsive_story = next((c for c in feed['cards'][1:] if c.get('imageSets') and c.get('img') != feed['cards'][0].get('img')), None)
+        assert responsive_story, 'Expected a second story with responsive image variants'
+        context = await browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, reduced_motion='reduce', service_workers='block')
+        page = await context.new_page()
+        served, requested, errors = [], [], []
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        await context.route('**/*', with_feed(json.dumps({**feed, 'pins': [{**responsive_story, 'pinUntil': '2099-01-01T00:00:00Z'}]}), served, route_for(ROOT, 'normal', requested, [], [])))
+        await page.goto(SITE + '/', wait_until='domcontentloaded')
+        await page.wait_for_function('h=>document.querySelector("[data-hv-lead]").getAttribute("href")===h', arg=responsive_story['href'])
+        await page.wait_for_function('src=>{const i=document.querySelector("[data-hv-img]");return i.complete && !!i.naturalWidth && i.currentSrc!==new URL(src, location.origin).href}', arg=responsive_story['img'])
+        for fmt, srcset in responsive_story['imageSets'].items():
+            assert await page.locator(f'[data-hv-lead] picture source[type="image/{fmt}"]').get_attribute('srcset') == srcset
+        selected = await page.locator('[data-hv-img]').evaluate('(img)=>img.currentSrc')
+        assert selected.endswith(('.avif','.webp')), selected
+        assert not errors, errors
+        await context.close()
+        print('responsive refreshed lead passed', flush=True)
         await browser.close()
 
 def with_feed(body, served, fallback):
