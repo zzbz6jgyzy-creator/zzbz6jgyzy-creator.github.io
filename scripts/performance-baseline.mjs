@@ -5,10 +5,14 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 const base = (process.env.LH_BASE || 'https://superchargeddaily.com').replace(/\/$/, '');
 const out = process.env.LH_OUT || 'tmp/performance-baseline';
-const pages = {home:'/', article:'/dispatch/tesla-ai-maps-v15.html', updates:'/updates.html'};
+const pages = {
+  home:'/', article:'/dispatch/tesla-ai-maps-v15.html', updates:'/updates.html',
+  calendar:'/calendar.html', 'fsd-europe':'/fsd-europe.html',
+  'launch-viewer':'/see-the-launch.html', cybercab:'/cybercab.html'
+};
 const selected = (process.env.LH_PAGES || Object.keys(pages).join(',')).split(',');
 const runs = Number(process.env.LH_RUNS || 3);
-if (!Number.isInteger(runs) || runs < 1 || runs > 5 || selected.some(p=>!pages[p])) throw Error('Use 1–5 runs and home,article,updates');
+if (!Number.isInteger(runs) || runs < 1 || runs > 5 || selected.some(p=>!pages[p])) throw Error('Use 1–5 runs and known pages: '+Object.keys(pages).join(','));
 mkdirSync(out,{recursive:true});
 const reports=[];
 for (const page of selected) {
