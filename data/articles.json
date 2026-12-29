@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-28T17:40:00Z",
+  "updated": "2026-12-29T17:30:00Z",
   "articles": [
+    {
+      "url": "/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html",
+      "title": "SpaceX asks FCC to approve 605-satellite Lunarlink network for the Moon",
+      "date": "2026-12-29T17:30:00Z",
+      "topic": "spacex",
+      "tag": "Starlink",
+      "image": "/assets/dispatch/starship-ift5-jurvetson.jpg",
+      "summary": "SpaceX filed an FCC application on 28 Dec 2026 to launch and operate Lunarlink, a 605-satellite lunar and cislunar communications, imagery and navigation constellation. The request is not yet approved and sets no launch date.",
+      "pinned": false,
+      "imageAlt": "SpaceX Starship standing on its launch mount at night at Starbase, Texas, before Flight 5",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starship-ift5-jurvetson",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX asks FCC to approve 605-satellite Lunarlink network for the Moon",
+      "homeTitle": "SpaceX asks FCC to approve 605-satellite Lunarlink network"
+    },
+    {
+      "url": "/dispatch/nhtsa-expands-tesla-electronic-door-handle-probe-to-3-7-million-vehicles.html",
+      "title": "NHTSA expands Tesla electronic door-handle probe to 3.7 million U.S. vehicles",
+      "date": "2026-12-29T17:29:00Z",
+      "topic": "tesla",
+      "tag": "Safety",
+      "image": "/assets/dispatch/tesla-model-y-seoul-commons.jpg",
+      "summary": "NHTSA upgraded its Tesla electronic door-handle investigation to Engineering Analysis EA26008 on 28 Dec 2026, expanding coverage from about 174,290 Model Ys to an estimated 3,702,444 vehicles across five models.",
+      "pinned": false,
+      "imageAlt": "A black Tesla Model Y parked on a street in South Korea",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-seoul-commons",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "NHTSA expands Tesla electronic door-handle probe to 3.7 million U.S. vehicles",
+      "homeTitle": "NHTSA expands Tesla door-handle probe to 3.7 million vehicles"
+    },
+    {
+      "url": "/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html",
+      "title": "Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin",
+      "date": "2026-12-29T17:28:00Z",
+      "topic": "tesla",
+      "tag": "FSD",
+      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
+      "summary": "Tesla posted \"Rolling out soon\" for Saudi Arabia on 28 Dec 2026 hours after the Saudi Ministry of Transport announced initial supervised trials in Riyadh, though customer rollout timing remains unconfirmed.",
+      "pinned": false,
+      "imageAlt": "Interior cabin and center display of a 2025 Tesla Model Y in a showroom",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-2025-interior",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin",
+      "homeTitle": "Tesla teases Saudi Arabia FSD rollout as Riyadh trials begin"
+    },
+    {
+      "url": "/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html",
+      "title": "Musk says Grok 4.8 beta is limited to SpaceX, Tesla, and trusted partners",
+      "date": "2026-12-29T17:27:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/balticservers-data-center.jpg",
+      "summary": "Elon Musk confirmed on 28 Dec 2026 that Grok 4.8 is currently in private beta at SpaceX, Tesla and trusted partners, with no public launch date.",
+      "pinned": false,
+      "imageAlt": "Rows of server racks inside a BalticServers data center in Lithuania",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/balticservers-data-center",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk says Grok 4.8 beta is limited to SpaceX, Tesla, and trusted partners",
+      "homeTitle": "Musk: Grok 4.8 beta limited to SpaceX, Tesla and partners"
+    },
     {
       "url": "/dispatch/tesla-rolls-out-assisted-driving-in-sweden-after-transport-agency-accepts-dutch-approval.html",
       "title": "Tesla starts Assisted Driving rollout in Sweden after regulator accepts Dutch approval",
@@ -2024,7 +2124,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 3 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 2 days are left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
