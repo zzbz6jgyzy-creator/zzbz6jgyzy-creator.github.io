@@ -8,7 +8,6 @@ import mimetypes
 import os
 import shutil
 import subprocess
-from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 from playwright.async_api import async_playwright, expect
@@ -78,9 +77,11 @@ async def main():
         assert not await page.frame_locator('#cross').get_by_text('Same-origin content').is_visible(), 'cross-site inbound iframe should be refused'
         assert any('X-Frame-Options' in s or 'sameorigin' in s.lower() for s in console),console
         print('PASS: cross-site inbound framing rejected',flush=True)
-        await page.clock.set_fixed_time(datetime(2026,12,29,18,tzinfo=timezone.utc));await page.goto(SITE+'/see-the-launch.html',wait_until='domcontentloaded')
+        await c.grant_permissions(['geolocation'], origin=SITE)
+        await c.add_init_script("""Object.defineProperty(navigator.geolocation,'getCurrentPosition',{value:(ok,fail)=>{navigator.permissions.query({name:'geolocation'}).then(p=>p.state==='granted'?ok({coords:{latitude:53.34,longitude:-6.26}}):fail({code:1}))}})""")
+        await page.goto(SITE+'/see-the-launch.html',wait_until='domcontentloaded')
         await page.wait_for_selector('.lv-enhanced');await page.locator('#lv-geo').click()
-        await expect(page.locator('#lv-location-status')).to_contain_text('Your location')
+        await expect(page.locator('#lv-location-status')).to_contain_text('53.34°, -6.26°', timeout=15000)
         assert await page.locator('#lv-map svg').count()==1
         print('PASS: real launch-viewer map and simulated browser geolocation',flush=True)
         await page.goto(SITE+'/members.html',wait_until='domcontentloaded')
