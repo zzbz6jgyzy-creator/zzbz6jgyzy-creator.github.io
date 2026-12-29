@@ -8,6 +8,7 @@ import mimetypes
 import os
 import shutil
 import subprocess
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 from playwright.async_api import async_playwright, expect
@@ -53,6 +54,8 @@ async def main():
                 return await r.fulfill(body=FIXTURE, headers=HEADERS, content_type='text/html')
             if u.path == '/security-frame.html':
                 return await r.fulfill(body='<p>Same-origin content</p>', headers=HEADERS, content_type='text/html')
+            if u.path == '/data/launch-viewing.json':
+                return await r.fulfill(body=(ROOT/'tests/fixtures/launch-viewing.json').read_text(),headers=HEADERS,content_type='application/json')
             if u.path == '/members-config.json':
                 cfg=json.loads((ROOT/'members-config.json').read_text());cfg['enabled']=True
                 return await r.fulfill(body=json.dumps(cfg), headers=HEADERS, content_type='application/json')
@@ -79,7 +82,7 @@ async def main():
         print('PASS: cross-site inbound framing rejected',flush=True)
         await c.grant_permissions(['geolocation'], origin=SITE)
         await c.add_init_script("""Object.defineProperty(navigator.geolocation,'getCurrentPosition',{value:(ok,fail)=>{navigator.permissions.query({name:'geolocation'}).then(p=>p.state==='granted'?ok({coords:{latitude:53.34,longitude:-6.26}}):fail({code:1}))}})""")
-        await page.goto(SITE+'/see-the-launch.html',wait_until='domcontentloaded')
+        await page.clock.set_fixed_time(datetime(2026,10,24,16,tzinfo=timezone.utc)); await page.goto(SITE+'/see-the-launch.html',wait_until='domcontentloaded')
         await page.wait_for_selector('.lv-enhanced');await page.locator('#lv-geo').click()
         await expect(page.locator('#lv-location-status')).to_contain_text('53.34°, -6.26°', timeout=15000)
         await expect(page.locator('#lv-map svg').first).to_be_visible(timeout=20000)
