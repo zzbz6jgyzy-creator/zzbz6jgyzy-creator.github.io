@@ -9,7 +9,7 @@ const d=M.validate(JSON.parse(fs.readFileSync('data/cybercab-guide.json','utf8')
 const URL_='https://superchargeddaily.com/cybercab-guide.html',TITLE='Cybercab guide: specs and promises | Supercharged Daily';
 const DESC='What Tesla has disclosed about the Cybercab, what is only reported, and what remains a target. Every number sourced and dated.';
 const OG='https://superchargeddaily.com/assets/og-cybercab-guide.jpg';
-const OG_ALT='Share card: Cybercab, checked. Rides in Austin since 3 Sep 2026 and more than 125,000 a year installed capacity are disclosed by Tesla; customer cars by end of 2026 is a target. Our own illustration, not Tesla CAD.';
+const OG_ALT='Share card: Cybercab, checked. Rides in Austin since 3 Sep 2026 and more than 125,000 a year installed capacity are disclosed by Tesla; Tesla confirmed the first external customer delivery on 23 Dec 2026. Our own illustration, not Tesla CAD.';
 const fmt=(v,o={day:'numeric',month:'short',year:'numeric'})=>new Intl.DateTimeFormat('en-GB',{...o,timeZone:'UTC'}).format(new Date(v+'T12:00:00Z')).replace('Sept','Sep');
 const src=id=>d.sources.find(s=>s.id===id);
 const cites=x=>[x.source,...(x.also||[])].map(cite).join(' · ');
@@ -54,7 +54,7 @@ const rv=d.rivals,rivals=`<div class="cg-table-wrap" tabindex="0" role="region" 
 const sec=[
  ['status','State of play','Six numbers that matter, each with its label, date and source.',metrics,'cg-status-s'],
  ['anatomy','The car, as far as it is known','Only features whose position is public are drawn. Everything else is listed below the picture.',anatomy],
- ['versions','Versions compared','The 2024 reveal against the car in Austin today, with a blank column for the version customers might get.',table],
+ ['versions','Versions compared','The 2024 reveal against the car in Austin today, with customer specifications left blank unless published.',table],
  ['capacity','What “more than 125,000 a year” means','Installed capacity is not output. This table is arithmetic you can move, not a forecast.',capacity],
  ['timeline','Timeline','From the reveal to the open regulator question, newest last.',timeline],
  ['promises','Promises versus reality','What Tesla and Musk said about robotaxis and the Cybercab, and what happened.',promisesHtml],
@@ -105,7 +105,7 @@ fs.writeFileSync('cybercab-guide.html',html);
 // Search records, added without touching unrelated entries.
 const indexPath='data/pages.json',index=JSON.parse(fs.readFileSync(indexPath,'utf8'));
 const recs=[{url:'/cybercab-guide.html',title:'Tesla Cybercab guide',tag:'Cybercab',summary:'What Tesla has disclosed about the Cybercab, what is only reported and what is a target: specs, timeline, promises and regulator questions.'},
- ...[['status','Cybercab state of play','Production, capacity, fleet size, NHTSA audit and delivery aim, each labelled by source.'],['versions','Cybercab versions compared','The 2024 reveal against the production car: controls, charging, battery, range and cost.'],['timeline','Cybercab timeline','From the October 2024 reveal to the open NHTSA audit and planned Dallas launch.'],['anatomy','Cybercab anatomy','Illustrated side view with doors, seats, controls, light bar and motor, each labelled by source.'],['capacity','Cybercab capacity arithmetic','What more than 125,000 a year of installed capacity adds up to at different weekly build rates.'],['promises','Cybercab promises vs reality','Tesla and Musk robotaxi and Cybercab commitments, checked.'],['rivals','Tesla Robotaxi vs Waymo and Zoox','Driverless miles, places and vehicle type in each company’s own figures.'],['questions','Cybercab questions','Price, range, charging, legality and when customers can buy one.']].map(([id,title,summary])=>({url:'/cybercab-guide.html#'+id,title,tag:'Cybercab',summary}))];
+ ...[['status','Cybercab state of play','Production, capacity, fleet size, NHTSA audit and first customer delivery, each labelled by source.'],['versions','Cybercab versions compared','The 2024 reveal against the production car: controls, charging, battery, range and cost.'],['timeline','Cybercab timeline','From the October 2024 reveal to the first private customer delivery.'],['anatomy','Cybercab anatomy','Illustrated side view with doors, seats, controls, light bar and motor, each labelled by source.'],['capacity','Cybercab capacity arithmetic','What more than 125,000 a year of installed capacity adds up to at different weekly build rates.'],['promises','Cybercab promises vs reality','Tesla and Musk robotaxi and Cybercab commitments, checked.'],['rivals','Tesla Robotaxi vs Waymo and Zoox','Driverless miles, places and vehicle type in each company’s own figures.'],['questions','Cybercab questions','Price, range, charging, legality and when customers can buy one.']].map(([id,title,summary])=>({url:'/cybercab-guide.html#'+id,title,tag:'Cybercab',summary}))];
 const first=index.pages.findIndex(x=>x.url==='/cybercab.html');
 index.pages=index.pages.filter(x=>!x.url.startsWith('/cybercab-guide.html'));
 const at=first<0?index.pages.length:first+1;

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
-  "revision": "2026-12-11.2",
+  "updated": "2026-12-29",
+  "revision": "2026-12-29.1",
   "scope": "Tesla Cybercab and Model Y Robotaxi",
   "sources": [
     {
@@ -515,6 +515,30 @@
       "type": "authority",
       "checkedAt": "2026-12-18",
       "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "s-2ba95ae4fce1",
+      "url": "https://x.com/elonmusk/status/2135784277367533998",
+      "label": "Tesla CEO Elon Musk confirms the first external Cybercab handover",
+      "type": "manufacturer",
+      "publishedAt": "2026-12-23",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "s-beb245cdb18a",
+      "url": "https://x.com/robotaxi/status/2135775744588705909",
+      "label": "Tesla Robotaxi: Cybercab delivers itself to a customer",
+      "type": "manufacturer",
+      "publishedAt": "2026-12-23",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "s-d8ed00803069",
+      "url": "https://driveteslacanada.ca/news/first-cybercab-delivery-matt-holm/",
+      "label": "Drive Tesla: First customer Cybercab delivered to Matt Holm in Austin",
+      "type": "media",
+      "publishedAt": "2026-12-23",
+      "checkedAt": "2026-12-29"
     }
   ],
   "cities": [
@@ -1740,6 +1764,22 @@
       "evidence": [
         "s-54b34979bcad",
         "s-d4c51e2b6b2e"
+      ],
+      "type": "manufacturer"
+    },
+    {
+      "id": "austin-first-external-cybercab-2026-12-23",
+      "date": "2026-12-23",
+      "precision": "day",
+      "city": "austin",
+      "vehicle": "cybercab",
+      "kind": "announcement",
+      "title": "Tesla delivers first Cybercab to a private customer",
+      "summary": "Tesla’s Robotaxi account posted footage of a Cybercab going to a customer, and CEO Elon Musk confirmed the first delivery outside Tesla. Drive Tesla identified the customer as Matt Holm in Austin. This is a private handover, not a passenger ride, change to public bookings or service boundaries, or a separately verified addition to Tesla’s commercial fleet.",
+      "evidence": [
+        "s-2ba95ae4fce1",
+        "s-beb245cdb18a",
+        "s-d8ed00803069"
       ],
       "type": "manufacturer"
     }
