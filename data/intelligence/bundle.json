@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2026-12-29T21:43:32.860Z",
+  "generatedAt": "2026-12-29T21:50:03.386Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -384,6 +384,40 @@
   ],
   "changes": [
     {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
+      "topic": "fsd",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Austria says Tesla Assisted Driving still needs a second green light after EU approval",
+      "at": "2026-12-29T21:41:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
+      "href": "/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
+      "summary": "The Austrian mobility ministry expects formal EU type approval around mid to late January 2027, but says current national road rules do not permit Tesla Assisted Driving and explains the extra step for existing cars.",
+      "title": "Austria says Tesla Assisted Driving still needs a second green light after EU approval",
+      "id": "logged|dispatch:/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html|2026-12-29T21:41:00.000Z|Austria says Tesla Assisted Driving still needs a second green light after EU approval"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "California lists 1,591 Tesla Semi vouchers. Only 10 show as redeemed",
+      "at": "2026-12-29T21:36:42.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html",
+      "href": "/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html",
+      "summary": "California's November clean-truck ledger ties $234 million to Tesla tractor vouchers, but it does not count how many Semis Tesla has built or delivered.",
+      "title": "California lists 1,591 Tesla Semi vouchers. Only 10 show as redeemed",
+      "id": "logged|dispatch:/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html|2026-12-29T21:36:42.000Z|California lists 1,591 Tesla Semi vouchers. Only 10 show as redeemed"
+    },
+    {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.45.100.1",
       "topic": "tesla-software",
@@ -620,40 +654,6 @@
       "summary": "Elon Musk said on 26 Dec 2026 that SpaceX will transfer two shares each as soon as possible to millions of American children whose Trump Accounts were claimed after the initial 9.2 million wave.",
       "title": "Musk pledges second wave of SpaceX shares for millions of newly claimed Trump Accounts",
       "id": "logged|dispatch:/dispatch/musk-pledges-second-wave-spacex-shares-for-millions-of-late-claimed-trump-accounts.html|2026-12-27T17:24:00.000Z|Musk pledges second wave of SpaceX shares for millions of newly claimed Trump Accounts"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-fsd-v15-2-expands-beyond-early-access-cuts-reality-view-lag-by-nearly-100ms.html",
-      "topic": "fsd",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla FSD v15.2 expands beyond Early Access as tests show Reality View lag down nearly 100 ms",
-      "at": "2026-12-27T17:23:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-fsd-v15-2-expands-beyond-early-access-cuts-reality-view-lag-by-nearly-100ms.html",
-      "href": "/dispatch/tesla-fsd-v15-2-expands-beyond-early-access-cuts-reality-view-lag-by-nearly-100ms.html",
-      "summary": "Tesla began pushing FSD v15.2 (build 2026.44.25.15) beyond Early Access testers on 26–27 Dec 2026, while tester measurements show Reality View display lag falling from 501 ms to 409 ms.",
-      "title": "Tesla FSD v15.2 expands beyond Early Access as tests show Reality View lag down nearly 100 ms",
-      "id": "logged|dispatch:/dispatch/tesla-fsd-v15-2-expands-beyond-early-access-cuts-reality-view-lag-by-nearly-100ms.html|2026-12-27T17:23:00.000Z|Tesla FSD v15.2 expands beyond Early Access as tests show Reality View lag down nearly 100 ms"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/spacex-resumes-falcon-9-starlink-launches-after-aircraft-scrub-constellation-tops-11188.html",
-      "topic": "starlink",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "SpaceX resumes Falcon 9 Starlink launches after private-plane scrub as constellation hits 11,188 satellites",
-      "at": "2026-12-27T17:22:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/spacex-resumes-falcon-9-starlink-launches-after-aircraft-scrub-constellation-tops-11188.html",
-      "href": "/dispatch/spacex-resumes-falcon-9-starlink-launches-after-aircraft-scrub-constellation-tops-11188.html",
-      "summary": "SpaceX launched 27 Starlink V2 Mini satellites from Vandenberg on 26 Dec 2026 after a private plane scrubbed the 23 Dec attempt, while Starlink reaches 11,188 satellites in orbit compared with 452 for Amazon Leo.",
-      "title": "SpaceX resumes Falcon 9 Starlink launches after private-plane scrub as constellation hits 11,188 satellites",
-      "id": "logged|dispatch:/dispatch/spacex-resumes-falcon-9-starlink-launches-after-aircraft-scrub-constellation-tops-11188.html|2026-12-27T17:22:00.000Z|SpaceX resumes Falcon 9 Starlink launches after private-plane scrub as constellation hits 11,188 satellites"
     },
     {
       "type": "changed",
@@ -2705,14 +2705,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-29T19:03:05.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2726,14 +2726,14 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-29T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-29T13:50:51.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
@@ -2747,35 +2747,35 @@
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-10-19T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2026-12-29T21:43:32.860Z",
+      "lastChecked": "2026-12-29T21:50:03.386Z",
       "lastVerified": "2026-12-29T18:57:37.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2784,85 +2784,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.828Z",
-      "finished": "2026-12-29T21:43:32.835Z"
+      "started": "2026-12-29T21:50:03.363Z",
+      "finished": "2026-12-29T21:50:03.369Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.835Z",
-      "finished": "2026-12-29T21:43:32.835Z"
+      "started": "2026-12-29T21:50:03.369Z",
+      "finished": "2026-12-29T21:50:03.369Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.835Z",
-      "finished": "2026-12-29T21:43:32.836Z"
+      "started": "2026-12-29T21:50:03.369Z",
+      "finished": "2026-12-29T21:50:03.369Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.836Z",
-      "finished": "2026-12-29T21:43:32.848Z"
+      "started": "2026-12-29T21:50:03.369Z",
+      "finished": "2026-12-29T21:50:03.378Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.848Z",
-      "finished": "2026-12-29T21:43:32.852Z"
+      "started": "2026-12-29T21:50:03.378Z",
+      "finished": "2026-12-29T21:50:03.381Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.852Z",
-      "finished": "2026-12-29T21:43:32.853Z"
+      "started": "2026-12-29T21:50:03.381Z",
+      "finished": "2026-12-29T21:50:03.381Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.853Z",
-      "finished": "2026-12-29T21:43:32.855Z"
+      "started": "2026-12-29T21:50:03.381Z",
+      "finished": "2026-12-29T21:50:03.382Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.855Z",
-      "finished": "2026-12-29T21:43:32.855Z"
+      "started": "2026-12-29T21:50:03.382Z",
+      "finished": "2026-12-29T21:50:03.382Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.855Z",
-      "finished": "2026-12-29T21:43:32.855Z"
+      "started": "2026-12-29T21:50:03.382Z",
+      "finished": "2026-12-29T21:50:03.382Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.855Z",
-      "finished": "2026-12-29T21:43:32.857Z"
+      "started": "2026-12-29T21:50:03.382Z",
+      "finished": "2026-12-29T21:50:03.383Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.857Z",
-      "finished": "2026-12-29T21:43:32.859Z"
+      "started": "2026-12-29T21:50:03.383Z",
+      "finished": "2026-12-29T21:50:03.385Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.859Z",
-      "finished": "2026-12-29T21:43:32.860Z"
+      "started": "2026-12-29T21:50:03.385Z",
+      "finished": "2026-12-29T21:50:03.385Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2026-12-29T21:43:32.860Z",
-      "finished": "2026-12-29T21:43:32.860Z"
+      "started": "2026-12-29T21:50:03.385Z",
+      "finished": "2026-12-29T21:50:03.386Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2026-12-29T21:43:32.860Z",
+    "generatedAt": "2026-12-29T21:50:03.386Z",
     "factCount": 27,
     "changeCount": 133,
     "conflictCount": 3,

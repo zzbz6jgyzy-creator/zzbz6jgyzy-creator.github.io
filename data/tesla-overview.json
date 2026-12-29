@@ -173,6 +173,24 @@
   },
   "stories": [
     {
+      "url": "/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
+      "image": "/assets/dispatch/helsinki-lansivayla-tesla-model-3.jpg",
+      "title": "Austria says Tesla Assisted Driving still needs a second green light after EU approval",
+      "summary": "The Austrian mobility ministry expects formal EU type approval around mid to late January 2027, but says current national road rules do not permit Tesla Assisted Driving and explains the extra step for existing cars.",
+      "tag": "FSD",
+      "date": "2026-12-29T21:41:00Z",
+      "thumb": "/assets/dispatch/helsinki-lansivayla-tesla-model-3-480w.webp"
+    },
+    {
+      "url": "/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html",
+      "image": "/assets/dispatch/tesla-semi-pepsi-sacramento-2023-dllu.jpg",
+      "title": "California lists 1,591 Tesla Semi vouchers. Only 10 show as redeemed",
+      "summary": "California's November clean-truck ledger ties $234 million to Tesla tractor vouchers, but it does not count how many Semis Tesla has built or delivered.",
+      "tag": "Tesla Semi",
+      "date": "2026-12-29T21:36:42Z",
+      "thumb": "/assets/dispatch/tesla-semi-pepsi-sacramento-2023-dllu.jpg"
+    },
+    {
       "url": "/dispatch/nhtsa-expands-tesla-electronic-door-handle-probe-to-3-7-million-vehicles.html",
       "image": "/assets/dispatch/tesla-model-y-seoul-commons.jpg",
       "title": "NHTSA expands Tesla electronic door-handle probe to 3.7 million U.S. vehicles",
@@ -207,25 +225,7 @@
       "tag": "Earnings",
       "date": "2026-12-28T17:39:00Z",
       "thumb": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html",
-      "image": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
-      "title": "Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review",
-      "summary": "Tesla Robotaxi leader Eric Earley said on 27 Dec 2026 that engineering is putting finishing touches on a Cybercab grab bar after reviewing the latest prototype, without setting a production or retrofit date.",
-      "tag": "Robotaxi",
-      "date": "2026-12-28T17:37:00Z",
-      "thumb": "/assets/dispatch/tesla-model-y-2025-interior-480w.webp"
-    },
-    {
-      "url": "/dispatch/tesla-fsd-v15-2-expands-beyond-early-access-cuts-reality-view-lag-by-nearly-100ms.html",
-      "image": "/assets/dispatch/tesla-model-y-seoul-commons.jpg",
-      "title": "Tesla FSD v15.2 expands beyond Early Access as tests show Reality View lag down nearly 100 ms",
-      "summary": "Tesla began pushing FSD v15.2 (build 2026.44.25.15) beyond Early Access testers on 26–27 Dec 2026, while tester measurements show Reality View display lag falling from 501 ms to 409 ms.",
-      "tag": "FSD",
-      "date": "2026-12-27T17:23:00Z",
-      "thumb": "/assets/dispatch/tesla-model-y-seoul-commons-480w.webp"
     }
   ],
-  "articlesUpdated": "2026-12-29T17:30:00Z"
+  "articlesUpdated": "2026-12-29T21:49:50Z"
 }

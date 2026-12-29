@@ -1,6 +1,31 @@
 {
  "cards": [
   {
+   "href": "/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html",
+   "img": "/assets/dispatch/tesla-semi-pepsi-sacramento-2023-dllu.jpg",
+   "tag": "Tesla Semi",
+   "h": "California lists 1,591 Tesla Semi vouchers. Only 10 show as redeemed",
+   "p": "California's November clean-truck ledger ties $234 million to Tesla tractor vouchers, but it does not count how many Semis Tesla has built or delivered.",
+   "meta": "29 Dec · By Alex R",
+   "credit": "Dllu / Wikimedia Commons, CC BY-SA 4.0",
+   "imageAlt": "A blue Pepsi-branded Tesla Semi hauling a trailer near Sacramento, California, in October 2023",
+   "imageSets": {}
+  },
+  {
+   "href": "/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
+   "img": "/assets/dispatch/helsinki-lansivayla-tesla-model-3.jpg",
+   "tag": "FSD",
+   "h": "Austria says Tesla Assisted Driving still needs a second green light after EU approval",
+   "p": "The Austrian mobility ministry expects formal EU type approval around mid to late January 2027, but says current national road rules do not permit Tesla Assisted Driving and explains the extra step for existing cars.",
+   "meta": "29 Dec · By Alex R",
+   "credit": "File photo · VynedJ via Wikimedia Commons, CC BY 4.0",
+   "imageAlt": "A dark Tesla Model 3 travelling beside a red coach on a Finnish motorway",
+   "imageSets": {
+    "avif": "/assets/dispatch/helsinki-lansivayla-tesla-model-3-480w.avif 480w, /assets/dispatch/helsinki-lansivayla-tesla-model-3-960w.avif 960w, /assets/dispatch/helsinki-lansivayla-tesla-model-3-1600w.avif 1600w",
+    "webp": "/assets/dispatch/helsinki-lansivayla-tesla-model-3-480w.webp 480w, /assets/dispatch/helsinki-lansivayla-tesla-model-3-960w.webp 960w, /assets/dispatch/helsinki-lansivayla-tesla-model-3-1600w.webp 1600w"
+   }
+  },
+  {
    "href": "/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html",
    "img": "/assets/dispatch/starship-ift5-jurvetson.jpg",
    "tag": "Starlink",
@@ -89,36 +114,6 @@
     "avif": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.avif 480w, /assets/dispatch/gigafactory-texas-building-1-2022-960w.avif 960w, /assets/dispatch/gigafactory-texas-building-1-2022-1600w.avif 1600w",
     "webp": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp 480w, /assets/dispatch/gigafactory-texas-building-1-2022-960w.webp 960w, /assets/dispatch/gigafactory-texas-building-1-2022-1600w.webp 1600w"
    }
-  },
-  {
-   "href": "/dispatch/spacex-closes-2026-with-139-orbital-launches-as-musk-projects-starship-daily-mass-record.html",
-   "img": "/assets/dispatch/starship-ift5-jurvetson.jpg",
-   "tag": "Starship",
-   "h": "SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth",
-   "p": "SpaceX has completed 139 orbital launches and 141 stage landings in 2026 through 26 Dec, with one more Falcon 9 listed for 29 Dec, as Elon Musk projects Starship will out-lift the rest of Earth's annual mass in a single day within 3 to 4 years.",
-   "homeTitle": "SpaceX hits 139 orbital launches in 2026",
-   "meta": "28 Dec · By Alex R",
-   "credit": "Steve Jurvetson, CC BY 2.0",
-   "imageAlt": "A fully stacked SpaceX Starship standing lit up beside its launch tower at night at Starbase, Texas before Flight 5",
-   "imageSets": {
-    "avif": "/assets/dispatch/starship-ift5-jurvetson-480w.avif 480w, /assets/dispatch/starship-ift5-jurvetson-960w.avif 960w, /assets/dispatch/starship-ift5-jurvetson-1600w.avif 1600w",
-    "webp": "/assets/dispatch/starship-ift5-jurvetson-480w.webp 480w, /assets/dispatch/starship-ift5-jurvetson-960w.webp 960w, /assets/dispatch/starship-ift5-jurvetson-1600w.webp 1600w"
-   }
-  },
-  {
-   "href": "/dispatch/tesla-robotaxi-lead-confirms-cybercab-grab-bar-prototype-finishing-touches.html",
-   "img": "/assets/dispatch/tesla-model-y-2025-interior.jpg",
-   "tag": "Robotaxi",
-   "h": "Tesla Robotaxi lead says Cybercab grab bar is in 'finishing touches' after prototype review",
-   "p": "Tesla Robotaxi leader Eric Earley said on 27 Dec 2026 that engineering is putting finishing touches on a Cybercab grab bar after reviewing the latest prototype, without setting a production or retrofit date.",
-   "homeTitle": "Tesla Robotaxi lead: Cybercab grab bar in 'finishing touches'",
-   "meta": "28 Dec · By Alex R",
-   "credit": "Illustration · Ethan Llamas, CC BY-SA 4.0",
-   "imageAlt": "Interior and center touchscreen of a 2025 Tesla Model Y",
-   "imageSets": {
-    "avif": "/assets/dispatch/tesla-model-y-2025-interior-480w.avif 480w, /assets/dispatch/tesla-model-y-2025-interior-960w.avif 960w, /assets/dispatch/tesla-model-y-2025-interior-1600w.avif 1600w",
-    "webp": "/assets/dispatch/tesla-model-y-2025-interior-480w.webp 480w, /assets/dispatch/tesla-model-y-2025-interior-960w.webp 960w, /assets/dispatch/tesla-model-y-2025-interior-1600w.webp 1600w"
-   }
   }
  ],
  "pins": [
@@ -139,6 +134,18 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
+   "title": "Austria says Tesla Assisted Driving still needs a second green light after EU approval",
+   "tag": "FSD",
+   "date": "2026-12-29T21:41:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-semi-california-hvip-vouchers-redemptions.html",
+   "title": "California lists 1,591 Tesla Semi vouchers. Only 10 show as redeemed",
+   "tag": "Tesla Semi",
+   "date": "2026-12-29T21:36:42Z"
+  },
   {
    "url": "/dispatch/spacex-files-fcc-605-satellite-lunarlink-moon-communications-network.html",
    "title": "SpaceX asks FCC to approve 605-satellite Lunarlink network for the Moon",
