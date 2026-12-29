@@ -541,6 +541,14 @@
         "type": "media",
         "publishedAt": "2026-12-23",
         "checkedAt": "2026-12-29"
+      },
+      {
+        "id": "s-4de9e761987e",
+        "url": "https://robotaxitracker.com/news/tesla-robotaxi-expands-austin-round-rock-cedar-park",
+        "label": "Robotaxi Tracker: Austin app map measured 690.1 square miles on 2 December",
+        "type": "tracker",
+        "publishedAt": "2026-12-02",
+        "checkedAt": "2026-12-29"
       }
     ],
     "cities": [
@@ -1344,7 +1352,7 @@
         "vehicle": "cybercab",
         "kind": "service",
         "title": "Unoccupied Cybercab hit a barrier in Round Rock",
-        "summary": "15 Dec 2026: an unoccupied Cybercab hit a barrier on westbound RM 620 in Round Rock; no injuries, no citations; police say it took evasive action to avoid a potential collision and have asked Tesla for video. From 17 Dec the Robotaxi app shows Round Rock rides as 'service blocked' (Pflugerville and Leander also reported). No Tesla statement or return date.",
+        "summary": "15 Dec 2026: an unoccupied Cybercab hit a barrier on westbound RM 620 in Round Rock; no injuries, no citations; police say it took evasive action to avoid a potential collision and have asked Tesla for video. On 17 Dec the Robotaxi app showed Round Rock rides as 'service blocked' (Pflugerville and Leander also reported). No Tesla statement or return date was reported at the time.",
         "evidence": [
           "s-29d6ec251e88",
           "s-2f3c59e757ff",
@@ -1784,6 +1792,21 @@
           "s-d8ed00803069"
         ],
         "type": "manufacturer"
+      },
+      {
+        "id": "austin-app-footprint-december-2026-12-02",
+        "date": "2026-12-02",
+        "precision": "day",
+        "city": "austin",
+        "vehicle": "all",
+        "kind": "announcement",
+        "title": "Austin app map expanded to about 690 square miles on 2 December",
+        "summary": "Independent mapper Robotaxi Tracker measured 690.1 mi² in Tesla’s app on 2 December, up from 442.5 mi², with the displayed zone extending into Round Rock, Pflugerville, Cedar Park and Leander. This is a historical map snapshot, not an official Tesla acreage figure or today’s bookable area. The app later showed booking restrictions in some suburbs; use the app to check a trip. The retained map on this page is unchanged.",
+        "evidence": [
+          "s-4de9e761987e",
+          "s-2f3c59e757ff"
+        ],
+        "type": "tracker"
       }
     ],
     "companyClaims": [
