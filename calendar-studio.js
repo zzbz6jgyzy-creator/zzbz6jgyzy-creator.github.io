@@ -81,9 +81,9 @@
     announce("Calendar downloaded. This is a snapshot; subscribe for future updates.");
   }
   function open(id, opener) {
-    const e = data.events.find((x) => x.id === id);
+    const e = M.resolveEvent(data.events, id);
     if (!e) return;
-    current = id;
+    current = e.id;
     $("cs-dialog-message").textContent = "";
     lastOpener = opener || document.activeElement;
     $("cs-dialog-body").innerHTML = V.detail(e, state.zone, now());
@@ -91,7 +91,7 @@
     updateSave();
     if (!dialog.open) dialog.showModal();
     const u = new URL(location.href);
-    u.searchParams.set("event", id);
+    u.searchParams.set("event", current);
     history.replaceState(null, "", u);
   }
   function close() {

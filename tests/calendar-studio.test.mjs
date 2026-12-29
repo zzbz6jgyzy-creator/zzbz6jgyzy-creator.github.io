@@ -148,3 +148,14 @@ test('Artemis III rollout is completed and tanking broadcasts retain correct UTC
   const e=data.events.find(x=>x.id===id);assert.ok(e);assert.equal(e.category,category);assert.equal(e.start,start);assert.equal(e.href,'https://www.nasa.gov/live/');assert.ok(M.upcoming(e,at,'Europe/Dublin'));assert.ok(M.filter(data.events,{...state,category},at).some(x=>x.id===id));assert.ok(!M.filter(data.events,{...state,category:'Launch'},at).some(x=>x.id===id));assert.ok(M.calendar([e]).includes('DTSTART:'+ics));assert.ok(M.calendar([e]).includes('UID:'+id+'@superchargeddaily.com'));assert.match(V.detail(e,'Europe/Dublin',at),/NASA|nasa\.gov/);
  }
 });
+
+test('provider deep-link aliases resolve canonical launch IDs without confusing similar missions',()=>{
+ const rows=[{id:'ussf-494',providerId:'0825dab9-0f0f-4855-818e-3e88038d5799'},{id:'starlink-15-19',providerId:'b'},{id:'ll2-c',providerId:'c'},{id:'editorial'}];
+ assert.equal(M.resolveEvent(rows,'ll2-0825dab9-0f0f-4855-818e-3e88038d5799'),rows[0]);
+ assert.equal(M.resolveEvent(rows,'ussf-494'),rows[0]);
+ assert.equal(M.resolveEvent(rows,'ll2-b'),rows[1]);
+ assert.equal(M.resolveEvent(rows,'ll2-c'),rows[2]);
+ assert.equal(M.resolveEvent(rows,'ll2-494'),undefined);
+ assert.equal(M.resolveEvent(rows,'ll2-'),undefined);
+ assert.equal(M.resolveEvent(rows,null),undefined);
+});

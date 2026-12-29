@@ -108,6 +108,17 @@
     rows.sort((a, b) => (a.start || "9999").localeCompare(b.start || "9999") || a.title.localeCompare(b.title));
     return { version: 1, updated: manual.updated || "", launchChecked: launches.checked || launches.updated || "", launchSource: url(launches.source) || "https://ll.thespacedevs.com/", events: rows };
   }
+  // Public homepage links use the Launch Library provider ID. Known launches retain a
+  // separate canonical mission ID so saves, sharing and calendar export remain stable.
+  function resolveEvent(events, id) {
+    if (typeof id !== "string" || !id) return undefined;
+    const canonical = events.find((e) => e.id === id);
+    if (canonical) return canonical;
+    if (!id.startsWith("ll2-")) return undefined;
+    const providerId = id.slice(4);
+    if (!providerId) return undefined;
+    return events.find((e) => e.providerId === providerId);
+  }
   function zone(z) {
     try {
       new Intl.DateTimeFormat("en", { timeZone: z }).format();
@@ -207,5 +218,5 @@
       return out;
     }).join("\r\n") + "\r\n";
   }
-  return { GROUPS, esc, url, identity, launchStatus, normalize, zone, dayKey, today, dated, terminal, windowOpen, upcoming, label, time, dateLabel, shiftDay, monthDays, filter, exportRows, preferences, calendar };
+  return { GROUPS, esc, url, identity, launchStatus, normalize, resolveEvent, zone, dayKey, today, dated, terminal, windowOpen, upcoming, label, time, dateLabel, shiftDay, monthDays, filter, exportRows, preferences, calendar };
 });
