@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T12:14:26Z",
+ "updated": "2026-12-29T19:03:05Z",
  "launchChecked": "2026-12-29T18:47:20Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
@@ -963,20 +963,24 @@
    "group": "spacex",
    "category": "Rollout",
    "start": "2026-12-28T11:00:00Z",
-   "end": "",
+   "end": "2026-12-28T21:00:00Z",
    "date": "2026-12-28",
    "precision": "datetime",
-   "status": "net",
-   "note": "NASA targets no earlier than 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. The SLS core and solid boosters will move to Pad 39B without the upper stage or Orion. Timing depends on weather and preparations. This is a rollout, not a launch.",
+   "status": "done",
+   "note": "NASA confirms the Artemis III SLS short stack left the Vehicle Assembly Building shortly after 11:00 UTC (6:00 a.m. EST) on 28 December and arrived at Launch Pad 39B at approximately 21:00 UTC (4:00 p.m. EST). The roughly 10-hour rollout carried the integrated core stage and solid rocket boosters without the upper stage or Orion. Both calendar times are approximate. The short-stack tanking test coverage remains targeted for 6 January. This was a rollout, not a launch.",
    "where": "NASA Kennedy Space Center · Vehicle Assembly Building to Pad 39B",
-   "href": "https://www.nasa.gov/live/",
+   "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
    "sources": [
     {
-     "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
      "label": "nasa.gov"
     },
     {
-     "href": "https://www.nasa.gov/live/",
+     "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
      "label": "nasa.gov"
     }
    ],
@@ -987,21 +991,25 @@
    "title": "ISS U.S. Spacewalk 104 · finish pump installation",
    "group": "spacex",
    "category": "Spacewalk",
-   "start": "2026-12-29T12:30:00Z",
-   "end": "",
+   "start": "2026-12-29T12:06:00Z",
+   "end": "2026-12-29T18:33:00Z",
    "date": "2026-12-29",
    "precision": "datetime",
-   "status": "net",
-   "note": "NASA targets no earlier than Tuesday 29 December at 12:30 UTC (7:30 a.m. EST), with live coverage beginning at 11:00 UTC (6:00 a.m. EST). Two crew members will connect four ammonia fluid lines to the spare pump, move the failed pump to permanent storage on the port truss, and finish cleanup. The replacement pump was installed and electrically connected on 27 December, but Loop B has not been restored. The start is a target, not a confirmed outcome.",
-   "where": "International Space Station · NASA",
-   "href": "https://www.nasa.gov/live/",
+   "status": "done",
+   "note": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed 6 hours 27 minutes outside the ISS on 29 December (12:06–18:33 UTC). They connected all four ammonia fluid lines, moved the failed pump to permanent storage on the port truss, and completed cleanup. Ground teams successfully started the spare pump and cooling Loop B is operating normally. Over the coming days, teams will restore power to nonessential systems and payloads that were shut down after the loop went offline on 21 December.",
+   "where": "International Space Station · NASA / CSA",
+   "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
    "sources": [
     {
-     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
      "label": "nasa.gov"
     },
     {
-     "href": "https://www.nasa.gov/live/",
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+     "label": "nasa.gov"
+    },
+    {
+     "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
      "label": "nasa.gov"
     }
    ],

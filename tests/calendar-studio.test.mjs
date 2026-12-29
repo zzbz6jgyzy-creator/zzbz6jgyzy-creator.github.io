@@ -110,22 +110,23 @@ test('ISS spacewalks have their own category, stable IDs and occurrence precisio
  for (const id of ['iss-us-eva-102','iss-us-eva-103','iss-us-eva-104']) assert.equal(data.events.find(x=>x.id===id)?.category,'Spacewalk');
 });
 
-test('ISS EVAs 102 and 103 are completed; EVA 104 is the next target and exports stable UIDs',()=>{
- const a=data.events.find(x=>x.id==='iss-us-eva-102'),b=data.events.find(x=>x.id==='iss-us-eva-103'),c=data.events.find(x=>x.id==='iss-us-eva-104'),at=new Date('2026-12-28T12:00Z');
+test('ISS EVAs 102, 103 and 104 are completed and export stable UIDs',()=>{
+ const a=data.events.find(x=>x.id==='iss-us-eva-102'),b=data.events.find(x=>x.id==='iss-us-eva-103'),c=data.events.find(x=>x.id==='iss-us-eva-104'),at=new Date('2026-12-29T19:00Z');
  assert.equal(a.status,'done');assert.ok(M.terminal(a));assert.equal(a.start,'2026-12-24T12:22:00Z');assert.equal(a.end,'2026-12-24T18:42:00Z');
  assert.equal(Date.parse(a.end)-Date.parse(a.start),380*60*1000);assert.match(a.note,/repair remains ongoing/);
  assert.equal(b.status,'done');assert.ok(M.terminal(b));assert.equal(b.start,'2026-12-27T12:14:00Z');assert.equal(b.end,'2026-12-27T18:23:00Z');assert.equal(Date.parse(b.end)-Date.parse(b.start),369*60*1000);assert.match(b.note,/Loop B is not yet restored/);
- assert.equal(c.href,'https://www.nasa.gov/live/');assert.equal(c.status,'net');assert.equal(c.precision,'datetime');assert.equal(c.start,'2026-12-29T12:30:00Z');assert.equal(c.end,'');assert.match(c.note,/coverage beginning at 11:00 UTC/);
- assert.match(M.time(c,'Europe/Dublin'),/^12:30/);assert.match(M.time(c,'America/New_York'),/^07:30/);
- assert.deepEqual(M.filter([a,b,c],{...state,category:'Spacewalk'},at).map(e=>e.id),[c.id]);
- assert.deepEqual(M.filter([a,b,c],{...state,category:'Spacewalk',range:'past'},at).map(e=>e.id),[a.id,b.id]);
+ assert.equal(c.status,'done');assert.ok(M.terminal(c));assert.equal(c.precision,'datetime');assert.equal(c.start,'2026-12-29T12:06:00Z');assert.equal(c.end,'2026-12-29T18:33:00Z');assert.equal(Date.parse(c.end)-Date.parse(c.start),387*60*1000);assert.match(c.note,/cooling Loop B is operating normally/);
+ assert.match(M.time(c,'Europe/Dublin'),/^12:06/);assert.match(M.time(c,'America/New_York'),/^07:06/);
+ assert.deepEqual(M.filter([a,b,c],{...state,category:'Spacewalk'},at).map(e=>e.id),[]);
+ assert.deepEqual(M.filter([a,b,c],{...state,category:'Spacewalk',range:'past'},at).map(e=>e.id),[a.id,b.id,c.id]);
  assert.match(M.calendar([a]),/UID:iss-us-eva-102@superchargeddaily.com/);assert.match(M.calendar([a]),/DTSTART:20261224T122200Z/);assert.match(M.calendar([a]),/DTEND:20261224T184200Z/);assert.match(M.calendar([a]),/STATUS:CONFIRMED/);
  assert.match(M.calendar([b]),/UID:iss-us-eva-103@superchargeddaily.com/);assert.match(M.calendar([b]),/DTSTART:20261227T121400Z/);assert.match(M.calendar([b]),/DTEND:20261227T182300Z/);assert.match(M.calendar([b]),/STATUS:CONFIRMED/);
- assert.match(M.calendar([c]),/UID:iss-us-eva-104@superchargeddaily.com/);assert.match(M.calendar([c]),/DTSTART:20261229T123000Z/);assert.doesNotMatch(M.calendar([c]),/DTEND:/);assert.match(M.calendar([c]),/STATUS:TENTATIVE/);
+ assert.match(M.calendar([c]),/UID:iss-us-eva-104@superchargeddaily.com/);assert.match(M.calendar([c]),/DTSTART:20261229T120600Z/);assert.match(M.calendar([c]),/DTEND:20261229T183300Z/);assert.match(M.calendar([c]),/STATUS:CONFIRMED/);
 });
-test('Artemis III broadcasts retain distinct IDs, correct UTC times, filters, and NASA coverage',()=>{
+test('Artemis III rollout is completed and tanking broadcasts retain correct UTC targets',()=>{
+ const rollout=data.events.find(x=>x.id==='artemis-iii-short-stack-rollout');
+ assert.equal(rollout.category,'Rollout');assert.equal(rollout.status,'done');assert.equal(rollout.start,'2026-12-28T11:00:00Z');assert.equal(rollout.end,'2026-12-28T21:00:00Z');assert.match(rollout.note,/Both calendar times are approximate/);assert.match(M.calendar([rollout]),/DTSTART:20261228T110000Z/);assert.match(M.calendar([rollout]),/DTEND:20261228T210000Z/);assert.match(M.calendar([rollout]),/STATUS:CONFIRMED/);assert.ok(M.filter(data.events,{...state,category:'Rollout',range:'past'},new Date('2026-12-29T19:00Z')).some(x=>x.id===rollout.id));
  const rows=[
-  ['artemis-iii-short-stack-rollout','Rollout','2026-12-28T11:00:00Z','20261228T110000Z'],
   ['artemis-iii-tanking-coverage','Test','2027-01-06T12:00:00Z','20270106T120000Z'],
   ['artemis-iii-tanking-briefing','Briefing','2027-01-07T18:00:00Z','20270107T180000Z']
  ];

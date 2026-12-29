@@ -569,36 +569,46 @@ BEGIN:VEVENT
 UID:artemis-iii-short-stack-rollout@superchargeddaily.com
 DTSTAMP:20261229T184720Z
 DTSTART:20261228T110000Z
-SUMMARY:[Target] Artemis III · SLS short-stack rollout
-DESCRIPTION:Target passed · awaiting update\nNASA targets no earlier than 
- 11:00 UTC (6:00 a.m. EST) on 28 December for rollout and live coverage. Th
- e SLS core and solid boosters will move to Pad 39B without the upper stage
-  or Orion. Timing depends on weather and preparations. This is a rollout\,
-  not a launch.\nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-sh
- ort-stack-rollout-tanking-test-coverage/\nhttps://www.nasa.gov/live/
+DTEND:20261228T210000Z
+SUMMARY:Artemis III · SLS short-stack rollout
+DESCRIPTION:Completed\nNASA confirms the Artemis III SLS short stack left t
+ he Vehicle Assembly Building shortly after 11:00 UTC (6:00 a.m. EST) on 28
+  December and arrived at Launch Pad 39B at approximately 21:00 UTC (4:00 p
+ .m. EST). The roughly 10-hour rollout carried the integrated core stage an
+ d solid rocket boosters without the upper stage or Orion. Both calendar ti
+ mes are approximate. The short-stack tanking test coverage remains targete
+ d for 6 January. This was a rollout\, not a launch.\nhttps://www.nasa.gov/
+ blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-t
+ anking-test/\nhttps://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-s
+ ls-short-stack-rolls-to-pad-for-tanking-test/\nhttps://www.nasa.gov/news-r
+ elease/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
 LOCATION:NASA Kennedy Space Center · Vehicle Assembly Building to Pad 39B
 URL:https://superchargeddaily.com/calendar.html?event=artemis-iii-short-sta
  ck-rollout
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iss-us-eva-104@superchargeddaily.com
 DTSTAMP:20261229T184720Z
-DTSTART:20261229T123000Z
-SUMMARY:[Target] ISS U.S. Spacewalk 104 · finish pump installation
-DESCRIPTION:Target passed · awaiting update\nNASA targets no earlier than 
- Tuesday 29 December at 12:30 UTC (7:30 a.m. EST)\, with live coverage begi
- nning at 11:00 UTC (6:00 a.m. EST). Two crew members will connect four amm
- onia fluid lines to the spare pump\, move the failed pump to permanent sto
- rage on the port truss\, and finish cleanup. The replacement pump was inst
- alled and electrically connected on 27 December\, but Loop B has not been 
- restored. The start is a target\, not a confirmed outcome.\nhttps://www.na
- sa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spa
- re-pump-module/\nhttps://www.nasa.gov/live/
-LOCATION:International Space Station · NASA
+DTSTART:20261229T120600Z
+DTEND:20261229T183300Z
+SUMMARY:ISS U.S. Spacewalk 104 · finish pump installation
+DESCRIPTION:Completed\nNASA astronaut Anil Menon and CSA astronaut Joshua K
+ utryk completed 6 hours 27 minutes outside the ISS on 29 December (12:06
+ –18:33 UTC). They connected all four ammonia fluid lines\, moved the fai
+ led pump to permanent storage on the port truss\, and completed cleanup. G
+ round teams successfully started the spare pump and cooling Loop B is oper
+ ating normally. Over the coming days\, teams will restore power to nonesse
+ ntial systems and payloads that were shut down after the loop went offline
+  on 21 December.\nhttps://www.nasa.gov/blogs/spacestation/2026/12/29/astro
+ nauts-complete-spacewalk-restore-station-cooling-functionality/\nhttps://w
+ ww.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pum
+ p-module-installation-on-station/\nhttps://www.nasa.gov/blogs/spacestation
+ /2026/12/27/spacewalkers-successfully-install-spare-pump-module/
+LOCATION:International Space Station · NASA / CSA
 URL:https://superchargeddaily.com/calendar.html?event=iss-us-eva-104
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
