@@ -129,6 +129,22 @@ async def main():
    assert 'Time unconfirmed' not in panel
    assert F15_LA_TIME in panel, (F15_LA_TIME, panel)
    assert not errors,errors;assert not any('ll.thespacedevs.com'in u for u in requests);await c.close()
+
+  # The homepage may pass the launch provider's UUID, while the calendar uses a canonical event id.
+  # Verify the exact external-style link and the canonical share URL, even when the mission is not in the active filter.
+  aliases=[e for e in DATA['events'] if e.get('providerId') and e['id']!='ll2-'+e['providerId']]
+  assert aliases,'Expected a normalized launch with provider ID'
+  alias=next((e for e in aliases if e.get('id')=='ussf-494'),aliases[0])
+  c,page,errors,requests=await context()
+  await page.goto(SITE+'/calendar.html?event=ll2-'+alias['providerId'])
+  await expect(page.locator('#cs-dialog')).to_be_visible()
+  await expect(page.locator('#cs-dialog h2')).to_have_text(alias['title'])
+  assert page.url.endswith('?event='+alias['id']),page.url
+  await page.locator('#cs-dialog-save').click()
+  await expect(page.locator('#cs-dialog-save')).to_have_attribute('aria-pressed','true')
+  await page.keyboard.press('Escape')
+  await expect(page.locator('#cs-dialog')).not_to_be_visible()
+  assert not errors,errors;await c.close();checks.append('provider deep link')
   for mode in ['light','no-js','blocked-js','bad-prefs','blocked-storage']+REFRESH_MODES:
    c,page,errors,requests=await context(mode=mode)
    if mode in ['no-js','blocked-js']:
