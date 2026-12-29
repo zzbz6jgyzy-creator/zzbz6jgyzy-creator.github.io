@@ -5,10 +5,15 @@ on:
   pull_request:
     paths: ['content/dispatch/**', 'scripts/render-article.py', 'scripts/new-article.py', 'tests/test_render_article.py', 'tests/test_publish_flow.py', 'docs/article-template.md', 'docs/publish-from-phone.md', '.github/workflows/render-checks.yml']
 
+permissions:
+  contents: read
+
 jobs:
   render:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
       - run: python3 -m unittest tests/test_render_article.py tests/test_publish_flow.py tests/test_claude_setup.py
       - run: python3 scripts/render-article.py --check
