@@ -7,12 +7,22 @@ import json, subprocess, sys
 out = sys.argv[1] if len(sys.argv) > 1 else "data/updates-history.json"
 revs = subprocess.run(["git","log","--format=%H %cI","--reverse","--","updates-live.json"],capture_output=True,text=True).stdout.split("\n")
 snaps = []
+previous, changed_at = None, None
 for line in revs:
     if not line.strip(): continue
     h, t = line.split()
     try: d = json.loads(subprocess.run(["git","show",f"{h}:updates-live.json"],capture_output=True,text=True).stdout)
     except Exception: continue
-    snaps.append({"t": d.get("updated") or t, "fleet": d.get("fleet"),
+    stamp = d.get("updated") or t
+    # Keep the actual first observation of each meaningful reporting change;
+    # thinning must not turn a later identical poll into a new revision date.
+    versions = {v["id"]: {k: val for k, val in v.items() if k != "lastSeen"}
+                for v in d.get("versions", [])}
+    signature = (d.get("fleet"), d.get("latest"), versions)
+    if signature != previous:
+        changed_at = stamp
+        previous = signature
+    snaps.append({"t": stamp, "changedAt": changed_at, "fleet": d.get("fleet"),
         "v": {v["id"]: [v.get("count",0), v.get("countryCounts") or {}] for v in d.get("versions",[])}})
 # thin to one snapshot per ~3h to keep the file small, keep the last one
 thin, last = [], None

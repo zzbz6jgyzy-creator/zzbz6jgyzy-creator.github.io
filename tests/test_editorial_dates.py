@@ -1,4 +1,5 @@
 import os
+import json
 import pathlib
 import runpy
 import subprocess
@@ -121,6 +122,79 @@ class Dates(unittest.TestCase):
         self.commit(ARTICLE.replace('Verified reporting','Corrected reporting'), '2026-10-10T10:00:00Z')
         self.commit(ARTICLE.replace('Verified reporting','Corrected reporting').replace('Menu','Nav'), '2026-10-25T14:44:29Z', 'Audit fixes: remove internal notes')
         self.assertEqual(self.date().replace('+00:00', 'Z'), '2026-10-10T10:00:00Z')
+
+    def write_json(self, path, value):
+        target = self.root/path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(value))
+
+    def test_tracker_duplicate_polls_do_not_move_date(self):
+        rows = [
+            {'t':'2026-12-10T09:00:00Z','fleet':10,'v':{'a':[10,{}]}},
+            {'t':'2026-12-23T09:00:00Z','fleet':12,'v':{'a':[10,{}], 'b':[2,{}]}},
+            {'t':'2026-12-29T11:00:00Z','fleet':12,'v':{'a':[10,{}], 'b':[2,{}]}}
+        ]
+        self.write_json('data/updates-history.json', {'snapshots':rows})
+        self.write_json('updates-live.json', {'updated':'2026-12-29T18:00:00Z','fleet':12,
+            'versions':[{'id':'a','count':10},{'id':'b','count':2}]})
+        self.assertEqual(API['tracker_observed_date'](self.root,'updates.html'),'2026-12-23T09:00:00Z')
+
+    def test_thinned_software_history_preserves_actual_change_time(self):
+        rows = [
+            {'t':'2026-12-10T09:00:00Z','fleet':10,'v':{'a':[10,{}]},
+             'changedAt':'2026-12-10T08:50:00Z'},
+            {'t':'2026-12-23T11:00:00Z','fleet':12,'v':{'a':[10,{}], 'b':[2,{}]},
+             'changedAt':'2026-12-23T09:00:00Z'},
+            {'t':'2026-12-29T10:00:00Z','fleet':12,'v':{'a':[10,{}], 'b':[2,{}]},
+             'changedAt':'2026-12-23T09:00:00Z'}
+        ]
+        self.write_json('data/updates-history.json', {'snapshots':rows})
+        self.assertEqual(API['tracker_observed_date'](self.root,'updates.html'),'2026-12-23T09:00:00Z')
+
+    def test_software_change_in_automated_data_updates_date(self):
+        self.write_json('data/updates-history.json', {'snapshots':[
+            {'t':'2026-12-10T09:00:00Z','fleet':10,'v':{'a':[10,{}]}}
+        ]})
+        self.write_json('updates-live.json', {'updated':'2026-12-29T18:00:00Z','fleet':12,
+            'versions':[{'id':'a','count':10},{'id':'b','count':2}]})
+        self.assertEqual(API['tracker_date'](str(self.root),'updates.html'),'2026-12-29T18:00:00Z')
+
+    def test_registry_history_ignores_equal_counts_and_late_poll(self):
+        self.write_json('data/robotaxi-tx.json', {'history':[
+            {'date':'2026-12-18','cybercab':10,'modelY':5,'other':0},
+            {'date':'2026-12-23','cybercab':12,'modelY':5,'other':0},
+            {'date':'2026-12-29','cybercab':12,'modelY':5,'other':0}],
+            'observations':[{'date':'2026-12-29','at':'2026-12-29T12:00:00Z',
+                             'cybercab':12,'modelY':5,'other':0}]})
+        self.assertEqual(API['tracker_observed_date'](self.root,'cybercab.html'),'2026-12-23T00:00:00Z')
+
+    def test_starlink_counts_only_advance_on_measured_change(self):
+        snapshots = [
+            {'updated':'2026-12-10T12:00:00Z','launched':12,'inOrbit':10,'working':8,'operational':7},
+            {'updated':'2026-12-28T12:00:00Z','launched':13,'inOrbit':11,'working':9,'operational':8},
+            {'updated':'2026-12-29T12:00:00Z','launched':13,'inOrbit':11,'working':9,'operational':8},
+        ]
+        self.write_json('data/starlink-history.json', {'snapshots':snapshots})
+        self.assertEqual(API['tracker_observed_date'](self.root,'starlink.html'),'2026-12-28T12:00:00Z')
+
+    def test_tracker_seo_refresh_is_scoped_idempotent_and_monotonic(self):
+        sync=runpy.run_path(str(pathlib.Path(__file__).resolve().parents[1]/'scripts/refresh-tracker-seo.py'))
+        self.write_json('data/updates-history.json', {'snapshots':[
+            {'t':'2026-12-29T09:00:00Z','fleet':12,'v':{'b':[12,{}]}}]})
+        page=self.root/'updates.html'
+        page.write_text('<head><script type="application/ld+json">{"@type":"Dataset","dateModified":"2026-12-10T09:00:00Z"}</script></head>')
+        sitemap=self.root/'sitemap.xml'
+        sitemap.write_text('<urlset><url><loc>https://superchargeddaily.com/updates.html</loc><lastmod>2026-12-10</lastmod></url><url><loc>https://superchargeddaily.com/other.html</loc><lastmod>2026-12-11</lastmod></url></urlset>')
+        self.assertTrue(sync['refresh'](self.root,'updates.html'))
+        self.assertIn('2026-12-29T09:00:00Z',page.read_text())
+        self.assertIn('<lastmod>2026-12-29</lastmod>',sitemap.read_text())
+        self.assertIn('other.html</loc><lastmod>2026-12-11</lastmod>',sitemap.read_text())
+        self.assertFalse(sync['refresh'](self.root,'updates.html'))
+        self.write_json('data/updates-history.json', {'snapshots':[
+            {'t':'2026-12-30T09:00:00Z','changedAt':'2026-12-29T09:00:00Z','fleet':12,'v':{'b':[12,{}]}}]})
+        self.assertFalse(sync['refresh'](self.root,'updates.html'))
+        page.write_text(page.read_text().replace('2026-12-29T09:00:00Z','2026-12-30T09:00:00Z'))
+        self.assertFalse(sync['refresh'](self.root,'updates.html'))
 
     def test_seo_and_contents_styles_keep_a_stable_order(self):
         root=pathlib.Path(__file__).resolve().parents[1]
