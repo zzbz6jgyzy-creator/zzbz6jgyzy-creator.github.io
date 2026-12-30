@@ -1,17 +1,51 @@
 {
-  "updated": "2026-12-29T23:41:11Z",
+  "updated": "2026-12-30T03:43:03Z",
   "items": [
     {
-      "id": "0f17f916200b",
-      "topic": "tesla",
-      "title": "Tesla’s first Cybercab buyer shows the gap with Waymo",
-      "source": "R&D World",
-      "url": "https://www.rdworldonline.com/teslas-first-cybercab-buyer-underscores-a-widening-split-with-waymo-on-autonomy-and-scale/",
-      "published": "2026-12-29T23:30:50Z",
+      "id": "a528b2ceee7c",
+      "topic": "spacex",
+      "title": "SpaceX Wants To Build A Satellite Network Around the Moon",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
+      "published": "2026-12-30T01:37:24Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.1__OBMXp2lBoCkoNS1H2DA&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.wMfPcvN9bNeQW7zyih6iZQ&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "6ccd4fd6de2c",
+      "topic": "tesla",
+      "title": "Tesla Cybercab Takes 18 Minutes for 7-Minute Trip, First Owner Says",
+      "source": "Electric Vehicles",
+      "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-takes-18-minutes-for-7-minute-trip-first-owner-says/",
+      "published": "2026-12-30T01:03:40Z",
+      "snippet": "",
       "kind": "milestone",
       "score": 11
+    },
+    {
+      "id": "bc511a4849fc",
+      "topic": "spacex",
+      "title": "SpaceX Breakthrough Brings U.S. Military Resupply by Rocket Closer to Reality",
+      "source": "The Foundation for Defense of Democracies",
+      "url": "https://www.fdd.org/analysis/spacex-breakthrough-brings-u-s-military-resupply-by-rocket-closer-to-reality/",
+      "published": "2026-12-30T00:11:15Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "a49636047bc7",
+      "topic": "tesla",
+      "title": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+      "source": "Austin American-Statesman",
+      "url": "https://www.statesman.com/business/article/robotaxi-av-crashes-austin-22582186.php",
+      "published": "2026-12-29T23:50:04Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.zQQcCwrLF8YAldD77VcjKA&pid=News&w=640",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "6bd1de74ca6f",
@@ -21,9 +55,61 @@
       "url": "https://www.usatoday.com/story/cars/research/2026/12/29/tesla-cybercab-price-availability-ownership/93372209007/",
       "published": "2026-12-29T22:31:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.iKUXb23e0skl6kvMSt4sQA&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.42-dTjdpBVBnluOeCYA0UA&pid=News&w=640",
       "kind": "milestone",
       "score": 11
+    },
+    {
+      "id": "636b88e4ceb2",
+      "topic": "tesla",
+      "title": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/801412/tesla-model-s-model-x-factory-teardown/",
+      "published": "2026-12-29T22:30:56Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "d6097eb6e1ef",
+      "topic": "spacex",
+      "title": "SpaceX seeks FCC approval for 605-satellite Lunarlink network",
+      "source": "WESH",
+      "url": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323",
+      "published": "2026-12-29T22:24:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.tEoERgCzfgtBgRt0tzVaUQ&pid=News&w=640",
+      "kind": "regulatory",
+      "score": 10,
+      "related": [
+        {
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/spacex-seeks-fcc-approval-605-201700381.html"
+        }
+      ]
+    },
+    {
+      "id": "6663c0157138",
+      "topic": "grok",
+      "title": "Ranking the best AI models in 2027",
+      "source": "Blockspace Media",
+      "url": "https://blockspace.media/short/ranking-the-best-ai-models-in-2027/",
+      "published": "2026-12-29T22:15:31Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "e4a41a20ee2b",
+      "topic": "spacex",
+      "title": "Elon Musk sends Trump Account parents a $310 SpaceX message",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/investing/elon-musk-sends-trump-account-parents-a-310-spacex-message",
+      "published": "2026-12-29T22:03:00Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.7qLh-LaS2zE3iaEPN8EXKA&pid=News&w=640",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "092121bb8f4b",
@@ -33,30 +119,6 @@
       "url": "https://androidguys.com/news/samsungs-hw-q1000j-brings-sound-from-below-with-ces-2027-soundbar-lineup/",
       "published": "2026-12-29T22:00:44Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "1ecb1a34dea3",
-      "topic": "tesla",
-      "title": "A longtime Tesla bear says the Cybercab changed his mind on the stock but not on its CEO: ‘I am not endorsing Musk’",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/tesla-bear-turns-bullish-whitney-tilson-cybercab-experience-2026-12",
-      "published": "2026-12-29T21:32:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.ODglEphsPoh73Wn2Tyoc-w&pid=News&w=640",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "f2c9d411ea86",
-      "topic": "spacex",
-      "title": "Bessent says 4M more Trump Accounts claimed after Musk's SpaceX stock shares deposits",
-      "source": "The National Desk",
-      "url": "https://thenationaldesk.com/news/americas-news-now/bessent-says-4m-more-trump-accounts-claimed-after-musks-spacex-stock-shares-deposits-treasury-president-trump-michael-dell-rrt",
-      "published": "2026-12-29T21:08:33Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.1LBSFkUoHM8OSG6UxoY38Q&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -72,27 +134,15 @@
       "score": 12
     },
     {
-      "id": "6f59d072e77e",
-      "topic": "spacex",
-      "title": "Four million more US children to get SpaceX shares through Trump Accounts",
-      "source": "The American Bazaar",
-      "url": "https://americanbazaaronline.com/2026/12/29/four-million-children-receive-spacex-shares-495612/",
-      "published": "2026-12-29T20:53:53Z",
+      "id": "9af06c620715",
+      "topic": "tesla",
+      "title": "Tesla’s U.S. Sales Tanked In Q1. It Still Gained Market Share",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/792679/tesla-us-sales-q1-model-y/",
+      "published": "2026-12-29T21:01:02Z",
       "snippet": "",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "2122f322d8ae",
-      "topic": "spacex",
-      "title": "SpaceX seeks FCC approval for satellite network to support moon missions",
-      "source": "Scripps News",
-      "url": "https://www.scrippsnews.com/science-and-tech/space/spacex-seeks-fcc-approval-for-satellite-network-to-support-moon-missions",
-      "published": "2026-12-29T20:13:27Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.XLI27zA9SKrfCr60aRhONA&pid=News&w=640",
-      "kind": "regulatory",
-      "score": 10
     },
     {
       "id": "2453d4e42ea0",
@@ -115,6 +165,18 @@
       "snippet": "",
       "kind": "general",
       "score": 12
+    },
+    {
+      "id": "a6a270e9d5ed",
+      "topic": "tesla",
+      "title": "Tesla is already improving its Tap to Park feature among other complaints",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+      "published": "2026-12-29T19:57:49Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.86nAniUe6pgz91f_mYcI6g&pid=News&w=640",
+      "kind": "general",
+      "score": 14
     },
     {
       "id": "6f72d008a979",
@@ -164,18 +226,6 @@
       "score": 4
     },
     {
-      "id": "fd4ee854f892",
-      "topic": "tesla",
-      "title": "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/the-government-is-probing-3-7-million-teslas-over-potential-safety-defect-2000858016",
-      "published": "2026-12-29T18:45:09Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.zJjKOhfNZ5yaLTtm8pIitg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "0b621c8c95b6",
       "topic": "tesla",
       "title": "NHTSA expands probe of Tesla door handles to 3.7M vehicles",
@@ -210,17 +260,6 @@
       "score": 12
     },
     {
-      "id": "c38da0651ede",
-      "topic": "spacex",
-      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-      "published": "2026-12-29T17:56:06Z",
-      "snippet": "",
-      "kind": "launch",
-      "score": 12
-    },
-    {
       "id": "2aeb5b4a1194",
       "topic": "spacex",
       "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
@@ -228,9 +267,21 @@
       "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
       "published": "2026-12-29T17:48:07Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.WFs0SBFNDyFup_VfYBzCXQ&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.GuK21T1JxE8iaYdSQVgW1Q&pid=News&w=640",
       "kind": "regulatory",
       "score": 15
+    },
+    {
+      "id": "2940dcd9347d",
+      "topic": "spacex",
+      "title": "SpaceX planning 605-satellite lunar network",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/spacex-planning-605-satellite-lunar-network/",
+      "published": "2026-12-29T17:46:35Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.1Hf5C0iZdsp2-sW7Ly-gcw&pid=News&w=640",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "fe5bd00896ae",
@@ -245,28 +296,6 @@
       "score": 16
     },
     {
-      "id": "c8df4335e46b",
-      "topic": "tesla",
-      "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/812152/tesla-roadster-backflip-suction-2g/",
-      "published": "2026-12-29T17:42:31Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "1dfdb6b3bfbc",
-      "topic": "tesla",
-      "title": "Will The Flying Tesla Roadster Be Street Legal? Nope.",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/812154/tesla-roadster-street-legal-elon-musk/",
-      "published": "2026-12-29T17:40:55Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
       "id": "9478d6f84662",
       "topic": "grok",
       "title": "Perplexity Pro guide to cost, features and cancellation",
@@ -274,18 +303,6 @@
       "url": "https://pasqualepillitteri.it/en/news/49693/perplexity-pro-guide-cost-features-cancellation",
       "published": "2026-12-29T17:32:12Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "7ddce2560f10",
-      "topic": "spacex",
-      "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-stunning-verdict-spacex-anthropic-stocks",
-      "published": "2026-12-29T17:13:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.P0GCz5OcrYU3kQ-FtYunMQ&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -320,7 +337,6 @@
       "url": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
       "published": "2026-12-29T17:02:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.1LBSFkUoHM8OSG6UxoY38Q&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -358,22 +374,39 @@
       "score": 11
     },
     {
-      "id": "d6097eb6e1ef",
+      "id": "1b21ced86266",
       "topic": "spacex",
-      "title": "SpaceX seeks FCC approval for 605-satellite Lunarlink network",
-      "source": "WESH",
-      "url": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323",
-      "published": "2026-12-29T16:01:00Z",
+      "title": "SpaceX: Debt Fears Should Fade As 2027 Profits Surge",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980959-spacex-debt-fears-should-fade-as-2027-profits-surge",
+      "published": "2026-12-29T16:11:00Z",
+      "snippet": "SpaceX stock is generating profit in all of its operating divisions, contributing cash flow to finance its enormous CAPEX needs.",
+      "image": "https://www.bing.com/th?id=ONUT.iXq1_XozJmX6K1NgsjlMLg&pid=News&w=640",
+      "kind": "general",
+      "score": 0
+    },
+    {
+      "id": "1e08079107dd",
+      "topic": "spacex",
+      "title": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html",
+      "published": "2026-12-29T16:10:04Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.tEoERgCzfgtBgRt0tzVaUQ&pid=News&w=640",
       "kind": "regulatory",
-      "score": 10,
-      "related": [
-        {
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/spacex-seeks-fcc-approval-605-201700381.html"
-        }
-      ]
+      "score": 10
+    },
+    {
+      "id": "48929b7aebf1",
+      "topic": "spacex",
+      "title": "Starlink, FibreOne strengthen positions in Nigeria’s ISP market",
+      "source": "The Punch on MSN",
+      "url": "https://www.msn.com/en-xl/africa/nigeria/starlink-fibreone-strengthen-positions-in-nigeria-s-isp-market/ar-AA2kzjwN?ocid=BingNewsVerp",
+      "published": "2026-12-29T16:02:20Z",
+      "snippet": "Starlink and FibreOne strengthened their positions in Nigeria’s internet service provider market in the third quarter of 2026, gaining subscribers as long-time market leader Spectranet suffered a sharp decline in its cus",
+      "image": "https://www.bing.com/th?id=ONUT.dVsDmx8iVxYJKaORTnlpPg&pid=News&w=640",
+      "kind": "general",
+      "score": 4
     },
     {
       "id": "3b59beb1e41c",
@@ -411,16 +444,16 @@
       "score": 4
     },
     {
-      "id": "d66200cb0134",
+      "id": "1350b7994931",
       "topic": "spacex",
-      "title": "Elon Musk sends Trump Account parents a $310 SpaceX message",
-      "source": "TheStreet",
-      "url": "https://www.thestreet.com/investing/elon-musk-sends-trump-account-parents-a-310-spacex-message",
-      "published": "2026-12-29T14:03:00Z",
-      "snippet": "Elon Musk says families who missed the first SpaceX share drop will get theirs, too. Parents of 17-year-olds may not have time to wait.",
-      "image": "https://www.bing.com/th?id=ONUT.Cv4dhhygblQ250IwzI4SRQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
+      "title": "The SpaceX military Starship is real, and nobody knows how it ends",
+      "source": "YouTube on MSN",
+      "url": "https://www.msn.com/en-us/news/other/the-spacex-military-starship-is-real-and-nobody-knows-how-it-ends/vi-AA2kyKTn",
+      "published": "2026-12-29T14:00:00Z",
+      "snippet": "The Air Force plans to test the idea of a military Starship through the Pentagon's Rocket Cargo program, announced in 2021 to move up to 100 tons of cargo anywhere in the world in under an hour.",
+      "image": "https://www.bing.com/th?id=ONUT.Gh93wuknDZK72gfAqx-MJQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
     },
     {
       "id": "27bf8a81d0c4",
@@ -446,18 +479,6 @@
       "score": 4
     },
     {
-      "id": "3965e2f60595",
-      "topic": "spacex",
-      "title": "Ukraine's reliance on Starlink a 'significant warning', drone chief says",
-      "source": "Euronews on MSN",
-      "url": "https://www.msn.com/en-au/news/other/ukraines-reliance-on-starlink-a-significant-warning-drone-chief-says/ar-AA2kzfhE",
-      "published": "2026-12-29T13:20:03Z",
-      "snippet": "SpaceX imposed restrictions on satellite communications in Ukraine in October after discovering that its systems were being used to control drones in ways it says were not authorised under its ...",
-      "image": "https://www.bing.com/th?id=ONUT.RutBtvs13aBgnpKAuyVAFg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "53ac3d2afc1a",
       "topic": "spacex",
       "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
@@ -479,7 +500,13 @@
       "snippet": "",
       "image": "https://www.bing.com/th?id=ONUT.3mkDOCqiUp4VvxyvQCpRdA&pid=News&w=640",
       "kind": "general",
-      "score": 4
+      "score": 4,
+      "related": [
+        {
+          "source": "Insider on MSN",
+          "url": "https://www.msn.com/en-us/news/other/elon-musk-is-ending-2026-with-another-spacex-share-giveaway-for-kids-with-trump-accounts-and-the-deadline-is-looming/ar-AA2kxMsY"
+        }
+      ]
     },
     {
       "id": "f6f5e0430cbb",
@@ -505,18 +532,6 @@
       "score": 4
     },
     {
-      "id": "e52c2e57bcaa",
-      "topic": "spacex",
-      "title": "How SpaceX builds 121-meter Starship rocket from steel",
-      "source": "The Pethericks on MSN",
-      "url": "https://www.msn.com/en-us/science/aeronautics/how-spacex-builds-121-meter-starship-rocket-from-steel/vi-AA2h0epH",
-      "published": "2026-12-29T11:45:43Z",
-      "snippet": "Designed for deep space exploration, the SpaceX Starship combines a towering stainless steel airframe with reusable Raptor rocket engines. The spacecraft houses massive cryogenic propellant tanks, ...",
-      "image": "https://www.bing.com/th?id=ONUT.UDGAPVPxYXYqteRiuDnc4Q&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
       "id": "420219e85690",
       "topic": "spacex",
       "title": "Not Rockets. Not Starlink. This Is the Business That Could Define SpaceX's Valuation.",
@@ -528,6 +543,29 @@
       "kind": "speculation",
       "flag": "speculation",
       "score": -5
+    },
+    {
+      "id": "e9c3ba34c4a5",
+      "topic": "grok",
+      "title": "Everyone Is Watching the Starship Catch. SpaceX Will at Least Double Before 2028, and Compute Is Why",
+      "source": "TradingKey",
+      "url": "https://www.tradingkey.com/research/stocks/spcx/262364055-spacex-spcx-2028-target-320-ai-compute",
+      "published": "2026-12-29T11:31:26Z",
+      "snippet": "",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "89e1afc5aaae",
+      "topic": "tesla",
+      "title": "‘People Do Unspeakable Things Sometimes in These Cars’: Tesla’s Cybercab Rollout Has Rocked Uber and Lyft, But Elon Musk Says There’s a ‘Bodily Fluid’ Problem",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/people-unspeakable-things-sometimes-cars-193000229.html",
+      "published": "2026-12-29T11:30:00Z",
+      "snippet": "Elon Musk wants to turn the Cybercab into a combination of Airbnb and Uber. But first, he's got to figure out how to make passengers behave in the back seats.",
+      "image": "https://www.bing.com/th?id=ONUT.fcvCt5De_xd00gvLnNwjQw&pid=News&w=640",
+      "kind": "milestone",
+      "score": 11
     },
     {
       "id": "deb89f709849",
@@ -553,26 +591,13 @@
       "score": 11
     },
     {
-      "id": "a4f6b6157ea4",
-      "topic": "spacex",
-      "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/",
-      "published": "2026-12-29T10:36:00Z",
-      "snippet": "Stories emerged last week that SpaceX was poised to spend $250 billion on Nvidia's top-of-the-line AI chips in 2027, according to a New York Times report. If accurate, that would make the ...",
-      "image": "https://www.bing.com/th?id=ONUT.NpE1dESC4UJ7DGgiIt8T5A&pid=News&w=640",
-      "kind": "general",
-      "score": -2
-    },
-    {
-      "id": "2dfee255a9d3",
-      "topic": "spacex",
-      "title": "We are seriously looking at DISH + Starlink after these latest streaming service price hikes",
-      "source": "Syracuse.com",
-      "url": "https://www.syracuse.com/tv/2026/12/we-are-seriously-looking-at-dish-starlink-after-these-latest-streaming-service-price-hikes.html",
-      "published": "2026-12-29T10:00:00Z",
-      "snippet": "Streaming bills keep going up and up but, for some folks in the US, a satellite TV hookup with satellite internet might be the better way to go.",
-      "image": "https://www.bing.com/th?id=ONUT.0pD8eVfsuC1O016DFedwHA&pid=News&w=640",
+      "id": "92087cc3ea82",
+      "topic": "grok",
+      "title": "Grok picks Hinduism: Musk's AI once chose Islam and no religion",
+      "source": "Howl.Link",
+      "url": "https://t.co/piZtypYGIH",
+      "published": "2026-12-29T10:45:29Z",
+      "snippet": "",
       "kind": "general",
       "score": 4
     },
@@ -588,40 +613,16 @@
       "score": 4
     },
     {
-      "id": "b8175691c718",
-      "topic": "tesla",
-      "title": "Tesla’s Driver-Assist Is Coming to All 27 EU Countries, But Not Every Tesla Qualifies. What It Means for TSLA Stock.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-driver-assist-coming-27-170023604.html",
-      "published": "2026-12-29T09:00:00Z",
-      "snippet": "The other point is that Tesla also had to give a little to win support from the EU countries. It agreed to cut how far the system can drive over the speed limit, going from 50% over to just 10% over.",
-      "image": "https://www.bing.com/th?id=ONUT.4gPTEy8xLYu4MkX2xV0n0g&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "cdc8cfd1b207",
+      "id": "fa1f9f329fb4",
       "topic": "spacex",
-      "title": "Starlink on the Moon? SpaceX Asks FCC to Approve 605-Satellite Lunarlink Network",
-      "source": "PCMag",
-      "url": "https://www.pcmag.com/news/starlink-on-the-moon-spacex-asks-fcc-to-approve-605-satellite-lunarlink",
-      "published": "2026-12-29T08:28:00Z",
-      "snippet": "SpaceX says Lunarlink will 'accelerate humanity’s return to the Moon at scale and its journey to multiplanetary life.' It will require the FCC to approve a limited waiver of its current rules, though.",
-      "image": "https://www.bing.com/th?id=ONUT.fxBXTXRnQ4A8AMjPpmOcPg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "7ebdea9972f4",
-      "topic": "tesla",
-      "title": "Tesla is already improving its Tap to Park feature among other complaints",
-      "source": "TESLARATI",
-      "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
-      "published": "2026-12-29T08:16:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.86nAniUe6pgz91f_mYcI6g&pid=News&w=640",
-      "kind": "general",
-      "score": 14
+      "title": "Elon Musk says 6 to 8 tanker flights will refuel Starship - NASA's panel says 22",
+      "source": "YouTube on MSN",
+      "url": "https://www.msn.com/en-us/news/other/elon-musk-says-6-to-8-tanker-flights-will-refuel-starship-nasas-panel-says-22/vi-AA2kyxFm",
+      "published": "2026-12-29T09:00:00Z",
+      "snippet": "Starship cannot leave Earth orbit without a refill, and SpaceX has never moved propellant from one Starship to another. A full tank is about 1,600 tons of liquid oxygen and liquid methane. Elon Musk ...",
+      "image": "https://www.bing.com/th?id=ONUT.RUHDFsrZMzyorJiEm85NoQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
     },
     {
       "id": "41184e0fda65",
@@ -659,6 +660,18 @@
       "score": 12
     },
     {
+      "id": "b09596adfeca",
+      "topic": "tesla",
+      "title": "Latest FSD Version Drives Straight Into Garage Wall While Attempting To Park – Owner Says His Tesla Cybertruck Parked There Without Issue Using Previous FSD Versions",
+      "source": "Torque News",
+      "url": "https://www.torquenews.com/11826/latest-fsd-version-drives-straight-garage-wall-while-attempting-park-owner-says-his-tesla",
+      "published": "2026-12-29T06:24:00Z",
+      "snippet": "A Tesla Cybertruck owner says his truck drove straight into his garage wall while attempting to park with the latest FSD version. He says he hadn’t experienced similar issues with earlier versions of ...",
+      "image": "https://www.bing.com/th?id=ONUT.mTenn-KUkBScXk7tYkuYMQ&pid=News&w=640",
+      "kind": "software",
+      "score": 11
+    },
+    {
       "id": "d99e948a4930",
       "topic": "grok",
       "title": "Grok 4.8 launch watch — Musk’s chart shows a 22.4-point jump",
@@ -670,8 +683,8 @@
       "score": 4
     },
     {
-      "id": "4bf3dce49e2f",
-      "topic": "spacex",
+      "id": "831e45680666",
+      "topic": "tesla",
       "title": "Musk’s Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026",
       "source": "TheStreet",
       "url": "https://www.thestreet.com/crypto/markets/musks-billion-dollar-bitcoin-hit-how-much-spacex-and-tesla-lost-in-2026",
@@ -680,28 +693,6 @@
       "image": "https://www.bing.com/th?id=ONUT._4z3xPFSbOOmDVj3GD7kuQ&pid=News&w=640",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "f850f2d339bf",
-      "topic": "grok",
-      "title": "xAI Built Codebench v5 After Grok 4.8 Found v4 Too Easy",
-      "source": "BASENOR",
-      "url": "https://www.basenor.com/blogs/news/xai-built-codebench-v5-after-grok-4-8-found-v4-too-easy",
-      "published": "2026-12-29T02:09:57Z",
-      "snippet": "",
-      "kind": "accessory",
-      "score": -6
-    },
-    {
-      "id": "a2424d7dfd41",
-      "topic": "grok",
-      "title": "Grok 4.8 Beta: Who Gets It First and When You Can Try It",
-      "source": "Tesla North",
-      "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/",
-      "published": "2026-12-29T01:43:02Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 12
     },
     {
       "id": "446f19ecf31b",
@@ -714,65 +705,6 @@
       "image": "https://www.bing.com/th?id=ONUT.i-quEcdBunZYv-8uPsjYzg&pid=News&w=640",
       "kind": "software",
       "score": 11
-    },
-    {
-      "id": "71aeff6d4e79",
-      "topic": "spacex",
-      "title": "Elon Musk says Starship will enable radical breakthroughs in space exploration, calls rivals’ goals simply too low",
-      "source": "Benzinga on MSN",
-      "url": "https://www.msn.com/en-us/money/general/elon-musk-says-starship-will-enable-radical-breakthroughs-in-space-exploration-calls-rivals-goals-simply-too-low/ar-AA2kxmOy",
-      "published": "2026-12-29T01:25:07Z",
-      "snippet": "Space Exploration Technologies Corp. (NASDAQ:SPCX) CEO Elon Musk has backed the commercial spaceflight giant to help humanity colonize other planets through technological advancements and ...",
-      "image": "https://www.bing.com/th?id=ONUT.ILUwkpjx1yqMCZ5s1xz7qQ&pid=News&w=640",
-      "kind": "launch",
-      "score": 9
-    },
-    {
-      "id": "7faadc11df2e",
-      "topic": "grok",
-      "title": "Claude Tops AI Model Preferences Among Korean and U.S. Developers",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/english/industry-en/2026/12/29/TWW44OMM6VDYZPTIEDLD443VGI/",
-      "published": "2026-12-29T01:18:32Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "d42568aadbda",
-      "topic": "spacex",
-      "title": "SpaceX uncovers troubling details behind its Starlink limits",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/spacex-uncovers-troubling-details-behind-023700257.html",
-      "published": "2026-12-28T15:59:00Z",
-      "snippet": "\"To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph,\" the company said. That is Ukraine's highest speed limit on roads. A drone ...",
-      "image": "https://www.bing.com/th?id=ONUT.yZnm44n0LY2Rl6xYE4_vqQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "4d188fb29d06",
-      "topic": "grok",
-      "title": "Oxtak Watch runs xAI's Grok Bot AI chatbot in a 4G LTE smartwatch",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Oxtak-Watch-runs-xAI-s-Grok-Bot-AI-chatbot-in-a-4G-LTE-smartwatch.1490397.0.html",
-      "published": "2026-12-28T14:03:00Z",
-      "snippet": "The Oxtak Watch eliminates the need for a laptop or phone to converse with xAI's Grok Bot AI chatbot thanks to its built-in 4G LTE eSIM. The smartwatch also offers the basics of timekeeping with a ...",
-      "image": "https://www.bing.com/th?id=ONUT.ShjYMrTMaeMIsO_BEmabug&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "4ec71ad3f057",
-      "topic": "spacex",
-      "title": "Some Families Missed Last Week’s SpaceX Stock Gift for Kids. Now Elon Musk Says Children Whose Trump Accounts Were Claimed Late Will Get 2 Shares Too",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/personal-finance/2026/12/28/some-families-missed-last-weeks-spacex-stock-gift-for-kids-now-elon-musk-says-children-whose-trump-accounts-were-claimed-late-will-get-2-shares-too/",
-      "published": "2026-12-28T13:48:00Z",
-      "snippet": "A child can have a Trump Account and still sit outside the line for free SpaceX stock. One unclaimed step, and a deadline that hits some teenagers this Thursday, decide who gets shares and who gets ...",
-      "image": "https://www.bing.com/th?id=ONUT.U1QTKKE_3umRmojfBlnqCg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
     }
   ]
 }
