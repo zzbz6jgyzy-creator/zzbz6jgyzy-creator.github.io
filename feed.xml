@@ -736,14 +736,6 @@
       <description>2026.44.25.15 moved from 510 to 568 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
-      <title>Tracker: EU markets listed by Tesla</title>
-      <link>https://superchargeddaily.com/fsd-europe.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/fsd-europe.html#changed-fsd:eu-approved-2026-12-30T00:00:00.000Z-14</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <category>fsd</category>
-      <description>EU markets listed by Tesla changed from 12 to 14.</description>
-    </item>
-    <item>
       <title>Tracker: 2026.45.100.1</title>
       <link>https://superchargeddaily.com/updates.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.45.100.1-2026-12-29T18:57:37.000Z-2</guid>
@@ -822,6 +814,14 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>starship</category>
       <description>SpaceX confirmed Ship 43 caught at Starbase at 19:46 UTC; at 19:47 UTC it confirmed full recovery of the orbital launch vehicle.</description>
+    </item>
+    <item>
+      <title>Tracker: Flight 15 change</title>
+      <link>https://superchargeddaily.com/starship.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/starship.html#logged-starship:schedule-2026-11-14T00:00:00.000Z-SpaceX:-Mechazilla-catches-Sta</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <category>starship</category>
+      <description>SpaceX: Mechazilla catches Starship! Congratulations to the entire SpaceX team on this incredible achievement! First ship return-to-launch-site catch at Starbase, 4:21 p.m. ET (1:21 p.m. PT). Booster 22 was not caught (Gulf splashdown, 13 Nov).</description>
     </item>
   </channel>
 </rss>

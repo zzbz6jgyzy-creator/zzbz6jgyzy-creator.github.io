@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:43:25.408Z",
+  "updated": "2026-12-30T11:47:34.772Z",
   "changes": [
     {
       "type": "changed",
@@ -34,23 +34,6 @@
       "summary": "2026.44.25.15 moved from 335 to 510 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.15",
       "id": "changed|tesla-software:wave:2026.44.25.15|2026-12-30T00:49:31.000Z|510"
-    },
-    {
-      "type": "changed",
-      "factId": "fsd:eu-approved",
-      "topic": "fsd",
-      "tracker": "fsd",
-      "field": "eu-approved",
-      "previous": "12",
-      "next": "14",
-      "at": "2026-12-30T00:00:00.000Z",
-      "evidence": "company_claim",
-      "source": "Tesla market availability, curated in the FSD Europe tracker",
-      "sourceUrl": "",
-      "href": "/fsd-europe.html",
-      "summary": "EU markets listed by Tesla changed from 12 to 14.",
-      "title": "EU markets listed by Tesla",
-      "id": "changed|fsd:eu-approved|2026-12-30T00:00:00.000Z|14"
     },
     {
       "type": "logged",
