@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-29T19:03:05Z",
- "launchChecked": "2026-12-30T16:01:23Z",
+ "launchChecked": "2026-12-30T22:01:59Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -1458,27 +1458,6 @@
    "origin": "Editorial calendar"
   },
   {
-   "id": "ussf-494",
-   "title": "Falcon 9 Block 5 | USSF-494",
-   "group": "spacex",
-   "category": "Launch",
-   "start": "2027-01-04T00:11:00Z",
-   "end": "",
-   "date": "2027-01-04",
-   "precision": "datetime",
-   "status": "Go",
-   "note": "Government/Top Secret · Low Earth Orbit",
-   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
-   "href": "",
-   "sources": [],
-   "origin": "Launch Library 2",
-   "providerId": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "windowStart": "2027-01-04T00:11:00Z",
-   "windowEnd": "2027-01-04T04:11:00Z",
-   "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "Go for Launch"
-  },
-  {
    "id": "artemis-iii-tanking-coverage",
    "title": "Artemis III · short-stack tanking test coverage",
    "group": "spacex",
@@ -1548,6 +1527,27 @@
    "windowEnd": "2027-01-08T03:06:00Z",
    "vehicle": "Falcon 9 Block 5",
    "providerStatus": "To Be Confirmed"
+  },
+  {
+   "id": "ussf-494",
+   "title": "Falcon 9 Block 5 | USSF-494",
+   "group": "spacex",
+   "category": "Launch",
+   "start": "2027-01-08T23:02:00Z",
+   "end": "",
+   "date": "2027-01-08",
+   "precision": "datetime",
+   "status": "Go",
+   "note": "Government/Top Secret · Low Earth Orbit",
+   "where": "Space Launch Complex 4E · Vandenberg SFB, CA, USA",
+   "href": "",
+   "sources": [],
+   "origin": "Launch Library 2",
+   "providerId": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "windowStart": "2027-01-08T23:02:00Z",
+   "windowEnd": "2027-01-09T03:02:00Z",
+   "vehicle": "Falcon 9 Block 5",
+   "providerStatus": "Go for Launch"
   },
   {
    "id": "ll2-5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
