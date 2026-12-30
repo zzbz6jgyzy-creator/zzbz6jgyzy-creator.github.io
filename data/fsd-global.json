@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewed": "2026-12-30",
-  "revision": "2026-12-30-saudi-listed-28-markets",
+  "revision": "2026-12-30-thailand-malaysia-announcements",
   "listed": [
     "US",
     "CA",
@@ -391,14 +391,30 @@
       "name": "Thailand",
       "region": "Asia-Pacific",
       "lon": 101,
-      "lat": 15
+      "lat": 15,
+      "announcement": {
+        "stage": "soon",
+        "date": "2026-12-30",
+        "sources": [
+          "tesla-th-v14-coming-soon-20261230",
+          "tesla-th-model3-design-20261230"
+        ]
+      }
     },
     {
       "code": "MY",
       "name": "Malaysia",
       "region": "Asia-Pacific",
       "lon": 102,
-      "lat": 4
+      "lat": 4,
+      "announcement": {
+        "stage": "soon",
+        "date": "2026-12-30",
+        "sources": [
+          "tesla-my-v14-coming-soon-20261230",
+          "tesla-my-model3-design-20261230"
+        ]
+      }
     },
     {
       "code": "BR",
@@ -437,6 +453,38 @@
     }
   ],
   "sources": [
+    {
+      "id": "tesla-my-v14-coming-soon-20261230",
+      "label": "Tesla Malaysia, 30 Dec: FSD (Supervised) V14 coming soon",
+      "url": "https://x.com/Tesla_Malaysia/status/2138122914746478609",
+      "type": "manufacturer",
+      "checked": "2026-12-30",
+      "note": "Official manufacturer announcement at 04:00 UTC; no confirmed rollout start, price, hardware list or separate regulatory decision."
+    },
+    {
+      "id": "tesla-my-model3-design-20261230",
+      "label": "Tesla Malaysia Model 3 configurator",
+      "url": "https://www.tesla.com/en_my/model3/design",
+      "type": "manufacturer",
+      "checked": "2026-12-30",
+      "note": "FSD subscription marked coming soon; not evidence of active driving functionality."
+    },
+    {
+      "id": "tesla-th-v14-coming-soon-20261230",
+      "label": "Tesla Thailand, 30 Dec: FSD (Supervised) V14 coming soon",
+      "url": "https://x.com/tesla_thailand/status/2138122907431923805",
+      "type": "manufacturer",
+      "checked": "2026-12-30",
+      "note": "Official manufacturer announcement at 04:00 UTC; no confirmed rollout start, price, hardware list or separate regulatory decision."
+    },
+    {
+      "id": "tesla-th-model3-design-20261230",
+      "label": "Tesla Thailand Model 3 configurator",
+      "url": "https://www.tesla.com/en_th/model3/design",
+      "type": "manufacturer",
+      "checked": "2026-12-30",
+      "note": "FSD subscription marked coming soon; not evidence of active driving functionality."
+    },
     {
       "id": "tesla-sa-fsd-support-20261230",
       "label": "Tesla Saudi FSD support — current availability and SAR 419/month including VAT",
@@ -734,6 +782,36 @@
   ],
   "events": [
     {
+      "id": "malaysia-fsd-v14-announced-soon-20261230",
+      "date": "2026-12-30",
+      "precision": "day",
+      "type": "statement",
+      "title": "Tesla announces FSD (Supervised) V14 coming soon in Malaysia",
+      "summary": "Tesla Malaysia announced on 30 December that FSD (Supervised) V14 is coming soon. This is a manufacturer announcement, not confirmed activation or a separately published regulatory approval. Tesla’s local Model 3 configurator also identifies the FSD subscription as coming soon. No exact start date, local subscription price, eligible vehicle list, software build or first customer installation has been confirmed. FSD remains supervised driver assistance; Malaysia is not included in the 28-market manufacturer availability list checked today.",
+      "countries": [
+        "MY"
+      ],
+      "sources": [
+        "tesla-my-v14-coming-soon-20261230",
+        "tesla-my-model3-design-20261230"
+      ]
+    },
+    {
+      "id": "thailand-fsd-v14-announced-soon-20261230",
+      "date": "2026-12-30",
+      "precision": "day",
+      "type": "statement",
+      "title": "Tesla announces FSD (Supervised) V14 coming soon in Thailand",
+      "summary": "Tesla Thailand announced on 30 December that FSD (Supervised) V14 is coming soon. This is a manufacturer announcement, not confirmed activation or a separately published regulatory approval. Tesla’s local Model 3 configurator also identifies the FSD subscription as coming soon. No exact start date, local subscription price, eligible vehicle list, software build or first customer installation has been confirmed. FSD remains supervised driver assistance; Thailand is not included in the 28-market manufacturer availability list checked today.",
+      "countries": [
+        "TH"
+      ],
+      "sources": [
+        "tesla-th-v14-coming-soon-20261230",
+        "tesla-th-model3-design-20261230"
+      ]
+    },
+    {
       "id": "saudi-tesla-listing-20261230",
       "date": "2026-12-30",
       "precision": "day",
@@ -978,7 +1056,9 @@
     "TW": "Taiwan’s transport ministry approved the Tesla Assisted Driving (TAD) road-testing plan on 24 December, not customer use. Tesla plans to begin testing on 28 December: at least 5,600 km across four routes and 40 scenarios. Independent monitors will record the tests; Tesla aims to submit the results in Q1 2027 for technical and regulatory review. No customer rollout date is confirmed.",
     "SE": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. Tesla Europe announced that rollout starts in Sweden on 28 December. This is a manufacturer-announced staged rollout; no first customer installation, specific Swedish build or completion date has been independently verified. Teknikveckan reported on 29 December that the Swedish Transport Agency confirmed Tesla applied on 22 December and that an exemption from registration inspection for specified existing Tesla vehicles had been granted (case TSV 2026-13861). The grant date and case document have not been independently obtained. Reported earliest production dates and type-approval IDs: Model 3 — 1 July 2023 (e4*2007/46*1293*32); Model Y GFBB (Berlin) — 7 April 2024 (e4*2007/46*1293*35); Model Y GFSH (Shanghai) — 28 March 2024 (e4*2007/46*1293*35); Model Y SP — 7 May 2024 (e4*2018/858*00135*10); Model S/X — 27 January 2023 (e4*2018/858*00086*04); Model S Plaid — 1 June 2025 (e4*KS18/858*00070*00). Build date alone does not establish entitlement: the applicable type approval, HW4 / AI4 or later, eligible software and package are required. Tesla must communicate vehicle eligibility; no Swedish build, first customer installation or existing-car rollout date is independently verified. The driver remains responsible. Tesla’s 30 December worldwide market list includes Sweden.",
     "SA": "Tesla lists Saudi Arabia as currently available: its Saudi FSD support page quotes SAR 419/month including VAT, and its 30 December safety-report FAQ includes the country in its 28 listed markets. Eligible existing vehicles may receive the feature via a staged OTA software update; vehicle configuration, hardware, software and package still apply. Some older Saudi sales pages continued to say not available, so check the Tesla app for the individual vehicle. The transport ministry confirmed initial supervised Riyadh trials on 28 December; that official announcement covers trials only, not a separately published general customer approval. Tesla’s same-day rollout-soon announcement is now superseded by the manufacturer listing. No independently verified customer installation, specific Saudi build or first actual activation date is established. Driver supervision remains required.",
-    "AT": "Austria’s mobility ministry confirmed on 29 December that Tesla Assisted Driving is not yet permitted on Austrian public roads. The Automated Driving Ordinance is being reviewed to incorporate DCAS under UN R171. The ministry reports 22 EU states representing 93.61% of the population backed the 15 December vote and expects EU-wide type approval around mid-to-late January 2027; that estimate is not a customer rollout date. OTA addition of TAD to an already registered car requires notification and approval under §33 KFG. A separate physical inspection can generally be waived with manufacturer confirmation of approved variant/type conformity and correct installation. No Austrian customer release, first installation or specific software build is confirmed."
+    "AT": "Austria’s mobility ministry confirmed on 29 December that Tesla Assisted Driving is not yet permitted on Austrian public roads. The Automated Driving Ordinance is being reviewed to incorporate DCAS under UN R171. The ministry reports 22 EU states representing 93.61% of the population backed the 15 December vote and expects EU-wide type approval around mid-to-late January 2027; that estimate is not a customer rollout date. OTA addition of TAD to an already registered car requires notification and approval under §33 KFG. A separate physical inspection can generally be waived with manufacturer confirmation of approved variant/type conformity and correct installation. No Austrian customer release, first installation or specific software build is confirmed.",
+    "TH": "Tesla Thailand announced on 30 December that FSD (Supervised) V14 is coming soon. This is a manufacturer announcement, not confirmed activation or a separately published regulatory approval. Tesla’s local Model 3 configurator also identifies the FSD subscription as coming soon. No exact start date, local subscription price, eligible vehicle list, software build or first customer installation has been confirmed. FSD remains supervised driver assistance; Thailand is not included in the 28-market manufacturer availability list checked today.",
+    "MY": "Tesla Malaysia announced on 30 December that FSD (Supervised) V14 is coming soon. This is a manufacturer announcement, not confirmed activation or a separately published regulatory approval. Tesla’s local Model 3 configurator also identifies the FSD subscription as coming soon. No exact start date, local subscription price, eligible vehicle list, software build or first customer installation has been confirmed. FSD remains supervised driver assistance; Malaysia is not included in the 28-market manufacturer availability list checked today."
   },
   "permissions": {
     "TW": {

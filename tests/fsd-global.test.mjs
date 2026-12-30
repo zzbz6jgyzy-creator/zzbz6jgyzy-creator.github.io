@@ -61,3 +61,12 @@ test('Worldwide Sweden dossier displays the reported grant, type IDs, and no exi
 test('Saudi supervised trials are independently sourced and not general customer permission',()=>{const c=M.byCode(d,'SA');assert.equal(c.permission.status,'testing');assert.equal(c.permission.date,'2026-12-28');assert.equal(c.availability.status,'listed');assert.equal(M.availabilityLabel(c),'Tesla-listed');const h=V.dossier(d,c);assert.match(h,/initial supervised Riyadh trials/);assert.match(h,/not a separately published general customer approval/);assert.match(h,/2137575510800478315/);assert.match(h,/2137624658879115328/);assert.ok(M.events(d,{country:'SA'}).some(e=>e.id==='saudi-riyadh-supervised-trials-20261228'));assert.equal(M.stats(d).listed,28);assert.equal(d.countries.filter(x=>['listed','rolling_out'].includes(x.availability.status)).length,28);assert.equal(M.byCode(d,'TW').permission.date,'2026-12-24');});
 
 test('current 28-market manufacturer snapshot and Saudi price retain trial-only regulator evidence',()=>{const c=M.byCode(d,'SA');assert.equal(raw.reviewed,'2026-12-30');assert.equal(raw.listed.length,28);assert.equal(c.permission.status,'testing');assert.equal(c.availability.status,'listed');assert.match(V.dossier(d,c),/SAR 419\/month including VAT/);assert.match(V.dossier(d,c),/tesla.com\/en_sa\/support\/fsd/);assert.match(c.note,/No independently verified customer installation/);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');});
+
+test('Thailand and Malaysia are manufacturer-announced soon, not listed or approved',()=>{
+ for(const [code,id] of [['TH','2138122907431923805'],['MY','2138122914746478609']]){
+  const c=M.byCode(d,code);assert.equal(c.availability.status,'not_listed');assert.equal(c.permission.status,'unknown');assert.equal(c.announcement.stage,'soon');assert.equal(c.announcement.date,'2026-12-30');
+  assert.equal(M.availabilityLabel(c),'Rollout announced — soon');assert.match(M.carAdvice(c,'ai4'),/not confirmed activation/);assert.match(c.note,/No exact start date, local subscription price/);
+  assert.match(V.dossier(d,c),new RegExp(id));assert.match(V.countryList(d,{query:c.name}),/Rollout soon/);assert.ok(M.events(d,{country:code}).some(e=>e.type==='statement'&&e.date==='2026-12-30'));
+ }
+ assert.equal(M.stats(d).listed,28);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');
+});
