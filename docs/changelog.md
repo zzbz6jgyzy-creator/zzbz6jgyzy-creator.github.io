@@ -1,3 +1,8 @@
+## 30 Dec 2026
+
+- Published 30 Dec evening dispatch (4 stories): Tesla publishes a Q4 analyst consensus just short of its annual delivery record (lead); Tesla says its Robotaxi fleet has passed 20 million autonomous miles; Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s; and Tesla's Shanghai factory builds 1 million vehicles in a year for the first time (verified Tue 29 Dec closes and Wed 30 Dec intraday prices).
+- Updated FSD v15.0.3 December countdown from 2 days left to 1 day left (31 − 30 = 1).
+
 ## 29 Dec 2026
 
 - Published 29 Dec evening dispatch (4 stories): SpaceX asks the FCC to approve a 605-satellite Lunarlink network for the Moon (lead); NHTSA expands its Tesla electronic door-handle probe to 3.7 million U.S. vehicles; Tesla teases a Saudi Arabia FSD rollout as Riyadh supervised trials begin; and Musk says the Grok 4.8 beta is limited to SpaceX, Tesla and trusted partners (verified Mon 28 Dec closes and Tue 29 Dec intraday prices).

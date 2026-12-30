@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-29T21:49:50Z",
+  "updated": "2026-12-30T17:30:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
+      "title": "Tesla publishes Q4 analyst consensus just short of its annual delivery record",
+      "date": "2026-12-30T17:30:00Z",
+      "topic": "tesla",
+      "tag": "Earnings",
+      "image": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
+      "summary": "Tesla's 29 Dec 2026 company-compiled consensus averages 481,871 fourth-quarter deliveries, slightly below the 483,901 needed to beat its 2023 annual record.",
+      "pinned": false,
+      "imageAlt": "Tesla Gigafactory Texas Building 1 exterior near Austin, Texas",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-building-1-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla publishes Q4 analyst consensus just short of its annual delivery record",
+      "homeTitle": "Tesla's Q4 analyst consensus is just short of its annual record"
+    },
+    {
+      "url": "/dispatch/tesla-robotaxi-passes-20-million-autonomous-miles-27-days-after-10-million.html",
+      "title": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles",
+      "date": "2026-12-30T17:29:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026.jpg",
+      "summary": "Tesla's Robotaxi account announced on 29 Dec 2026 that the fleet had driven more than 20 million autonomous miles, 27 days after reporting 10 million.",
+      "pinned": false,
+      "imageAlt": "A gold Tesla Cybercab driving on a highway with trees behind it",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles",
+      "homeTitle": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles"
+    },
+    {
+      "url": "/dispatch/musk-says-over-1-2-million-blackwell-gpus-operational-including-1-million-gb300s.html",
+      "title": "Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s",
+      "date": "2026-12-30T17:28:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
+      "summary": "Elon Musk said on 30 Dec 2026 that his AI operation has more than 1.2 million operational Blackwell GPUs, two months after he forecast around 1.2 million at Colossus 2 by year-end.",
+      "pinned": false,
+      "imageAlt": "A tall black server rack lit from inside, labelled ASUS ESC AI POD NVIDIA GB200 NVL72, on a trade show floor",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvl72-rack-computex-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s",
+      "homeTitle": "Musk: over 1.2 million Blackwell GPUs operational, including 1 million GB300s"
+    },
+    {
+      "url": "/dispatch/tesla-giga-shanghai-builds-1-million-vehicles-in-2026-first-time.html",
+      "title": "Tesla's Shanghai factory builds 1 million vehicles in a year for the first time",
+      "date": "2026-12-30T17:27:00Z",
+      "topic": "tesla",
+      "tag": "Production",
+      "image": "/assets/dispatch/tesla-giga-shanghai-aerial-2023.jpg",
+      "summary": "Tesla says Gigafactory Shanghai produced its one-millionth vehicle of 2026 on 30 Dec, with exports accounting for about half of its wholesale volume through November.",
+      "pinned": false,
+      "imageAlt": "Aerial view of Tesla Gigafactory Shanghai: large dark grey factory halls with the Tesla logo, a car lot and green fields in front",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-giga-shanghai-aerial-2023",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla's Shanghai factory builds 1 million vehicles in a year for the first time",
+      "homeTitle": "Tesla's Shanghai factory builds 1 million vehicles in a year"
+    },
     {
       "url": "/dispatch/tesla-assisted-driving-austria-road-use-separate-approval.html",
       "title": "Austria says Tesla Assisted Driving still needs a second green light after EU approval",
@@ -2148,7 +2248,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 2 days are left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 1 day is left",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",
