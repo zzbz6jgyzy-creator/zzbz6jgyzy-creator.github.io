@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T07:25:32.237Z",
+  "updated": "2026-12-30T08:43:25.408Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25.15",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25.15",
+      "previous": "510",
+      "next": "568",
+      "at": "2026-12-30T07:25:27.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.15 moved from 510 to 568 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.15",
+      "id": "changed|tesla-software:wave:2026.44.25.15|2026-12-30T07:25:27.000Z|568"
+    },
     {
       "type": "changed",
       "factId": "tesla-software:wave:2026.44.25.15",
@@ -17,6 +34,23 @@
       "summary": "2026.44.25.15 moved from 335 to 510 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.15",
       "id": "changed|tesla-software:wave:2026.44.25.15|2026-12-30T00:49:31.000Z|510"
+    },
+    {
+      "type": "changed",
+      "factId": "fsd:eu-approved",
+      "topic": "fsd",
+      "tracker": "fsd",
+      "field": "eu-approved",
+      "previous": "12",
+      "next": "14",
+      "at": "2026-12-30T00:00:00.000Z",
+      "evidence": "company_claim",
+      "source": "Tesla market availability, curated in the FSD Europe tracker",
+      "sourceUrl": "",
+      "href": "/fsd-europe.html",
+      "summary": "EU markets listed by Tesla changed from 12 to 14.",
+      "title": "EU markets listed by Tesla",
+      "id": "changed|fsd:eu-approved|2026-12-30T00:00:00.000Z|14"
     },
     {
       "type": "logged",
@@ -110,15 +144,15 @@
       "tracker": "dispatch",
       "field": "dispatch",
       "previous": "",
-      "next": "Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin",
+      "next": "Tesla lists FSD as available in Saudi Arabia at SAR 419 per month",
       "at": "2026-12-29T17:28:00.000Z",
       "evidence": "independently_corroborated",
       "source": "Supercharged Daily Dispatch",
       "sourceUrl": "/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html",
       "href": "/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html",
-      "summary": "Tesla posted \"Rolling out soon\" for Saudi Arabia on 28 Dec 2026 hours after the Saudi Ministry of Transport announced initial supervised trials in Riyadh, though customer rollout timing remains unconfirmed.",
-      "title": "Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin",
-      "id": "logged|dispatch:/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html|2026-12-29T17:28:00.000Z|Tesla teases Saudi Arabia FSD rollout as Riyadh supervised trials begin"
+      "summary": "Tesla now lists Saudi Arabia among its 28 FSD (Supervised) markets and confirms SAR 419/month including VAT. Individual OTA delivery remains unverified.",
+      "title": "Tesla lists FSD as available in Saudi Arabia at SAR 419 per month",
+      "id": "logged|dispatch:/dispatch/tesla-fsd-supervised-saudi-arabia-rollout-soon-as-riyadh-trials-begin.html|2026-12-29T17:28:00.000Z|Tesla lists FSD as available in Saudi Arabia at SAR 419 per month"
     },
     {
       "type": "logged",
@@ -578,23 +612,6 @@
       "summary": "2026.44.25.3 moved from 36 to 80 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.3",
       "id": "changed|tesla-software:wave:2026.44.25.3|2026-12-24T08:59:42.000Z|80"
-    },
-    {
-      "type": "appeared",
-      "factId": "tesla-software:wave:2026.45.100",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.45.100",
-      "previous": "0",
-      "next": "15",
-      "at": "2026-12-23T21:24:04.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.45.100 first appeared in the Teslascope sample with 15 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
-      "title": "2026.45.100",
-      "id": "appeared|tesla-software:wave:2026.45.100|2026-12-23T21:24:04.000Z|15"
     },
     {
       "type": "changed",

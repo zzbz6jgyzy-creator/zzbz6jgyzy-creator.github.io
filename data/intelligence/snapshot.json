@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:25:32.237Z",
+  "generatedAt": "2026-12-30T08:43:25.408Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -300,9 +300,9 @@
       "topic": "fsd",
       "tracker": "fsd",
       "field": "eu-approved",
-      "value": "12",
+      "value": "14",
       "label": "EU markets listed by Tesla",
-      "at": "2026-12-29T00:00:00.000Z",
+      "at": "2026-12-30T00:00:00.000Z",
       "evidence": "company_claim",
       "source": "Tesla market availability, curated in the FSD Europe tracker",
       "sourceUrl": "",
