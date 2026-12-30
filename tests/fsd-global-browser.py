@@ -69,13 +69,14 @@ async def main():
     if mode=='blocked':assert 'storage unavailable'in await page.locator('#fg-my-country').inner_text()
     await tap(page,'#fg-share');assert await page.locator('#fg-copy-link').input_value()=='https://superchargeddaily.com/fsd.html?country=GB#map'
     await tap(page,'#fg-reset');await page.locator('#fg-search').fill('Saudi Arabia');assert await page.locator('#fg-list .fg-country-row').count()==1
-    assert 'Rollout soon' in await page.locator('#fg-list').inner_text()
-    await tap(page,'#fg-list [data-fg-country="SA"]');assert 'Rollout announced — soon' in await page.locator('#fg-dossier').inner_text();assert 'Not on checked list' in await page.locator('#fg-dossier').inner_text()
-    await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('rolling_out');assert await page.locator('#fg-list .fg-country-row').count()==3
+    assert 'Tesla-listed' in await page.locator('#fg-list').inner_text()
+    await tap(page,'#fg-list [data-fg-country="SA"]');assert 'Tesla-listed' in await page.locator('#fg-dossier').inner_text();assert 'Road tests approved only' in await page.locator('#fg-dossier').inner_text()
+    await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('rolling_out');assert await page.locator('#fg-list .fg-country-row').count()==0
+    await page.locator('#fg-status').select_option('listed')
     await tap(page,'#fg-list [data-fg-country="SE"]');assert await page.locator('#fg-dossier h3').inner_text()=='Sweden'
-    assert 'Rollout started (Tesla)' in await page.locator('#fg-dossier').inner_text()
-    await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('listed');assert await page.locator('#fg-list .fg-country-row').count()==24
-    await page.locator('#fg-region').select_option('Europe');assert await page.locator('#fg-list .fg-country-row').count()==12
+    assert 'Tesla-listed' in await page.locator('#fg-dossier').inner_text()
+    await tap(page,'#fg-reset');await page.locator('#fg-status').select_option('listed');assert await page.locator('#fg-list .fg-country-row').count()==28
+    await page.locator('#fg-region').select_option('Europe');assert await page.locator('#fg-list .fg-country-row').count()==15
     await tap(page,'#fg-reset');await page.locator('#fg-search').fill('not-a-country');assert await page.locator('#fg-list .fg-empty').count()==1
     await tap(page,'#fg-reset');await tap(page,'[data-fg-region="Asia-Pacific"]');assert '300'in await page.locator('#fg-map').get_attribute('viewBox')
     box=await page.locator('#fg-map').get_attribute('viewBox');await tap(page,'[data-fg-zoom="in"]');assert box!=await page.locator('#fg-map').get_attribute('viewBox')
