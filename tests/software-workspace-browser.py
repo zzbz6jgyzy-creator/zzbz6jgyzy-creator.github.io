@@ -48,13 +48,18 @@ async def main():
    assert await page.locator('#sw-dialog-title').inner_text()==LATEST
    await page.keyboard.press('Escape');assert await page.locator('dialog[open]').count()==0
    assert await page.locator('.sw-release summary').evaluate('e=>e===document.activeElement')
-   await page.locator('[data-clear-filters]').click();await page.locator('#sw-release-country').select_option('IE')
-   assert await page.locator('#sw-country').input_value()=='IE'
-   assert await page.locator('#sw-rollout-country').input_value()=='IE'
-   expected=sum((v.get('countryCounts') or {}).get('IE',0)>0 for v in DATA['versions'])
+   # Exercise a country with an actual positive observation in this saved snapshot.
+   countries=sorted({c for v in DATA['versions'] for c,n in (v.get('countryCounts') or {}).items() if n>0})
+   assert countries, 'No country observations available to exercise the country filter'
+   country='IE' if 'IE' in countries else countries[0]
+   await page.locator('[data-clear-filters]').click();await page.locator('#sw-release-country').select_option(country)
+   assert await page.locator('#sw-country').input_value()==country
+   assert await page.locator('#sw-rollout-country').input_value()==country
+   expected=sum((v.get('countryCounts') or {}).get(country,0)>0 for v in DATA['versions'])
+   assert expected>0
    assert await page.locator('.sw-release:visible').count()==expected
    await page.locator('#sw-hardware').select_option('hw3')
-   explicit=sum((v.get('countryCounts') or {}).get('IE',0)>0 and bool(v.get('fsdHw3')) for v in DATA['versions'])
+   explicit=sum((v.get('countryCounts') or {}).get(country,0)>0 and bool(v.get('fsdHw3')) for v in DATA['versions'])
    assert await page.locator('.sw-release:visible').count()==explicit
    await page.locator('[data-view-link="releases"]').focus();await page.keyboard.press('ArrowLeft')
    assert await page.locator('[data-view-link="overview"]').get_attribute('aria-selected')=='true'
@@ -80,6 +85,10 @@ async def main():
    assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),mode
    await c.close()
   c=await context(profile=True);page=await c.new_page();await page.goto(SITE+'/updates.html');await page.locator('#sw-live[data-refresh-state="success"]').wait_for();assert await page.locator('#sw-country').input_value()=='IE';assert 'My Tesla' in await page.locator('[data-profile-note]').inner_text()
+  # The saved Irish profile still selects Ireland when the sample lacks an observation.
+  if not any((v.get('countryCounts') or {}).get('IE',0)>0 for v in DATA['versions']):
+   assert 'No observation for that country' in await page.locator('#mycar-out').inner_text()
+   assert 'does not establish whether an update is available' in await page.locator('#mycar-out').inner_text()
   for old,view in [('mycar','overview'),('waves','rollouts'),('sample-waves','rollouts'),('check','rollouts'),('ladder','rollouts'),('globe','rollouts'),('diff','compare')]:
    await page.goto(SITE+'/updates.html#'+old);await page.locator('#sw-live[data-refresh-state="success"]').wait_for();assert await page.locator('#'+view).is_visible(),old
   await page.goto(SITE+'/updates.html?release='+LATEST+'#releases');await page.locator('dialog[open]').wait_for();assert await page.locator('#sw-dialog-title').inner_text()==LATEST
