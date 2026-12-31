@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T17:20:39.107Z",
+  "updated": "2026-12-31T17:33:10.105Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:newest-reporting",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "newest-reporting",
+      "previous": "2026.44.25.16",
+      "next": "2026.46.25.4",
+      "at": "2026-12-31T17:33:05.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample (4248 cars)",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Newest reporting build changed from 2026.44.25.16 to 2026.46.25.4.",
+      "title": "Newest reporting build",
+      "id": "changed|tesla-software:newest-reporting|2026-12-31T17:33:05.000Z|2026.46.25.4"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-unveils-optimus-gen-3-autonomous-video-shows-optimus-academy.html",
