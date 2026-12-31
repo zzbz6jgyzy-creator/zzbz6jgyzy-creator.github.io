@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-31T00:39:49.449Z",
+  "updated": "2026-12-31T02:00:01.594Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:newest-reporting",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "newest-reporting",
+      "previous": "2026.45.100.1",
+      "next": "2026.44.25.16",
+      "at": "2026-12-31T01:59:56.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample (4229 cars)",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Newest reporting build changed from 2026.45.100.1 to 2026.44.25.16.",
+      "title": "Newest reporting build",
+      "id": "changed|tesla-software:newest-reporting|2026-12-31T01:59:56.000Z|2026.44.25.16"
+    },
+    {
+      "type": "changed",
+      "factId": "tesla-software:most-common",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "most-common",
+      "previous": "2026.44.25.12@19.7",
+      "next": "2026.44.25.12@19.8",
+      "at": "2026-12-31T01:59:56.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html",
+      "summary": "Most common sample build changed from 2026.44.25.12@19.7 to 2026.44.25.12@19.8.",
+      "title": "Most common sample build",
+      "id": "changed|tesla-software:most-common|2026-12-31T01:59:56.000Z|2026.44.25.12@19.8"
+    },
     {
       "type": "logged",
       "factId": "dispatch:/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
