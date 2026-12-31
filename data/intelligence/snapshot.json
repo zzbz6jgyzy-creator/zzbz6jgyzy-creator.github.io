@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:42:16.677Z",
+  "generatedAt": "2026-12-31T13:23:03.396Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -330,7 +330,7 @@
       "field": "tx-cybercab",
       "value": "2128",
       "label": "Texas Cybercab registrations",
-      "at": "2026-12-30T00:00:00.000Z",
+      "at": "2026-12-31T00:00:00.000Z",
       "evidence": "independently_corroborated",
       "source": "Texas DMV list via fsddb.com",
       "sourceUrl": "https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc",
