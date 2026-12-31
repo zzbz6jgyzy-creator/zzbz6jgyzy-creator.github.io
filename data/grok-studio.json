@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-29",
+  "checked": "2026-12-31",
   "sources": [
     {
       "id": "grok",
@@ -933,7 +933,13 @@
   "privateBeta": {
     "name": "Grok 4.8",
     "date": "2026-12-29",
-    "summary": "Elon Musk says testing is limited to SpaceX, Tesla and trusted partners. No public release date has been announced. Grok 4.7 remains the flagship in the public API catalogue.",
+    "summary": "At the time, Musk said testing was limited to SpaceX, Tesla and trusted partners. No public release date had been announced.",
     "dispatch": "/dispatch/musk-confirms-grok-4-8-limited-beta-spacex-tesla-trusted-partners-no-public-date.html"
+  },
+  "limitedBeta": {
+    "name": "Grok 5",
+    "date": "2026-12-31",
+    "summary": "Elon Musk said on 31 December that the beta had opened to selected users. He claimed it outperformed publicly available frontier models on some engineering tests, but these results have not been independently verified. It is not clear whether this is the same 1.8T candidate discussed earlier as Grok 4.8. No general public or API launch date has been announced; Grok 4.7 remains the published public API flagship.",
+    "url": "https://x.com/elonmusk/status/2138440381725319215"
   }
 }
