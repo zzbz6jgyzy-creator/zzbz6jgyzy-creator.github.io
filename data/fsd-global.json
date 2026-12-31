@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewed": "2026-12-30",
-  "revision": "2026-12-30-thailand-malaysia-announcements",
+  "revision": "2026-12-31-saudi-reported-rollout",
   "listed": [
     "US",
     "CA",
@@ -716,6 +716,46 @@
       "type": "authority",
       "checked": "2026-12-28",
       "note": "Deployment planning, data-export exemption under approval, and a Q3 2027 Cybercab testing plan. Planning does not establish a published FSD approval, completed test or customer rollout."
+    },
+    {
+      "id": "scope-sa-rollout-20261231",
+      "label": "Teslascope — reported Saudi rollout, 31 December",
+      "url": "https://x.com/teslascope/status/2138510012201009369",
+      "type": "tracker",
+      "checked": "2026-12-31",
+      "note": "At 05:38 UTC Teslascope reported the first rollout in Saudi Arabia; a report is not independently verified activation of a Saudi vehicle."
+    },
+    {
+      "id": "scope-sa-build-20261231",
+      "label": "Teslascope — reported Saudi firmware build, 31 December",
+      "url": "https://x.com/teslascope/status/2138513267379281984",
+      "type": "tracker",
+      "checked": "2026-12-31",
+      "note": "At 05:51 UTC Teslascope identified the reported build as 2026.46.25.4, the same firmware it reported in Chile."
+    },
+    {
+      "id": "scope-sa-build-history-20261231",
+      "label": "Teslascope — 2026.46.25.4 public release history",
+      "url": "https://teslascope.com/software/history?version=2026.46.25.4",
+      "type": "tracker",
+      "checked": "2026-12-31",
+      "note": "Public history recorded Chile, not a separately identified Saudi installation. Official FSD release notes, hardware and feature activation on a Saudi vehicle are not independently established."
+    },
+    {
+      "id": "owner-sa-fsd-use-20261231",
+      "label": "Saudi owner @sulimannh — first-hand FSD use report, 31 December",
+      "url": "https://x.com/sulimannh/status/2138615189331444038",
+      "type": "owner",
+      "checked": "2026-12-31",
+      "note": "At 12:36 UTC described personally using FSD in Saudi Arabia for steering, turns and lane changes, and said Qatar was not enabled. The post does not independently establish a vehicle VIN, build or universal access."
+    },
+    {
+      "id": "owner-sa-batch-video-20261231",
+      "label": "Saudi owner @mohanad15 — attributed local video and staged rollout, 31 December",
+      "url": "https://x.com/mohanad15/status/2138525115235111085",
+      "type": "owner",
+      "checked": "2026-12-31",
+      "note": "At 06:38 UTC shared video attributed to the same owner and said he was still awaiting access, describing rollout in batches. This is corroborating owner reporting, not a population-wide installation sample."
     }
   ],
   "versions": [
@@ -781,6 +821,24 @@
     }
   ],
   "events": [
+    {
+      "id": "saudi-reported-rollout-20261231",
+      "date": "2026-12-31",
+      "precision": "day",
+      "type": "software",
+      "title": "Teslascope reports staged Saudi FSD rollout on 2026.46.25.4",
+      "summary": "Teslascope reported Saudi rollout at 05:38 UTC, then identified firmware 2026.46.25.4 at 05:51 UTC, the same build as Chile. A Saudi owner later reported personally using FSD for steering, turns and lane changes; another owner shared video attributed to him and said he was still waiting for access. This corroborates reported phased rollout, but public release history shows Chile only and no Saudi vehicle’s build, hardware or official FSD release notes were independently confirmed. This is a staged rollout report, not evidence of full-fleet access or a separately published general regulatory approval.",
+      "countries": [
+        "SA"
+      ],
+      "sources": [
+        "scope-sa-rollout-20261231",
+        "scope-sa-build-20261231",
+        "scope-sa-build-history-20261231",
+        "owner-sa-fsd-use-20261231",
+        "owner-sa-batch-video-20261231"
+      ]
+    },
     {
       "id": "malaysia-fsd-v14-announced-soon-20261230",
       "date": "2026-12-30",
@@ -1055,7 +1113,7 @@
     "DE": "Germany accepts the provisional Dutch RDW type approval for Tesla Assisted Driving under Article 39(5) of Regulation (EU) 2018/858, effective 22 December. Tesla Europe announced that German rollout had started the same day. This is a national recognition, not the final EU-wide implementing decision or a confirmation that every eligible car has received the software. Tesla’s 30 December market-list snapshot now includes Germany; individual vehicle eligibility and software delivery remain separate.",
     "TW": "Taiwan’s transport ministry approved the Tesla Assisted Driving (TAD) road-testing plan on 24 December, not customer use. Tesla plans to begin testing on 28 December: at least 5,600 km across four routes and 40 scenarios. Independent monitors will record the tests; Tesla aims to submit the results in Q1 2027 for technical and regulatory review. No customer rollout date is confirmed.",
     "SE": "Sweden’s Transport Agency announced on 28 December that it now accepts the Dutch provisional type approval rather than waiting for the EU administrative process. This is a Swedish national decision, not a final EU-wide implementing act. Tesla Europe announced that rollout starts in Sweden on 28 December. This is a manufacturer-announced staged rollout; no first customer installation, specific Swedish build or completion date has been independently verified. Teknikveckan reported on 29 December that the Swedish Transport Agency confirmed Tesla applied on 22 December and that an exemption from registration inspection for specified existing Tesla vehicles had been granted (case TSV 2026-13861). The grant date and case document have not been independently obtained. Reported earliest production dates and type-approval IDs: Model 3 — 1 July 2023 (e4*2007/46*1293*32); Model Y GFBB (Berlin) — 7 April 2024 (e4*2007/46*1293*35); Model Y GFSH (Shanghai) — 28 March 2024 (e4*2007/46*1293*35); Model Y SP — 7 May 2024 (e4*2018/858*00135*10); Model S/X — 27 January 2023 (e4*2018/858*00086*04); Model S Plaid — 1 June 2025 (e4*KS18/858*00070*00). Build date alone does not establish entitlement: the applicable type approval, HW4 / AI4 or later, eligible software and package are required. Tesla must communicate vehicle eligibility; no Swedish build, first customer installation or existing-car rollout date is independently verified. The driver remains responsible. Tesla’s 30 December worldwide market list includes Sweden.",
-    "SA": "Tesla lists Saudi Arabia as currently available: its Saudi FSD support page quotes SAR 419/month including VAT, and its 30 December safety-report FAQ includes the country in its 28 listed markets. Eligible existing vehicles may receive the feature via a staged OTA software update; vehicle configuration, hardware, software and package still apply. Some older Saudi sales pages continued to say not available, so check the Tesla app for the individual vehicle. The transport ministry confirmed initial supervised Riyadh trials on 28 December; that official announcement covers trials only, not a separately published general customer approval. Tesla’s same-day rollout-soon announcement is now superseded by the manufacturer listing. No independently verified customer installation, specific Saudi build or first actual activation date is established. Driver supervision remains required.",
+    "SA": "Tesla lists Saudi Arabia as currently available: its Saudi FSD support page quotes SAR 419/month including VAT, and its 30 December safety-report FAQ includes the country in its 28 listed markets. Eligible existing vehicles may receive the feature via a staged OTA software update; vehicle configuration, hardware, software and package still apply. Some older Saudi sales pages continued to say not available, so check the Tesla app for the individual vehicle. The transport ministry confirmed initial supervised Riyadh trials on 28 December; that official announcement covers trials only, not a separately published general customer approval. Tesla’s same-day rollout-soon announcement is now superseded by the manufacturer listing. On 31 December Teslascope reported a staged Saudi rollout and identified firmware 2026.46.25.4, the same build as Chile; its public release history shows a Chile row only. A Saudi owner publicly described using FSD for steering, turns and lane changes; a second local owner attributed an earlier video to him and said he was still waiting for his own update. No independently verified customer installation or vehicle-to-build link, hardware or official Saudi release notes is established. Driver supervision remains required.",
     "AT": "Austria’s mobility ministry confirmed on 29 December that Tesla Assisted Driving is not yet permitted on Austrian public roads. The Automated Driving Ordinance is being reviewed to incorporate DCAS under UN R171. The ministry reports 22 EU states representing 93.61% of the population backed the 15 December vote and expects EU-wide type approval around mid-to-late January 2027; that estimate is not a customer rollout date. OTA addition of TAD to an already registered car requires notification and approval under §33 KFG. A separate physical inspection can generally be waived with manufacturer confirmation of approved variant/type conformity and correct installation. No Austrian customer release, first installation or specific software build is confirmed.",
     "TH": "Tesla Thailand announced on 30 December that FSD (Supervised) V14 is coming soon. This is a manufacturer announcement, not confirmed activation or a separately published regulatory approval. Tesla’s local Model 3 configurator also identifies the FSD subscription as coming soon. No exact start date, local subscription price, eligible vehicle list, software build or first customer installation has been confirmed. FSD remains supervised driver assistance; Thailand is not included in the 28-market manufacturer availability list checked today.",
     "MY": "Tesla Malaysia announced on 30 December that FSD (Supervised) V14 is coming soon. This is a manufacturer announcement, not confirmed activation or a separately published regulatory approval. Tesla’s local Model 3 configurator also identifies the FSD subscription as coming soon. No exact start date, local subscription price, eligible vehicle list, software build or first customer installation has been confirmed. FSD remains supervised driver assistance; Malaysia is not included in the 28-market manufacturer availability list checked today."

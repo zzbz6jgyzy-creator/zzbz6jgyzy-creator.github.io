@@ -43,7 +43,7 @@
    if(['US','CA','MX','PR'].includes(c.code))c.conditions.sources.push('tesla-sub');
    if(c.code==='AU')c.conditions.sources=['tesla-au','tesla-au-sub'];
    if(c.code==='NZ')c.conditions.sources=['tesla-nz'];
-   if(c.code==='SA')c.conditions.sources=['tesla-sa-fsd-support-20261230','tesla-sa-safety-list-20261230'];
+   if(c.code==='SA')c.conditions.sources=['tesla-sa-fsd-support-20261230','tesla-sa-safety-list-20261230',...d.events.filter(e=>e.countries.includes('SA')&&e.type==='software').flatMap(e=>e.sources)];
    c.europeSlug=e?.slug||null;
   }
   if(d.listed.some(code=>!byCode(d,code)))throw Error('Listed market missing from atlas');

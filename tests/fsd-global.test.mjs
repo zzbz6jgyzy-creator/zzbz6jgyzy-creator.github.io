@@ -70,3 +70,10 @@ test('Thailand and Malaysia are manufacturer-announced soon, not listed or appro
  }
  assert.equal(M.stats(d).listed,28);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');
 });
+
+test('Saudi reported firmware is evidence of a reported stage, not a sampled install',()=>{
+ const c=M.byCode(d,'SA');const e=M.events(d,{country:'SA',type:'software'}).find(e=>e.id==='saudi-reported-rollout-20261231');
+ assert.ok(e);assert.match(e.summary,/2026\.46\.25\.4/);assert.match(e.summary,/public release history shows Chile only/i);assert.match(e.summary,/Saudi owner later reported personally using FSD/);
+ assert.equal(c.availability.status,'listed');assert.equal(c.permission.status,'testing');assert.equal(M.stats(d).listed,28);
+ assert.ok(!d.versions.some(v=>v.countries.includes('SA')));assert.match(V.dossier(d,c),/2138513267379281984/);
+});
