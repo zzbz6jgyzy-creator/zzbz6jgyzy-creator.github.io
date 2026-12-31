@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-29T19:03:05Z",
- "launchChecked": "2026-12-31T10:42:59Z",
+ "launchChecked": "2026-12-31T18:40:50Z",
  "launchSource": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?lsp__name=SpaceX&limit=40&mode=normal",
  "events": [
   {
@@ -1512,21 +1512,21 @@
    "title": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
    "group": "spacex",
    "category": "Launch",
-   "start": "2027-01-07T23:49:00Z",
+   "start": "2027-01-07T23:59:00Z",
    "end": "",
    "date": "2027-01-07",
    "precision": "datetime",
-   "status": "TBC",
+   "status": "Go",
    "note": "Communications · Low Earth Orbit",
    "where": "Space Launch Complex 40 · Cape Canaveral SFS, FL, USA",
    "href": "",
    "sources": [],
    "origin": "Launch Library 2",
    "providerId": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-   "windowStart": "2027-01-07T23:49:00Z",
-   "windowEnd": "2027-01-08T03:06:00Z",
+   "windowStart": "2027-01-07T23:59:00Z",
+   "windowEnd": "2027-01-08T04:10:00Z",
    "vehicle": "Falcon 9 Block 5",
-   "providerStatus": "To Be Confirmed"
+   "providerStatus": "Go for Launch"
   },
   {
    "id": "ussf-494",
