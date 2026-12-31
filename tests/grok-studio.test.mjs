@@ -34,8 +34,11 @@ test('the guide has six distinct surfaces, twelve actionable lessons and a dated
 });
 test('Build releases and limited beta stay separate from the public model comparison', () => {
   const view = V.build(d, articles);
-  assert.match(view, /Grok 4\.8 is in private beta/);
-  assert.match(view, /No public release date has been announced/);
+  assert.match(view, /Grok 4\.8 was in private beta/);
+  assert.match(view, /Grok 5 is in limited beta/);
+  assert.match(view, /No general public or API launch date has been announced/);
+  assert.ok(d.models.every(model => !model.id.includes('grok-5')));
+  assert.match(view, /2138440381725319215/);
   assert.ok(d.models.every(model => !model.id.includes('4.8')));
   assert.ok(d.releases.some(release => release.type === 'Build / v2.0.30' && release.source === 'build-changelog'));
 });
