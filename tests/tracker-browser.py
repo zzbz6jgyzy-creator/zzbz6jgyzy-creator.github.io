@@ -46,8 +46,14 @@ async def main():
                         assert data['updated'] in await page.locator('#sw-live time').get_attribute('datetime')
                     elif mode=='live':
                         await page.wait_for_function("document.querySelector('#sw-live').dataset.refreshState==='success'")
-                        await page.locator('#sw-country').select_option('IE')
-                        assert await page.locator('#sw-country').input_value()=='IE'
+                        # The live sample does not necessarily include Ireland (or any fixed country).
+                        countries = sorted({c for v in data['versions'] for c,n in (v.get('countryCounts') or {}).items() if n>0})
+                        assert countries, 'No country observations available to exercise the country filter'
+                        country = 'IE' if 'IE' in countries else countries[0]
+                        await page.locator('#sw-country').select_option(country)
+                        assert await page.locator('#sw-country').input_value()==country
+                        assert await page.locator('#sw-release-country').input_value()==country
+                        assert await page.locator('#sw-rollout-country').input_value()==country
                         await page.locator('[data-view-link="rollouts"]').click()
                     assert await page.locator('#waves-list').count()==1
                     if mode!='no-js':await page.locator('[data-view-link="rollouts"]').click()
