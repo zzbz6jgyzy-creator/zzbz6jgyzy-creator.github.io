@@ -728,12 +728,36 @@
       <enclosure url="https://superchargeddaily.com/assets/dispatch/boca-chica-starbase-sign-2021.jpg" type="image/jpeg" />
     </item>
     <item>
+      <title>Tracker: 2026.46.25.4</title>
+      <link>https://superchargeddaily.com/updates.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.46.25.4-2026-12-31T17:33:05.000Z-2</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:05 +0000</pubDate>
+      <category>software</category>
+      <description>2026.46.25.4 first appeared in the Teslascope sample with 2 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
+    </item>
+    <item>
       <title>Tracker: 2026.44.25.16</title>
       <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.44.25.16-2026-12-31T01:59:56.000Z-4</guid>
-      <pubDate>Thu, 31 Dec 2026 01:59:56 +0000</pubDate>
+      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#changed-tesla-software:wave:2026.44.25.16-2026-12-31T17:33:05.000Z-114</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:05 +0000</pubDate>
       <category>software</category>
-      <description>2026.44.25.16 first appeared in the Teslascope sample with 4 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
+      <description>2026.44.25.16 moved from 42 to 114 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
+    </item>
+    <item>
+      <title>Tracker: Sourced Optimus demonstrations</title>
+      <link>https://superchargeddaily.com/optimus.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/optimus.html#changed-optimus:sourced-demos-2026-12-31T00:00:00.000Z-5</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>optimus</category>
+      <description>Sourced Optimus demonstrations changed from 4 to 5.</description>
+    </item>
+    <item>
+      <title>Tracker: Promise status mix</title>
+      <link>https://superchargeddaily.com/promise-tracker.html</link>
+      <guid isPermaLink="false">https://superchargeddaily.com/promise-tracker.html#changed-promises:status-counts-2026-12-31T00:00:00.000Z-Delivered:7-Delivered-la</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>promises</category>
+      <description>Promise status mix changed from Delivered 7, Delivered late 11, In progress 20, Missed 28, Revised 5 to Delivered 7, Delivered late 12, In progress 20, Missed 27, Revised 5.</description>
     </item>
     <item>
       <title>Tracker: 2026.44.25.15</title>
@@ -792,36 +816,12 @@
       <description>2026.44.25.4 moved from 290 to 334 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.</description>
     </item>
     <item>
-      <title>Tracker: 2026.46.3.2</title>
-      <link>https://superchargeddaily.com/updates.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/updates.html#appeared-tesla-software:wave:2026.46.3.2-2026-12-24T08:59:42.000Z-1</guid>
-      <pubDate>Thu, 24 Dec 2026 08:59:42 +0000</pubDate>
-      <category>software</category>
-      <description>2026.46.3.2 first appeared in the Teslascope sample with 1 car. Spotting a build isn’t the same as a wide rollout, or your car getting it.</description>
-    </item>
-    <item>
       <title>Tracker: Texas Cybercab count</title>
       <link>https://superchargeddaily.com/cybercab.html</link>
       <guid isPermaLink="false">https://superchargeddaily.com/cybercab.html#changed-robotaxi:tx-cybercab-2026-12-23T00:00:00.000Z-2128</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>robotaxi</category>
       <description>Texas Cybercab registrations moved from 1712 to 2128. A registered car isn’t necessarily in service yet.</description>
-    </item>
-    <item>
-      <title>Tracker: Flight 16 change</title>
-      <link>https://superchargeddaily.com/starship.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starship.html#logged-starship:schedule-2026-12-22T00:00:00.000Z-SpaceX-confirmed-Ship-43-caugh</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>starship</category>
-      <description>SpaceX confirmed Ship 43 caught at Starbase at 19:46 UTC; at 19:47 UTC it confirmed full recovery of the orbital launch vehicle.</description>
-    </item>
-    <item>
-      <title>Tracker: Flight 15 change</title>
-      <link>https://superchargeddaily.com/starship.html</link>
-      <guid isPermaLink="false">https://superchargeddaily.com/starship.html#logged-starship:schedule-2026-11-14T00:00:00.000Z-SpaceX:-Mechazilla-catches-Sta</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <category>starship</category>
-      <description>SpaceX: Mechazilla catches Starship! Congratulations to the entire SpaceX team on this incredible achievement! First ship return-to-launch-site catch at Starbase, 4:21 p.m. ET (1:21 p.m. PT). Booster 22 was not caught (Gulf splashdown, 13 Nov).</description>
     </item>
   </channel>
 </rss>

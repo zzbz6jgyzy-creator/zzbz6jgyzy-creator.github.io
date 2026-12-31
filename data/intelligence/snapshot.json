@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:33:10.105Z",
+  "generatedAt": "2026-12-31T21:52:01.697Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -272,9 +272,9 @@
       "topic": "optimus",
       "tracker": "optimus",
       "field": "sourced-demos",
-      "value": "4",
+      "value": "5",
       "label": "Sourced Optimus demonstrations",
-      "at": "2026-10-19T00:00:00.000Z",
+      "at": "2026-12-31T00:00:00.000Z",
       "evidence": "independently_corroborated",
       "source": "Opened Verge, Engadget and Dispatch pages",
       "sourceUrl": "",
@@ -370,9 +370,9 @@
       "topic": "promises",
       "tracker": "promises",
       "field": "status-counts",
-      "value": "Delivered:7,Delivered late:11,In progress:20,Missed:28,Revised:5",
+      "value": "Delivered:7,Delivered late:12,In progress:20,Missed:27,Revised:5",
       "label": "Promise status mix",
-      "at": "2026-12-22T00:00:00.000Z",
+      "at": "2026-12-31T00:00:00.000Z",
       "evidence": "historical",
       "source": "data/promises.json",
       "sourceUrl": "",
