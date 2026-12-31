@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "editorial": {
     "schemaVersion": 1,
-    "updated": "2026-12-29",
-    "revision": "2026-12-29.1",
+    "updated": "2026-12-31",
+    "revision": "2026-12-31.1",
     "scope": "Tesla Cybercab and Model Y Robotaxi",
     "sources": [
       {
@@ -549,6 +549,30 @@
         "type": "tracker",
         "publishedAt": "2026-12-02",
         "checkedAt": "2026-12-29"
+      },
+      {
+        "id": "s-4e0fa2f74e1b",
+        "url": "https://www.fox5vegas.com/2026/12/30/clark-county-approves-robotaxi-depot-fremont-street/",
+        "label": "FOX5 Las Vegas: Clark County approved the Fremont Street robotaxi depot on 15 Dec",
+        "type": "media",
+        "checkedAt": "2026-12-31",
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "id": "s-d8440d55849a",
+        "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06b61941-83b9-444d-b8f0-2c1b9f642a6b/original/as/new-businesses-feb-2026.pdf",
+        "label": "Clark County Department of Business License: February 2026 new businesses, row 557",
+        "type": "authority",
+        "checkedAt": "2026-12-31",
+        "publishedAt": null
+      },
+      {
+        "id": "s-95e4067376bf",
+        "url": "https://www.business.nv.gov/news-media/press-releases/2026/ntata/nevada-transportation-authority-approves-autonomous-vehicle-network-applications-for-tesla-waymo-and-aviari/",
+        "label": "Nevada Transportation Authority: conditional autonomous vehicle network application approvals",
+        "type": "authority",
+        "checkedAt": "2026-12-31",
+        "publishedAt": "2026-08-21"
       }
     ],
     "cities": [
@@ -1080,11 +1104,14 @@
           "status": "coming_soon",
           "evidence": [
             "s-c9f84c001b2c",
-            "s-771597199b75"
+            "s-771597199b75",
+            "s-4e0fa2f74e1b",
+            "s-d8440d55849a",
+            "s-95e4067376bf"
           ],
           "date": null,
           "vehicle": "not_city_specific",
-          "note": "Tesla lists as coming soon on its 21 Oct Robotaxi Safety Report. No launch date."
+          "note": "Tesla lists Las Vegas as coming soon in its 21 Oct Robotaxi Safety Report. A 273-space depot was approved on 15 Dec at an address licensed to Tesla Robotaxi LLC; the plan does not name the operator. No confirmed service launch, vehicle assignment or opening date."
         },
         "cybercab": {
           "status": "not_listed",
@@ -1125,7 +1152,10 @@
         "vehicleNote": "Cybercab seats up to two; Model Y up to four, according to Tesla. Vehicle allocation and rider conditions remain subject to Tesla’s current guidance.",
         "evidence": [
           "s-c9f84c001b2c",
-          "s-771597199b75"
+          "s-771597199b75",
+          "s-4e0fa2f74e1b",
+          "s-d8440d55849a",
+          "s-95e4067376bf"
         ]
       },
       {
@@ -1316,6 +1346,35 @@
       }
     ],
     "events": [
+      {
+        "id": "las-vegas-robotaxi-depot-2026-12-15",
+        "date": "2026-12-15",
+        "precision": "day",
+        "city": "las_vegas",
+        "vehicle": "all",
+        "kind": "regulatory",
+        "title": "Clark County approves proposed 273-space robotaxi depot",
+        "summary": "FOX5 reported on 30 Dec that Clark County Planning Commission approved the conversion of a 2.81-acre former vehicle sales lot at 3338 Fremont Street on 15 Dec. The proposal includes 273 fleet and storage spaces, 48 with EV charging, 24-hour monitoring and no passenger pickups or drop-offs. The application names Arcvision as applicant and 3330 Fremont Street LLC as owner, but not an operator. Clark County’s February 2026 business-license list (row 557) names Tesla Robotaxi LLC at the same address. This is infrastructure planning evidence, not an operating depot, confirmed Tesla-operated site, fleet allocation or launch date.",
+        "evidence": [
+          "s-4e0fa2f74e1b",
+          "s-d8440d55849a"
+        ],
+        "type": "media"
+      },
+      {
+        "id": "las-vegas-nevada-robotaxi-application-2026-08-20",
+        "date": "2026-08-20",
+        "precision": "day",
+        "city": "las_vegas",
+        "vehicle": "all",
+        "kind": "regulatory",
+        "title": "Nevada approves Tesla’s conditional autonomous vehicle network application",
+        "summary": "Nevada Transportation Authority approved Tesla Robotaxi LLC’s application on 20 Aug, as announced on 21 Aug. The order allows a fleet of up to 5,000 fully autonomous vehicles in Clark County in the first 12 months after permit issuance, subject to the authority’s conditions and verification before service. Airport service needs separate authorization. The limit is not a deployed fleet count, a confirmation that the final permit was issued, or an opening date.",
+        "evidence": [
+          "s-95e4067376bf"
+        ],
+        "type": "authority"
+      },
       {
         "id": "orlando-robotaxi-hub-electrical-2026-12-16",
         "date": "2026-12-16",
