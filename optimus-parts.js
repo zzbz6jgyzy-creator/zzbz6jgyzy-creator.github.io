@@ -3,19 +3,19 @@ export const PARTS = {
   "shell": {
     "name": "Outer shell",
     "variant": "Fan-made exterior · not Tesla CAD",
-    "desc": "Covers protect the joints, wiring and actuators and give the robot its shape. This exterior comes from a fan-made model; it resembles Gen 2 more than the unrevealed Gen 3.",
-    "how": "In the exploded view each cover slides away from its joint so the parts underneath show. Gen 3 renders found in Tesla’s app show sealed joint covers; Tesla has not confirmed them.",
+    "desc": "Covers protect the joints, wiring and actuators and give the robot its shape. This exterior is a fan-made model resembling Gen 2, not a reconstruction of the Gen 3 robots shown on 31 December 2026.",
+    "how": "In the exploded view each cover slides away from its joint so the parts underneath show. The 31 December film shows Gen 3 externally, but Tesla has not published CAD or a full specification of the covers.",
     "facts": [
       "Exterior by Michael on Sketchfab, CC BY 4.0",
-      "Gen 3 renders: reported, unconfirmed"
+      "Gen 3 publicly demonstrated; this model is not its CAD"
     ],
     "src": {
-      "url": "https://www.notateslaapp.com/news/4725/tesla-app-leaks-new-optimus-gen-3-robot-design",
-      "label": "Not a Tesla App: Gen 3 app leak"
-    },
-    "src2": {
       "url": "https://www.youtube.com/watch?v=cpraXaw7dyc",
       "label": "Tesla: Optimus — Gen 2"
+    },
+    "src2": {
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "label": "Tesla: Optimus Gen 3 demonstration"
     }
   },
   "head": {

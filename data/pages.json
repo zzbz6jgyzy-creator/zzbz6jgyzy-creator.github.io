@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "pages": [
     {
       "url": "/",
@@ -527,7 +527,7 @@
       "url": "/optimus.html#demos",
       "title": "Optimus demonstration archive",
       "tag": "Optimus",
-      "summary": "12 dated records with attributed control modes, what was shown and what remains unestablished."
+      "summary": "13 dated records with attributed control modes, what was shown and what remains unestablished."
     },
     {
       "url": "/optimus.html#questions",
@@ -606,6 +606,12 @@
       "title": "Optimus: A new running record in the lab",
       "tag": "Optimus",
       "summary": "2025-12-02 — A short clip of Optimus running on the lab floor. Control mode not established. No speed, distance or control mode was published."
+    },
+    {
+      "url": "/optimus.html#gen3-2026",
+      "title": "Optimus: Optimus Gen 3 publicly demonstrated",
+      "tag": "Optimus",
+      "summary": "2026-12-31 — Robots play soccer, carry and lower a couch together and handle objects in a training environment. Tesla includes views from the robots’ cameras. Autonomy claimed by Tesla. Tesla says all actions in the film are autonomous, without teleoperation, using onboard cameras and AI compute. No chip model, continuous shift, intervention rate, success rate, price or outside customer deployment is established by the film."
     },
     {
       "url": "/production.html",

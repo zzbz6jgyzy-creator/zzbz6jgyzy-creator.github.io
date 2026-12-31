@@ -97,7 +97,7 @@ async def main():
      await tap(page,'#pr-reset');await tap(page,'[data-pr-view="timeline"]')
      assert await page.locator('.pr-timeline-row').count()==71
      assert '2031'in await page.locator('.pr-timeline-axis').inner_text()
-     assert await page.locator('.pr-timeline-outcome').count()==18
+     assert await page.locator('.pr-timeline-outcome').count()==19
      assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,theme,mode,'timeline overflow')
      if width==1440 and theme=='light'and mode=='normal':await page.screenshot(path=str(OUT/'timeline-1440-light.png'))
      await page.locator('#pr-company').select_option('SpaceX');await page.locator('#pr-topic').select_option('Grok / xAI');await count(page,1)
