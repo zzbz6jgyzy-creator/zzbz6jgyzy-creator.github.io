@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-31",
   "title": "Optimus — A Closer Look",
   "status": {
     "stage": "Early ramp",
@@ -9,7 +9,7 @@
     "deliverySource": "call",
     "price": "No price published",
     "priceSource": "call",
-    "description": "Tesla said on 21 October 2026 that production had begun on its high-volume Fremont line. It has not said how many robots it has built, has not unveiled Gen 3 and has not published a price. Deliveries to other companies are a late-2027 target."
+    "description": "Tesla reported early production in Fremont on 21 October 2026. On 31 December it publicly showed Optimus Gen 3 and said the actions in the film were autonomous, using onboard cameras and computing without teleoperation. Tesla has not published a unit count, price or independent full-shift reliability data. Outside deliveries remain a late-2027 target."
   },
   "sources": [
     {
@@ -339,6 +339,14 @@
       "kind": "Reporting",
       "note": "Account of Musk's 3 December remarks. Forecasts are his, not results.",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "gen3_demo",
+      "title": "Tesla: Optimus Gen 3 demonstration",
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "kind": "Manufacturer film and statement · 31 Dec 2026",
+      "note": "Tesla identifies the robots as Gen 3 and says all shown actions are autonomous, without teleoperation, using onboard cameras and computing. The edited video does not establish independent task performance, unit count, commercial deployment or exact hardware specifications.",
+      "checked": "2026-12-31"
     }
   ],
   "systems": [
@@ -602,6 +610,19 @@
       "sources": [
         "running"
       ]
+    },
+    {
+      "id": "gen3-2026",
+      "date": "2026-12-31",
+      "title": "Optimus Gen 3 publicly demonstrated",
+      "category": "hardware",
+      "control": "company_autonomy",
+      "context": "Edited official Tesla film, including the Optimus Academy",
+      "shown": "Robots play soccer, carry and lower a couch together and handle objects in a training environment. Tesla includes views from the robots’ cameras.",
+      "boundary": "Tesla says all actions in the film are autonomous, without teleoperation, using onboard cameras and AI compute. No chip model, continuous shift, intervention rate, success rate, price or outside customer deployment is established by the film.",
+      "sources": [
+        "gen3_demo"
+      ]
     }
   ],
   "films": [
@@ -672,11 +693,11 @@
     },
     {
       "question": "What is Gen 3?",
-      "answer": "Tesla’s January 2026 update called Gen 3 “our first design meant for mass production”, with a new hand. Not a Tesla App reports that the Fremont line builds that design; Tesla has not formally unveiled it. Renders leaked from Tesla’s app in September 2026 and are unconfirmed.",
+      "answer": "Tesla’s January 2026 update described Gen 3 as its first mass-production design, with a new hand. Tesla publicly showed Gen 3 on 31 December, saying all shown actions were autonomous using onboard cameras and compute. Not a Tesla App reports the Fremont line builds that design. Tesla has not published the complete Gen 3 hardware specifications.",
       "sources": [
         "ir2025",
         "nata_prod",
-        "leak"
+        "gen3_demo"
       ]
     },
     {
@@ -699,11 +720,11 @@
     },
     {
       "question": "Is it autonomous or remotely controlled?",
-      "answer": "It depends on the demonstration. Tesla described sorting and cell handling as autonomous, and Musk said the 2025 kung-fu clip was AI, not teleoperation. Musk said the 2024 shirt folding was not autonomous, and Bloomberg reported human help for some We, Robot interactions. The archive below labels each case.",
+      "answer": "It depends on the demonstration. Tesla says its 31 December Gen 3 video shows only autonomous actions without teleoperation, using onboard cameras and computing. Tesla described earlier sorting and cell handling as autonomous; Musk said the 2024 shirt folding was not autonomous, and Bloomberg reported human help for some We, Robot interactions. These claims apply to particular demonstrations, not full-shift reliability.",
       "sources": [
+        "gen3_demo",
         "sort",
         "cells",
-        "kungfu",
         "shirt",
         "assistance"
       ]
@@ -946,9 +967,9 @@
           "source": "ir2025"
         },
         "gen3": {
-          "value": "Tesla’s “first design meant for mass production”",
+          "value": "Publicly demonstrated 31 Dec 2026; Tesla says the shown actions are autonomous",
           "status": "disclosed",
-          "source": "ir2025"
+          "source": "gen3_demo"
         }
       }
     },
@@ -1292,6 +1313,16 @@
       ]
     },
     {
+      "id": "t-2026-gen3",
+      "date": "2026-12-31",
+      "type": "hardware",
+      "title": "Optimus Gen 3 publicly shown",
+      "body": "Tesla’s film shows coordinated furniture handling, object manipulation and soccer. Tesla says the shown actions run autonomously on the robots’ own cameras and computing, without teleoperation. This is a demonstration, not commercial deployment or a formal specification sheet.",
+      "sources": [
+        "gen3_demo"
+      ]
+    },
+    {
       "id": "t-2027-ai5",
       "date": "2027-04-30",
       "type": "target",
@@ -1366,10 +1397,10 @@
       "claim": "Unveil Gen 3 in Q1 2026",
       "due": "Q1 2026",
       "outcome": "missed",
-      "result": "Not unveiled as of 27 October 2026. App renders leaked in September.",
+      "result": "Q1 target missed. Tesla publicly showed Gen 3 in its 31 December 2026 film, nine months after the original window ended.",
       "sources": [
         "ir2025",
-        "leak"
+        "gen3_demo"
       ],
       "quote": false,
       "dueDate": "2026-03-31",
@@ -1495,15 +1526,15 @@
         "id": "shell",
         "name": "Outer shell",
         "variant": "Fan-made exterior · not Tesla CAD",
-        "desc": "Covers protect the joints, wiring and actuators and give the robot its shape. This exterior comes from a fan-made model; it resembles Gen 2 more than the unrevealed Gen 3.",
-        "how": "In the exploded view each cover slides away from its joint so the parts underneath show. Gen 3 renders found in Tesla’s app show sealed joint covers; Tesla has not confirmed them.",
+        "desc": "Covers protect the joints, wiring and actuators and give the robot its shape. This exterior is a fan-made model resembling Gen 2, not a reconstruction of the Gen 3 robots shown on 31 December 2026.",
+        "how": "In the exploded view each cover slides away from its joint so the parts underneath show. The 31 December film shows Gen 3 externally, but Tesla has not published CAD or a full specification of the covers.",
         "facts": [
           "Exterior by Michael on Sketchfab, CC BY 4.0",
-          "Gen 3 renders: reported, unconfirmed"
+          "Gen 3 publicly demonstrated; this model is not its CAD"
         ],
         "sources": [
-          "leak",
-          "gen2"
+          "gen2",
+          "gen3_demo"
         ]
       },
       {
@@ -1656,6 +1687,11 @@
     ]
   },
   "changes": [
+    {
+      "date": "2026-12-31",
+      "kind": "update",
+      "text": "Added Tesla’s official Gen 3 demonstration and attributed onboard autonomy claim to the status, generations, timeline, demo archive and FAQs. The Q1 unveil target was missed; the public demonstration arrived on 31 December. Production counts, final specifications, independent reliability and customer deliveries remain unconfirmed."
+    },
     {
       "date": "2026-12-04",
       "kind": "update",

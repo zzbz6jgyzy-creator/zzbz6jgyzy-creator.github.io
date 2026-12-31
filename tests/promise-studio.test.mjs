@@ -26,10 +26,10 @@ test('the dated source retains all 71 claim records with independent company and
 
 test('status totals describe claims, not distinct product deliveries',()=>{
   const counts=M.counts(d);
-  assert.deepEqual(counts,{'Delivered':7,'Delivered late':11,'In progress':20,'Missed':28,'Revised':5});
+  assert.deepEqual(counts,{'Delivered':7,'Delivered late':12,'In progress':20,'Missed':27,'Revised':5});
   assert.equal(Object.values(counts).reduce((n,x)=>n+x,0),71);
   const completed=d.records.filter(p=>p.status==='Delivered'||p.status==='Delivered late');
-  assert.equal(completed.length,18);
+  assert.equal(completed.length,19);
   assert.ok(new Set(completed.map(p=>p.outcome_date)).size<completed.length,'multiple claim records share a recorded outcome date');
 });
 
@@ -230,3 +230,5 @@ test('the saved ledger rebuilds deterministically, retains all source evidence a
     assert.match(first,/Steve Jurvetson/);assert.match(first,/CC BY-SA 4.0/);
   }finally{fs.rmSync(root,{recursive:true,force:true});}
 });
+
+test('Optimus Gen 3 unveiling happened late, not commercial deployment',()=>{const p=record('optimus-3-unveil-2026');assert.equal(p.status,'Delivered late');assert.equal(p.deadline,'2026-06-30');assert.equal(p.outcome_date,'2026-12-31');assert.ok(p.evidence.some(x=>x.source.url==='https://x.com/Tesla/status/2138675713834365309'));});

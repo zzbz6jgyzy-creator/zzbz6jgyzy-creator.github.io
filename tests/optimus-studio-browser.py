@@ -30,8 +30,8 @@ async def main():
     assert await page.locator('.os-ramp-chart .os-curve').count()==2 and await page.locator('.os-ramp-table tbody tr').count()==9
     assert await page.locator('video.os-hand-film source').count()==1
     assert await page.locator('.os-system-panel:visible').count()==6
-    assert await page.locator('.os-demo').count()==12
-    assert await page.locator('.os-event:visible').count()==20
+    assert await page.locator('.os-demo').count()==13
+    assert await page.locator('.os-event:visible').count()==21
     assert await page.locator('#os-film-direct').is_visible()
    if mode in ['normal','blocked-player']:
     assert await page.locator('.os').evaluate('(e)=>e.classList.contains("os-enhanced")')
@@ -43,7 +43,7 @@ async def main():
     await page.locator('#os-search').fill('no match qqq');assert await page.locator('.os-no-results').is_visible()
     await page.locator('#os-clear').click();await page.locator('#os-category').select_option('learning');assert await page.locator('.os-demo:not([hidden])').count()==3
     await page.locator('.os-timeline-filters [data-type="target"]').click();assert await page.locator('.os-event:visible').count()==2;assert await page.locator('.os-timeline-year:visible').count()==1
-    await page.locator('.os-timeline-filters [data-type="all"]').click();assert await page.locator('.os-event:visible').count()==20
+    await page.locator('.os-timeline-filters [data-type="all"]').click();assert await page.locator('.os-event:visible').count()==21
     if width<=700:
      assert await page.locator('.os-specs td[data-gen="gen3"]:visible').count()==11 and await page.locator('.os-specs td[data-gen="gen2"]:visible').count()==0
      await page.locator('.os-gen-switch [data-gen="gen2"]').click();assert await page.locator('.os-specs td[data-gen="gen2"]:visible').count()==11
@@ -59,6 +59,8 @@ async def main():
     await page.locator('[data-film="event"]').click();await page.locator('#os-play').click();frame=page.locator('#os-player iframe');assert 'start=1189' in await frame.get_attribute('src');assert '6v6dbxPlsXs' in await frame.get_attribute('src');assert 'watch the official film' in await page.locator('#os-player-status').inner_text()
     await page.locator('[data-film="gen2"]').click();assert await page.locator('#os-player iframe').count()==0
     await page.evaluate("location.hash='ai-day-2022'");await page.wait_for_timeout(150);assert await page.locator('#ai-day-2022').get_attribute('open')is not None
+   assert await page.locator('#gen3-2026').count()==1
+   assert await page.locator('#t-2026-gen3').count()==1
    assert await page.locator('#os-film-direct').get_attribute('href')=='https://www.youtube.com/watch?v=cpraXaw7dyc'
    await page.locator('#questions details').first.locator('summary').click();assert await page.locator('#questions details').first.get_attribute('open')is not None
    if width in [390,1440] and theme=='dark' and mode=='normal':

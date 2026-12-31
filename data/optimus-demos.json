@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-19",
+  "updated": "2026-12-31",
   "note": "Public Optimus demos only. A demo isn’t a product on sale, and walking, waving or sitting in a car doesn’t show the robot is working on its own. We only mention remote help when a named source says so. Specs Tesla gave on stage are labelled as company claims. We Robot 2024 and other events will be added once we have a source.",
   "demos": [
     {
@@ -173,6 +173,52 @@
       "video": {
         "label": "David Moss’s Paris booth walk on X",
         "url": "https://x.com/DavidMoss/status/2109512574874366204"
+      }
+    },
+    {
+      "id": "gen3-2026",
+      "title": "Optimus Gen 3 publicly demonstrated",
+      "date": "2026-12-31",
+      "event": "Tesla official video",
+      "kind": "manufacturer_demo",
+      "generation": "Optimus Gen 3",
+      "lede": "Tesla published its Gen 3 demonstration on 31 December 2026, saying the actions shown were autonomous, without teleoperation, using onboard cameras and computing.",
+      "shown": [
+        "Robots playing soccer, coordinating to move a couch and handling objects in a training environment.",
+        "Views from robot cameras and the Optimus Academy."
+      ],
+      "notShown": [
+        "An independently verified full shift or sustained task success rate.",
+        "Commercial customer deployments or quantified factory output."
+      ],
+      "autonomy": {
+        "state": "company_claimed",
+        "note": "Tesla says the actions shown were autonomous, using onboard cameras and compute; not independently audited."
+      },
+      "remoteAssistance": {
+        "state": "company_denied",
+        "note": "Tesla says no teleoperation in the film; the statement is specific to the shown actions."
+      },
+      "uncertain": [
+        "Chip model and final hardware specifications.",
+        "Number of attempts, intervention rates and full-shift reliability."
+      ],
+      "companyClaims": [
+        "All shown actions are autonomous and use onboard cameras and computing, with no teleoperation."
+      ],
+      "source": {
+        "outlet": "Tesla",
+        "title": "Optimus Gen 3 demonstration",
+        "url": "https://x.com/Tesla/status/2138675713834365309",
+        "date": "2026-12-31"
+      },
+      "video": {
+        "label": "Tesla’s original Gen 3 demonstration on X",
+        "url": "https://x.com/Tesla/status/2138675713834365309"
+      },
+      "related": {
+        "label": "Our Gen 3 dispatch",
+        "url": "/dispatch/tesla-unveils-optimus-gen-3-autonomous-video-shows-optimus-academy.html"
       }
     }
   ]

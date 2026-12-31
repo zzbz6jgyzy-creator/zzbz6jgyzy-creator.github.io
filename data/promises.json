@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-31",
  "promises": [
   {
    "id": "fsd-90-percent-2013",
@@ -842,7 +842,7 @@
     "date": "2026-01-28"
    },
    "deadline": "2026-06-30",
-   "status": "Missed",
+   "status": "Delivered late",
    "evidence": [
     {
      "text": "Embodied Wire's tracker: pushed to \"probably middle of this year\" in April; not unveiled as of late September 2026.",
@@ -853,6 +853,16 @@
       "date": "2026-09-28"
      },
      "date": "2026-09-28"
+    },
+    {
+     "text": "Tesla publicly showed Optimus Gen 3 on 31 December, saying the actions shown were autonomous, without teleoperation, using onboard cameras and computing. The public demonstration came after the mid-2026 target; it does not establish commercial deliveries, production volumes or independent reliability.",
+     "source": {
+      "outlet": "Tesla",
+      "title": "Optimus Gen 3 demonstration",
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "date": "2026-12-31"
+     },
+     "date": "2026-12-31"
     }
    ],
    "revisions": [
@@ -867,8 +877,9 @@
      }
     }
    ],
-   "last_verified": "2026-10-15",
-   "note": "Judgment call: \"a few months\" was read as by mid-2026, the date Musk later gave."
+   "last_verified": "2026-12-31",
+   "note": "Judgment call: \"a few months\" was read as by mid-2026, the date Musk later gave.",
+   "outcome_date": "2026-12-31"
   },
   {
    "id": "roadster-production-2020",
