@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-30T17:30:00Z",
+  "updated": "2026-12-31T17:30:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-unveils-optimus-gen-3-autonomous-video-shows-optimus-academy.html",
+      "title": "Tesla unveils Optimus Gen 3 in video of robots playing soccer and moving furniture",
+      "date": "2026-12-31T17:30:00Z",
+      "topic": "tesla",
+      "tag": "Optimus",
+      "image": "/assets/dispatch/tesla-factory-fremont-2011.jpg",
+      "summary": "Tesla showed Optimus Gen 3 on 31 Dec 2026 in a video it says contains only autonomous actions, and gave a first look at the Optimus Academy training site.",
+      "pinned": false,
+      "imageAlt": "Tesla vehicle bodies moving along an overhead-rail assembly line in the Fremont factory with red robotic arms",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-factory-fremont-2011",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla unveils Optimus Gen 3 in video of robots playing soccer and moving furniture",
+      "homeTitle": "Tesla unveils Optimus Gen 3 in new video"
+    },
+    {
+      "url": "/dispatch/musk-opens-grok-5-beta-to-select-users-claims-lead-on-some-engineering-benchmarks.html",
+      "title": "Musk opens a limited Grok 5 beta and claims a lead on some engineering benchmarks",
+      "date": "2026-12-31T17:29:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/twenty-air-street-spacexsi-2026.jpg",
+      "summary": "Elon Musk said on 30 Dec 2026 that a new model called Grok 5 is available to select beta testers. The public API documentation still lists Grok 4.7 as the latest model.",
+      "pinned": false,
+      "imageAlt": "The exterior of Twenty Air Street in Soho, London, at night",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/twenty-air-street-spacexsi-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          2048,
+          1152
+        ]
+      },
+      "seoTitle": "Musk opens a limited Grok 5 beta and claims a lead on some engineering benchmarks",
+      "homeTitle": "Musk opens a limited Grok 5 beta"
+    },
+    {
+      "url": "/dispatch/tom-mueller-says-spacex-builds-starship-upper-stage-every-six-days.html",
+      "title": "SpaceX is building a Starship upper stage about every six days, Tom Mueller says",
+      "date": "2026-12-31T17:28:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/starbase-rocket-garden-sunset-2024.jpg",
+      "summary": "SpaceX's first employee Tom Mueller said an engineer told him Starfactory now makes a Starship about every six days, down from about two weeks in November.",
+      "pinned": false,
+      "imageAlt": "Several Starship vehicles standing in the rocket garden at SpaceX Starbase at sunset",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/starbase-rocket-garden-sunset-2024",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1080
+        ]
+      },
+      "seoTitle": "SpaceX is building a Starship upper stage about every six days, Tom Mueller says",
+      "homeTitle": "Tom Mueller: a Starship upper stage about every six days"
+    },
+    {
+      "url": "/dispatch/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute.html",
+      "title": "Musk says he briefly cut off Anthropic at SpaceX and Tesla over a dispute about data",
+      "date": "2026-12-31T17:27:00Z",
+      "topic": "xai",
+      "tag": "Business",
+      "image": "/assets/dispatch/new-york-times-building-eighth-avenue.jpg",
+      "summary": "Elon Musk disputed a New York Times report on the use of Anthropic's Claude to train Grok and said Tesla has since signed a long-term agreement with Anthropic.",
+      "pinned": false,
+      "imageAlt": "The upper floors of the New York Times Building in Manhattan seen from street level under an overcast sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/new-york-times-building-eighth-avenue",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Musk says he briefly cut off Anthropic at SpaceX and Tesla over a dispute about data",
+      "homeTitle": "Musk says he briefly cut off Anthropic at SpaceX and Tesla"
+    },
     {
       "url": "/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
       "title": "Tesla publishes Q4 analyst consensus just short of its annual delivery record",
@@ -2248,7 +2348,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and 1 day is left",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and today is the last day of December",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

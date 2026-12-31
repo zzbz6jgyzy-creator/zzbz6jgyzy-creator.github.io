@@ -1,3 +1,8 @@
+## 31 Dec 2026
+
+- Published 31 Dec evening dispatch (4 stories): Tesla shows Optimus Gen 3 in a video it says is fully autonomous (lead); Musk opens a limited Grok 5 beta and claims a lead on some engineering benchmarks; Tom Mueller says SpaceX is building a Starship upper stage about every six days; and Musk says he briefly cut off Anthropic at SpaceX and Tesla over a dispute about data (verified Wed 30 Dec closes and Thu 31 Dec intraday prices).
+- Updated the FSD v15.0.3 December countdown from 1 day left to final-day wording: today is the last day of December.
+
 ## 30 Dec 2026
 
 - Published 30 Dec evening dispatch (4 stories): Tesla publishes a Q4 analyst consensus just short of its annual delivery record (lead); Tesla says its Robotaxi fleet has passed 20 million autonomous miles; Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s; and Tesla's Shanghai factory builds 1 million vehicles in a year for the first time (verified Tue 29 Dec closes and Wed 30 Dec intraday prices).
