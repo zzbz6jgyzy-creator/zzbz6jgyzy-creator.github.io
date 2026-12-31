@@ -12,3 +12,24 @@ test('city and source text cannot inject HTML or executable bootstrap markup',()
 test('downloads preserve provenance and exclude raw vehicle identifiers',()=>{const data=M.exportSnapshot(s,['austin','dallas']);assert.equal(data.cities.length,2);assert.ok(data.sources.length>0);assert.equal(data.registry.total,M.mix(s).total);assert.equal(data.vins,undefined);assert.equal(s.registry.vins,undefined);});
 test('builds are repeatable and newer HTML survives older source input',()=>{const temp=fs.mkdtempSync(path.join(os.tmpdir(),'mobility-'));try{for(const f of ['mobility-model.js','mobility-view.js','cybercab.html','assets/js/manifest.json','assets/mobility/us-outline.svg','data/robotaxi-evidence.json','data/robotaxi-tx.json','data/robotaxi-fleet.json','data/robotaxi-areas.geojson','data/robotaxi-areas-history.json','data/robotaxi-source-checks.json']){const dest=path.join(temp,f);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(root,f),dest);}buildMobility(temp);assert.equal(buildMobility(temp).length,0);const tx=JSON.parse(fs.readFileSync(path.join(temp,'data/robotaxi-tx.json'),'utf8'));tx.checked='2020-01-01T00:00:00Z';fs.writeFileSync(path.join(temp,'data/robotaxi-tx.json'),JSON.stringify(tx));const next=makeSnapshot(temp);assert.equal(next.registry.checked,s.registry.checked);assert.ok(next.warnings.length);}finally{fs.rmSync(temp,{recursive:true,force:true});}});
 test('the overview lists every Cybercab city from the data, live cities first',()=>{const pick=html=>[...html.split('<h2>Where the rollout stands.</h2>')[1].split('</aside>')[0].matchAll(/data-open-city="([^"]+)"/g)].map(m=>m[1]);const cab=x=>x.editorial.cities.filter(c=>c.cybercab.status==='available').map(c=>c.id),signal=x=>x.editorial.cities.filter(c=>['announced','coming_soon','reported_staging'].includes(c.cybercab.status)).map(c=>c.id);const html=V.render(s,'<svg></svg>');assert.ok(cab(s).includes('miami'));assert.deepEqual(pick(html),[...cab(s),...signal(s)]);assert.match(html,/Cybercab rides currently listed in Austin, Dallas and Miami</);const x=clone(s);M.city(x.editorial,'orlando').cybercab=clone(M.city(x.editorial,'miami').cybercab);const next=V.render(x,'<svg></svg>');assert.ok(pick(next).indexOf('orlando')<pick(next).indexOf('houston'));assert.match(next,/listed in Austin, Dallas, Miami and Orlando</);});
+test('Las Vegas depot planning and conditional network application do not establish service',()=>{
+ const c=M.city(s.editorial,'las_vegas'),events=M.events(s,{city:c.id});
+ assert.equal(c.robotaxi.status,'coming_soon');
+ assert.equal(c.robotaxi.date,null);
+ assert.equal(c.robotaxi.vehicle,'not_city_specific');
+ assert.equal(c.cybercab.status,'not_listed');
+ assert.equal(c.supervision.status,'unknown');
+ assert.equal(c.hours.value,null);assert.equal(c.fare.value,null);
+ assert.equal(M.cityStatusAt(s,c,'model_y','2026-12-31'),'not_established');
+ assert.equal(M.cityStatusAt(s,c,'cybercab','2026-12-31'),'not_established');
+ const depot=events.find(e=>e.id==='las-vegas-robotaxi-depot-2026-12-15');
+ assert.equal(depot.date,'2026-12-15');assert.equal(depot.kind,'regulatory');
+ assert.match(depot.summary,/273 fleet and storage spaces, 48 with EV charging/);
+ assert.match(depot.summary,/not an operating depot/);
+ assert.deepEqual(Array.from(M.sources(s.editorial,depot.evidence),x=>x.type),['media','authority']);
+ const permit=events.find(e=>e.id==='las-vegas-nevada-robotaxi-application-2026-08-20');
+ assert.equal(permit.kind,'regulatory');assert.match(permit.summary,/after permit issuance/);
+ const html=V.changes(s,{city:c.id});
+ assert.match(html,/273-space robotaxi depot/);assert.match(html,/February 2026 business-license list/);
+ assert.match(html,/not a deployed fleet count/);
+});
