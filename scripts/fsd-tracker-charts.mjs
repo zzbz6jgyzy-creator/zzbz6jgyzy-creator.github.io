@@ -87,9 +87,23 @@ export function dailyTable(sw){
 const STATUS={listed:'Tesla-listed',rolling_out:'Rollout started (Tesla)',uncertain:'Scope unresolved',not_listed:'Not on checked list'};
 const proj=(lon,lat)=>[(lon+180)*1000/360,(90-lat)*500/180];
 // Build-time world map: public-domain Natural Earth land with each tracked market coloured by status. No script needed.
+// Exact coordinate compaction: .0 is redundant, and a line with an unchanged x or y
+// can use SVG V or H instead of repeating an identical coordinate. Non-MLZ paths stay intact.
+export function compactMapPath(p){
+  return p.replace(/\.0(?=[\sA-Za-z]|$)/g,'').replace(/M(?:[0-9.\- ]+L)*[0-9.\- ]+Z/g,ring=>{
+    let prev=null;
+    return ring.replace(/([ML])(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g,(segment,op,x,y)=>{
+      let out=segment;
+      if(op==='L'&&prev){
+        if(x===prev[0])out='V'+y;
+        else if(y===prev[1])out='H'+x;
+      }
+      prev=[x,y];return out;
+    });
+  });
+}
 export function atlasMap(atlas,geo,europe=false){
-  // SVG paths use decimal tenths; removing redundant .0 preserves every coordinate exactly.
-  const compactPath=p=>p.replace(/\.0(?=[\sA-Za-z]|$)/g,'');
+  const compactPath=compactMapPath;
   const byCode=new Map(atlas.countries.map(c=>[c.code,c]));
   const paths=atlas.countries.filter(c=>geo.countries[c.code]).map(c=>`<path d="${compactPath(geo.countries[c.code])}" class="ft-m-${c.status==='rolling_out'?'uncertain':c.status}"><title>${e(c.name)}: ${STATUS[c.status]}</title></path>`).join('');
   const vb=europe?'462 50 152 106':'0 20 1000 400';

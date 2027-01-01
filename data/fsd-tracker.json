@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-30",
+  "reviewed": "2027-01-01",
   "sources": [
     {
       "id": "q1-update",
@@ -226,6 +226,24 @@
       "url": "https://x.com/teslaeurope/status/2135389932977836314",
       "date": "2026-12-22",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "astra-swiss-approval",
+      "outlet": "ASTRA",
+      "kind": "regulator",
+      "title": "Swiss national driver-assistance approval dated 18 December (21 December update)",
+      "url": "https://blog.astra.admin.ch/automatisiertes-oder-assistiertes-fahren-die-wichtigsten-unterschiede-zwischen-den-stufen-2-und-3/",
+      "date": "2026-12-21",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "swissinfo-tad-approval",
+      "outlet": "Keystone-SDA / Swissinfo",
+      "kind": "reporting",
+      "title": "ASTRA spokesperson confirms Tesla Assisted Driving approval",
+      "url": "https://www.swissinfo.ch/ger/tesla-erh%C3%A4lt-schweizer-zulassung-f%C3%BCr-fahrassistenten/92578316",
+      "date": "2026-12-21",
+      "checked": "2027-01-01"
     }
   ],
   "kpis": [
@@ -355,6 +373,11 @@
     "caveat": "The ratio is our own calculation: active subscriptions divided by cumulative deliveries, which Tesla defines as all new vehicles delivered to customers plus any unsupervised Robotaxis placed into commercial operation. Older cars leave the fleet and some owners use FSD on a car they bought secondhand, so it is a proxy for take rate, not a figure Tesla reports."
   },
   "changes": [
+    {
+      "date": "2027-01-01",
+      "kind": "correction",
+      "text": "Swiss national approval is independently recorded: ASTRA approved the system on 18 December, separately from Tesla’s staged rollout announced 21 December. Switzerland is outside the EU and neither the number of EU recognitions nor the 28 Tesla-listed markets changes."
+    },
     {
       "date": "2026-12-30",
       "kind": "update",

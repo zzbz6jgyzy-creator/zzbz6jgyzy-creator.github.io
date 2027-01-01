@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-30",
-  "revision": "europe-2026-12-30-manufacturer-market-list",
+  "updated": "2027-01-01",
+  "revision": "europe-2027-01-01-swiss-authority-evidence",
   "note": "National recognition, Tesla-listed availability and customer observations are separate facts. Market availability does not establish eligibility for every car. Driver supervision remains required.",
   "thresholds": {
     "euPopulationM": 448.9,
@@ -2423,10 +2423,13 @@
       "jurisdiction": "Swiss",
       "authority": "ASTRA",
       "permission": {
-        "status": "unknown",
-        "date": null,
-        "evidence": [],
-        "reviewedAt": null
+        "status": "recorded",
+        "date": "2026-12-18",
+        "evidence": [
+          "s-astra-swiss-approval-20261218",
+          "s-keystone-swiss-approval-20261221"
+        ],
+        "reviewedAt": "2027-01-01"
       },
       "availability": {
         "status": "listed",
@@ -2448,22 +2451,28 @@
         "hardware": null,
         "software": null,
         "model": null,
-        "note": "Check Tesla’s app and touchscreen for eligibility. Tesla says local laws apply; active supervision remains required.",
+        "note": "ASTRA says the approved system remains driver assistance, with the driver required to maintain control and full responsibility. Check Tesla’s app and touchscreen for eligibility. No Swiss hardware list or software build has been independently verified.",
         "evidence": [
+          "s-astra-swiss-approval-20261218",
+          "s-keystone-swiss-approval-20261221",
           "s-tesla-swiss-rollout-20261221",
           "s-64b57246c893"
         ]
       },
       "context": {
-        "summary": "A separate Swiss rollout, not an outcome of the EU vote.",
+        "summary": "Swiss national approval on 18 December; Tesla announced staged rollout on 21 December. This is separate from the EU process.",
         "evidence": [
+          "s-astra-swiss-approval-20261218",
+          "s-keystone-swiss-approval-20261221",
           "s-tesla-swiss-rollout-20261221",
           "s-64b57246c893"
         ],
-        "reviewedAt": "2026-12-21",
-        "note": "Tesla’s announcement confirms rollout, but is not the Swiss regulator’s decision or a statement of its exact legal terms."
+        "reviewedAt": "2027-01-01",
+        "note": "Switzerland’s Federal Roads Office (ASTRA) said in its 21 December update that the system was approved on 18 December after a review of road safety and recognition of Swiss road signs. ASTRA spokesperson Thomas Rohrbach confirmed to Keystone-SDA that the application was Tesla’s. This is Swiss national permission for supervised driver assistance, not an EU recognition or permission for autonomous driving. Tesla Europe announced staged rollout on 21 December. No independently verified first customer installation, specific build or completion date is retained."
       },
       "sourceIds": [
+        "s-astra-swiss-approval-20261218",
+        "s-keystone-swiss-approval-20261221",
         "s-tesla-swiss-rollout-20261221",
         "s-64b57246c893",
         "s-c55a052f27a6",
@@ -3083,6 +3092,22 @@
       "type": "media",
       "checkedAt": "2026-12-10",
       "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "s-astra-swiss-approval-20261218",
+      "url": "https://blog.astra.admin.ch/automatisiertes-oder-assistiertes-fahren-die-wichtigsten-unterschiede-zwischen-den-stufen-2-und-3/",
+      "label": "Swiss Federal Roads Office (ASTRA), 21 Dec update: approval dated 18 Dec",
+      "type": "authority",
+      "publishedAt": "2026-12-21",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "s-keystone-swiss-approval-20261221",
+      "url": "https://www.swissinfo.ch/ger/tesla-erh%C3%A4lt-schweizer-zulassung-f%C3%BCr-fahrassistenten/92578316",
+      "label": "Keystone-SDA / Swissinfo, 21 Dec: ASTRA spokesperson confirms Tesla approval",
+      "type": "media",
+      "publishedAt": "2026-12-21",
+      "checkedAt": "2027-01-01"
     }
   ],
   "events": [
@@ -3192,6 +3217,20 @@
       ],
       "sourceType": "manufacturer",
       "reviewedAt": "2026-12-21"
+    },
+    {
+      "id": "event-swiss-national-approval-20261218",
+      "date": "2026-12-18",
+      "precision": "day",
+      "country": "CH",
+      "type": "recognition",
+      "summary": "Switzerland’s Federal Roads Office (ASTRA) said in its 21 December update that the system was approved on 18 December after a review of road safety and recognition of Swiss road signs. ASTRA spokesperson Thomas Rohrbach confirmed to Keystone-SDA that the application was Tesla’s. This is Swiss national permission for supervised driver assistance, not an EU recognition or permission for autonomous driving.",
+      "evidence": [
+        "s-astra-swiss-approval-20261218",
+        "s-keystone-swiss-approval-20261221"
+      ],
+      "sourceType": "authority",
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "event-25",
@@ -3717,6 +3756,14 @@
       "text": "Tesla Europe says Tesla Assisted Driving began rolling out to Swiss owners on 21 December. The announcement does not specify supported hardware, a software build, or when all eligible cars will receive it. Switzerland is outside the EU; this is separate from the 15 December EU vote.",
       "source": "https://x.com/teslaeurope/status/2134954543490425252",
       "evidence": "manufacturer"
+    },
+    {
+      "date": "2026-12-18",
+      "code": "CH",
+      "type": "recognition",
+      "text": "Switzerland’s Federal Roads Office (ASTRA) said in its 21 December update that the system was approved on 18 December after a review of road safety and recognition of Swiss road signs. ASTRA spokesperson Thomas Rohrbach confirmed to Keystone-SDA that the application was Tesla’s. This is Swiss national permission for supervised driver assistance, not an EU recognition or permission for autonomous driving.",
+      "source": "https://blog.astra.admin.ch/automatisiertes-oder-assistiertes-fahren-die-wichtigsten-unterschiede-zwischen-den-stufen-2-und-3/",
+      "evidence": "authority"
     },
     {
       "date": "2026-12-15",

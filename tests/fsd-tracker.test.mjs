@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createRequire} from 'node:module';
 import {execFileSync} from 'node:child_process';
+import {compactMapPath} from '../scripts/fsd-tracker-charts.mjs';
 const require=createRequire(import.meta.url),M=require('../fsd-tracker-model.js');
 const d=JSON.parse(fs.readFileSync('data/fsd-tracker.json','utf8'));
 const src=Object.fromEntries(d.sources.map(s=>[s.id,s]));
@@ -185,7 +186,7 @@ test('the refresh script pins software data deterministically',()=>{
     // What an offline run must never touch, whatever today's date: the review date, the hand-measured numbers and Eurostat's dates.
     for(const k of ['reviewed','kpis','adoption','miles'])assert.deepEqual(a[k],was[k],k+' is unchanged by an offline run');
     assert.deepEqual(a.sources.find(s=>s.id==='eurostat'),was.sources.find(s=>s.id==='eurostat'),'no new opened date for Eurostat offline');
-    assert.equal(M.validate(a),a);assert.equal(a.software.builds.length,a.software.top);
+    assert.equal(M.validate(a),a);assert.equal(a.software.builds.length,a.software.top);assert.equal(a.europe.recognitions.length,14);assert.ok(!a.europe.recognitions.some(r=>r.code==='CH'));
   }finally{fs.writeFileSync('data/fsd-tracker.json',before);}
 });
 
@@ -206,6 +207,26 @@ test('Europe: tiles, meters and the step chart are consistent with the pinned re
   const bad3=structuredClone(d);bad3.atlas.countries[0].status='maybe';assert.throws(()=>M.validate(bad3));
 });
 
+test('map path compaction preserves every source coordinate and closed ring',()=>{
+  let savings=0;
+  for(const file of ['assets/world-land.svg','assets/world-countries.svg']){
+    const svg=fs.readFileSync(file,'utf8');
+    for(const [,raw] of svg.matchAll(/<path[^>]* d="([^"]+)"/g)){
+      const original=raw.replace(/\.0(?=[\sA-Za-z]|$)/g,'');
+      const compact=compactMapPath(raw);savings+=original.length-compact.length;
+      const expand=s=>s.replace(/M(?:[0-9.\- ]+[LHV])*[0-9.\- ]+Z/g,ring=>{
+        let x,y;
+        return ring.replace(/([ML])(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)|([HV])(-?\d+(?:\.\d+)?)/g,(seg,op,nx,ny,axis,v)=>{
+          if(op){x=nx;y=ny;return seg;}
+          if(axis==='H')x=v;else y=v;
+          return 'L'+x+' '+y;
+        });
+      });
+      assert.equal(expand(compact),expand(original));
+    }
+  }
+  assert.ok(savings>1500,'substantial exact coordinate savings');
+});
 test('map is a build-time SVG that shares its geometry, and the page stays light',()=>{
   const page=fs.readFileSync('fsd-tracker.html','utf8');
   assert.equal((page.match(/<g id="ft-geo">/g)||[]).length,1,'geometry defined once');
@@ -213,7 +234,7 @@ test('map is a build-time SVG that shares its geometry, and the page stays light
   assert.ok(Buffer.byteLength(page)<280*1024,'page HTML under 280 KB');
   assert.ok(!/<script[^>]*src="[^"]*(leaflet|mapbox|d3|topojson)/i.test(page.replace(/\/assets\/js\/[\w-]+\.bundle\.[0-9a-f]+\.js/g,'')),'no map library (our own hashed bundles removed first)');
 });
-test('Swiss rollout history is preserved with refreshed list',()=>{assert.equal(d.atlas.countries.find(c=>c.code==='CH').status,'listed');assert.equal(d.atlas.countries.filter(c=>c.status==='listed').length,28);assert.match(fs.readFileSync('fsd-tracker.html','utf8'),/Tesla Europe confirms rollout started in Switzerland/);});
+test('Swiss rollout history is preserved with refreshed list',()=>{assert.equal(d.atlas.countries.find(c=>c.code==='CH').status,'listed');assert.equal(d.atlas.countries.filter(c=>c.status==='listed').length,28);const page=fs.readFileSync('fsd-tracker.html','utf8');assert.match(page,/Tesla Europe confirms rollout started in Switzerland/);assert.match(page,/Switzerland separately approved supervised TAD on 18 Dec/);assert.ok(!d.europe.recognitions.some(r=>r.code==='CH'));});
 
 test('Germany is recognised and listed; worldwide list is dated',()=>{assert.equal(d.atlas.countries.find(c=>c.code==='DE').status,'listed');const de=d.europe.states.find(c=>c.code==='DE');assert.equal(de.recognised,true);assert.equal(de.listed,true);assert.equal(de.observed,false);assert.ok(d.europe.recognitions.some(r=>r.code==='DE'&&r.date==='2026-12-22'));assert.equal(d.atlas.countries.filter(c=>c.status==='listed').length,28);assert.match(fs.readFileSync('fsd-tracker.html','utf8'),/Tesla Europe confirms rollout started in Germany/);});
 

@@ -42,7 +42,9 @@ const eu=euRaw.countries.filter(c=>c.jurisdiction==='EU'),eurostat=process.env.F
   const idx=j.dimension.geo.category.index,vals=j.value,code=c=>c==='GR'?'EL':c;
   return {pop:Object.fromEntries(eu.map(c=>[c.code,vals[String(idx[code(c.code)])]])),total:vals[String(idx.EU27_2020)],updated:j.updated.slice(0,10)};
 })();
-const recog=euRaw.events.filter(e=>e.type==='recognition').sort((a,b)=>a.date.localeCompare(b.date));
+// Swiss or other non-EU national permissions belong in the Europe atlas, not EU recognition arithmetic.
+const euCodes=new Set(eu.map(c=>c.code));
+const recog=euRaw.events.filter(e=>e.type==='recognition'&&euCodes.has(e.country)).sort((a,b)=>a.date.localeCompare(b.date));
 d.europe={asOf:euRaw.updated,popSource:'eurostat',popAsOf:'2025-01-01',populationTotal:eurostat.total,
  thresholds:{states:euRaw.thresholds.statesNeeded,populationPct:euRaw.thresholds.populationNeeded,source:'fsd-eu'},
  states:eu.map(c=>({code:c.code,name:c.name,recognised:['recorded','reported'].includes(c.permission.status),permission:c.permission.status,listed:c.availability.status==='listed',observed:c.observations.status==='reported',population:eurostat.pop[c.code]})),
