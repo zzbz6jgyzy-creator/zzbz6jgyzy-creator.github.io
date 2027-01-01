@@ -1,3 +1,9 @@
+## 1 Jan 2027
+
+- Published 1 Jan evening dispatch (4 stories): SpaceXSI publishes Grok 5 benchmarks and pricing as the beta opens to applicants (lead); SpaceX ends 2026 with 141 flights, 29 fewer than in 2025; Tesla sets a French registration record in 2026 as its Norway total falls; and Tesla ends 2026 with more than 3,000 Robotaxi vehicles on the Texas registry (US markets closed for New Year's Day; prices are the verified Thu 31 Dec 2026 closes).
+- Added a dated update to the 28 Dec report on 139 orbital launches, noting that USSF-494 did not fly in 2026 and that SpaceX's 141-flight tally includes two suborbital Starship flights.
+- Replaced the FSD v15.0.3 final-day countdown wording ("today is the last day of December") with past-tense wording: December ended without a wide release.
+
 ## 31 Dec 2026
 
 - Published 31 Dec evening dispatch (4 stories): Tesla shows Optimus Gen 3 in a video it says is fully autonomous (lead); Musk opens a limited Grok 5 beta and claims a lead on some engineering benchmarks; Tom Mueller says SpaceX is building a Starship upper stage about every six days; and Musk says he briefly cut off Anthropic at SpaceX and Tesla over a dispute about data (verified Wed 30 Dec closes and Thu 31 Dec intraday prices).

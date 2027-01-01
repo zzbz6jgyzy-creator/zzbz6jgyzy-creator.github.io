@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-31T17:30:00Z",
+  "updated": "2027-01-01T17:44:00Z",
   "articles": [
+    {
+      "url": "/dispatch/spacexsi-publishes-grok-5-benchmarks-and-pricing-as-beta-opens-to-applicants.html",
+      "title": "SpaceXSI publishes Grok 5 benchmarks and pricing as beta opens to applicants",
+      "date": "2027-01-01T17:44:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/nvidia-hq-santa-clara-2018.jpg",
+      "summary": "SpaceXSI says Grok 5 is a 1.8-trillion-parameter model. Its new benchmarks show gains over Grok 4.7, while API access remains limited and half price during the beta.",
+      "pinned": false,
+      "imageAlt": "Nvidia's headquarters building in Santa Clara, California, with its angular glass and steel facade",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/nvidia-hq-santa-clara-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1920,
+          1080
+        ]
+      },
+      "seoTitle": "SpaceXSI publishes Grok 5 benchmarks and pricing as beta opens to applicants",
+      "homeTitle": "SpaceXSI publishes Grok 5 benchmarks and pricing"
+    },
+    {
+      "url": "/dispatch/spacex-2026-year-end-tally-136-falcon-missions-five-starship-flights.html",
+      "title": "SpaceX ends 2026 with 141 flights, 29 fewer than in 2025",
+      "date": "2027-01-01T17:43:00Z",
+      "topic": "spacex",
+      "tag": "Starship",
+      "image": "/assets/dispatch/vandenberg-falcon-9-launch-2018.jpg",
+      "summary": "SpaceX reported 136 Falcon missions and five Starship flights in 2026. Falcon launches fell from 165 a year earlier, while Starship reached orbit and the company recovered both stages.",
+      "pinned": false,
+      "imageAlt": "A long-exposure night photo of a Falcon 9 launch from Vandenberg with two bright streaks in the sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/vandenberg-falcon-9-launch-2018",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "SpaceX ends 2026 with 141 flights, 29 fewer than in 2025",
+      "homeTitle": "SpaceX ends 2026 with 141 flights"
+    },
+    {
+      "url": "/dispatch/tesla-2026-registrations-hit-record-in-france-while-falling-in-norway.html",
+      "title": "Tesla sets a French registration record in 2026 as its Norway total falls",
+      "date": "2027-01-01T17:42:00Z",
+      "topic": "tesla",
+      "tag": "Sales & markets",
+      "image": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+      "summary": "Tesla registered about 70,500 cars in France in 2026, a record, while Norwegian registrations fell 10.8% to 30,572. The figures arrive a day before Tesla is expected to report Q4 deliveries.",
+      "pinned": false,
+      "imageAlt": "A white new-generation Tesla Model Y parked on a city street lined with stone buildings and shopfronts",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-model-y-nancy-2026",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla sets a French registration record in 2026 as its Norway total falls",
+      "homeTitle": "Tesla sets a French registration record in 2026"
+    },
+    {
+      "url": "/dispatch/tesla-texas-robotaxi-registry-passes-3000-vehicles-with-219-new-cybercabs.html",
+      "title": "Tesla ends 2026 with more than 3,000 Robotaxi vehicles on Texas registry",
+      "date": "2027-01-01T17:41:00Z",
+      "topic": "tesla",
+      "tag": "Robotaxi",
+      "image": "/assets/dispatch/cybercab-zurich-migl.jpg",
+      "summary": "Tesla added 219 Cybercabs to the Texas automated-vehicle registry on 31 Dec 2026, bringing its total to 3,081. Waymo, the next largest operator, had 1,615.",
+      "pinned": false,
+      "imageAlt": "A gold Tesla Cybercab with its butterfly doors open on a show stand at Auto Zürich 2026",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/cybercab-zurich-migl",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          2400,
+          1840
+        ]
+      },
+      "seoTitle": "Tesla ends 2026 with more than 3,000 Robotaxi vehicles on Texas registry",
+      "homeTitle": "Tesla passes 3,000 Robotaxi vehicles on Texas registry"
+    },
     {
       "url": "/dispatch/tesla-unveils-optimus-gen-3-autonomous-video-shows-optimus-academy.html",
       "title": "Tesla unveils Optimus Gen 3 in video of robots playing soccer and moving furniture",
@@ -2348,7 +2448,7 @@
     },
     {
       "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and today is the last day of December",
+      "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and December ended without a wide release",
       "date": "2026-12-08T17:34:04Z",
       "topic": "tesla",
       "tag": "FSD",

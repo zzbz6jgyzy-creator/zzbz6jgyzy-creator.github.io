@@ -1,6 +1,66 @@
 {
  "cards": [
   {
+   "href": "/dispatch/spacexsi-publishes-grok-5-benchmarks-and-pricing-as-beta-opens-to-applicants.html",
+   "img": "/assets/dispatch/nvidia-hq-santa-clara-2018.jpg",
+   "tag": "Grok",
+   "h": "SpaceXSI publishes Grok 5 benchmarks and pricing as beta opens to applicants",
+   "p": "SpaceXSI says Grok 5 is a 1.8-trillion-parameter model. Its new benchmarks show gains over Grok 4.7, while API access remains limited and half price during the beta.",
+   "homeTitle": "SpaceXSI publishes Grok 5 benchmarks and pricing",
+   "meta": "1 Jan · By Alex R",
+   "credit": "Illustration · Coolcaesar, CC BY-SA 4.0",
+   "imageAlt": "Nvidia's headquarters building in Santa Clara, California, with its angular glass and steel facade",
+   "imageSets": {
+    "avif": "/assets/dispatch/nvidia-hq-santa-clara-2018-480w.avif 480w, /assets/dispatch/nvidia-hq-santa-clara-2018-960w.avif 960w, /assets/dispatch/nvidia-hq-santa-clara-2018-1600w.avif 1600w",
+    "webp": "/assets/dispatch/nvidia-hq-santa-clara-2018-480w.webp 480w, /assets/dispatch/nvidia-hq-santa-clara-2018-960w.webp 960w, /assets/dispatch/nvidia-hq-santa-clara-2018-1600w.webp 1600w"
+   }
+  },
+  {
+   "href": "/dispatch/spacex-2026-year-end-tally-136-falcon-missions-five-starship-flights.html",
+   "img": "/assets/dispatch/vandenberg-falcon-9-launch-2018.jpg",
+   "tag": "Starship",
+   "h": "SpaceX ends 2026 with 141 flights, 29 fewer than in 2025",
+   "p": "SpaceX reported 136 Falcon missions and five Starship flights in 2026. Falcon launches fell from 165 a year earlier, while Starship reached orbit and the company recovered both stages.",
+   "homeTitle": "SpaceX ends 2026 with 141 flights",
+   "meta": "1 Jan · By Alex R",
+   "credit": "U.S. Air Force / Tech. Sgt. Jim Araos / Wikimedia Commons, public domain",
+   "imageAlt": "A long-exposure night photo of a Falcon 9 launch from Vandenberg with two bright streaks in the sky",
+   "imageSets": {
+    "avif": "/assets/dispatch/vandenberg-falcon-9-launch-2018-480w.avif 480w, /assets/dispatch/vandenberg-falcon-9-launch-2018-960w.avif 960w, /assets/dispatch/vandenberg-falcon-9-launch-2018-1600w.avif 1600w",
+    "webp": "/assets/dispatch/vandenberg-falcon-9-launch-2018-480w.webp 480w, /assets/dispatch/vandenberg-falcon-9-launch-2018-960w.webp 960w, /assets/dispatch/vandenberg-falcon-9-launch-2018-1600w.webp 1600w"
+   }
+  },
+  {
+   "href": "/dispatch/tesla-2026-registrations-hit-record-in-france-while-falling-in-norway.html",
+   "img": "/assets/dispatch/tesla-model-y-nancy-2026.jpg",
+   "tag": "Sales & markets",
+   "h": "Tesla sets a French registration record in 2026 as its Norway total falls",
+   "p": "Tesla registered about 70,500 cars in France in 2026, a record, while Norwegian registrations fell 10.8% to 30,572. The figures arrive a day before Tesla is expected to report Q4 deliveries.",
+   "homeTitle": "Tesla sets a French registration record in 2026",
+   "meta": "1 Jan · By Alex R",
+   "credit": "Alexandre Prevot, CC BY-SA 4.0",
+   "imageAlt": "A white new-generation Tesla Model Y parked on a city street lined with stone buildings and shopfronts",
+   "imageSets": {
+    "avif": "/assets/dispatch/tesla-model-y-nancy-2026-480w.avif 480w, /assets/dispatch/tesla-model-y-nancy-2026-960w.avif 960w, /assets/dispatch/tesla-model-y-nancy-2026-1600w.avif 1600w",
+    "webp": "/assets/dispatch/tesla-model-y-nancy-2026-480w.webp 480w, /assets/dispatch/tesla-model-y-nancy-2026-960w.webp 960w, /assets/dispatch/tesla-model-y-nancy-2026-1600w.webp 1600w"
+   }
+  },
+  {
+   "href": "/dispatch/tesla-texas-robotaxi-registry-passes-3000-vehicles-with-219-new-cybercabs.html",
+   "img": "/assets/dispatch/cybercab-zurich-migl.jpg",
+   "tag": "Robotaxi",
+   "h": "Tesla ends 2026 with more than 3,000 Robotaxi vehicles on Texas registry",
+   "p": "Tesla added 219 Cybercabs to the Texas automated-vehicle registry on 31 Dec 2026, bringing its total to 3,081. Waymo, the next largest operator, had 1,615.",
+   "homeTitle": "Tesla passes 3,000 Robotaxi vehicles on Texas registry",
+   "meta": "1 Jan · By Alex R",
+   "credit": "Alexander Migl, CC BY-SA 4.0",
+   "imageAlt": "A gold Tesla Cybercab with its butterfly doors open on a show stand at Auto Zürich 2026",
+   "imageSets": {
+    "avif": "/assets/dispatch/cybercab-zurich-migl-480w.avif 480w, /assets/dispatch/cybercab-zurich-migl-960w.avif 960w, /assets/dispatch/cybercab-zurich-migl-1600w.avif 1600w",
+    "webp": "/assets/dispatch/cybercab-zurich-migl-480w.webp 480w, /assets/dispatch/cybercab-zurich-migl-960w.webp 960w, /assets/dispatch/cybercab-zurich-migl-1600w.webp 1600w"
+   }
+  },
+  {
    "href": "/dispatch/tesla-unveils-optimus-gen-3-autonomous-video-shows-optimus-academy.html",
    "img": "/assets/dispatch/tesla-factory-fremont-2011.jpg",
    "tag": "Optimus",
@@ -59,66 +119,6 @@
     "avif": "/assets/dispatch/new-york-times-building-eighth-avenue-480w.avif 480w, /assets/dispatch/new-york-times-building-eighth-avenue-960w.avif 960w, /assets/dispatch/new-york-times-building-eighth-avenue-1600w.avif 1600w",
     "webp": "/assets/dispatch/new-york-times-building-eighth-avenue-480w.webp 480w, /assets/dispatch/new-york-times-building-eighth-avenue-960w.webp 960w, /assets/dispatch/new-york-times-building-eighth-avenue-1600w.webp 1600w"
    }
-  },
-  {
-   "href": "/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
-   "img": "/assets/dispatch/gigafactory-texas-building-1-2022.jpg",
-   "tag": "Earnings",
-   "h": "Tesla publishes Q4 analyst consensus just short of its annual delivery record",
-   "p": "Tesla's 29 Dec 2026 company-compiled consensus averages 481,871 fourth-quarter deliveries, slightly below the 483,901 needed to beat its 2023 annual record.",
-   "homeTitle": "Tesla's Q4 analyst consensus is just short of its annual record",
-   "meta": "30 Dec · By Alex R",
-   "credit": "Larry D. Moore, CC BY 4.0",
-   "imageAlt": "Tesla Gigafactory Texas Building 1 exterior near Austin, Texas",
-   "imageSets": {
-    "avif": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.avif 480w, /assets/dispatch/gigafactory-texas-building-1-2022-960w.avif 960w, /assets/dispatch/gigafactory-texas-building-1-2022-1600w.avif 1600w",
-    "webp": "/assets/dispatch/gigafactory-texas-building-1-2022-480w.webp 480w, /assets/dispatch/gigafactory-texas-building-1-2022-960w.webp 960w, /assets/dispatch/gigafactory-texas-building-1-2022-1600w.webp 1600w"
-   }
-  },
-  {
-   "href": "/dispatch/tesla-robotaxi-passes-20-million-autonomous-miles-27-days-after-10-million.html",
-   "img": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026.jpg",
-   "tag": "Robotaxi",
-   "h": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles",
-   "p": "Tesla's Robotaxi account announced on 29 Dec 2026 that the fleet had driven more than 20 million autonomous miles, 27 days after reporting 10 million.",
-   "homeTitle": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles",
-   "meta": "30 Dec · By Alex R",
-   "credit": "Daniel Lu (Dllu) / Wikimedia Commons, CC BY-SA 4.0",
-   "imageAlt": "A gold Tesla Cybercab driving on a highway with trees behind it",
-   "imageSets": {
-    "avif": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026-480w.avif 480w, /assets/dispatch/tesla-cybercab-i280-palo-alto-2026-960w.avif 960w, /assets/dispatch/tesla-cybercab-i280-palo-alto-2026-1600w.avif 1600w",
-    "webp": "/assets/dispatch/tesla-cybercab-i280-palo-alto-2026-480w.webp 480w, /assets/dispatch/tesla-cybercab-i280-palo-alto-2026-960w.webp 960w, /assets/dispatch/tesla-cybercab-i280-palo-alto-2026-1600w.webp 1600w"
-   }
-  },
-  {
-   "href": "/dispatch/musk-says-over-1-2-million-blackwell-gpus-operational-including-1-million-gb300s.html",
-   "img": "/assets/dispatch/nvl72-rack-computex-2024.jpg",
-   "tag": "Grok",
-   "h": "Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s",
-   "p": "Elon Musk said on 30 Dec 2026 that his AI operation has more than 1.2 million operational Blackwell GPUs, two months after he forecast around 1.2 million at Colossus 2 by year-end.",
-   "homeTitle": "Musk: over 1.2 million Blackwell GPUs operational, including 1 million GB300s",
-   "meta": "30 Dec · By Alex R",
-   "credit": "Illustration · 极客湾Geekerwan, CC BY 3.0",
-   "imageAlt": "A tall black server rack lit from inside, labelled ASUS ESC AI POD NVIDIA GB200 NVL72, on a trade show floor",
-   "imageSets": {
-    "avif": "/assets/dispatch/nvl72-rack-computex-2024-480w.avif 480w, /assets/dispatch/nvl72-rack-computex-2024-960w.avif 960w, /assets/dispatch/nvl72-rack-computex-2024-1600w.avif 1600w",
-    "webp": "/assets/dispatch/nvl72-rack-computex-2024-480w.webp 480w, /assets/dispatch/nvl72-rack-computex-2024-960w.webp 960w, /assets/dispatch/nvl72-rack-computex-2024-1600w.webp 1600w"
-   }
-  },
-  {
-   "href": "/dispatch/tesla-giga-shanghai-builds-1-million-vehicles-in-2026-first-time.html",
-   "img": "/assets/dispatch/tesla-giga-shanghai-aerial-2023.jpg",
-   "tag": "Production",
-   "h": "Tesla's Shanghai factory builds 1 million vehicles in a year for the first time",
-   "p": "Tesla says Gigafactory Shanghai produced its one-millionth vehicle of 2026 on 30 Dec, with exports accounting for about half of its wholesale volume through November.",
-   "homeTitle": "Tesla's Shanghai factory builds 1 million vehicles in a year",
-   "meta": "30 Dec · By Alex R",
-   "credit": "China News Service / Wikimedia Commons, CC BY 3.0",
-   "imageAlt": "Aerial view of Tesla Gigafactory Shanghai: large dark grey factory halls with the Tesla logo, a car lot and green fields in front",
-   "imageSets": {
-    "avif": "/assets/dispatch/tesla-giga-shanghai-aerial-2023-480w.avif 480w, /assets/dispatch/tesla-giga-shanghai-aerial-2023-960w.avif 960w, /assets/dispatch/tesla-giga-shanghai-aerial-2023-1600w.avif 1600w",
-    "webp": "/assets/dispatch/tesla-giga-shanghai-aerial-2023-480w.webp 480w, /assets/dispatch/tesla-giga-shanghai-aerial-2023-960w.webp 960w, /assets/dispatch/tesla-giga-shanghai-aerial-2023-1600w.webp 1600w"
-   }
   }
  ],
  "pins": [
@@ -139,6 +139,30 @@
   }
  ],
  "stories": [
+  {
+   "url": "/dispatch/spacexsi-publishes-grok-5-benchmarks-and-pricing-as-beta-opens-to-applicants.html",
+   "title": "SpaceXSI publishes Grok 5 benchmarks and pricing as beta opens to applicants",
+   "tag": "Grok",
+   "date": "2027-01-01T17:44:00Z"
+  },
+  {
+   "url": "/dispatch/spacex-2026-year-end-tally-136-falcon-missions-five-starship-flights.html",
+   "title": "SpaceX ends 2026 with 141 flights, 29 fewer than in 2025",
+   "tag": "Starship",
+   "date": "2027-01-01T17:43:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-2026-registrations-hit-record-in-france-while-falling-in-norway.html",
+   "title": "Tesla sets a French registration record in 2026 as its Norway total falls",
+   "tag": "Sales & markets",
+   "date": "2027-01-01T17:42:00Z"
+  },
+  {
+   "url": "/dispatch/tesla-texas-robotaxi-registry-passes-3000-vehicles-with-219-new-cybercabs.html",
+   "title": "Tesla ends 2026 with more than 3,000 Robotaxi vehicles on Texas registry",
+   "tag": "Robotaxi",
+   "date": "2027-01-01T17:41:00Z"
+  },
   {
    "url": "/dispatch/tesla-unveils-optimus-gen-3-autonomous-video-shows-optimus-academy.html",
    "title": "Tesla unveils Optimus Gen 3 in video of robots playing soccer and moving furniture",
@@ -729,7 +753,7 @@
   },
   {
    "url": "/dispatch/tesla-fsd-v15-0-3-limited-rollout-december-promise.html",
-   "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and today is the last day of December",
+   "title": "FSD v15.0.3 reaches a few more cars with no new release notes. Musk said v15 would go wide in December, and December ended without a wide release",
    "tag": "FSD",
    "date": "2026-12-08T17:34:04Z"
   },
