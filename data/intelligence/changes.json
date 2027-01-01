@@ -1,6 +1,40 @@
 {
-  "updated": "2027-01-01T03:51:54.562Z",
+  "updated": "2027-01-01T10:14:00.604Z",
   "changes": [
+    {
+      "type": "changed",
+      "factId": "tesla-software:wave:2026.44.25.16",
+      "topic": "tesla-software",
+      "tracker": "software",
+      "field": "wave:2026.44.25.16",
+      "previous": "127",
+      "next": "244",
+      "at": "2027-01-01T03:51:49.000Z",
+      "evidence": "reported_unconfirmed",
+      "source": "Teslascope sample",
+      "sourceUrl": "https://teslascope.com/software",
+      "href": "/updates.html#sample-waves",
+      "summary": "2026.44.25.16 moved from 127 to 244 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
+      "title": "2026.44.25.16",
+      "id": "changed|tesla-software:wave:2026.44.25.16|2027-01-01T03:51:49.000Z|244"
+    },
+    {
+      "type": "changed",
+      "factId": "starlink:in-orbit",
+      "topic": "starlink",
+      "tracker": "starlink",
+      "field": "in-orbit",
+      "previous": "11185",
+      "next": "11151",
+      "at": "2027-01-01T01:29:16.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Jonathan McDowell Starlink statistics",
+      "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
+      "href": "/starlink.html",
+      "summary": "Starlink in orbit changed from 11185 to 11151.",
+      "title": "Starlink in orbit",
+      "id": "changed|starlink:in-orbit|2027-01-01T01:29:16.000Z|11151"
+    },
     {
       "type": "appeared",
       "factId": "tesla-software:wave:2026.46.25.4",
@@ -561,23 +595,6 @@
       "summary": "2026.44.25.4 moved from 71 to 176 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.4",
       "id": "changed|tesla-software:wave:2026.44.25.4|2026-12-25T09:12:03.000Z|176"
-    },
-    {
-      "type": "changed",
-      "factId": "tesla-software:wave:2026.44.25.12",
-      "topic": "tesla-software",
-      "tracker": "software",
-      "field": "wave:2026.44.25.12",
-      "previous": "52",
-      "next": "95",
-      "at": "2026-12-25T09:12:03.000Z",
-      "evidence": "reported_unconfirmed",
-      "source": "Teslascope sample",
-      "sourceUrl": "https://teslascope.com/software",
-      "href": "/updates.html#sample-waves",
-      "summary": "2026.44.25.12 moved from 52 to 95 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
-      "title": "2026.44.25.12",
-      "id": "changed|tesla-software:wave:2026.44.25.12|2026-12-25T09:12:03.000Z|95"
     },
     {
       "type": "changed",
