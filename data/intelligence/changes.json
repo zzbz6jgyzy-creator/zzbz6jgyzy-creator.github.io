@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:35:43.190Z",
+  "updated": "2027-01-01T18:29:56.295Z",
   "changes": [
     {
       "type": "logged",
@@ -85,6 +85,23 @@
       "summary": "2026.44.25.16 moved from 244 to 321 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.16",
       "id": "changed|tesla-software:wave:2026.44.25.16|2027-01-01T12:57:25.000Z|321"
+    },
+    {
+      "type": "changed",
+      "factId": "starlink:in-orbit",
+      "topic": "starlink",
+      "tracker": "starlink",
+      "field": "in-orbit",
+      "previous": "11151",
+      "next": "11147",
+      "at": "2027-01-01T11:47:52.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Jonathan McDowell Starlink statistics",
+      "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
+      "href": "/starlink.html",
+      "summary": "Starlink in orbit changed from 11151 to 11147.",
+      "title": "Starlink in orbit",
+      "id": "changed|starlink:in-orbit|2027-01-01T11:47:52.000Z|11147"
     },
     {
       "type": "changed",

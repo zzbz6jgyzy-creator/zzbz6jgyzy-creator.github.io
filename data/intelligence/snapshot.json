@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:35:43.190Z",
+  "generatedAt": "2027-01-01T18:29:56.295Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -314,9 +314,9 @@
       "topic": "starlink",
       "tracker": "starlink",
       "field": "in-orbit",
-      "value": "11151",
+      "value": "11147",
       "label": "Starlink in orbit",
-      "at": "2027-01-01T01:29:16.000Z",
+      "at": "2027-01-01T11:47:52.000Z",
       "evidence": "independently_corroborated",
       "source": "Jonathan McDowell Starlink statistics",
       "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
