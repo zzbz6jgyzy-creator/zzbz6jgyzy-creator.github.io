@@ -38,7 +38,7 @@ test('footer contact mailto is wrapped so Cloudflare Email Obfuscation stays off
   assert.match(foot,/<!--email_off--><a href="mailto:superchargeddaily@gmail.com">Contact me<\/a><!--\/email_off-->/);
   assert.equal([...foot.matchAll(/mailto:superchargeddaily@gmail.com/g)].length,1);
 });
-test('the Swiss rollout milestone is preserved in the updated worldwide list',()=>{const c=M.byCode(d,'CH');assert.equal(c.availability.status,'listed');assert.equal(c.availability.checked,'2026-12-30');assert.equal(c.permission.status,'unknown');assert.match(M.carAdvice(c,'ai4'),/prerequisite/);assert.equal(M.stats(d).listed,28);});
+test('the Swiss rollout milestone is preserved in the updated worldwide list',()=>{const c=M.byCode(d,'CH');assert.equal(c.availability.status,'listed');assert.equal(c.availability.checked,'2026-12-30');assert.equal(c.permission.status,'recorded');assert.equal(c.permission.date,'2026-12-18');assert.ok(c.permission.sources.includes('eu-s-astra-swiss-approval-20261218'));assert.match(V.dossier(d,c),/18 Dec 2026/);assert.match(c.note,/no independently verified first customer installation/);assert.ok(M.events(d,{country:'CH'}).some(e=>e.date==='2026-12-18'&&e.type==='recognition'));assert.match(M.carAdvice(c,'ai4'),/prerequisite/);assert.equal(M.stats(d).listed,28);});
 
 test('German rollout and national recognition are distinct from the dated global listing',()=>{const c=M.byCode(d,'DE');assert.equal(c.availability.status,'listed');assert.equal(c.availability.checked,'2026-12-30');assert.equal(c.permission.status,'recorded');assert.equal(M.stats(d).listed,28);assert.equal(M.byCode(d,'IE').availability.status,'not_listed');});
 
