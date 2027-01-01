@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:14:00.604Z",
+  "updated": "2027-01-01T12:57:29.940Z",
   "changes": [
     {
       "type": "changed",
@@ -30,9 +30,9 @@
       "evidence": "independently_corroborated",
       "source": "Jonathan McDowell Starlink statistics",
       "sourceUrl": "https://planet4589.org/space/con/star/stats.html",
-      "href": "/starlink.html",
-      "summary": "Starlink in orbit changed from 11185 to 11151.",
-      "title": "Starlink in orbit",
+      "href": "/starlink.html#counts-changed",
+      "summary": "McDowell snapshot: inOrbit 11,185 → 11,151; working 11,167 → 11,130; operational 9,800 → 9,844. This is a published table snapshot, not a live operator feed.",
+      "title": "Starlink McDowell snapshot",
       "id": "changed|starlink:in-orbit|2027-01-01T01:29:16.000Z|11151"
     },
     {
