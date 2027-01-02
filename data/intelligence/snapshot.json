@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:24:17.184Z",
+  "generatedAt": "2027-01-02T17:33:37.355Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -356,12 +356,12 @@
       "topic": "production",
       "tracker": "production",
       "field": "latest-quarter",
-      "value": "Q3 2026|486532|464391",
-      "label": "Q3 2026 deliveries",
-      "at": "2026-10-02T00:00:00.000Z",
+      "value": "Q4 2026|511037|506455",
+      "label": "Q4 2026 deliveries",
+      "at": "2027-01-02T00:00:00.000Z",
       "evidence": "officially_confirmed",
       "source": "Tesla Investor Relations",
-      "sourceUrl": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+      "sourceUrl": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
       "href": "/production.html",
       "summary": ""
     },

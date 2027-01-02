@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:24:17.184Z",
+  "updated": "2027-01-02T17:33:37.355Z",
   "changes": [
     {
       "type": "logged",
@@ -85,6 +85,23 @@
       "summary": "2026.44.25.16 moved from 365 to 623 cars tracked by Teslascope. That’s Teslascope’s count, not Tesla confirming a regional rollout or that your car will get it.",
       "title": "2026.44.25.16",
       "id": "changed|tesla-software:wave:2026.44.25.16|2027-01-02T09:20:12.000Z|623"
+    },
+    {
+      "type": "changed",
+      "factId": "production:latest-quarter",
+      "topic": "production",
+      "tracker": "production",
+      "field": "latest-quarter",
+      "previous": "Q3 2026|486532|464391",
+      "next": "Q4 2026|511037|506455",
+      "at": "2027-01-02T00:00:00.000Z",
+      "evidence": "officially_confirmed",
+      "source": "Tesla Investor Relations",
+      "sourceUrl": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
+      "href": "/production.html",
+      "summary": "Q4 2026 deliveries changed from Q3 2026|486532|464391 to Q4 2026|511037|506455.",
+      "title": "Q4 2026 deliveries",
+      "id": "changed|production:latest-quarter|2027-01-02T00:00:00.000Z|Q4 2026|511037|506455"
     },
     {
       "type": "logged",
