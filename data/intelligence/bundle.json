@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "Supercharged Intelligence Engine",
-  "generatedAt": "2027-01-02T13:31:15.916Z",
+  "generatedAt": "2027-01-02T17:24:17.184Z",
   "facts": [
     {
       "id": "production:event:tesla-2026-asm",
@@ -384,6 +384,74 @@
   ],
   "changes": [
     {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-q4-2026-deliveries-record-511037-full-year-1835718.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla sets delivery records with 511,037 vehicles in Q4 and 1.84 million in 2026",
+      "at": "2027-01-02T17:24:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-q4-2026-deliveries-record-511037-full-year-1835718.html",
+      "href": "/dispatch/tesla-q4-2026-deliveries-record-511037-full-year-1835718.html",
+      "summary": "Tesla delivered 511,037 vehicles in the fourth quarter of 2026, beating analyst estimates and setting a new annual record of 1,835,718. Energy storage deployments reached 20.7 GWh.",
+      "title": "Tesla sets delivery records with 511,037 vehicles in Q4 and 1.84 million in 2026",
+      "id": "logged|dispatch:/dispatch/tesla-q4-2026-deliveries-record-511037-full-year-1835718.html|2027-01-02T17:24:00.000Z|Tesla sets delivery records with 511,037 vehicles in Q4 and 1.84 million in 2026"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/grok-5-beta-expands-to-10000-users-spacexsi-plans-to-loosen-ai-development-terms.html",
+      "topic": "grok",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Grok 5 beta expands to 10,000 users as SpaceXSI plans looser rules on building AI",
+      "at": "2027-01-02T17:23:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/grok-5-beta-expands-to-10000-users-spacexsi-plans-to-loosen-ai-development-terms.html",
+      "href": "/dispatch/grok-5-beta-expands-to-10000-users-spacexsi-plans-to-loosen-ai-development-terms.html",
+      "summary": "Elon Musk says the Grok 5 beta is expanding from 1,000 to 10,000 users. SpaceXSI plans to let users build their own AI models with Grok, while still banning distillation.",
+      "title": "Grok 5 beta expands to 10,000 users as SpaceXSI plans looser rules on building AI",
+      "id": "logged|dispatch:/dispatch/grok-5-beta-expands-to-10000-users-spacexsi-plans-to-loosen-ai-development-terms.html|2027-01-02T17:23:00.000Z|Grok 5 beta expands to 10,000 users as SpaceXSI plans looser rules on building AI"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-model-y-tops-2026-car-sales-in-netherlands-and-denmark-as-sweden-rebounds.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Model Y is 2026's best-selling car in the Netherlands and Denmark as Tesla rebounds in Sweden",
+      "at": "2027-01-02T17:22:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-model-y-tops-2026-car-sales-in-netherlands-and-denmark-as-sweden-rebounds.html",
+      "href": "/dispatch/tesla-model-y-tops-2026-car-sales-in-netherlands-and-denmark-as-sweden-rebounds.html",
+      "summary": "Tesla registrations grew in the Netherlands, Denmark and Sweden in 2026. The Model Y finished first in the Netherlands and Denmark, while Swedish registrations rose 75%.",
+      "title": "Model Y is 2026's best-selling car in the Netherlands and Denmark as Tesla rebounds in Sweden",
+      "id": "logged|dispatch:/dispatch/tesla-model-y-tops-2026-car-sales-in-netherlands-and-denmark-as-sweden-rebounds.html|2027-01-02T17:22:00.000Z|Model Y is 2026's best-selling car in the Netherlands and Denmark as Tesla rebounds in Sweden"
+    },
+    {
+      "type": "logged",
+      "factId": "dispatch:/dispatch/tesla-supercharger-q4-2026-68-million-sessions-as-network-grows-14-percent.html",
+      "topic": "tesla",
+      "tracker": "dispatch",
+      "field": "dispatch",
+      "previous": "",
+      "next": "Tesla Supercharger sessions rise 27% in Q4 as network grows 14%",
+      "at": "2027-01-02T17:21:00.000Z",
+      "evidence": "independently_corroborated",
+      "source": "Supercharged Daily Dispatch",
+      "sourceUrl": "/dispatch/tesla-supercharger-q4-2026-68-million-sessions-as-network-grows-14-percent.html",
+      "href": "/dispatch/tesla-supercharger-q4-2026-68-million-sessions-as-network-grows-14-percent.html",
+      "summary": "Tesla recorded 68 million Supercharger sessions and delivered 2.3 TWh of electricity in Q4 2026. Its charts show busier stalls during Christmas week and fewer drivers waiting.",
+      "title": "Tesla Supercharger sessions rise 27% in Q4 as network grows 14%",
+      "id": "logged|dispatch:/dispatch/tesla-supercharger-q4-2026-68-million-sessions-as-network-grows-14-percent.html|2027-01-02T17:21:00.000Z|Tesla Supercharger sessions rise 27% in Q4 as network grows 14%"
+    },
+    {
       "type": "changed",
       "factId": "tesla-software:wave:2026.44.25.16",
       "topic": "tesla-software",
@@ -671,74 +739,6 @@
       "summary": "2026.44.25.16 first appeared in the Teslascope sample with 4 cars. Spotting a build isn’t the same as a wide rollout, or your car getting it.",
       "title": "2026.44.25.16",
       "id": "appeared|tesla-software:wave:2026.44.25.16|2026-12-31T01:59:56.000Z|4"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
-      "topic": "production",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla publishes Q4 analyst consensus just short of its annual delivery record",
-      "at": "2026-12-30T17:30:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
-      "href": "/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html",
-      "summary": "Tesla's 29 Dec 2026 company-compiled consensus averages 481,871 fourth-quarter deliveries, slightly below the 483,901 needed to beat its 2023 annual record.",
-      "title": "Tesla publishes Q4 analyst consensus just short of its annual delivery record",
-      "id": "logged|dispatch:/dispatch/tesla-company-compiled-q4-2026-consensus-481871-deliveries-just-below-annual-record.html|2026-12-30T17:30:00.000Z|Tesla publishes Q4 analyst consensus just short of its annual delivery record"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-robotaxi-passes-20-million-autonomous-miles-27-days-after-10-million.html",
-      "topic": "robotaxi",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles",
-      "at": "2026-12-30T17:29:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-robotaxi-passes-20-million-autonomous-miles-27-days-after-10-million.html",
-      "href": "/dispatch/tesla-robotaxi-passes-20-million-autonomous-miles-27-days-after-10-million.html",
-      "summary": "Tesla's Robotaxi account announced on 29 Dec 2026 that the fleet had driven more than 20 million autonomous miles, 27 days after reporting 10 million.",
-      "title": "Tesla says its Robotaxi fleet has passed 20 million autonomous miles",
-      "id": "logged|dispatch:/dispatch/tesla-robotaxi-passes-20-million-autonomous-miles-27-days-after-10-million.html|2026-12-30T17:29:00.000Z|Tesla says its Robotaxi fleet has passed 20 million autonomous miles"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/musk-says-over-1-2-million-blackwell-gpus-operational-including-1-million-gb300s.html",
-      "topic": "grok",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s",
-      "at": "2026-12-30T17:28:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/musk-says-over-1-2-million-blackwell-gpus-operational-including-1-million-gb300s.html",
-      "href": "/dispatch/musk-says-over-1-2-million-blackwell-gpus-operational-including-1-million-gb300s.html",
-      "summary": "Elon Musk said on 30 Dec 2026 that his AI operation has more than 1.2 million operational Blackwell GPUs, two months after he forecast around 1.2 million at Colossus 2 by year-end.",
-      "title": "Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s",
-      "id": "logged|dispatch:/dispatch/musk-says-over-1-2-million-blackwell-gpus-operational-including-1-million-gb300s.html|2026-12-30T17:28:00.000Z|Musk says more than 1.2 million Blackwell GPUs are operational, including 1 million GB300s"
-    },
-    {
-      "type": "logged",
-      "factId": "dispatch:/dispatch/tesla-giga-shanghai-builds-1-million-vehicles-in-2026-first-time.html",
-      "topic": "production",
-      "tracker": "dispatch",
-      "field": "dispatch",
-      "previous": "",
-      "next": "Tesla's Shanghai factory builds 1 million vehicles in a year for the first time",
-      "at": "2026-12-30T17:27:00.000Z",
-      "evidence": "independently_corroborated",
-      "source": "Supercharged Daily Dispatch",
-      "sourceUrl": "/dispatch/tesla-giga-shanghai-builds-1-million-vehicles-in-2026-first-time.html",
-      "href": "/dispatch/tesla-giga-shanghai-builds-1-million-vehicles-in-2026-first-time.html",
-      "summary": "Tesla says Gigafactory Shanghai produced its one-millionth vehicle of 2026 on 30 Dec, with exports accounting for about half of its wholesale volume through November.",
-      "title": "Tesla's Shanghai factory builds 1 million vehicles in a year for the first time",
-      "id": "logged|dispatch:/dispatch/tesla-giga-shanghai-builds-1-million-vehicles-in-2026-first-time.html|2026-12-30T17:27:00.000Z|Tesla's Shanghai factory builds 1 million vehicles in a year for the first time"
     },
     {
       "type": "changed",
@@ -2756,14 +2756,14 @@
     {
       "tracker": "starship",
       "href": "/starship.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2026-12-22T00:00:00.000Z",
       "note": "Sources: SpaceX, FAA. FAA dates are no-earlier-than windows, not SpaceX launch times."
     },
     {
       "tracker": "launches",
       "href": "/calendar.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2026-12-29T19:03:05.000Z",
       "note": "Sources: SpaceX, Launch Library 2."
     },
@@ -2777,56 +2777,56 @@
     {
       "tracker": "fsd",
       "href": "/fsd-europe.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2027-01-01T00:00:00.000Z",
       "note": "Sources: national ministries and regulators."
     },
     {
       "tracker": "robotaxi",
       "href": "/cybercab.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2027-01-02T12:33:13.000Z",
       "note": "Texas DMV count via fsddb.com."
     },
     {
       "tracker": "starlink",
       "href": "/starlink.html",
-      "lastChecked": "2027-01-02T03:01:36.000Z",
+      "lastChecked": "2027-01-02T13:35:25.000Z",
       "lastVerified": "2027-01-01T11:47:52.000Z",
       "note": "Sources: Jonathan McDowell (counts), CelesTrak (orbits)."
     },
     {
       "tracker": "promises",
       "href": "/promise-tracker.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2026-12-31T00:00:00.000Z",
       "note": "Every quote is sourced."
     },
     {
       "tracker": "production",
       "href": "/production.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2026-10-25T00:00:00.000Z",
       "note": "Source: Tesla investor relations."
     },
     {
       "tracker": "roadster",
       "href": "/roadster.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2026-12-31T00:00:00.000Z",
       "note": "Reveal is past. Production target remains a company claim."
     },
     {
       "tracker": "optimus",
       "href": "/optimus.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2026-12-31T00:00:00.000Z",
       "note": "Production targets are company claims."
     },
     {
       "tracker": "mytesla",
       "href": "/my-tesla.html",
-      "lastChecked": "2027-01-02T13:31:15.916Z",
+      "lastChecked": "2027-01-02T17:24:17.184Z",
       "lastVerified": "2027-01-02T09:20:12.000Z",
       "note": "Your car details stay in this browser."
     }
@@ -2835,85 +2835,85 @@
     {
       "name": "events",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.890Z",
-      "finished": "2027-01-02T13:31:15.896Z"
+      "started": "2027-01-02T17:24:17.156Z",
+      "finished": "2027-01-02T17:24:17.164Z"
     },
     {
       "name": "live",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.896Z",
-      "finished": "2027-01-02T13:31:15.896Z"
+      "started": "2027-01-02T17:24:17.164Z",
+      "finished": "2027-01-02T17:24:17.164Z"
     },
     {
       "name": "updates",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.896Z",
-      "finished": "2027-01-02T13:31:15.896Z"
+      "started": "2027-01-02T17:24:17.164Z",
+      "finished": "2027-01-02T17:24:17.164Z"
     },
     {
       "name": "updates-history",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.896Z",
-      "finished": "2027-01-02T13:31:15.906Z"
+      "started": "2027-01-02T17:24:17.164Z",
+      "finished": "2027-01-02T17:24:17.174Z"
     },
     {
       "name": "fsd-europe",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.906Z",
-      "finished": "2027-01-02T13:31:15.910Z"
+      "started": "2027-01-02T17:24:17.174Z",
+      "finished": "2027-01-02T17:24:17.178Z"
     },
     {
       "name": "promises",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.910Z",
-      "finished": "2027-01-02T13:31:15.910Z"
+      "started": "2027-01-02T17:24:17.178Z",
+      "finished": "2027-01-02T17:24:17.179Z"
     },
     {
       "name": "robotaxi-tx",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.910Z",
-      "finished": "2027-01-02T13:31:15.912Z"
+      "started": "2027-01-02T17:24:17.179Z",
+      "finished": "2027-01-02T17:24:17.180Z"
     },
     {
       "name": "starlink",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.912Z",
-      "finished": "2027-01-02T13:31:15.912Z"
+      "started": "2027-01-02T17:24:17.180Z",
+      "finished": "2027-01-02T17:24:17.180Z"
     },
     {
       "name": "starlink-history",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.912Z",
-      "finished": "2027-01-02T13:31:15.912Z"
+      "started": "2027-01-02T17:24:17.180Z",
+      "finished": "2027-01-02T17:24:17.180Z"
     },
     {
       "name": "starship",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.912Z",
-      "finished": "2027-01-02T13:31:15.913Z"
+      "started": "2027-01-02T17:24:17.180Z",
+      "finished": "2027-01-02T17:24:17.181Z"
     },
     {
       "name": "articles",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.913Z",
-      "finished": "2027-01-02T13:31:15.916Z"
+      "started": "2027-01-02T17:24:17.181Z",
+      "finished": "2027-01-02T17:24:17.184Z"
     },
     {
       "name": "production",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.916Z",
-      "finished": "2027-01-02T13:31:15.916Z"
+      "started": "2027-01-02T17:24:17.184Z",
+      "finished": "2027-01-02T17:24:17.184Z"
     },
     {
       "name": "optimus-demos",
       "status": "ok",
-      "started": "2027-01-02T13:31:15.916Z",
-      "finished": "2027-01-02T13:31:15.916Z"
+      "started": "2027-01-02T17:24:17.184Z",
+      "finished": "2027-01-02T17:24:17.184Z"
     }
   ],
   "health": {
     "ok": true,
-    "generatedAt": "2027-01-02T13:31:15.916Z",
+    "generatedAt": "2027-01-02T17:24:17.184Z",
     "factCount": 27,
     "changeCount": 136,
     "conflictCount": 3,
