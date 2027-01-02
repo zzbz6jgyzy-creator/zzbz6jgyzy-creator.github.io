@@ -1,7 +1,7 @@
 {
   "version": 1,
   "production": {
-    "updated": "2026-10-25",
+    "updated": "2027-01-02",
     "quarters": [
       {
         "id": "Q1 2024",
@@ -156,6 +156,20 @@
         "energyGwh": 13.7,
         "sourceUrl": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
         "sourceTitle": "Tesla Third Quarter 2026 Production, Deliveries & Deployments"
+      },
+      {
+        "id": "Q4 2026",
+        "periodEnd": "2026-12-31",
+        "published": "2027-01-02",
+        "production": 506455,
+        "deliveries": 511037,
+        "model3yProduction": 495976,
+        "model3yDeliveries": 503307,
+        "otherProduction": 10479,
+        "otherDeliveries": 7730,
+        "energyGwh": 20.7,
+        "sourceUrl": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
+        "sourceTitle": "Tesla Fourth Quarter 2026 Production, Deliveries & Deployments"
       }
     ]
   },

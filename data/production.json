@@ -1,6 +1,6 @@
 {
-  "updated": "2026-10-25",
-  "note": "Tesla Investor Relations quarterly production, delivery and energy-storage deployment figures. Model 3/Y and Other Models retain Tesla’s reported groupings. Q1 2024 energy was reported as 4,053 MWh, converted exactly to 4.053 GWh. Published annual energy totals can differ from sums of individually rounded quarters.",
+  "updated": "2027-01-02",
+  "note": "Tesla Investor Relations quarterly production, delivery and energy-storage deployment figures. Model 3/Y and Other Models retain Tesla’s reported groupings. Q1 2024 energy was reported as 4,053 MWh, converted exactly to 4.053 GWh. Published annual energy totals can differ from sums of individually rounded quarters. From Q4 2026 Tesla explicitly includes Cybercab and Semi in Other Models and excludes vehicles deployed to its Robotaxi Network from deliveries.",
   "source": "Tesla Investor Relations",
   "quarters": [
     {
@@ -156,6 +156,20 @@
       "energyGwh": 13.7,
       "sourceUrl": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
       "sourceTitle": "Tesla Third Quarter 2026 Production, Deliveries & Deployments"
+    },
+    {
+      "id": "Q4 2026",
+      "periodEnd": "2026-12-31",
+      "published": "2027-01-02",
+      "production": 506455,
+      "deliveries": 511037,
+      "model3yProduction": 495976,
+      "model3yDeliveries": 503307,
+      "otherProduction": 10479,
+      "otherDeliveries": 7730,
+      "energyGwh": 20.7,
+      "sourceUrl": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments",
+      "sourceTitle": "Tesla Fourth Quarter 2026 Production, Deliveries & Deployments"
     }
   ],
   "annualTotals": [
@@ -172,6 +186,13 @@
       "deliveries": 1636129,
       "energyGwh": 46.7,
       "sourceUrl": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "year": 2026,
+      "production": 1830990,
+      "deliveries": 1835718,
+      "energyGwh": 56.7,
+      "sourceUrl": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments"
     }
   ]
 }

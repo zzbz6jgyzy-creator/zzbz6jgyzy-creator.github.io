@@ -10,7 +10,7 @@ async def main():
   cases=[(w,t,'normal')for w in [320,390,768,1440]for t in ['dark','light']]+[(390,'dark','nojs'),(1440,'dark','nojs'),(390,'dark','blocked-storage'),(390,'dark','stale'),(390,'dark','shared')]
   for width,theme,mode in cases:
    context=await browser.new_context(viewport={'width':width,'height':950},java_script_enabled=mode!='nojs',reduced_motion='reduce',service_workers='block',accept_downloads=True)
-   await context.add_init_script("localStorage.setItem('sd-theme',"+json.dumps(theme)+");Date.now=()=>Date.parse('"+('2028-01-01T00:00:00Z'if mode=='stale'else'2026-10-25T13:00:00Z')+"');")
+   await context.add_init_script("localStorage.setItem('sd-theme',"+json.dumps(theme)+");Date.now=()=>Date.parse('"+('2028-01-01T00:00:00Z'if mode=='stale'else'2027-01-02T17:00:00Z')+"');")
    if mode=='blocked-storage':await context.add_init_script("Storage.prototype.setItem=function(){throw new Error('blocked')}")
    page=await context.new_page();errors=[];page.on('pageerror',lambda err:errors.append(str(err)))
    async def route(r):
@@ -24,13 +24,14 @@ async def main():
    await page.goto(SITE+'/production.html'+suffix,wait_until='domcontentloaded');await page.wait_for_timeout(300)
    assert await page.locator('h1').count()==1
    assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,theme,mode,'initial overflow')
-   assert await page.locator('#pd-table tbody tr').count()==11
+   assert await page.locator('#pd-table tbody tr').count()==12
    assert await page.locator('.pd-factory-photo').evaluate('(e)=>e.getBoundingClientRect().height<520'), 'factory photo overlay escaped its frame'
    if width in [390,1440]and mode=='normal':await page.screenshot(path=str(OUT/f'hero-{width}-{theme}.png'))
    if mode=='nojs':
     assert await page.locator('[data-pd-factory-panel]').count()==5
     assert await page.locator('[data-pd-factory-panel]').last.is_visible()
     assert await page.locator('.pd-compare-controls').is_hidden()
+    assert '511,037' in await page.locator('#pd-stats').inner_text()
     assert await page.locator('#pd-stats').is_visible()  # the masthead's key numbers; the spotlight is script-only since the switch
     await page.locator('.pd-annual summary').click();assert '1,789,226'in await page.locator('.pd-annual').inner_text()
    else:
@@ -41,7 +42,7 @@ async def main():
     await page.locator('[data-pd-pick="Q3 2026"]').click();assert '486,532'in await page.locator('#pd-stats').inner_text()
     await page.locator('[data-pd-pick="Q3 2026"]').press('Home');assert await page.locator('#pd-quarter').input_value()=='Q1 2024'
     await page.locator('[data-pd-metric=energy]').click();assert 'Energy storage deployed'in await page.locator('#pd-chart-title').text_content()
-    await page.locator('#pd-group').select_option('year');assert '2026 YTD'in await page.locator('#pd-chart-desc').text_content();assert '31.4'in await page.locator('#pd-chart-desc').text_content()
+    await page.locator('#pd-group').select_option('year');assert '56.7'in await page.locator('#pd-chart-desc').text_content();assert '2026 YTD' not in await page.locator('#pd-chart-desc').text_content();assert '31.4'in await page.locator('#pd-chart-desc').text_content()
     await page.locator('[data-pd-metric=gap]').click();assert 'Deliveries minus production'in await page.locator('#pd-chart-title').text_content()
     await page.locator('#pd-group').select_option('quarter');await page.locator('#pd-range').select_option('4');assert await page.locator('.pd-x-label').count()==4
     await page.locator('#pd-from').select_option('Q3 2025');await page.locator('#pd-to').select_option('Q3 2026');assert '−2.1%'in await page.locator('#pd-comparison').inner_text()
@@ -57,9 +58,9 @@ async def main():
      await page.locator(f'[data-pd-factory={region}]').click();assert await page.locator(f'[data-pd-factory-panel={region}]').is_visible();assert await page.locator('[data-pd-factory-panel]:not([hidden])').count()==1
      assert not await page.evaluate('document.documentElement.scrollWidth>innerWidth+1'),(width,region,'overflow')
     await page.locator('[data-pd-factory=shanghai]').press('Home');assert await page.locator('[data-pd-factory=california]').get_attribute('aria-pressed')=='true'
-    await page.locator('#pd-table-year').select_option('2026');assert await page.locator('#pd-table tbody tr').count()==3
+    await page.locator('#pd-table-year').select_option('2026');assert await page.locator('#pd-table tbody tr').count()==4
     assert await page.locator('.pd-download').get_attribute('download')=='supercharged-daily-tesla-production.csv'
-    csv=await page.locator('.pd-download').evaluate('(a)=>fetch(a.href).then(r=>r.text())');assert '"4.053"'in csv;assert len(csv.splitlines())==12
+    csv=await page.locator('.pd-download').evaluate('(a)=>fetch(a.href).then(r=>r.text())');assert '"4.053"'in csv;assert len(csv.splitlines())==13
     if mode=='blocked-storage':assert 'storage is unavailable'in await page.locator('#pd-status').inner_text()
     elif mode=='normal':
      await page.reload(wait_until='domcontentloaded');await page.wait_for_timeout(200);assert await page.locator('#pd-quarter').input_value()=='Q1 2024';assert await page.locator('#pd-group').input_value()=='quarter';assert await page.locator('#pd-range').input_value()=='4';assert await page.locator('[data-pd-factory=california]').get_attribute('aria-pressed')=='true'
