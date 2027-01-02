@@ -14,15 +14,15 @@ The `/production.html` overhaul preserves the site logo, Inter / IBM Plex Mono t
 
 ## Data and update method
 
-`data/production.json` remains the canonical quarterly source for the site. Existing 2025–2026 figures are retained. Four opened Tesla IR releases extend coverage to Q1–Q4 2024. `annualTotals` records Tesla's published 2024 and 2025 annual values.
+`data/production.json` remains the canonical quarterly source for the site. Existing 2025–2026 figures are retained. Four opened Tesla IR releases extend coverage to Q1–Q4 2024. `annualTotals` records Tesla's published 2024, 2025 and 2026 annual values.
 
-Q1 2024 storage was published as 4,053 MWh: converted exactly to 4.053 GWh. Tesla's reported 2024 annual storage deployment is 31.4 GWh; individually reported quarters sum to 31.353 GWh. Annual charts use the published annual total. Vehicle totals reconcile exactly. Incomplete 2026 is explicitly YTD. Percentage comparisons use equivalent reporting periods; missing baselines remain missing. Charts never fabricate future quarters.
+Q1 2024 storage was published as 4,053 MWh: converted exactly to 4.053 GWh. Tesla's reported 2024 annual storage deployment is 31.4 GWh; individually reported quarters sum to 31.353 GWh. Annual charts use the published annual total. Vehicle totals reconcile exactly. Incomplete years are explicitly YTD; 2026 is now complete. Percentage comparisons use equivalent reporting periods; missing baselines remain missing. Charts never fabricate future quarters.
 
 `data/production-studio.json` is the dated factory/editorial catalogue. Manufacturing capacities and statuses were checked against the Q3 2026 shareholder deck, published 21 October 2026, printed page 6 (PDF page 6). The original table was visually inspected. Map markers are regional groups, not exact site coordinates. Capacity is not current production, a forecast or an inferred utilisation percentage. Different capacity units are never summed.
 
 Primary source: https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf#page=6
 
-Every quarter has its original release URL. All eleven releases were opened during the review. Competitor research included Beanvest, Midgard Finance, Brighter Finance and OhMyTesla; none supplies figures to this page.
+Every quarter has its original release URL. The dataset now includes twelve quarterly releases. Competitor research included Beanvest, Midgard Finance, Brighter Finance and OhMyTesla; none supplies figures to this page.
 
 When a new quarter is published:
 
