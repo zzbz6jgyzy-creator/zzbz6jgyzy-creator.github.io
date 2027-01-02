@@ -168,3 +168,28 @@ test('static event cards keep unique details and sources but avoid duplicating s
  assert.match(staticCard,/cs-static-detail/);assert.match(staticCard,/https:\/\/example\.com\/source/);assert.match(staticCard,/Timing precision/);
  assert.doesNotMatch(interactive,/cs-static-detail/);assert.match(modal,/https:\/\/example\.com\/source/);
 });
+
+
+test('Grok 5 limited beta is a dated milestone, separate from undated public release', () => {
+  const built = buildCalendarStudio();
+  const beta = built.events.find(e => e.id === 'grok-5-beta-announcement');
+  const watch = built.events.find(e => e.id === 'watch-grok-5');
+  assert.ok(beta && watch);
+  assert.equal(beta.precision, 'day');
+  assert.equal(beta.date, '2026-12-31');
+  assert.equal(beta.status, 'done');
+  assert.ok(beta.sources.some(s => s.href === 'https://spacexsi.com/news/grok-5'));
+  assert.equal(watch.precision, 'unknown');
+  assert.equal(watch.status, 'expected');
+  assert.match(watch.note, /No date for general public release/);
+  assert.ok(watch.sources.some(s => s.href === 'https://x.com/milichab/status/2139239700510748985'));
+  assert.equal(M.dated(watch), false);
+  assert.doesNotMatch(M.calendar([watch]), /BEGIN:VEVENT/);
+  assert.match(M.calendar([beta]), /DTSTART;VALUE=DATE:20261231/);
+  for (const id of ['watch-grok-4-8', 'watch-grok-4-9']) {
+    const entry = built.events.find(e => e.id === id);
+    assert.equal(entry.precision, 'unknown');
+    assert.match(entry.note, /No separate public release date confirmed/);
+    assert.ok(entry.sources.length > 0);
+  }
+});

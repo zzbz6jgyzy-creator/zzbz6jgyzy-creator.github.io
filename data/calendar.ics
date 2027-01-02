@@ -613,6 +613,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:grok-5-beta-announcement@superchargeddaily.com
+DTSTAMP:20270102T112408Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[Date only] Grok 5 limited beta announcement
+DESCRIPTION:Completed\nSpaceXSI announced Grok 5 in limited beta on 31 Dece
+ mber. Access is invitation/application based\; this is not the full public
+  launch.\nhttps://spacexsi.com/news/grok-5\nhttps://grok.com/grok-5-beta
+LOCATION:
+URL:https://superchargeddaily.com/calendar.html?event=grok-5-beta-announcem
+ ent
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:artemis-iii-tanking-coverage@superchargeddaily.com
 DTSTAMP:20270102T112408Z
 DTSTART:20270106T120000Z

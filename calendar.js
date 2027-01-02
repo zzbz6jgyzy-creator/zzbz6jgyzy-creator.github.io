@@ -10,6 +10,18 @@
 
   const CURATED = [
     {
+      id: "grok-5-beta-announcement",
+      title: "Grok 5 limited beta announcement",
+      group: "xai",
+      date: "2026-12-31",
+      start: "2026-12-31T12:00:00Z",
+      precision: "day",
+      status: "done",
+      note: "SpaceXSI announced Grok 5 in limited beta on 31 December. Access is invitation/application based; this is not the full public launch.",
+      href: "https://spacexsi.com/news/grok-5",
+      sources: ["https://spacexsi.com/news/grok-5", "https://grok.com/grok-5-beta"],
+    },
+    {
       id: "tesla-roadster-unveil-2026",
       title: "Tesla Roadster reveal",
       start: "2026-10-16T00:55:00Z",
@@ -244,17 +256,21 @@
     {
       title: "Grok 4.8",
       group: "xai",
-      note: "Next in Musk’s September 2026 roadmap. Grok 4.7 shipped 21 Sep. No date.",
+      note: "Musk said on 29 December UTC that Grok 4.8 was in private beta with SpaceX, Tesla and trusted partners. No separate public release date confirmed.",
+      href: "https://x.com/elonmusk/status/2137710054447194571",
     },
     {
       title: "Grok 4.9",
       group: "xai",
-      note: "Expected after 4.8. Still unannounced.",
+      note: "Musk discussed Grok 4.9 in his 17 December roadmap; the later 4.8 model change and Grok 5 beta make that earlier sequence uncertain. No separate public release date confirmed.",
+      href: "https://x.com/elonmusk/status/2133743338071212488",
     },
     {
       title: "Grok 5",
       group: "xai",
-      note: "xAI says it is in training. Musk has aimed at “within 2026”. Not a date.",
+      note: "Limited beta announced 31 December 2026. On 2 January, SpaceXSI confirmed expansion to more Ultra subscribers and beta applicants; access is not guaranteed. No date for general public release.",
+      href: "https://spacexsi.com/news/grok-5",
+      sources: ["https://grok.com/grok-5-beta", "https://x.com/milichab/status/2139239700510748985"],
     },
     {
       title: "Starship Flight 16 / Starlink 30-1",
