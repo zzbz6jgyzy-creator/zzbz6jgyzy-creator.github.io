@@ -1,6 +1,106 @@
 {
-  "updated": "2027-01-01T17:44:00Z",
+  "updated": "2027-01-02T17:24:00Z",
   "articles": [
+    {
+      "url": "/dispatch/tesla-q4-2026-deliveries-record-511037-full-year-1835718.html",
+      "title": "Tesla sets delivery records with 511,037 vehicles in Q4 and 1.84 million in 2026",
+      "date": "2027-01-02T17:24:00Z",
+      "topic": "tesla",
+      "tag": "Earnings",
+      "image": "/assets/dispatch/gigafactory-texas-southwest-corner-2022.jpg",
+      "summary": "Tesla delivered 511,037 vehicles in the fourth quarter of 2026, beating analyst estimates and setting a new annual record of 1,835,718. Energy storage deployments reached 20.7 GWh.",
+      "pinned": false,
+      "imageAlt": "A large grey-white factory building under construction with cranes and bare red earth in the foreground under a clear blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/gigafactory-texas-southwest-corner-2022",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla sets delivery records with 511,037 vehicles in Q4 and 1.84 million in 2026",
+      "homeTitle": "Tesla sets delivery records with 511,037 in Q4"
+    },
+    {
+      "url": "/dispatch/grok-5-beta-expands-to-10000-users-spacexsi-plans-to-loosen-ai-development-terms.html",
+      "title": "Grok 5 beta expands to 10,000 users as SpaceXSI plans looser rules on building AI",
+      "date": "2027-01-02T17:23:00Z",
+      "topic": "xai",
+      "tag": "Grok",
+      "image": "/assets/dispatch/spacex-hq-hawthorne-2012.jpg",
+      "summary": "Elon Musk says the Grok 5 beta is expanding from 1,000 to 10,000 users. SpaceXSI plans to let users build their own AI models with Grok, while still banning distillation.",
+      "pinned": false,
+      "imageAlt": "The SpaceX logo on the white facade of the company's headquarters building in Hawthorne, California, under a blue sky",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/spacex-hq-hawthorne-2012",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Grok 5 beta expands to 10,000 users as SpaceXSI plans looser rules on building AI",
+      "homeTitle": "Grok 5 beta expands to 10,000 users"
+    },
+    {
+      "url": "/dispatch/tesla-model-y-tops-2026-car-sales-in-netherlands-and-denmark-as-sweden-rebounds.html",
+      "title": "Model Y is 2026's best-selling car in the Netherlands and Denmark as Tesla rebounds in Sweden",
+      "date": "2027-01-02T17:22:00Z",
+      "topic": "tesla",
+      "tag": "Sales & markets",
+      "image": "/assets/dispatch/tesla-giga-berlin-aerial-2021.jpg",
+      "summary": "Tesla registrations grew in the Netherlands, Denmark and Sweden in 2026. The Model Y finished first in the Netherlands and Denmark, while Swedish registrations rose 75%.",
+      "pinned": false,
+      "imageAlt": "Aerial view of Tesla Gigafactory Berlin-Brandenburg under construction, with a large parking lot of cars in front and pine forest behind",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-giga-berlin-aerial-2021",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Model Y is 2026's best-selling car in the Netherlands and Denmark as Tesla rebounds in Sweden",
+      "homeTitle": "Model Y tops 2026 sales in the Netherlands and Denmark"
+    },
+    {
+      "url": "/dispatch/tesla-supercharger-q4-2026-68-million-sessions-as-network-grows-14-percent.html",
+      "title": "Tesla Supercharger sessions rise 27% in Q4 as network grows 14%",
+      "date": "2027-01-02T17:21:00Z",
+      "topic": "tesla",
+      "tag": "Charging",
+      "image": "/assets/dispatch/tesla-supercharger-colorado-2025.jpg",
+      "summary": "Tesla recorded 68 million Supercharger sessions and delivered 2.3 TWh of electricity in Q4 2026. Its charts show busier stalls during Christmas week and fewer drivers waiting.",
+      "pinned": false,
+      "imageAlt": "Two white Tesla Supercharger posts beside a charging cabinet at a charging site",
+      "author": "Alex R",
+      "picture": {
+        "base": "/assets/dispatch/tesla-supercharger-colorado-2025",
+        "widths": [
+          480,
+          960
+        ],
+        "ratio": [
+          1600,
+          900
+        ]
+      },
+      "seoTitle": "Tesla Supercharger sessions rise 27% in Q4 as network grows 14%",
+      "homeTitle": "Supercharger sessions rise 27% in Q4"
+    },
     {
       "url": "/dispatch/spacexsi-publishes-grok-5-benchmarks-and-pricing-as-beta-opens-to-applicants.html",
       "title": "SpaceXSI publishes Grok 5 benchmarks and pricing as beta opens to applicants",
