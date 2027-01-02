@@ -1,35 +1,58 @@
 {
-  "updated": "2027-01-02T05:56:05Z",
+  "updated": "2027-01-02T13:30:18Z",
   "items": [
     {
-      "id": "812819c55915",
+      "id": "5f1ec6682120",
       "topic": "grok",
-      "title": "Grok 5 Beta Launches With Low-Cost AI Strategy",
-      "source": "India News Network",
-      "url": "https://www.indianewsnetwork.com/en/grok-5-beta-launches-low-cost-ai-strategy-20270102",
-      "published": "2027-01-02T05:28:07Z",
+      "title": "Grok 5 Begins Rolling Out to xAI Ultra Plan Subscribers",
+      "source": "BASENOR",
+      "url": "https://www.basenor.com/blogs/news/grok-5-begins-rolling-out-to-xai-ultra-plan-subscribers",
+      "published": "2027-01-02T13:05:16Z",
       "snippet": "",
+      "kind": "accessory",
+      "score": -6
+    },
+    {
+      "id": "0accc4e7081d",
+      "topic": "grok",
+      "title": "Grok 5 tops BenchAudit True Index with a score of 78.0",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/grok-5-tops-benchaudit-true-index/",
+      "published": "2027-01-02T12:52:14Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.PUNxoEzDxI_w5E4s_rxcaw&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
     {
-      "id": "d66358d22118",
-      "topic": "grok",
-      "title": "Grok 5 Tops FrontierRSI at 834/150 as SpaceXSI Policy Locks Down AI Research and Distillation + Video",
-      "source": "Howl.link",
-      "url": "https://t.co/dRKt6G5I3O",
-      "published": "2027-01-02T04:38:10Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "bbc449d178f9",
+      "id": "f27fc1928c45",
       "topic": "spacex",
-      "title": "1 Ex-SpaceX Exec Says Orbital AI Data Centers Cost Too Much",
-      "source": "shattered.io",
-      "url": "https://shattered.io/spacex-orbital-ai-data-centers-hargis-cost-competitive-one-million-satellites-zero-cost-figures-jan-2/",
-      "published": "2027-01-02T04:15:58Z",
+      "title": "Pentagon hasn’t said what it is buying in a SpaceX deal worth up to $2.84B",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/spacex-pentagon-deal-no-bid-2-84bn-ai-office",
+      "published": "2027-01-02T12:19:19Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "842a60eaa6db",
+      "topic": "spacex",
+      "title": "SpaceX aims to complete historic Starship double-catch",
+      "source": "AFP.com",
+      "url": "https://www.afp.com/es/node/3859220",
+      "published": "2027-01-02T12:00:22Z",
+      "snippet": "",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "76817173956d",
+      "topic": "spacex",
+      "title": "SpaceX, Google and startups push AI data centers into orbit",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/science/space/spacex-google-startups-push-ai-data-centers-orbit-rcna616030",
+      "published": "2027-01-02T12:00:00Z",
       "snippet": "",
       "kind": "general",
       "score": 4
@@ -40,10 +63,291 @@
       "title": "SpaceX at $155 Trades at 11.5x 2027 Sales: The Math",
       "source": "shattered.io",
       "url": "https://shattered.io/spacex-155-share-valuation-math-11-5x-2027-sales-spcx-dec-27/",
-      "published": "2027-01-02T04:04:50Z",
+      "published": "2027-01-02T11:05:46Z",
       "snippet": "",
       "kind": "general",
       "score": 4
+    },
+    {
+      "id": "8b0fd55fdf87",
+      "topic": "grok",
+      "title": "Best Grok 5 outputs from the limited beta so far",
+      "source": "TestingCatalog AI News",
+      "url": "https://www.testingcatalog.com/best-grok-5-outputs-from-the-limited-beta-so-far/",
+      "published": "2027-01-02T11:04:58Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "1f1f0cf470a9",
+      "topic": "spacex",
+      "title": "Wall Street Thinks SpaceX Is a Buy at $150. Here's Why I'm Not So Sure.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-thinks-spacex-buy-104502740.html",
+      "published": "2027-01-02T10:45:02Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.TAzODJfVE04fkuO0a2BE8Q&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "204f250933b6",
+      "topic": "tesla",
+      "title": "Woman Shops For Tesla. Then She Learns The Real Reason It's Better To Lease—Not Buy",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/802487/lease-vs-buy-tesla-model-3/",
+      "published": "2027-01-02T10:09:12Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "76ea473ac1c1",
+      "topic": "tesla",
+      "title": "Man Summons His Tesla In The Parking Lot. The Move Backfires: ‘DON’T TRUST TESLA SUMMON’",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/807856/tesla-summon-hits-car/",
+      "published": "2027-01-02T10:02:09Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "1739cd13b34f",
+      "topic": "tesla",
+      "title": "Tesla And Airstream Hint At An Electric RV, But Robovan Still Has No Launch Date",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/818492/tesla-airstream-electric-rv-idea/",
+      "published": "2027-01-02T09:49:04Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "c3e1f41a7a69",
+      "topic": "tesla",
+      "title": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-fsd-v15-2-1-heavy-rain/",
+      "published": "2027-01-02T09:36:10Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.Nn0kutRxRM1VirIgSkzFvg&pid=News&w=640",
+      "kind": "software",
+      "score": 21
+    },
+    {
+      "id": "89b7c4d512ed",
+      "topic": "spacex",
+      "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/",
+      "published": "2027-01-02T08:45:02Z",
+      "snippet": "",
+      "kind": "general",
+      "score": -2
+    },
+    {
+      "id": "c17b6c65d6bc",
+      "topic": "tesla",
+      "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/818341/tesla-roadster-spacex-starbase/",
+      "published": "2027-01-02T08:24:58Z",
+      "snippet": "",
+      "kind": "milestone",
+      "score": 11
+    },
+    {
+      "id": "1d21e67df419",
+      "topic": "grok",
+      "title": "What Is Grok Bot? 1.0 Price, Mac App and Safety",
+      "source": "Fello AI",
+      "url": "https://felloai.com/grok-bot/",
+      "published": "2027-01-02T08:22:37Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "0fe94c3d89be",
+      "topic": "tesla",
+      "title": "Woman Goes To McDonald’s Drive-Thru. Then Her Tesla Starts To Update Right Then And There: ‘Shouldn’t This Be Common Sense?’",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/813420/tesla-update-mcdonalds-drive-thru/",
+      "published": "2027-01-02T08:21:51Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "458f39afcf31",
+      "topic": "tesla",
+      "title": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/",
+      "published": "2027-01-02T08:10:29Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "60e6ae3535d7",
+      "topic": "spacex",
+      "title": "Treasury Secretary Cites SpaceX Shares in Update on Trump Accounts",
+      "source": "The Presidential Prayer Team",
+      "url": "https://www.presidentialprayerteam.org/2027/01/02/treasury-secretary-cites-spacex-shares-in-update-on-trump-accounts/",
+      "published": "2027-01-02T08:00:00Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "bd4f4b86d4ca",
+      "topic": "grok",
+      "title": "Grok’s first handson test crushed Opus 5.6 an...",
+      "source": "ChainCatcher",
+      "url": "https://www.chaincatcher.com/en/article/2316853",
+      "published": "2027-01-02T07:46:28Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "2cccce482572",
+      "topic": "tesla",
+      "title": "Florida Woman Leaves Chipotle, Sees Tesla Being Towed. The Company Charges $185 To Get It Back—After They ‘Completely Ruined’ It",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/813089/tesla-damaged-towing/",
+      "published": "2027-01-02T07:35:24Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "b7eb62fd3401",
+      "topic": "spacex",
+      "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price",
+      "source": "FinanceFeeds",
+      "url": "https://financefeeds.com/spacex-spcx-stock-152-friday-13-percent-above-ipo-bull-160-bear-128/",
+      "published": "2027-01-02T07:24:14Z",
+      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.uFJW17WcJE2qQGltD_MQzw&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "0414f0938f8b",
+      "topic": "grok",
+      "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX",
+      "published": "2027-01-02T07:09:00Z",
+      "snippet": "",
+      "kind": "speculation",
+      "flag": "speculation",
+      "score": 1
+    },
+    {
+      "id": "16db07193ed6",
+      "topic": "tesla",
+      "title": "Tesla Cybercab Gets Stumped By A Cat In Miami, Elon Musk Responds",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/818734/tesla-cybercab-cat-miami/",
+      "published": "2027-01-02T07:00:48Z",
+      "snippet": "",
+      "kind": "milestone",
+      "score": 11
+    },
+    {
+      "id": "ff5ee78de019",
+      "topic": "grok",
+      "title": "Grok Spicy Mode in 2027: Still Live? How to Enable It",
+      "source": "Fello AI",
+      "url": "https://felloai.com/grok-imagine-spicy-mode/",
+      "published": "2027-01-02T06:51:38Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "3e880c9253e9",
+      "topic": "tesla",
+      "title": "2026.45.100.1 Official Tesla Release Notes - Software Updates",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.45.100.1/release-notes",
+      "published": "2027-01-02T06:06:05Z",
+      "snippet": "",
+      "kind": "software",
+      "score": 21
+    },
+    {
+      "id": "4a649d3005e1",
+      "topic": "tesla",
+      "title": "Tesla’s Robotaxi Just Put Starlink Inside Its Roof",
+      "source": "Motor1.com",
+      "url": "https://www.motor1.com/news/804605/tesla-cybercab-debuts-factory-style/",
+      "published": "2027-01-02T05:32:19Z",
+      "snippet": "",
+      "kind": "milestone",
+      "score": 11
+    },
+    {
+      "id": "812819c55915",
+      "topic": "grok",
+      "title": "Grok 5 Beta Launches With Low-Cost AI Strategy",
+      "source": "India News Network",
+      "url": "https://www.indianewsnetwork.com/en/grok-5-beta-launches-low-cost-ai-strategy-20270102",
+      "published": "2027-01-02T05:27:55Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "079275c6a7b2",
+      "topic": "spacex",
+      "title": "SpaceX moves Starship Ship 40 offshore for inspection",
+      "source": "Ellie in Space on MSN",
+      "url": "https://www.msn.com/en-us/news/other/spacex-moves-starship-ship-40-offshore-for-inspection/vi-AA2bOPUe",
+      "published": "2027-01-02T05:11:21Z",
+      "snippet": "SpaceX recovery crews guided Starship Ship 40 to calmer waters offshore for inspection after it stayed afloat for about 24 days in the Indian Ocean. The vehicle is expected to return to Starbase after ...",
+      "image": "https://www.bing.com/th?id=ONUT.8RZIwkVGKUavYaLYK97fbQ&pid=News&w=640",
+      "kind": "launch",
+      "score": 12
+    },
+    {
+      "id": "ec230a12d131",
+      "topic": "grok",
+      "title": "SpaceX Accused of Training Grok on Claude Outputs as Musk Pushes Back",
+      "source": "Wowtale",
+      "url": "https://en.wowtale.net/2027/01/02/236807/",
+      "published": "2027-01-02T04:55:21Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "61690d9e559e",
+      "topic": "tesla",
+      "title": "This Tesla Tuner Wants To Give The Cybertruck Portal Axles",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/",
+      "published": "2027-01-02T03:25:32Z",
+      "snippet": "",
+      "kind": "general",
+      "score": 4
+    },
+    {
+      "id": "307391ba1ebe",
+      "topic": "tesla",
+      "title": "NHTSA’s Tesla door-handle probe grows from 174,290 Model Ys to about 3.7 million cars, nearly every Tesla",
+      "source": "Fast Lane Only on MSN",
+      "url": "https://www.msn.com/en-us/news/other/nhtsa-s-tesla-door-handle-probe-grows-from-174290-model-ys-to-about-37-million-cars-nearly-every-tesla/ar-AA2kO0EJ?ocid=BingNewsVerp",
+      "published": "2027-01-02T03:01:00Z",
+      "snippet": "Federal safety regulators have widened the Tesla door handle probe from 174,290 Model Ys to an estimated 3,702,444 cars. That covers five models and more than a decade of production, which is nearly every Tesla sold in t",
+      "image": "https://www.bing.com/th?id=ONUT.I1FzHkSU3n-JgSBHWWCuzg&pid=News&w=640",
+      "kind": "regulatory",
+      "score": 10
     },
     {
       "id": "e2f1ad9b3395",
@@ -57,6 +361,18 @@
       "score": 4
     },
     {
+      "id": "d3d3be2e191b",
+      "topic": "spacex",
+      "title": "How much does Starlink Wi-Fi cost airlines? The fascinating economics",
+      "source": "One Mile at a Time on MSN",
+      "url": "https://www.msn.com/en-us/technology/tech-companies/how-much-does-starlink-wi-fi-cost-airlines-the-fascinating-economics/ar-AA2kNwnJ",
+      "published": "2027-01-02T02:37:05Z",
+      "snippet": "Starlink Wi-Fi is often free for passengers, but not for airlines. Here's some rough math on what it costs, and how carriers can make it pay off.",
+      "image": "https://www.bing.com/th?id=ONUT.hMHnSxsH1_kUPLiq2OLOTA&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
       "id": "b2f8de9c3b84",
       "topic": "spacex",
       "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
@@ -64,7 +380,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html",
       "published": "2027-01-02T02:30:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.m8GCLeju0hmExp5ldF9CEQ&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -81,39 +396,15 @@
       "score": 4
     },
     {
-      "id": "458f39afcf31",
-      "topic": "tesla",
-      "title": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
-      "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/",
-      "published": "2027-01-02T02:10:29Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.HBsxC0h04elpQpyRt7mflQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "b7eb62fd3401",
+      "id": "1ba858f4f264",
       "topic": "spacex",
-      "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price",
-      "source": "FinanceFeeds",
-      "url": "https://financefeeds.com/spacex-spcx-stock-152-friday-13-percent-above-ipo-bull-160-bear-128/",
-      "published": "2027-01-02T01:34:30Z",
+      "title": "SpaceX data center in Cochise Co. faces 4 appeals",
+      "source": "KVOA",
+      "url": "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html",
+      "published": "2027-01-02T01:37:27Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.uFJW17WcJE2qQGltD_MQzw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "adc1cbbc89da",
-      "topic": "grok",
-      "title": "Elon Musk Clashes with Anthropic Over Usage Restrictions: Vows Grok 5 Will Never Be \"Neutered\" for Competitors' AI R&D",
-      "source": "mashdigi.com",
-      "url": "https://mashdigi.com/intl/en/elon-musk-anthropic-grok-5-spacex/",
-      "published": "2027-01-02T00:09:28Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
+      "kind": "regulatory",
+      "score": 10
     },
     {
       "id": "784272bea73f",
@@ -128,15 +419,16 @@
       "score": 4
     },
     {
-      "id": "451cd6622392",
+      "id": "0bb330217436",
       "topic": "tesla",
-      "title": "How Tesla’s Soccer Demo Exposes Why Robots Won’t Replace a Single Worker",
-      "source": "Emerald Book",
-      "url": "https://emeraldbook.org/news/jan-0127-3/",
-      "published": "2027-01-01T22:45:22Z",
+      "title": "Tesla seat patent reveals a quieter way to build cars faster",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-seat-patent-wiring-assembly/",
+      "published": "2027-01-01T23:04:12Z",
       "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.1KKtDr18mmhTX0v1TSHBNw&pid=News&w=640",
       "kind": "general",
-      "score": 4
+      "score": 14
     },
     {
       "id": "6208dab2f451",
@@ -150,6 +442,18 @@
       "score": 4
     },
     {
+      "id": "c1c744559943",
+      "topic": "tesla",
+      "title": "Cybertruck crashes into Green Lake",
+      "source": "KING 5 on MSN",
+      "url": "https://www.msn.com/en-us/autos/general/cybertruck-crashes-into-green-lake/ar-AA2kMbxl",
+      "published": "2027-01-01T22:10:55Z",
+      "snippet": "The Cybertruck was partially submerged in Green Lake, leading to Seattle Fire's search for the driver on Jan. 1.",
+      "image": "https://www.bing.com/th?id=ONUT.9AciEZeVzKS6NgMNLVsLRQ&pid=News&w=640",
+      "kind": "general",
+      "score": 4
+    },
+    {
       "id": "9e41fba7b71f",
       "topic": "tesla",
       "title": "Tesla Unveils Optimus Gen 3 Robot: What the Viral Video Means for the Stock",
@@ -157,7 +461,7 @@
       "url": "https://www.barrons.com/articles/tesla-stock-optimus-gen-3-ai-78c012ef",
       "published": "2027-01-01T22:10:00Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.6O91GgFtozvJRKVnY4eoEg&pid=News&w=640",
+      "image": "https://www.bing.com/th?id=ONUT.QsLNhTM2wXr9cGfIoNgRjA&pid=News&w=640",
       "kind": "milestone",
       "score": 11
     },
@@ -169,72 +473,7 @@
       "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/",
       "published": "2027-01-01T22:02:00Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "0e286e1a06f6",
-      "topic": "tesla",
-      "title": "Tesla Q4 Deliveries: What to Watch for Saturday’s Report",
-      "source": "Barron's",
-      "url": "https://www.barrons.com/articles/tesla-stock-q4-deliveries-258dff36",
-      "published": "2027-01-01T21:35:00Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "9ca012ceebdd",
-      "topic": "grok",
-      "title": "Cursor (Now Grok Build) vs Claude Code: Which One Should You Pay For on a Mac?",
-      "source": "Fello AI",
-      "url": "https://felloai.com/cursor-vs-claude-code/",
-      "published": "2027-01-01T20:30:15Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "8d43d0970fdf",
-      "topic": "spacex",
-      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
-      "source": "Payload Space",
-      "url": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
-      "published": "2027-01-01T20:21:40Z",
-      "snippet": "",
-      "kind": "launch",
-      "score": 12
-    },
-    {
-      "id": "e777a834e443",
-      "topic": "tesla",
-      "title": "The Tesla Semi Had This Reviewer Skeptical. Now He Thinks It’s A Game Changer",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/808967/top-gear-tesla-semi-ride/",
-      "published": "2027-01-01T19:08:23Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "61690d9e559e",
-      "topic": "tesla",
-      "title": "This Tesla Tuner Wants To Give The Cybertruck Portal Axles",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/",
-      "published": "2027-01-01T19:04:44Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "a2e240c0a846",
-      "topic": "tesla",
-      "title": "Woman Has To Take In Tesla To Mechanic After Hamster Gets Loose In It. But The Costly Damage Is Already Done",
-      "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/810610/tesla-hamster/",
-      "published": "2027-01-01T18:59:03Z",
-      "snippet": "",
+      "image": "https://www.bing.com/th?id=ONUT.Y9q6upA5Db6eYUSqjyNnxA&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -244,31 +483,19 @@
       "title": "Will The Flying Tesla Roadster Be Street Legal? Nope.",
       "source": "InsideEVs",
       "url": "https://insideevs.com/news/812154/tesla-roadster-street-legal-elon-musk/",
-      "published": "2027-01-01T18:53:11Z",
+      "published": "2027-01-01T21:48:33Z",
       "snippet": "",
       "kind": "milestone",
       "score": 11
     },
     {
-      "id": "4097f42b701f",
+      "id": "47325b01a262",
       "topic": "spacex",
-      "title": "SPCX Stock Rises As SpaceX Advances $24B Texas Data Center And Gas Plant Plans",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-rises-as-space-x-advances-24-b-texas-data-center-and-gas-plant-plans/cNGrFNUR97B",
-      "published": "2027-01-01T18:42:38Z",
+      "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+      "published": "2027-01-01T18:22:59Z",
       "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "5b986b2f1272",
-      "topic": "tesla",
-      "title": "An Austin Driver Says He Counted 44 Tesla Cybercabs Stopped on New Year's Eve, but the Bigger Concern Came From Firefighters Months Earlier",
-      "source": "Torque News",
-      "url": "https://www.torquenews.com/18013/austin-driver-says-he-counted-44-tesla-cybercabs-stopped-new-year-s-eve-bigger-concern-came",
-      "published": "2027-01-01T18:11:53Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.P4W5T6KqtRkdZ9Ne7L8iOQ&pid=News&w=640",
       "kind": "general",
       "score": 4
     },
@@ -280,31 +507,8 @@
       "url": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/",
       "published": "2027-01-01T18:00:02Z",
       "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.RO5JAxDpK2AtP133U-0iOA&pid=News&w=640",
       "kind": "general",
       "score": -2
-    },
-    {
-      "id": "6b2dfb0ceb3f",
-      "topic": "tesla",
-      "title": "The Tesla Model Y's Structural Battery Was Nearly Impossible To Repair. The Cybercab Fixes That",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/813446/tesla-cybercab-battery-pack-modules-model-y-structural/",
-      "published": "2027-01-01T17:54:37Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "c17b6c65d6bc",
-      "topic": "tesla",
-      "title": "Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase",
-      "source": "Motor1.com",
-      "url": "https://www.motor1.com/news/818341/tesla-roadster-spacex-starbase/",
-      "published": "2027-01-01T17:31:21Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
     },
     {
       "id": "7c93e2c37b8c",
@@ -330,17 +534,6 @@
       "score": 4
     },
     {
-      "id": "600b7d746839",
-      "topic": "spacex",
-      "title": "SpaceX stock gifts reach 13 million children, millions miss out",
-      "source": "The American Bazaar",
-      "url": "https://americanbazaaronline.com/2027/01/01/pacex-stock-gifts-13-million-children-automatic-deposits-495831/",
-      "published": "2027-01-01T16:44:37Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "d73a01794db5",
       "topic": "grok",
       "title": "Musk says Grok 5 built a browser game in a few hours without a game engine",
@@ -351,39 +544,6 @@
       "image": "https://www.bing.com/th?id=ONUT.O5ce5lvlRg_H4ffOmZ_1ew&pid=News&w=640",
       "kind": "general",
       "score": 4
-    },
-    {
-      "id": "2b659b1a4e3f",
-      "topic": "tesla",
-      "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
-      "published": "2027-01-01T16:40:33Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "c8df4335e46b",
-      "topic": "tesla",
-      "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/812152/tesla-roadster-backflip-suction-2g/",
-      "published": "2027-01-01T16:04:15Z",
-      "snippet": "",
-      "kind": "milestone",
-      "score": 11
-    },
-    {
-      "id": "360a302f7ebe",
-      "topic": "grok",
-      "title": "Grok 5 San Francisco Racing Game: What Musk Wants to Add",
-      "source": "Tesla North",
-      "url": "https://teslanorth.com/2027/01/01/grok-5-san-francisco-racing-multiplayer/",
-      "published": "2027-01-01T16:04:00Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 12
     },
     {
       "id": "824b4133f3e1",
@@ -408,39 +568,6 @@
       "score": 4
     },
     {
-      "id": "7231010d2b9b",
-      "topic": "grok",
-      "title": "Musk says Grok 5 built a JavaScript 3D engine running a flight sim at over 120 fps",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/grok-5-javascript-3d-engine-flight-sim/",
-      "published": "2027-01-01T15:38:41Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "8d84d522a6f5",
-      "topic": "grok",
-      "title": "Grok 3.6T Model: Musk Says Training Is 35% Done",
-      "source": "Tesla North",
-      "url": "https://teslanorth.com/2027/01/01/spacex-grok-3-6t-training-progress/",
-      "published": "2027-01-01T15:37:00Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 12
-    },
-    {
-      "id": "abb5909bd91a",
-      "topic": "spacex",
-      "title": "SpaceX (SPCX) Stock Price, Quote, News & History",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/quote/SPCX",
-      "published": "2027-01-01T15:29:52Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 1
-    },
-    {
       "id": "a8a686f384d7",
       "topic": "grok",
       "title": "Elon Musk Unleashes Grok 5, His Most Powerful AI Yet, and It Undercuts Rivals on Cost",
@@ -453,22 +580,11 @@
       "score": 4
     },
     {
-      "id": "b92c1984bf75",
-      "topic": "tesla",
-      "title": "Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise",
-      "source": "InsideEVs",
-      "url": "https://insideevs.com/news/797093/tesla-sales-europe-april-2026/",
-      "published": "2027-01-01T15:25:30Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "3a098c2bab3d",
+      "id": "91fc5030fb25",
       "topic": "spacex",
       "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
       "source": "Fortune on MSN",
-      "url": "https://www.msn.com/en-us/news/other/the-pentagon-gave-spacex-a-no-bid-deal-worth-up-to-2-84-billion-eight-days-later-elon-musk-got-a-seat-on-its-future-of-war-panel/ar-AA2kMxKU",
+      "url": "https://www.msn.com/en-us/news/other/the-pentagon-gave-spacex-a-no-bid-deal-worth-up-to-284-billion-eight-days-later-elon-musk-got-a-seat-on-its-future-of-war-panel/ar-AA2kMxKU",
       "published": "2027-01-01T15:07:39Z",
       "snippet": "Only $20 million is committed so far, and the public record doesn’t say what the military is buying.",
       "image": "https://www.bing.com/th?id=ONUT.fLaLTq7Q4wJ9n7EU0pVASA&pid=News&w=640",
@@ -482,52 +598,6 @@
       "source": "Business Insider",
       "url": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1",
       "published": "2027-01-01T14:49:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.DO_blzLvNLnZlP7Zkevkzw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "c453051a7690",
-      "topic": "spacex",
-      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
-      "source": "Fortune on MSN",
-      "url": "https://www.msn.com/en-us/news/other/hochul-gives-openai-google-and-musk-s-spacex-72-hours-to-report-ai-disasters-but-most-of-the-law-s-triggers-require-the-damage-to-be-done-first/ar-AA2kMn8p",
-      "published": "2027-01-01T14:37:00Z",
-      "snippet": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
-      "image": "https://www.bing.com/th?id=ONUT.xcSVO1pn4sDBkJCnnKALIQ&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "a5f5fdead495",
-      "topic": "spacex",
-      "title": "SpaceX Plans $24 Billion Gas Power Plant, Data Center Project in Texas",
-      "source": "EnergyNow.com",
-      "url": "https://energynow.com/2026/11/spacex-plans-24-billion-gas-power-plant-data-center-project-in-texas/",
-      "published": "2027-01-01T14:15:59Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "d4ffd1fc805d",
-      "topic": "grok",
-      "title": "Musk downplays reported use of Anthropic's AI to train Grok",
-      "source": "Türkiye Today",
-      "url": "https://www.turkiyetoday.com/business/musk-downplays-reported-use-of-anthropics-ai-to-train-grok-3235693",
-      "published": "2027-01-01T13:58:06Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "ab29671f7500",
-      "topic": "spacex",
-      "title": "SpaceX Stock $149: Second Day Down After Grok Report",
-      "source": "FinanceFeeds",
-      "url": "https://financefeeds.com/spacex-spcx-stock-149-thursday-grok-report-second-day-bull-159-bear-145/",
-      "published": "2027-01-01T13:46:52Z",
       "snippet": "",
       "kind": "general",
       "score": 4
@@ -545,30 +615,6 @@
       "score": 4
     },
     {
-      "id": "c3bc517999c3",
-      "topic": "tesla",
-      "title": "Guests file lawsuit against Trump Hotel after Cybertruck explosion",
-      "source": "KTSM 9 News on MSN",
-      "url": "https://www.msn.com/en-us/news/news/guests-file-lawsuit-against-trump-hotel-after-cybertruck-explosion/ar-AA2kL7zR",
-      "published": "2027-01-01T12:48:13Z",
-      "snippet": "Almost two years to the date after a Tesla Cybertruck exploded at the Trump International Hotel, three hotel guests who claim they were injured by the blast have filed a lawsuit.",
-      "image": "https://www.bing.com/th?id=ONUT.Jm6W1ftbPGAXo7H5DraVJw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "44723a653682",
-      "topic": "spacex",
-      "title": "Elon Musk Calls It a Gift ‘From Me Personally’: Here’s What June 14 Means for SpaceX Investors",
-      "source": "Barchart.com",
-      "url": "https://www.barchart.com/story/news/9504481/elon-musk-calls-it-a-gift-from-me-personally-heres-what-june-14-means-for-spacex-investors",
-      "published": "2027-01-01T12:30:03Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.Jm5qFkCZE_MDEkdmvGV7CA&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "36f949ef5fab",
       "topic": "spacex",
       "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
@@ -579,53 +625,6 @@
       "image": "https://www.bing.com/th?id=ONUT.w9aVJffFFnfGPiP4f0WHLg&pid=News&w=640",
       "kind": "launch",
       "score": 12
-    },
-    {
-      "id": "546b7dfe9200",
-      "topic": "grok",
-      "title": "Grok 5 beta ranks fourth in AI tests, behind Anthropic and OpenAI",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
-      "published": "2027-01-01T11:23:48Z",
-      "snippet": "",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "b94e5f3f4de1",
-      "topic": "spacex",
-      "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-      "published": "2027-01-01T11:11:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.Mka4jdRSy1ep9KDGw6Yc4A&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "cc5b86f7f58f",
-      "topic": "spacex",
-      "title": "SpaceX launches 136 Falcon missions as Starship reaches major milestones in 2026",
-      "source": "Interesting Engineering on MSN",
-      "url": "https://www.msn.com/en-us/news/other/spacex-launches-136-falcon-missions-as-starship-reaches-major-milestones-in-2026/ar-AA2kL4li",
-      "published": "2027-01-01T10:43:32Z",
-      "snippet": "SpaceX completed 136 Falcon missions and five Starship test flights in 2026, setting new ...",
-      "image": "https://www.bing.com/th?id=ONUT.3J0OHsHsiIqrJl9Yh1AiFw&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
-      "id": "3c0c2c804751",
-      "topic": "tesla",
-      "title": "I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups.",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/tesla-cybercab-dallas-experience-2027-1",
-      "published": "2027-01-01T10:00:00Z",
-      "snippet": "",
-      "image": "https://www.bing.com/th?id=ONUT.-JSw8LHrVrbeEYqM7a7joA&pid=News&w=640",
-      "kind": "milestone",
-      "score": 11
     },
     {
       "id": "7904eace7aed",
@@ -640,23 +639,11 @@
       "score": 4
     },
     {
-      "id": "9905942d13be",
-      "topic": "spacex",
-      "title": "Jim Cramer’s Charitable Trust Bought 245 SpaceX Shares on Dec. 28. The Stock Jumped 10% in December but Ended 2026 Down 5% Since Its June Debut",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2027/01/01/jim-cramers-charitable-trust-bought-245-spacex-shares-on-dec-28-the-stock-jumped-10-in-december-but-ended-2026-down-5-since-its-june-debut/",
-      "published": "2027-01-01T08:09:00Z",
-      "snippet": "Jim Cramer's charity trust wants a small stake in SpaceX and Anthropic, two stocks he calls generational. A messy dispute between the pair, and contracts that can be canceled in 2027, could test that ...",
-      "image": "https://www.bing.com/th?id=ONUT.LDi6nPleiinUzoAltRe8aw&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "7e6b2bf2d063",
+      "id": "ec45a36e91eb",
       "topic": "tesla",
       "title": "Tesla faces a looming test that could redefine its future",
       "source": "TheStreet on MSN",
-      "url": "https://www.msn.com/en-us/news/money/tesla-faces-a-looming-test-that-could-redefine-its-future/ar-AA2kL1VK?ocid=BingNewsVerp",
+      "url": "https://www.msn.com/en-us/money/general/tesla-faces-a-looming-test-that-could-redefine-its-future/ar-AA2kL1VK",
       "published": "2027-01-01T08:03:00Z",
       "snippet": "Tesla's spending more than doubled in 2026 as profits fell and SpaceX merger talks collapsed. Here's what everyday investors should watch in 2027.",
       "image": "https://www.bing.com/th?id=ONUT.QltjM1pTyS80MY6mXU9ulQ&pid=News&w=640",
@@ -677,30 +664,6 @@
       "score": 12
     },
     {
-      "id": "64b5c4f29742",
-      "topic": "spacex",
-      "title": "Starlink-connected ground robot turned into 220-pound bomb-carrying strike drone",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/world/articles/starlink-connected-ground-robot-turned-134221506.html",
-      "published": "2027-01-01T05:42:00Z",
-      "snippet": "Ukrainian firm Armolab introduces the Bimba strike module to turn its modular Unimod supply robot into an attack weapon.",
-      "image": "https://www.bing.com/th?id=ONUT.lTYLSG1EkiNQJVvvmWHFUA&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "6a920b5d192e",
-      "topic": "spacex",
-      "title": "SpaceX Is Selling Grok 5 at Half Price to Chase Claude and GPT",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/",
-      "published": "2027-01-01T05:18:00Z",
-      "snippet": "SpaceX just slashed prices on its newest AI model to undercut the two biggest names in the field. Independent testing shows a catch, and the company's cash burn raises the question of who really wins ...",
-      "image": "https://www.bing.com/th?id=ONUT.m9-1WruV57G3-Orsja0vsg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "2b34ef402dee",
       "topic": "spacex",
       "title": "Exclusive: Elon Musk’s Starlink mobile poses zero risk to AT&T, Verizon and T-Mobile in 2027, telecom analyst says",
@@ -713,30 +676,6 @@
       "score": 1
     },
     {
-      "id": "ad9002d678f1",
-      "topic": "grok",
-      "title": "Elon Musk says Grok 5 lets users build AI that competes with SpaceX",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/musk-grok-5-no-restrictions-competing-ai/",
-      "published": "2027-01-01T03:27:00Z",
-      "snippet": "Elon Musk says xAI's Grok 5 places no limits on users building competing AI, even rivals to SpaceX, as tension with Anthropic reportedly grows.",
-      "image": "https://www.bing.com/th?id=ONUT.8kvT9O3PDLdwSQ_WSVp0Ew&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
-      "id": "088959fd82f8",
-      "topic": "spacex",
-      "title": "Putin's Starlink threat may have swayed Trump on Ukraine",
-      "source": "Dagens.com on MSN",
-      "url": "https://www.msn.com/en-au/news/other/putin-s-starlink-threat-may-have-swayed-trump-on-ukraine/ar-AA2kINbn",
-      "published": "2027-01-01T02:05:25Z",
-      "snippet": "Since at least October, President Donald Trump has taken steps that appear to weaken Ukraine after several calls with Russian President Vladimir Putin, according to The Wall Street Journal. U.S. and ...",
-      "image": "https://www.bing.com/th?id=ONUT.WFb80VrQSVwVK3bDMwFjkg&pid=News&w=640",
-      "kind": "general",
-      "score": 4
-    },
-    {
       "id": "94d028c2eff1",
       "topic": "tesla",
       "title": "Tesla employees already testing FSD (Supervised) in Malaysia and Thailand, ahead of V14 launch",
@@ -747,30 +686,6 @@
       "image": "https://www.bing.com/th?id=ONUT.sqrIz-ymhojrMSCur-tSZQ&pid=News&w=640",
       "kind": "software",
       "score": 11
-    },
-    {
-      "id": "6171311a40ba",
-      "topic": "grok",
-      "title": "SpaceXSI launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in Tesla and SpaceX engineering tests",
-      "source": "Mint on MSN",
-      "url": "https://www.msn.com/en-in/news/other/spacexsi-launches-grok-5-beta-elon-musk-claims-ai-model-beats-claude-opus-56-in-tesla-and-spacex-engineering-tests/ar-AA2kHHNL",
-      "published": "2026-12-31T19:14:55Z",
-      "snippet": "SpaceXSI has launched the Grok 5 beta, claiming its latest AI model outperforms rivals such as Claude Opus 5.6 on Tesla and SpaceX engineering benchmarks.",
-      "image": "https://www.bing.com/th?id=ONUT.WP2-8syTQYl5Rf86IKdstQ&pid=News&w=640",
-      "kind": "launch",
-      "score": 12
-    },
-    {
-      "id": "2640f85f3a51",
-      "topic": "grok",
-      "title": "Kalshi says Grok 5 has the lowest hallucination rate among leading AI models",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/grok-5-lowest-hallucination-rate-ai-models/",
-      "published": "2026-12-31T19:00:00Z",
-      "snippet": "Kalshi says xAI's Grok 5 has the lowest hallucination rate among leading AI models, posting 6% on the AA-Omniscience benchmark.",
-      "image": "https://www.bing.com/th?id=ONUT.OMPkRM11rJUzyKXvpPs37w&pid=News&w=640",
-      "kind": "general",
-      "score": 4
     }
   ]
 }
